@@ -260,7 +260,7 @@
         "pos": "n.",
         "meaning": "腹部，肚子",
         "english": "the part of the front body below the chest",
-        "example": "My belly—!\" someone screamed."
+        "example": "\"Ah! My belly—!\" someone screamed."
       }
     ]
   },
@@ -314,7 +314,7 @@
         "pos": "v.",
         "meaning": "捆绑；包扎",
         "english": "to tie or hold a thing firmly with rope or cloth",
-        "example": "\"Save me…\" \"Damn it, someone bring a cloth to bind it!\""
+        "example": "\"Damn it, someone bring a cloth to bind it!\""
       }
     ]
   },
@@ -766,7 +766,7 @@
         "pos": "n.",
         "meaning": "论述，长篇讲话",
         "english": "a long and serious talk or written treatment of a subject",
-        "example": "Assembly Roland was warming to a long discourse on how to build a proper market when a horn's drone rose from far off!"
+        "example": "Roland was warming to a long discourse on how to build a proper market when a horn's drone rose from far off!"
       }
     ]
   },
@@ -810,7 +810,7 @@
         "pos": "n.",
         "meaning": "嗡嗡声，低鸣",
         "english": "a continuous low sound that does not change",
-        "example": "Assembly Roland was warming to a long discourse on how to build a proper market when a horn's drone rose from far off!"
+        "example": "Roland was warming to a long discourse on how to build a proper market when a horn's drone rose from far off!"
       }
     ]
   },
@@ -860,21 +860,21 @@
   },
   {
     "word": [
-      "falchions"
+      "falchion"
     ],
-    "phonetic": "/ˈfɔːltʃənz/",
+    "phonetic": "/ˈfɔːltʃən/",
     "english_synonyms": [
-      "curved swords",
-      "heavy blades"
+      "curved sword",
+      "heavy blade"
     ],
     "english_explanations": [
-      "broad, curved swords with a short point, used in the Middle Ages"
+      "a broad, slightly curved sword with a short point, used in the Middle Ages"
     ],
     "chinese_translations": [
       {
         "pos": "n.",
         "meaning": "弯刀，军刀",
-        "english": "broad, curved swords with a short point, used in the Middle Ages",
+        "english": "a broad, slightly curved sword with a short point, used in the Middle Ages",
         "example": "The wolves had not yet landed when the hunters' falchions were out."
       }
     ]
@@ -1136,6 +1136,37 @@
   },
   {
     "word": [
+      "headless"
+    ],
+    "phonetic": "/ˈhedləs/",
+    "english_synonyms": [
+      "decapitated",
+      "without a head"
+    ],
+    "english_explanations": [
+      "having the head cut off or missing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无头的；身首异处的",
+        "english": "having the head cut off or missing",
+        "example": "Its skull flew clean off; the headless body staggered back two steps, twitched, and went down."
+      }
+    ],
+    "roots": [
+      {
+        "root": "head",
+        "meaning": "头"
+      },
+      {
+        "root": "less",
+        "meaning": "无，没有"
+      }
+    ]
+  },
+  {
+    "word": [
       "headlong"
     ],
     "phonetic": "/ˈhedlɒŋ/",
@@ -1244,7 +1275,7 @@
         "pos": "n.",
         "meaning": "号角",
         "english": "a curved metal instrument blown to give signals",
-        "example": "Assembly Roland was warming to a long discourse on how to build a proper market when a horn's drone rose from far off!"
+        "example": "Roland was warming to a long discourse on how to build a proper market when a horn's drone rose from far off!"
       },
       {
         "pos": "n.",
@@ -1638,21 +1669,21 @@
   },
   {
     "word": [
-      "oxen"
+      "ox"
     ],
-    "phonetic": "/ˈɒksn/",
+    "phonetic": "/ɒks/",
     "english_synonyms": [
-      "draft cattle",
-      "bullocks"
+      "bullock",
+      "draft animal"
     ],
     "english_explanations": [
-      "adult cattle used for pulling heavy loads (plural of ox)"
+      "a strong domestic bull trained to pull heavy loads"
     ],
     "chinese_translations": [
       {
         "pos": "n.",
-        "meaning": "牛（复数，单数 ox）",
-        "english": "adult cattle used for pulling heavy loads (plural of ox)",
+        "meaning": "阉牛；耕牛",
+        "english": "a strong domestic bull trained to pull heavy loads",
         "example": "Fanna would swear ten oxen stacked one atop another would not equal the thing in front of him."
       }
     ]
@@ -2097,7 +2128,7 @@
         "pos": "v.",
         "meaning": "尖叫",
         "english": "to cry out in a loud high voice from fear or pain",
-        "example": "My belly—!\" someone screamed."
+        "example": "\"Ah! My belly—!\" someone screamed."
       }
     ]
   },
@@ -2216,7 +2247,7 @@
         "pos": "n.",
         "meaning": "头骨，颅骨",
         "english": "the bone frame of the head that holds the brain",
-        "example": "A single shot— Its skull flew clean off; the headless body staggered back two steps, twitched, and went down."
+        "example": "Its skull flew clean off; the headless body staggered back two steps, twitched, and went down."
       }
     ]
   },
@@ -2396,41 +2427,6 @@
   },
   {
     "word": [
-      "squadmates"
-    ],
-    "english_synonyms": [
-      "comrades",
-      "teammates"
-    ],
-    "english_explanations": [
-      "fellow members of the same small unit"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "同班队友，战友",
-        "english": "fellow members of the same small unit",
-        "example": "He named two of his squadmates."
-      }
-    ],
-    "roots": [
-      {
-        "root": "squad",
-        "meaning": "班；小队"
-      },
-      {
-        "root": "mate",
-        "meaning": "伙伴"
-      },
-      {
-        "root": "s",
-        "meaning": "复数后缀"
-      }
-    ],
-    "phonetic": "/ˈskwɒdmeɪts/"
-  },
-  {
-    "word": [
       "squeeze"
     ],
     "phonetic": "/skwiːz/",
@@ -2512,7 +2508,7 @@
         "pos": "v.",
         "meaning": "踉跄，蹒跚",
         "english": "to walk or stand unsteadily, as if about to fall",
-        "example": "A single shot— Its skull flew clean off; the headless body staggered back two steps, twitched, and went down."
+        "example": "Its skull flew clean off; the headless body staggered back two steps, twitched, and went down."
       }
     ]
   },
@@ -2729,7 +2725,7 @@
         "pos": "v.",
         "meaning": "抽搐，痉挛",
         "english": "to make a small sudden movement of the body",
-        "example": "A single shot— Its skull flew clean off; the headless body staggered back two steps, twitched, and went down."
+        "example": "Its skull flew clean off; the headless body staggered back two steps, twitched, and went down."
       }
     ]
   },
@@ -2791,8 +2787,8 @@
       "Your Highness"
     ],
     "english_synonyms": [
-      "direct royal address",
-      "formal address to a prince"
+      "royal honorific",
+      "direct royal address"
     ],
     "english_explanations": [
       "respectful form of address used when speaking to a prince or princess"

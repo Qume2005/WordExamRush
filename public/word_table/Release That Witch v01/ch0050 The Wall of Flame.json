@@ -22,50 +22,22 @@
   },
   {
     "word": [
-      "pat"
+      "wounded"
     ],
-    "phonetic": "/pæt/",
+    "phonetic": "/ˈwuːndɪd/",
     "english_synonyms": [
-      "tap",
-      "stroke"
-    ],
-    "english_explanations": [
-      "to touch someone or something gently and repeatedly with the flat of the hand"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "轻拍；轻抚",
-        "english": "to touch someone or something gently and repeatedly with the flat of the hand",
-        "example": "Anna patted Nana's back."
-      }
-    ]
-  },
-  {
-    "word": [
-      "wound"
-    ],
-    "phonetic": "/wuːnd/",
-    "english_synonyms": [
-      "injure",
+      "injured",
       "hurt"
     ],
     "english_explanations": [
-      "hurt by a weapon or an accident",
-      "to injure the body or hurt the feelings"
+      "hurt by a weapon or an accident"
     ],
     "chinese_translations": [
       {
         "pos": "adj.",
         "meaning": "受伤的",
         "english": "hurt by a weapon or an accident",
-        "example": "The wounded man had still been in his right mind when they carried him in, repeating over and over, \"Save me, save me…\" The despair and pleading in his eyes were enough to wound anyone."
-      },
-      {
-        "pos": "v.",
-        "meaning": "使受伤；伤害（感情）",
-        "english": "to injure the body or hurt the feelings",
-        "example": "With Brian helping push the gut back in, Nana had reached out her hand and, eyes closed, healed the wound."
+        "example": "The wounded man had still been in his right mind when they carried him in, repeating over and over, \"Save me, save me…\""
       }
     ]
   },
@@ -86,7 +58,7 @@
         "pos": "n.",
         "meaning": "绝望",
         "english": "the feeling of having lost all hope",
-        "example": "The wounded man had still been in his right mind when they carried him in, repeating over and over, \"Save me, save me…\" The despair and pleading in his eyes were enough to wound anyone."
+        "example": "The despair and pleading in his eyes were enough to wound anyone."
       }
     ],
     "roots": [
@@ -117,7 +89,7 @@
         "pos": "v.",
         "meaning": "恳求；哀求",
         "english": "to ask for something in a strong, emotional way",
-        "example": "The wounded man had still been in his right mind when they carried him in, repeating over and over, \"Save me, save me…\" The despair and pleading in his eyes were enough to wound anyone."
+        "example": "The despair and pleading in his eyes were enough to wound anyone."
       }
     ]
   },
@@ -158,27 +130,6 @@
         "pos": "n.",
         "meaning": "肠子；内脏",
         "english": "the long tube in the body through which food passes",
-        "example": "At the sight of the length of gut hanging out of his belly, Nana had thrown up."
-      }
-    ]
-  },
-  {
-    "word": [
-      "belly"
-    ],
-    "phonetic": "/ˈbeli/",
-    "english_synonyms": [
-      "abdomen",
-      "tummy"
-    ],
-    "english_explanations": [
-      "the part of the body below the chest; the stomach area"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "肚子；腹部",
-        "english": "the part of the body below the chest; the stomach area",
         "example": "At the sight of the length of gut hanging out of his belly, Nana had thrown up."
       }
     ]
@@ -310,27 +261,6 @@
   },
   {
     "word": [
-      "horn"
-    ],
-    "phonetic": "/hɔːn/",
-    "english_synonyms": [
-      "bugle",
-      "trumpet"
-    ],
-    "english_explanations": [
-      "a device or instrument that makes a loud warning or signal sound"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "号角；警报器",
-        "english": "a device or instrument that makes a loud warning or signal sound",
-        "example": "She leaned against Anna and said softly, \"Today was the first time I've heard the horn blown."
-      }
-    ]
-  },
-  {
-    "word": [
       "trace"
     ],
     "phonetic": "/treɪs/",
@@ -357,7 +287,7 @@
     "phonetic": "/ˈenvi/",
     "english_synonyms": [
       "covet",
-      "resent"
+      "be jealous of"
     ],
     "english_explanations": [
       "to wish that you had something that another person has"
@@ -598,7 +528,7 @@
         "pos": "n.",
         "meaning": "结果；结局",
         "english": "the final result of an activity or process",
-        "example": "\"Losing your calm before the battle even starts will only make a bad outcome worse. And it is nowhere near bad yet.\""
+        "example": "Losing your calm before the battle even starts will only make a bad outcome worse."
       }
     ]
   },
@@ -618,48 +548,25 @@
         "pos": "phrase",
         "meaning": "远非；根本不是",
         "english": "not at all; a long way from being",
-        "example": "\"Losing your calm before the battle even starts will only make a bad outcome worse. And it is nowhere near bad yet.\""
+        "example": "And it is nowhere near bad yet."
       }
     ]
   },
   {
     "word": [
-      "beg"
+      "beg pardon"
     ],
-    "phonetic": "/beɡ/",
     "english_synonyms": [
-      "plead",
-      "implore"
+      "excuse me"
     ],
     "english_explanations": [
-      "to ask for something in an anxious or humble way"
+      "a polite way to say sorry or to ask someone to repeat something"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "恳求；乞求",
-        "english": "to ask for something in an anxious or humble way",
-        "example": "\"Beg pardon, Your Excellency,\" Brian replied."
-      }
-    ]
-  },
-  {
-    "word": [
-      "pardon"
-    ],
-    "phonetic": "/ˈpɑːdn/",
-    "english_synonyms": [
-      "forgive",
-      "excuse"
-    ],
-    "english_explanations": [
-      "to forgive someone for a fault or offence"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "原谅；宽恕",
-        "english": "to forgive someone for a fault or offence",
+        "pos": "phrase",
+        "meaning": "失礼了；请原谅（礼貌用语）",
+        "english": "a polite way to say sorry or to ask someone to repeat something",
         "example": "\"Beg pardon, Your Excellency,\" Brian replied."
       }
     ]
@@ -701,7 +608,7 @@
         "pos": "v.",
         "meaning": "应当；应该",
         "english": "used to say what is right or expected; should",
-        "example": "\"It's only that men are fighting for their lives on the wall while I sit here wasting time, and I can't sit easy with that. Guarding this town ought to be my duty.\""
+        "example": "Guarding this town ought to be my duty."
       }
     ]
   },
@@ -1013,27 +920,6 @@
   },
   {
     "word": [
-      "freeze"
-    ],
-    "phonetic": "/friːz/",
-    "english_synonyms": [
-      "stop dead",
-      "stand still"
-    ],
-    "english_explanations": [
-      "to stop moving suddenly because of fear or shock"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "呆住；愣住",
-        "english": "to stop moving suddenly because of fear or shock",
-        "example": "Brian, sure enough, froze."
-      }
-    ]
-  },
-  {
-    "word": [
       "sure enough"
     ],
     "english_synonyms": [
@@ -1261,27 +1147,6 @@
   },
   {
     "word": [
-      "alike"
-    ],
-    "phonetic": "/əˈlaɪk/",
-    "english_synonyms": [
-      "equally",
-      "in the same way"
-    ],
-    "english_explanations": [
-      "used after two nouns to mean both of them equally"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adv.",
-        "meaning": "同样地；一样地",
-        "english": "used after two nouns to mean both of them equally",
-        "example": "\"Demonic beast or demon alike, none of them will lay a hand on you.\""
-      }
-    ]
-  },
-  {
-    "word": [
       "lay a hand on"
     ],
     "english_synonyms": [
@@ -1385,27 +1250,6 @@
   },
   {
     "word": [
-      "tear"
-    ],
-    "phonetic": "/teə(r)/",
-    "english_synonyms": [
-      "rip",
-      "split"
-    ],
-    "english_explanations": [
-      "to pull something apart or into pieces, sometimes leaving a hole"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "撕裂；撕破",
-        "english": "to pull something apart or into pieces, sometimes leaving a hole",
-        "example": "A huge breach had been torn in the wall."
-      }
-    ]
-  },
-  {
-    "word": [
       "shield"
     ],
     "phonetic": "/ʃiːld/",
@@ -1503,7 +1347,7 @@
         "pos": "n.",
         "meaning": "装束；服装",
         "english": "clothing of a particular or unusual style",
-        "example": "Get away, quick!\" someone called, seeing a girl in such strange garb."
+        "example": "\"Hey! It's dangerous here. Get away, quick!\" someone called, seeing a girl in such strange garb."
       }
     ]
   },
@@ -1832,27 +1676,6 @@
   },
   {
     "word": [
-      "dare"
-    ],
-    "phonetic": "/deə(r)/",
-    "english_synonyms": [
-      "venture",
-      "risk"
-    ],
-    "english_explanations": [
-      "to be brave enough to do something difficult or dangerous"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "敢于；竟敢",
-        "english": "to be brave enough to do something difficult or dangerous",
-        "example": "It shrieked and toppled sideways, thrashing like a stranded fish, and for a moment none dared come near."
-      }
-    ]
-  },
-  {
-    "word": [
       "beneath"
     ],
     "phonetic": "/bɪˈniːθ/",
@@ -1897,27 +1720,6 @@
         "meaning": "迸发；突然一阵",
         "english": "a sudden strong flow of something",
         "example": "Roland saw the sudden burst of flame too; when he made out that it was Anna herself on the field, the cold sweat broke out on him."
-      }
-    ]
-  },
-  {
-    "word": [
-      "roast"
-    ],
-    "phonetic": "/rəʊst/",
-    "english_synonyms": [
-      "bake",
-      "cook"
-    ],
-    "english_explanations": [
-      "to cook something by dry heat in an oven or over a fire"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "烘烤；烤",
-        "english": "to cook something by dry heat in an oven or over a fire",
-        "example": "Anna walked up beside the beast, pressed both hands to the ground, and flame burst up beneath it, roasting it to a charred mass."
       }
     ]
   },
@@ -2538,7 +2340,7 @@
         "pos": "v.",
         "meaning": "呼喊；吼叫",
         "english": "to make a very loud deep sound, as a crowd or animal can",
-        "example": "Fight for His Highness!\" the men roared, keeping the line in the shape it had held before the wall was breached."
+        "example": "\"Hold Border Town! Fight for His Highness!\" the men roared, keeping the line in the shape it had held before the wall was breached."
       }
     ]
   },
@@ -2606,27 +2408,6 @@
   },
   {
     "word": [
-      "wipe"
-    ],
-    "phonetic": "/waɪp/",
-    "english_synonyms": [
-      "rub away",
-      "clean off"
-    ],
-    "english_explanations": [
-      "to remove dirt or liquid from a surface by rubbing it"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "擦；擦拭",
-        "english": "to remove dirt or liquid from a surface by rubbing it",
-        "example": "Anna wiped the sweat from her brow and walked out through the breach."
-      }
-    ]
-  },
-  {
-    "word": [
       "sweat"
     ],
     "phonetic": "/swet/",
@@ -2682,27 +2463,6 @@
         "pos": "n.",
         "meaning": "拳头",
         "english": "a hand closed tightly with the fingers bent in",
-        "example": "The guards saluted her, fists to their breasts, heads bowed."
-      }
-    ]
-  },
-  {
-    "word": [
-      "breast"
-    ],
-    "phonetic": "/brest/",
-    "english_synonyms": [
-      "chest",
-      "bosom"
-    ],
-    "english_explanations": [
-      "the front upper part of the body between the neck and the stomach"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "胸膛；胸",
-        "english": "the front upper part of the body between the neck and the stomach",
         "example": "The guards saluted her, fists to their breasts, heads bowed."
       }
     ]
@@ -3023,27 +2783,6 @@
   },
   {
     "word": [
-      "stretch"
-    ],
-    "phonetic": "/stretʃ/",
-    "english_synonyms": [
-      "extend",
-      "reach out"
-    ],
-    "english_explanations": [
-      "to make a limb or part of the body as long or as wide as possible"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "伸展；张开",
-        "english": "to make a limb or part of the body as long or as wide as possible",
-        "example": "She stood amid the shield wall and stretched her arms out level to either side."
-      }
-    ]
-  },
-  {
-    "word": [
       "amid"
     ],
     "phonetic": "/əˈmɪd/",
@@ -3085,27 +2824,6 @@
   },
   {
     "word": [
-      "well"
-    ],
-    "phonetic": "/wel/",
-    "english_synonyms": [
-      "surge",
-      "gush"
-    ],
-    "english_explanations": [
-      "to rise up and flow out, as water or a feeling does"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "涌出；涌上",
-        "english": "to rise up and flow out, as water or a feeling does",
-        "example": "Flame welled from her palms like a climbing vine, crawling up the broken face of the wall."
-      }
-    ]
-  },
-  {
-    "word": [
       "vine"
     ],
     "phonetic": "/vaɪn/",
@@ -3121,26 +2839,6 @@
         "pos": "n.",
         "meaning": "藤；藤蔓",
         "english": "a plant with thin stems that climbs or trails along surfaces",
-        "example": "Flame welled from her palms like a climbing vine, crawling up the broken face of the wall."
-      }
-    ]
-  },
-  {
-    "word": [
-      "crawl"
-    ],
-    "phonetic": "/krɔːl/",
-    "english_synonyms": [
-      "creep"
-    ],
-    "english_explanations": [
-      "to move slowly with the body close to the surface"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "爬行；缓慢蔓延",
-        "english": "to move slowly with the body close to the surface",
         "example": "Flame welled from her palms like a climbing vine, crawling up the broken face of the wall."
       }
     ]
@@ -3254,6 +2952,53 @@
       {
         "root": "able",
         "meaning": "可…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "wound"
+    ],
+    "phonetic": "/wuːnd/",
+    "english_synonyms": [
+      "injure",
+      "hurt"
+    ],
+    "english_explanations": [
+      "to injure the body or hurt the feelings"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使受伤；伤害（感情）",
+        "english": "to injure the body or hurt the feelings",
+        "example": "The despair and pleading in his eyes were enough to wound anyone."
+      },
+      {
+        "pos": "n.",
+        "meaning": "伤口",
+        "english": "a damaged place in the body where the skin is broken",
+        "example": "With Brian helping push the gut back in, Nana had reached out her hand and, eyes closed, healed the wound."
+      }
+    ]
+  },
+  {
+    "word": [
+      "broke out"
+    ],
+    "english_synonyms": [
+      "erupted",
+      "appeared suddenly"
+    ],
+    "english_explanations": [
+      "to start suddenly, as cold sweat, a fire, or fighting does"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "突然冒出；突然爆发",
+        "english": "to start suddenly, as cold sweat, a fire, or fighting does",
+        "example": "Roland saw the sudden burst of flame too; when he made out that it was Anna herself on the field, the cold sweat broke out on him."
       }
     ]
   }

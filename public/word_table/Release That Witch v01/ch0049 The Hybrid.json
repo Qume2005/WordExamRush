@@ -300,7 +300,7 @@
         "pos": "n.",
         "meaning": "轰鸣声，爆响",
         "english": "a deep loud sound, like an explosion",
-        "example": "One breath— One muffled boom, and the ground heaved under Fanna's feet."
+        "example": "One muffled boom, and the ground heaved under Fanna's feet."
       }
     ]
   },
@@ -479,6 +479,26 @@
         "meaning": "按其本质；必然",
         "english": "as its very nature; automatically and inevitably",
         "example": "A beast this slow was a target by definition; if the guns could not punch through the shell, they could always blow the exposed wolf heads apart."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cold sweat"
+    ],
+    "english_synonyms": [
+      "terror-induced perspiration",
+      "fear response"
+    ],
+    "english_explanations": [
+      "perspiration caused by fear or dread rather than heat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "冷汗",
+        "english": "perspiration caused by fear or dread rather than heat",
+        "example": "Only now did he find his cold sweat had soaked clean through his clothes."
       }
     ]
   },
@@ -1191,41 +1211,6 @@
   },
   {
     "word": [
-      "foreparts"
-    ],
-    "phonetic": "/ˈfɔːpɑːts/",
-    "english_synonyms": [
-      "front end",
-      "anterior sections"
-    ],
-    "english_explanations": [
-      "the front sections of a body or thing"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "前部",
-        "english": "the front sections of a body or thing",
-        "example": "The final volley told: every arrow fell on the monster's foreparts, one shaft striking true on a wolf head, another punching into its neck."
-      }
-    ],
-    "roots": [
-      {
-        "root": "fore",
-        "meaning": "前；先"
-      },
-      {
-        "root": "part",
-        "meaning": "部分"
-      },
-      {
-        "root": "s",
-        "meaning": "复数后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "fury"
     ],
     "phonetic": "/ˈfjʊəri/",
@@ -1400,7 +1385,7 @@
         "pos": "v.",
         "meaning": "猛然起伏",
         "english": "to rise and fall strongly; to lift with effort",
-        "example": "One breath— One muffled boom, and the ground heaved under Fanna's feet."
+        "example": "One muffled boom, and the ground heaved under Fanna's feet."
       }
     ]
   },
@@ -1844,7 +1829,7 @@
         "pos": "v.",
         "meaning": "使（声音）低沉，捂住",
         "english": "to make a sound quieter and less clear",
-        "example": "One breath— One muffled boom, and the ground heaved under Fanna's feet."
+        "example": "One muffled boom, and the ground heaved under Fanna's feet."
       }
     ]
   },
@@ -1866,6 +1851,27 @@
         "meaning": "火枪，滑膛枪",
         "english": "an old long gun carried by infantry",
         "example": "\"Bring up the muskets,\" Roland ordered."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nock"
+    ],
+    "phonetic": "/nɒk/",
+    "english_synonyms": [
+      "fit an arrow",
+      "set an arrow"
+    ],
+    "english_explanations": [
+      "to place the end of an arrow against the bowstring, ready to shoot"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "搭箭；扣弦",
+        "english": "to place the end of an arrow against the bowstring, ready to shoot",
+        "example": "Unruffled, the pair nocked and drew again, and two more volleys went up in quick succession."
       }
     ]
   },
@@ -2126,7 +2132,7 @@
         "pos": "v.",
         "meaning": "猛击；击穿",
         "english": "to strike hard, or to force through something",
-        "example": "The final volley told: every arrow fell on the monster's foreparts, one shaft striking true on a wolf head, another punching into its neck."
+        "example": "A beast this slow was a target by definition; if the guns could not punch through the shell, they could always blow the exposed wolf heads apart."
       }
     ]
   },
@@ -2216,6 +2222,27 @@
   },
   {
     "word": [
+      "rifling"
+    ],
+    "phonetic": "/ˈraɪflɪŋ/",
+    "english_synonyms": [
+      "spiral grooves",
+      "barrel grooves"
+    ],
+    "english_explanations": [
+      "spiral grooves cut inside a gun barrel to make the ball spin"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "膛线，来复线",
+        "english": "spiral grooves cut inside a gun barrel to make the ball spin",
+        "example": "The target was within fifty feet of the wall now; even a smoothbore flintlock, with no rifling cut in its barrel, could hardly miss."
+      }
+    ]
+  },
+  {
+    "word": [
       "rim"
     ],
     "phonetic": "/rɪm/",
@@ -2253,7 +2280,7 @@
         "pos": "v.",
         "meaning": "吼叫，咆哮",
         "english": "to make a loud, deep cry",
-        "example": "But the beast did not roar in fury or charge."
+        "example": "As for the heads… those two wolf heads did not act like the two-headed monsters of the screen, taking turns to rear and roar or snapping at each other, neither yielding an inch."
       }
     ]
   },
@@ -2485,7 +2512,7 @@
         "pos": "v.",
         "meaning": "颤动，发抖",
         "english": "to shake with small repeated movements from fear or force",
-        "example": "Finding it could advance no farther, it set its shell shuddering: hammering the stone at a fierce, jackhammer rhythm, stone chips flying as several cracks raced along the cement joints."
+        "example": "The beast, already over the wall, had stopped its shuddering and was ambling on at its former pace."
       }
     ]
   },
@@ -3014,8 +3041,8 @@
       "Your Highness"
     ],
     "english_synonyms": [
-      "direct royal address",
-      "formal address to a prince"
+      "royal honorific",
+      "direct royal address"
     ],
     "english_explanations": [
       "respectful form of address used when speaking to a prince or princess"

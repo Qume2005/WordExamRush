@@ -180,7 +180,7 @@
     ],
     "phonetic": "/wæks/",
     "english_synonyms": [
-      "beeswax"
+      "soft sealing material"
     ],
     "english_explanations": [
       "a soft, usually yellow substance that melts with heat, used for candles and for sealing letters"
@@ -673,26 +673,6 @@
   },
   {
     "word": [
-      "reception hall"
-    ],
-    "english_synonyms": [
-      "audience chamber",
-      "receiving room"
-    ],
-    "english_explanations": [
-      "a large room in a palace or great house for welcoming guests"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "接待厅；会客厅",
-        "english": "a large room in a palace or great house for welcoming guests",
-        "example": "The procedure matched his last visit: Prince Roland Wimbledon received him in the reception hall."
-      }
-    ]
-  },
-  {
-    "word": [
       "rival"
     ],
     "phonetic": "/ˈraɪvl/",
@@ -746,21 +726,32 @@
   },
   {
     "word": [
-      "recall order"
+      "recall"
     ],
+    "phonetic": "/ˈriːkɔːl/",
     "english_synonyms": [
       "summons",
-      "command to return"
+      "order to return"
     ],
     "english_explanations": [
-      "an official command telling someone to come back from a post or place"
+      "an official command telling someone to come back from a place"
     ],
     "chinese_translations": [
       {
-        "pos": "phrase",
-        "meaning": "召回令",
-        "english": "an official command telling someone to come back from a post or place",
+        "pos": "n.",
+        "meaning": "召回令；召还令",
+        "english": "an official command telling someone to come back from a place",
         "example": "Documents bound for Border Town were relayed through Longsong Stronghold first, and Duke Ryan himself scorned the recall order."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "回；再"
+      },
+      {
+        "root": "call",
+        "meaning": "呼唤；召唤"
       }
     ]
   },
@@ -904,28 +895,6 @@
       {
         "root": "please",
         "meaning": "使高兴"
-      }
-    ]
-  },
-  {
-    "word": [
-      "greatly"
-    ],
-    "phonetic": "/ˈɡreɪtli/",
-    "english_synonyms": [
-      "very much",
-      "deeply",
-      "immensely"
-    ],
-    "english_explanations": [
-      "to a very large degree"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adv.",
-        "meaning": "非常；大大地",
-        "english": "to a very large degree",
-        "example": "A little over two months before, the Elks earl's unauthorized scheme had displeased the duke greatly, all the more for having failed."
       }
     ]
   },
@@ -1379,27 +1348,6 @@
         "pos": "adj.",
         "meaning": "丰盛的；奢华的",
         "english": "very generous, large or impressive",
-        "example": "More than that, though it was no mealtime, the prince ordered his servants to lay out a lavish spread."
-      }
-    ]
-  },
-  {
-    "word": [
-      "spread"
-    ],
-    "phonetic": "/spred/",
-    "english_synonyms": [
-      "feast",
-      "banquet"
-    ],
-    "english_explanations": [
-      "a large meal with many dishes on the table"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "丰盛的一餐；满桌菜肴",
-        "english": "a large meal with many dishes on the table",
         "example": "More than that, though it was no mealtime, the prince ordered his servants to lay out a lavish spread."
       }
     ]
@@ -2396,21 +2344,21 @@
   },
   {
     "word": [
-      "itching"
+      "itch"
     ],
-    "phonetic": "/ˈɪtʃɪŋ/",
+    "phonetic": "/ɪtʃ/",
     "english_synonyms": [
-      "eager",
-      "impatient"
+      "crave",
+      "long for"
     ],
     "english_explanations": [
-      "wanting very much to do something"
+      "to want to do something very much, so that you can hardly wait"
     ],
     "chinese_translations": [
       {
-        "pos": "adj.",
-        "meaning": "渴望的；急不可待的",
-        "english": "wanting very much to do something",
+        "pos": "v.",
+        "meaning": "渴望；急不可耐",
+        "english": "to want to do something very much, so that you can hardly wait",
         "example": "Others whispered that the whole thing was a play staged and acted by the second son, Timothy Wimbledon, with the true murderer the very prince who wore a grieving face while itching to be crowned."
       }
     ]
@@ -3084,6 +3032,27 @@
         "meaning": "哨兵；警戒",
         "english": "a soldier placed to guard a place and warn of any danger",
         "example": "Pero understood at once why Roland had posted sentries here."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Prime Minister"
+    ],
+    "phonetic": "/ˌpraɪm ˈmɪnɪstə/",
+    "english_synonyms": [
+      "chief official",
+      "head of government"
+    ],
+    "english_explanations": [
+      "the head of a country's government or a king's chief official"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "首相；首席大臣",
+        "english": "the head of a country's government or a king's chief official",
+        "example": "Whoever was right in the argument, backed by the Prime Minister's full support, the second prince had still seized the powers of Graycastle's supreme ruler as the king's deputy, ruling in his stead."
       }
     ]
   }

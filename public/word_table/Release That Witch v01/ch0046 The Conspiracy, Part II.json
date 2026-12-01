@@ -1,41 +1,6 @@
 [
   {
     "word": [
-      "conspiracy"
-    ],
-    "phonetic": "/kənˈspɪrəsi/",
-    "english_synonyms": [
-      "plot",
-      "cabal"
-    ],
-    "english_explanations": [
-      "a secret plan made by several people to do something harmful"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "阴谋；密谋",
-        "english": "a secret plan made by several people to do something harmful",
-        "example": "The Conspiracy, Part II \"…\" Gorlon knew there was no road back for him now."
-      }
-    ],
-    "roots": [
-      {
-        "root": "con",
-        "meaning": "共同"
-      },
-      {
-        "root": "spir",
-        "meaning": "呼吸"
-      },
-      {
-        "root": "acy",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "lure"
     ],
     "phonetic": "/lʊə/",
@@ -72,7 +37,27 @@
         "pos": "v.",
         "meaning": "了结；解决",
         "english": "to end an argument or deal with a matter finally",
-        "example": "\"She is building her own army, brother. I truly admire her. She made that move even before the Throne-Contest Decree, and even I never saw it coming. We got along so well as children. How did it come to this, that we must kill each other to settle it?\""
+        "example": "How did it come to this, that we must kill each other to settle it?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "got along"
+    ],
+    "english_synonyms": [
+      "got on well",
+      "were on good terms"
+    ],
+    "english_explanations": [
+      "to have a friendly relationship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "相处融洽；合得来",
+        "english": "to have a friendly relationship",
+        "example": "We got along so well as children."
       }
     ]
   },
@@ -94,7 +79,7 @@
         "pos": "adv.",
         "meaning": "仅仅；只不过",
         "english": "only; simply and no more",
-        "example": "\"Rest easy. I merely have no wish to be betrayed.\""
+        "example": "I merely have no wish to be betrayed.\""
       }
     ]
   },
@@ -115,7 +100,7 @@
         "pos": "v.",
         "meaning": "背叛；出卖",
         "english": "to be disloyal to someone who trusts you",
-        "example": "\"Rest easy. I merely have no wish to be betrayed.\""
+        "example": "I merely have no wish to be betrayed.\""
       }
     ],
     "roots": [
@@ -146,7 +131,27 @@
         "pos": "adv.",
         "meaning": "温顺地；逆来顺受地",
         "english": "in a quiet, mild, and submissive way",
-        "example": "\"If I meekly waited out the five years, what would be waiting for me is our third sister's fleet of pirates. Do you know what she has been doing lately?\""
+        "example": "\"If I meekly waited out the five years, what would be waiting for me is our third sister's fleet of pirates."
+      }
+    ]
+  },
+  {
+    "word": [
+      "waited out"
+    ],
+    "english_synonyms": [
+      "sat out",
+      "endured until it ended"
+    ],
+    "english_explanations": [
+      "to stay with a difficult period until it is over"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "熬过；等到（不利时期）结束",
+        "english": "to stay with a difficult period until it is over",
+        "example": "\"If I meekly waited out the five years, what would be waiting for me is our third sister's fleet of pirates."
       }
     ]
   },
@@ -154,7 +159,7 @@
     "word": [
       "pirate"
     ],
-    "phonetic": "/ˈpaɪrət/",
+    "phonetic": "/ˈpaɪərət/",
     "english_synonyms": [
       "corsair",
       "buccaneer"
@@ -167,7 +172,7 @@
         "pos": "n.",
         "meaning": "海盗",
         "english": "a robber who attacks and steals from ships at sea",
-        "example": "\"If I meekly waited out the five years, what would be waiting for me is our third sister's fleet of pirates. Do you know what she has been doing lately?\""
+        "example": "\"If I meekly waited out the five years, what would be waiting for me is our third sister's fleet of pirates."
       }
     ]
   },
@@ -261,7 +266,7 @@
         "pos": "v.",
         "meaning": "打赌；敢断定",
         "english": "to bet; to say with confidence that something is true",
-        "example": "\"Take yourself right now, for instance. I'd wager you'd like nothing better than to cleave me in two with a single stroke.\""
+        "example": "I'd wager you'd like nothing better than to cleave me in two with a single stroke.\""
       }
     ]
   },
@@ -282,7 +287,7 @@
         "pos": "n.",
         "meaning": "一击；一劈",
         "english": "a single blow or hit with a weapon",
-        "example": "\"Take yourself right now, for instance. I'd wager you'd like nothing better than to cleave me in two with a single stroke.\""
+        "example": "I'd wager you'd like nothing better than to cleave me in two with a single stroke.\""
       }
     ]
   },
@@ -304,7 +309,7 @@
         "pos": "v.",
         "meaning": "打算；意图",
         "english": "to plan or mean to do something",
-        "example": "\"I'll tell you plainly: I intend to end the Throne-Contest Decree. Otherwise, in five years, Garcia's fleet will be waiting for me. She has held Bluewater Port for years now, and Golden Grain City may breed merchants, but it does not raise warriors.\""
+        "example": "\"I'll tell you plainly: I intend to end the Throne-Contest Decree."
       }
     ],
     "roots": [
@@ -1138,6 +1143,26 @@
   },
   {
     "word": [
+      "filed out"
+    ],
+    "english_synonyms": [
+      "streamed out",
+      "left in single file"
+    ],
+    "english_explanations": [
+      "to leave a room or building one after another in a line"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "鱼贯而出；依次走出",
+        "english": "to leave a room or building one after another in a line",
+        "example": "The other iron guards filed out after him, until only the second prince and Scholar Ang were left."
+      }
+    ]
+  },
+  {
+    "word": [
       "eldest"
     ],
     "phonetic": "/ˈeldɪst/",
@@ -1168,27 +1193,6 @@
   },
   {
     "word": [
-      "file"
-    ],
-    "phonetic": "/faɪl/",
-    "english_synonyms": [
-      "walk in single line",
-      "stream"
-    ],
-    "english_explanations": [
-      "to walk in a single line, one behind another"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "鱼贯而行；列队行进",
-        "english": "to walk in a single line, one behind another",
-        "example": "The other iron guards filed out after him, until only the second prince and Scholar Ang were left."
-      }
-    ]
-  },
-  {
-    "word": [
       "grasp"
     ],
     "phonetic": "/ɡrɑːsp/",
@@ -1205,37 +1209,6 @@
         "meaning": "紧握；掌控",
         "english": "a firm hold; control within one's reach",
         "example": "\"Your Highness, the throne is already within your grasp; it is time I addressed you as Your Majesty,\" Scholar Ang said, bowing."
-      }
-    ]
-  },
-  {
-    "word": [
-      "address"
-    ],
-    "phonetic": "/əˈdres/",
-    "english_synonyms": [
-      "style",
-      "call"
-    ],
-    "english_explanations": [
-      "to speak to someone using a particular title or name"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "称呼；向…致辞",
-        "english": "to speak to someone using a particular title or name",
-        "example": "\"Your Highness, the throne is already within your grasp; it is time I addressed you as Your Majesty,\" Scholar Ang said, bowing."
-      }
-    ],
-    "roots": [
-      {
-        "root": "ad",
-        "meaning": "朝向"
-      },
-      {
-        "root": "dress",
-        "meaning": "拉直、引导"
       }
     ]
   },
@@ -1295,7 +1268,7 @@
         "pos": "v.",
         "meaning": "应当；应该",
         "english": "used to say what is right, expected, or advisable",
-        "example": "\"You have done well. When I sit on Graycastle's throne, I will make good on our agreement. Still… seeing my brother's pitiful state today, I think some agreements ought to carry a clause of guarantee.\""
+        "example": "Still… seeing my brother's pitiful state today, I think some agreements ought to carry a clause of guarantee.\""
       }
     ]
   },
@@ -1316,7 +1289,7 @@
         "pos": "adj.",
         "meaning": "可怜的；凄惨的",
         "english": "deserving or causing pity; very poor or sad",
-        "example": "\"You have done well. When I sit on Graycastle's throne, I will make good on our agreement. Still… seeing my brother's pitiful state today, I think some agreements ought to carry a clause of guarantee.\""
+        "example": "Still… seeing my brother's pitiful state today, I think some agreements ought to carry a clause of guarantee.\""
       }
     ]
   },
@@ -1337,7 +1310,7 @@
         "pos": "n.",
         "meaning": "条款",
         "english": "a separate part of a written agreement or law",
-        "example": "\"You have done well. When I sit on Graycastle's throne, I will make good on our agreement. Still… seeing my brother's pitiful state today, I think some agreements ought to carry a clause of guarantee.\""
+        "example": "Still… seeing my brother's pitiful state today, I think some agreements ought to carry a clause of guarantee.\""
       }
     ]
   },
@@ -1639,7 +1612,7 @@
         "pos": "v.",
         "meaning": "咆哮；吼叫",
         "english": "to give a very loud, deep cry of anger",
-        "example": "\"Out!\" he roared. \"Yes.\""
+        "example": "\"Out!\" he roared."
       }
     ]
   },
@@ -1753,6 +1726,26 @@
         "pos": "n.",
         "meaning": "预言",
         "english": "a statement about what will happen in the future",
+        "example": "When the final letter went out, bearing its prophecy of the stars, he had slipped back to King's City in secret and let his father know the eldest prince might force his way to the palace."
+      }
+    ]
+  },
+  {
+    "word": [
+      "force his way"
+    ],
+    "english_synonyms": [
+      "push one's way in",
+      "barge in"
+    ],
+    "english_explanations": [
+      "to enter or reach a place by pushing or fighting past resistance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "强行闯入；硬闯过去",
+        "english": "to enter or reach a place by pushing or fighting past resistance",
         "example": "When the final letter went out, bearing its prophecy of the stars, he had slipped back to King's City in secret and let his father know the eldest prince might force his way to the palace."
       }
     ]
@@ -2544,7 +2537,7 @@
         "pos": "phrase",
         "meaning": "例如；比如说",
         "english": "used to introduce one example that makes a statement clearer",
-        "example": "\"Take yourself right now, for instance. I'd wager you'd like nothing better than to cleave me in two with a single stroke.\""
+        "example": "Take yourself right now, for instance."
       }
     ]
   },
@@ -2565,7 +2558,7 @@
         "pos": "v.",
         "meaning": "劈开；剖开",
         "english": "to split something apart with a single heavy blow",
-        "example": "One opening was all he needed: one rush, one cleaving stroke— \"She is building her own army, brother."
+        "example": "I'd wager you'd like nothing better than to cleave me in two with a single stroke.\""
       }
     ]
   },
@@ -2586,7 +2579,7 @@
         "pos": "n.",
         "meaning": "破绽；可乘之机",
         "english": "a gap or unprotected chance to strike, left by an opponent",
-        "example": "One opening was all he needed: one rush, one cleaving stroke— \"She is building her own army, brother."
+        "example": "One opening was all he needed: one rush, one cleaving stroke—"
       }
     ],
     "roots": [
@@ -2654,32 +2647,21 @@
   },
   {
     "word": [
-      "behalf"
+      "on his behalf"
     ],
-    "phonetic": "/bɪˈhɑːf/",
     "english_synonyms": [
-      "interest",
-      "benefit"
+      "for someone's sake",
+      "in someone's stead"
     ],
     "english_explanations": [
-      "interest or support; used after a preposition in the set phrase meaning for someone"
+      "so as to act for or in the interest of someone else"
     ],
     "chinese_translations": [
       {
-        "pos": "n.",
-        "meaning": "利益；代表（用于表示\"替某人\"的短语中）",
-        "english": "interest or support; used after a preposition in the set phrase meaning for someone",
+        "pos": "phrase",
+        "meaning": "替某人；代表某人",
+        "english": "so as to act for or in the interest of someone else",
         "example": "He had dangled the post of chief astrologer before Gorlon's first tutor, Scholar Ang, a man of little standing in the Astrologers' Association, and had him write a letter to the eldest prince on his behalf."
-      }
-    ],
-    "roots": [
-      {
-        "root": "be",
-        "meaning": "在"
-      },
-      {
-        "root": "half",
-        "meaning": "半边（站在某人一边）"
       }
     ]
   },
@@ -2699,7 +2681,7 @@
         "pos": "n.",
         "meaning": "占星家；星相家",
         "english": "a person who claims to read the stars and foretell events",
-        "example": "\"You have seen these often enough. The shell takes seven days to fully dissolve: about as long as my ride from King's City to Golden Grain City and back. I bought you at a chief astrologer's price; I will not have someone bid higher and buy you away.\""
+        "example": "I bought you at a chief astrologer's price; I will not have someone bid higher and buy you away.\""
       }
     ],
     "roots": [
@@ -2789,7 +2771,7 @@
         "pos": "n.",
         "meaning": "武士；战士",
         "english": "a soldier or fighter with skill and experience",
-        "example": "\"I'll tell you plainly: I intend to end the Throne-Contest Decree. Otherwise, in five years, Garcia's fleet will be waiting for me. She has held Bluewater Port for years now, and Golden Grain City may breed merchants, but it does not raise warriors.\""
+        "example": "She has held Bluewater Port for years now, and Golden Grain City may breed merchants, but it does not raise warriors.\""
       }
     ]
   },
@@ -2810,7 +2792,7 @@
         "pos": "v.",
         "meaning": "养育；孕育出",
         "english": "to produce and raise young or things of a type",
-        "example": "\"I'll tell you plainly: I intend to end the Throne-Contest Decree. Otherwise, in five years, Garcia's fleet will be waiting for me. She has held Bluewater Port for years now, and Golden Grain City may breed merchants, but it does not raise warriors.\""
+        "example": "She has held Bluewater Port for years now, and Golden Grain City may breed merchants, but it does not raise warriors.\""
       }
     ]
   },
@@ -2831,7 +2813,7 @@
         "pos": "n.",
         "meaning": "商人",
         "english": "a person who buys and sells goods in trade",
-        "example": "\"I'll tell you plainly: I intend to end the Throne-Contest Decree. Otherwise, in five years, Garcia's fleet will be waiting for me. She has held Bluewater Port for years now, and Golden Grain City may breed merchants, but it does not raise warriors.\""
+        "example": "She has held Bluewater Port for years now, and Golden Grain City may breed merchants, but it does not raise warriors.\""
       }
     ]
   },
@@ -2852,7 +2834,7 @@
         "pos": "v.",
         "meaning": "变暗；（脸色）沉下来",
         "english": "to become dark, or to grow angry or gloomy",
-        "example": "\"You may go.\" * * * Only when the bedchamber stood empty did the second prince's face darken."
+        "example": "Only when the bedchamber stood empty did the second prince's face darken."
       }
     ],
     "roots": [
@@ -2883,7 +2865,7 @@
         "pos": "n.",
         "meaning": "寝宫；卧室",
         "english": "a bedroom, especially in a palace or noble house",
-        "example": "\"You may go.\" * * * Only when the bedchamber stood empty did the second prince's face darken."
+        "example": "Only when the bedchamber stood empty did the second prince's face darken."
       }
     ],
     "roots": [

@@ -16,7 +16,7 @@
         "pos": "n.",
         "meaning": "露台；平台屋顶",
         "english": "a flat outdoor area on the upper floor of a building",
-        "example": "Her Majesty the Queen The last of the sunset poured through the narrow high windows of the terrace, spilled over the floor, and laid stripes of dark red across the walls."
+        "example": "The last of the sunset poured through the narrow high windows of the terrace, spilled over the floor, and laid stripes of dark red across the walls."
       }
     ]
   },
@@ -37,7 +37,7 @@
         "pos": "n.",
         "meaning": "条纹；条状光带",
         "english": "a long narrow line of colour, different from the area around it",
-        "example": "Her Majesty the Queen The last of the sunset poured through the narrow high windows of the terrace, spilled over the floor, and laid stripes of dark red across the walls."
+        "example": "The last of the sunset poured through the narrow high windows of the terrace, spilled over the floor, and laid stripes of dark red across the walls."
       }
     ]
   },
@@ -104,26 +104,6 @@
   },
   {
     "word": [
-      "Months of Demons"
-    ],
-    "english_synonyms": [
-      "the demon season",
-      "the deadly winter"
-    ],
-    "english_explanations": [
-      "the dangerous winter period in the story, when snow cuts off the land"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "魔月（严冬时节）",
-        "english": "the dangerous winter period in the story, when snow cuts off the land",
-        "example": "The Months of Demons, said to wrap the land in heavy snow and biting wind, scarcely touched this city."
-      }
-    ]
-  },
-  {
-    "word": [
       "biting"
     ],
     "phonetic": "/ˈbaɪtɪŋ/",
@@ -171,7 +151,7 @@
     "phonetic": "/ˈmɪstrəs/",
     "english_synonyms": [
       "female ruler",
-      "lady"
+      "woman in control"
     ],
     "english_explanations": [
       "a woman who has power or control over a place"
@@ -685,7 +665,7 @@
         "pos": "v.",
         "meaning": "陷害；诬陷",
         "english": "to make it seem that an innocent person committed a crime",
-        "example": "\"Someone framed him?\" \"Let me guess...\""
+        "example": "\"Someone framed him?\""
       }
     ]
   },
@@ -1853,7 +1833,7 @@
     "word": [
       "inland"
     ],
-    "phonetic": "/ˈɪnlənd/",
+    "phonetic": "/ˌɪnˈlænd/",
     "english_synonyms": [
       "in the interior",
       "away from the coast"
@@ -1952,7 +1932,7 @@
     "phonetic": "/ˈtrɪbjətri/",
     "english_synonyms": [
       "branch river",
-      "feeders"
+      "feeder stream"
     ],
     "english_explanations": [
       "a river or stream that flows into a larger river"
@@ -2060,20 +2040,20 @@
   },
   {
     "word": [
-      "Her Majesty the Queen"
+      "Her Majesty"
     ],
     "english_synonyms": [
-      "the sovereign",
-      "the Crown"
+      "the Queen (formal title)",
+      "the sovereign"
     ],
     "english_explanations": [
-      "the full formal title of a ruling female sovereign"
+      "formal title used when speaking about a ruling queen"
     ],
     "chinese_translations": [
       {
         "pos": "phrase",
-        "meaning": "女王陛下",
-        "english": "the full formal title of a ruling female sovereign",
+        "meaning": "陛下（对女王的尊称）",
+        "english": "formal title used when speaking about a ruling queen",
         "example": "\"Her Majesty the Queen.\""
       }
     ]
@@ -2146,8 +2126,8 @@
     ],
     "phonetic": "/ˈbedrɒk/",
     "english_synonyms": [
-      "bed stone",
-      "solid foundation"
+      "foundation",
+      "solid rock"
     ],
     "english_explanations": [
       "the solid rock under the soil; the firm base of something"
@@ -2210,27 +2190,6 @@
         "meaning": "悲痛；哀伤",
         "english": "deep sadness, especially for someone who has died",
         "example": "Anger might be in it, and regret, but grief, never."
-      }
-    ]
-  },
-  {
-    "word": [
-      "ill"
-    ],
-    "phonetic": "/ɪl/",
-    "english_synonyms": [
-      "badly",
-      "poorly"
-    ],
-    "english_explanations": [
-      "used before some participles to mean badly or not suitably"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adv.",
-        "meaning": "恶劣地；不相称地",
-        "english": "used before some participles to mean badly or not suitably",
-        "example": "Grief ill suited a ruler."
       }
     ]
   },
@@ -2438,6 +2397,130 @@
         "meaning": "微弱的；暗淡的",
         "english": "not strong or clear; barely noticeable",
         "example": "Her face sank into shadow; only her eyes still gave off a faint light."
+      }
+    ]
+  },
+  {
+    "word": [
+      "anxiously"
+    ],
+    "phonetic": "/ˈæŋkʃəsli/",
+    "english_synonyms": [
+      "nervously",
+      "uneasily"
+    ],
+    "english_explanations": [
+      "in a worried, nervous way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "焦虑地；不安地",
+        "english": "in a worried, nervous way",
+        "example": "\"Then things have turned bad indeed,\" Farren said anxiously."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spill"
+    ],
+    "phonetic": "/spɪl/",
+    "english_synonyms": [
+      "overflow",
+      "pour out"
+    ],
+    "english_explanations": [
+      "to flow over the edge of a container onto a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "溢出；洒出",
+        "english": "to flow over the edge of a container onto a surface",
+        "example": "The last of the sunset poured through the narrow high windows of the terrace, spilled over the floor, and laid stripes of dark red across the walls."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wrap"
+    ],
+    "phonetic": "/ræp/",
+    "english_synonyms": [
+      "envelop",
+      "shroud"
+    ],
+    "english_explanations": [
+      "to cover or surround something completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "包裹；笼罩",
+        "english": "to cover or surround something completely",
+        "example": "The sun, sinking into the sea horizon, wrapped her in a veil of deep crimson."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pause"
+    ],
+    "phonetic": "/pɔːz/",
+    "english_synonyms": [
+      "hesitate",
+      "stop briefly"
+    ],
+    "english_explanations": [
+      "to stop for a short time before continuing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "停顿；暂停",
+        "english": "to stop for a short time before continuing",
+        "example": "The third princess paused briefly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "eldest"
+    ],
+    "phonetic": "/ˈeldɪst/",
+    "english_synonyms": [
+      "firstborn",
+      "oldest"
+    ],
+    "english_explanations": [
+      "used for the oldest of several people in the same family"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "（同辈中）最年长的",
+        "english": "used for the oldest of several people in the same family",
+        "example": "Men like that: the eldest prince has nine or ten of them about him, all brawn and no brains, muscle growing where a mind ought to be."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dropped to one knee"
+    ],
+    "english_synonyms": [
+      "knelt down"
+    ],
+    "english_explanations": [
+      "went down onto one bended leg, as a sign of respect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "单膝跪下",
+        "english": "went down onto one bended leg, as a sign of respect",
+        "example": "Farren dropped to one knee at once."
       }
     ]
   }

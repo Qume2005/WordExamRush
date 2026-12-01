@@ -16,7 +16,7 @@
         "pos": "n.",
         "meaning": "野兽；兽",
         "english": "a large wild animal, especially a dangerous one",
-        "example": "Most mines in this world drained their shafts with beasts hauling wooden gears and winches."
+        "example": "By Iron Axe and Brian's account, the demonic beasts would grow stronger and more numerous as the Months of Demons wore on."
       }
     ]
   },
@@ -48,6 +48,26 @@
       {
         "root": "ic",
         "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "wore on"
+    ],
+    "english_synonyms": [
+      "passed gradually",
+      "dragged by"
+    ],
+    "english_explanations": [
+      "of time, to pass slowly and steadily"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "（时间）逐渐过去；慢慢流逝",
+        "english": "of time, to pass slowly and steadily",
+        "example": "By Iron Axe and Brian's account, the demonic beasts would grow stronger and more numerous as the Months of Demons wore on."
       }
     ]
   },
@@ -366,6 +386,27 @@
   },
   {
     "word": [
+      "reward"
+    ],
+    "phonetic": "/rɪˈwɔːd/",
+    "english_synonyms": [
+      "prize",
+      "bonus"
+    ],
+    "english_explanations": [
+      "something given in return for effort or achievement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "奖赏；报酬",
+        "english": "something given in return for effort or achievement",
+        "example": "He had Barov work out the mine's average daily output from past years and set that as the standard; every extra share mined earned a bonus, and finding a gem seam earned an extra reward besides."
+      }
+    ]
+  },
+  {
+    "word": [
       "gem"
     ],
     "phonetic": "/dʒem/",
@@ -464,6 +505,25 @@
         "meaning": "机床；工作母机",
         "english": "a powered device for shaping solid material",
         "example": "By that measure, the anvil was the oldest machine tool of all: fixed by hand, forged by hand."
+      }
+    ]
+  },
+  {
+    "word": [
+      "milling machine"
+    ],
+    "english_synonyms": [
+      "gear-cutting tool"
+    ],
+    "english_explanations": [
+      "a powered tool that shapes metal with a rotating cutter"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "铣床",
+        "english": "a powered tool that shapes metal with a rotating cutter",
+        "example": "What Roland had in mind was a hand-powered milling machine."
       }
     ]
   },
@@ -1003,7 +1063,7 @@
         "pos": "v.",
         "meaning": "淬火；急冷",
         "english": "to cool hot metal suddenly by dipping it in water",
-        "example": "A grinding wheel shaped for gear cutting was easy enough to make with Anna's help: grind the tip into a trapezoid, heat it red-hot, draw an iron rod across it to score the profile, then quench it in water, and you had a custom wheel of respectable hardness."
+        "example": "The blank was pig iron and the wheel quenched steel, so the cutting took little effort."
       }
     ]
   },
@@ -1719,6 +1779,41 @@
   },
   {
     "word": [
+      "demonstration"
+    ],
+    "phonetic": "/ˌdemənˈstreɪʃn/",
+    "english_synonyms": [
+      "display",
+      "presentation"
+    ],
+    "english_explanations": [
+      "the act of showing how something is done or works"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "演示；示范",
+        "english": "the act of showing how something is done or works",
+        "example": "The demonstration done, it was time to sign the contracts."
+      }
+    ],
+    "roots": [
+      {
+        "root": "de",
+        "meaning": "完全、彻底"
+      },
+      {
+        "root": "monstr",
+        "meaning": "显示"
+      },
+      {
+        "root": "ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
       "machinist"
     ],
     "phonetic": "/məˈʃiːnɪst/",
@@ -2397,37 +2492,6 @@
   },
   {
     "word": [
-      "contract"
-    ],
-    "phonetic": "/ˈkɒntrækt/",
-    "english_synonyms": [
-      "agreement",
-      "pact"
-    ],
-    "english_explanations": [
-      "a written agreement between parties that binds them"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "合同；契约",
-        "english": "a written agreement between parties that binds them",
-        "example": "The demonstration done, it was time to sign the contracts."
-      }
-    ],
-    "roots": [
-      {
-        "root": "con",
-        "meaning": "共同"
-      },
-      {
-        "root": "tract",
-        "meaning": "拉、牵（拉到一起）"
-      }
-    ]
-  },
-  {
-    "word": [
       "commerce"
     ],
     "phonetic": "/ˈkɒmɜːs/",
@@ -2454,6 +2518,26 @@
       {
         "root": "merce",
         "meaning": "贸易"
+      }
+    ]
+  },
+  {
+    "word": [
+      "finding its feet"
+    ],
+    "english_synonyms": [
+      "getting established",
+      "settling in"
+    ],
+    "english_explanations": [
+      "to become steady and established after a start"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "站稳脚跟；步入正轨",
+        "english": "to become steady and established after a start",
+        "example": "Border Town's commerce was still finding its feet, and industry hardly existed yet: neither steam engines nor machine tools would find shops scrambling to buy them the moment they were made."
       }
     ]
   },
@@ -2495,7 +2579,7 @@
         "pos": "n.",
         "meaning": "租约；租赁",
         "english": "a contract to use someone's property in return for regular payment",
-        "example": "\"This is likely the first commercial lease in Border Town's history. I need to set the trade's standard.\""
+        "example": "This is likely the first commercial lease in Border Town's history."
       }
     ]
   },
@@ -2642,27 +2726,6 @@
   },
   {
     "word": [
-      "cycle"
-    ],
-    "phonetic": "/ˈsaɪkl/",
-    "english_synonyms": [
-      "rotation",
-      "round"
-    ],
-    "english_explanations": [
-      "a repeating sequence of events"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "循环；周期",
-        "english": "a repeating sequence of events",
-        "example": "\"That way, facing something new, they can first dodge the risk by machining on commission; I take my return through the lease; and where the new thing goes from there is decided by the market's demand. That is a virtuous cycle.\""
-      }
-    ]
-  },
-  {
-    "word": [
       "virtuous"
     ],
     "phonetic": "/ˈvɜːtʃuəs/",
@@ -2678,7 +2741,7 @@
         "pos": "adj.",
         "meaning": "良性的；品德高尚的",
         "english": "morally good; of a cycle, reinforcing its own good results",
-        "example": "\"A good beginning is what makes a virtuous cycle. For now I am the only buyer of gears, so I supply the machines, they supply the labor, and what they earn is hire-wages. When others come to need the same work, they will see that owning a machine and producing for themselves earns far more than wages,\""
+        "example": "\"A good beginning is what makes a virtuous cycle."
       }
     ],
     "roots": [
@@ -2831,7 +2894,7 @@
     "phonetic": "/əˈsemblɪ/",
     "english_synonyms": [
       "fitting together",
-      "erection"
+      "putting together"
     ],
     "english_explanations": [
       "the fitting together of parts into a finished whole"
@@ -2882,6 +2945,26 @@
   },
   {
     "word": [
+      "lit a fire under"
+    ],
+    "english_synonyms": [
+      "spurred into action",
+      "galvanised"
+    ],
+    "english_explanations": [
+      "to make someone act with new energy and urgency"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "激励；督促（使行动起来）",
+        "english": "to make someone act with new energy and urgency",
+        "example": "The measure lit a fire under the workers, and the whole mine site hummed."
+      }
+    ]
+  },
+  {
+    "word": [
       "dodge"
     ],
     "phonetic": "/dɒdʒ/",
@@ -2897,7 +2980,7 @@
         "pos": "v.",
         "meaning": "躲避；规避",
         "english": "to avoid something unwanted by moving aside or by a trick",
-        "example": "\"That way, facing something new, they can first dodge the risk by machining on commission; I take my return through the lease; and where the new thing goes from there is decided by the market's demand. That is a virtuous cycle.\""
+        "example": "\"That way, facing something new, they can first dodge the risk by machining on commission; I take my return through the lease; and where the new thing goes from there is decided by the market's demand."
       }
     ]
   },
@@ -2916,7 +2999,7 @@
         "pos": "phrase",
         "meaning": "按抽成计酬；代工计佣",
         "english": "earning pay as a share for each job done",
-        "example": "\"That way, facing something new, they can first dodge the risk by machining on commission; I take my return through the lease; and where the new thing goes from there is decided by the market's demand. That is a virtuous cycle.\""
+        "example": "\"That way, facing something new, they can first dodge the risk by machining on commission; I take my return through the lease; and where the new thing goes from there is decided by the market's demand."
       }
     ]
   },

@@ -1,27 +1,6 @@
 [
   {
     "word": [
-      "access"
-    ],
-    "phonetic": "/ˈækses/",
-    "english_synonyms": [
-      "entry",
-      "entrance"
-    ],
-    "english_explanations": [
-      "the ability or right to reach, enter, or use something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "通路；使用的机会",
-        "english": "the ability or right to reach, enter, or use something",
-        "example": "Appearance, sensible layout, easy access, swift drainage, all had to be weighed, the aim being a model residential block."
-      }
-    ]
-  },
-  {
-    "word": [
       "acquaintance"
     ],
     "phonetic": "/əˈkweɪntəns/",
@@ -136,28 +115,6 @@
       {
         "root": "rise",
         "meaning": "升起"
-      }
-    ]
-  },
-  {
-    "word": [
-      "arrive"
-    ],
-    "phonetic": "/əˈraɪv/",
-    "english_synonyms": [
-      "reach",
-      "come",
-      "appear"
-    ],
-    "english_explanations": [
-      "to reach a place or a moment"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "到达；来到",
-        "english": "to reach a place or a moment",
-        "example": "If this year was different, it was because since arriving at the castle she had used that power nearly every single day."
       }
     ]
   },
@@ -405,48 +362,6 @@
   },
   {
     "word": [
-      "brick"
-    ],
-    "phonetic": "/brɪk/",
-    "english_synonyms": [
-      "block",
-      "masonry unit"
-    ],
-    "english_explanations": [
-      "a hard block of baked clay used for building"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "砖；砖块",
-        "english": "a hard block of baked clay used for building",
-        "example": "As the project's backer he put Carter in charge, with a batch of two-story brick houses to be raised on the site."
-      }
-    ]
-  },
-  {
-    "word": [
-      "boil"
-    ],
-    "phonetic": "/bɔɪl/",
-    "english_synonyms": [
-      "bubble",
-      "seethe"
-    ],
-    "english_explanations": [
-      "to heat a liquid until it bubbles and turns to vapour"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "沸腾；煮沸",
-        "english": "to heat a liquid until it bubbles and turns to vapour",
-        "example": "Sayings like \"a witch's power comes from the demons; she is wicked and unclean\" had arisen precisely because of those deaths, when blood boiled away and skin charred black, held up as iron proof of a degraded power."
-      }
-    ]
-  },
-  {
-    "word": [
       "bureau"
     ],
     "phonetic": "/ˈbjʊərəʊ/",
@@ -621,8 +536,8 @@
     "phonetic": "/kriːp/",
     "english_synonyms": [
       "sneak",
-      "slither",
-      "steal"
+      "slip",
+      "move quietly"
     ],
     "english_explanations": [
       "to move slowly and quietly, with the body close to the ground"
@@ -1070,50 +985,6 @@
   },
   {
     "word": [
-      "gather"
-    ],
-    "phonetic": "/ˈɡæðə/",
-    "english_synonyms": [
-      "collect",
-      "assemble",
-      "congregate"
-    ],
-    "english_explanations": [
-      "to come together in one place"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "聚集；汇集",
-        "english": "to come together in one place",
-        "example": "So long as he kept his territory open to witches, they would gather here in an unending stream."
-      }
-    ]
-  },
-  {
-    "word": [
-      "grant"
-    ],
-    "phonetic": "/ɡrɑːnt/",
-    "english_synonyms": [
-      "award",
-      "confer",
-      "give"
-    ],
-    "english_explanations": [
-      "to give someone something they have asked for or hoped for"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "授予；赐给",
-        "english": "to give someone something they have asked for or hoped for",
-        "example": "Indeed, even in those worlds where gods meddled constantly in mortal affairs, it was the believers who first chose their side and were granted divine power afterward, never the reverse."
-      }
-    ]
-  },
-  {
-    "word": [
       "govern"
     ],
     "phonetic": "/ˈɡʌvn/",
@@ -1131,27 +1002,6 @@
         "meaning": "管理；统治",
         "english": "to control and manage a place, group, or system",
         "example": "So keeping them together also made them easier to govern, and the rules and bylaws had to be drafted before they came."
-      }
-    ]
-  },
-  {
-    "word": [
-      "habit"
-    ],
-    "phonetic": "/ˈhæbɪt/",
-    "english_synonyms": [
-      "custom",
-      "practice"
-    ],
-    "english_explanations": [
-      "something you do often and regularly, without thinking about it"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "习惯",
-        "english": "something you do often and regularly, without thinking about it",
-        "example": "She had followed Roland long enough to pick up his habit of calling a witch's transformation an awakening."
       }
     ]
   },
@@ -1463,27 +1313,6 @@
         "meaning": "憎恶；厌恶",
         "english": "to hate something or someone very much",
         "example": "Loathed and suppressed by most people, witches had no choice but to hide their abilities, play the ordinary person, and live in constant dread, which meant that before their adulthood they rarely had any chance to use their power at all."
-      }
-    ]
-  },
-  {
-    "word": [
-      "meter"
-    ],
-    "phonetic": "/ˈmiːtə/",
-    "english_synonyms": [
-      "one hundred centimetres",
-      "metric length unit"
-    ],
-    "english_explanations": [
-      "a unit of length in the metric system"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "米；公尺",
-        "english": "a unit of length in the metric system",
-        "example": "Regrettably, it could never stray far from Anna: repeated tests had shown that past five meters, the Heart Fire vanished."
       }
     ]
   },
@@ -2051,11 +1880,42 @@
   },
   {
     "word": [
+      "saying"
+    ],
+    "phonetic": "/ˈseɪɪŋ/",
+    "english_synonyms": [
+      "proverb",
+      "adage"
+    ],
+    "english_explanations": [
+      "a well-known phrase that expresses something people often repeat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "谚语；俗话",
+        "english": "a well-known phrase that expresses something people often repeat",
+        "example": "Sayings like \"a witch's power comes from the demons; she is wicked and unclean\" had arisen precisely because of those deaths, when blood boiled away and skin charred black, held up as iron proof of a degraded power."
+      }
+    ],
+    "roots": [
+      {
+        "root": "say",
+        "meaning": "说"
+      },
+      {
+        "root": "ing",
+        "meaning": "名词化后缀：所说的话"
+      }
+    ]
+  },
+  {
+    "word": [
       "saddle"
     ],
     "phonetic": "/ˈsædl/",
     "english_synonyms": [
-      "riding seat for a horse"
+      "rider's seat"
     ],
     "english_explanations": [
       "a seat made of leather, strapped onto a horse's back"
@@ -2162,27 +2022,6 @@
       {
         "root": "-ible",
         "meaning": "可…的"
-      }
-    ]
-  },
-  {
-    "word": [
-      "standing"
-    ],
-    "phonetic": "/ˈstændɪŋ/",
-    "english_synonyms": [
-      "status",
-      "rank"
-    ],
-    "english_explanations": [
-      "position, rank, or status in a group or society"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "地位；身份",
-        "english": "position, rank, or status in a group or society",
-        "example": "After all, at present the witches held real standing only within the militia."
       }
     ]
   },
@@ -2407,7 +2246,7 @@
     ],
     "phonetic": "/teɪl/",
     "english_synonyms": [
-      "the hindmost part of an animal"
+      "hind part of an animal"
     ],
     "english_explanations": [
       "the movable part at the back of an animal's body"
@@ -2418,27 +2257,6 @@
         "meaning": "尾巴；（喻）灰溜溜",
         "english": "the movable part at the back of an animal's body",
         "example": "Hiding in this border town with his tail between his legs, even spending decades, he might barely touch the threshold of industrialization."
-      }
-    ]
-  },
-  {
-    "word": [
-      "territory"
-    ],
-    "phonetic": "/ˈterətri/",
-    "english_synonyms": [
-      "domain",
-      "land"
-    ],
-    "english_explanations": [
-      "land under the control of a ruler, state, or group"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "领地；领土",
-        "english": "land under the control of a ruler, state, or group",
-        "example": "So long as he kept his territory open to witches, they would gather here in an unending stream."
       }
     ]
   },
@@ -3081,26 +2899,6 @@
   },
   {
     "word": [
-      "along those lines"
-    ],
-    "english_synonyms": [
-      "in a similar vein",
-      "of that kind"
-    ],
-    "english_explanations": [
-      "in a similar way of thinking; following the same idea"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "按这种思路；诸如此类",
-        "english": "in a similar way of thinking; following the same idea",
-        "example": "Yet Roland had never thought along those lines to begin with."
-      }
-    ]
-  },
-  {
-    "word": [
       "apart from"
     ],
     "english_synonyms": [
@@ -3241,46 +3039,6 @@
   },
   {
     "word": [
-      "in mind"
-    ],
-    "english_synonyms": [
-      "considering",
-      "taking into account"
-    ],
-    "english_explanations": [
-      "considering something as one plans or decides"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "考虑到；心中记着",
-        "english": "considering something as one plans or decides",
-        "example": "Even so, with safety in mind, he urged her to wait until the Months of Demons were over before setting out for the Impassable Mountain Range."
-      }
-    ]
-  },
-  {
-    "word": [
-      "iron proof"
-    ],
-    "english_synonyms": [
-      "conclusive evidence",
-      "hard evidence"
-    ],
-    "english_explanations": [
-      "evidence so strong that it cannot be doubted or argued with"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "铁证",
-        "english": "evidence so strong that it cannot be doubted or argued with",
-        "example": "Sayings like \"a witch's power comes from the demons; she is wicked and unclean\" had arisen precisely because of those deaths, when blood boiled away and skin charred black, held up as iron proof of a degraded power."
-      }
-    ]
-  },
-  {
-    "word": [
       "of late"
     ],
     "english_synonyms": [
@@ -3364,8 +3122,7 @@
       "precisely because"
     ],
     "english_synonyms": [
-      "for the very reason that",
-      "exactly since"
+      "for this exact reason"
     ],
     "english_explanations": [
       "used to emphasize the exact reason something happens"

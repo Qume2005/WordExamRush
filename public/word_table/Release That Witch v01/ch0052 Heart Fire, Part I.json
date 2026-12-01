@@ -100,50 +100,6 @@
   },
   {
     "word": [
-      "arrive"
-    ],
-    "phonetic": "/əˈraɪv/",
-    "english_synonyms": [
-      "reach",
-      "come",
-      "appear"
-    ],
-    "english_explanations": [
-      "to reach a place or a moment"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "到达；来临",
-        "english": "to reach a place or a moment",
-        "example": "And so Roland and the two witches sat around the bed, waiting quietly for midnight to arrive."
-      }
-    ]
-  },
-  {
-    "word": [
-      "asleep"
-    ],
-    "phonetic": "/əˈsliːp/",
-    "english_synonyms": [
-      "sleeping",
-      "dozing",
-      "napping"
-    ],
-    "english_explanations": [
-      "sleeping; in a state of sleep"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "睡着的",
-        "english": "sleeping; in a state of sleep",
-        "example": "But from the moment he had stepped into this room, all of it had pooled around the woman asleep on the bed."
-      }
-    ]
-  },
-  {
-    "word": [
       "atop"
     ],
     "phonetic": "/əˈtɒp/",
@@ -182,28 +138,6 @@
         "meaning": "有用；起作用",
         "english": "to be useful or of help in a situation",
         "example": "It struggled; it rolled and churned; it availed nothing."
-      }
-    ]
-  },
-  {
-    "word": [
-      "awake"
-    ],
-    "phonetic": "/əˈweɪk/",
-    "english_synonyms": [
-      "conscious",
-      "wakeful",
-      "waking"
-    ],
-    "english_explanations": [
-      "not sleeping; conscious and aware"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "醒着的",
-        "english": "not sleeping; conscious and aware",
-        "example": "She was awake? The woman blinked at him, smiled, then held out her right hand, palm open, toward the prince."
       }
     ]
   },
@@ -293,6 +227,36 @@
   },
   {
     "word": [
+      "bathwater"
+    ],
+    "phonetic": "/ˈbɑːθwɔːtə/",
+    "english_synonyms": [
+      "water from a bath"
+    ],
+    "english_explanations": [
+      "water that has been used for washing the body in a bath"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "洗澡水",
+        "english": "water that has been used for washing the body in a bath",
+        "example": "There was only a soft warmth, like being wrapped in bathwater."
+      }
+    ],
+    "roots": [
+      {
+        "root": "bath",
+        "meaning": "洗澡；浴"
+      },
+      {
+        "root": "water",
+        "meaning": "水"
+      }
+    ]
+  },
+  {
+    "word": [
       "batter"
     ],
     "phonetic": "/ˈbætə/",
@@ -362,7 +326,7 @@
     ],
     "phonetic": "/ˈbedsaɪd/",
     "english_synonyms": [
-      "the side of a bed"
+      "side of a bed"
     ],
     "english_explanations": [
       "the area or side next to a bed"
@@ -862,8 +826,8 @@
     "phonetic": "/kriːp/",
     "english_synonyms": [
       "sneak",
-      "slither",
-      "steal"
+      "slip",
+      "move quietly"
     ],
     "english_explanations": [
       "to move slowly and quietly, or for a feeling to arrive gradually"
@@ -1319,6 +1283,27 @@
   },
   {
     "word": [
+      "flatly"
+    ],
+    "phonetic": "/ˈflætli/",
+    "english_synonyms": [
+      "bluntly",
+      "curtly"
+    ],
+    "english_explanations": [
+      "in a firm, unemotional way, without any doubt"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "断然；直截了当地",
+        "english": "in a firm, unemotional way, without any doubt",
+        "example": "\"No. She will die in her sleep,\" Nightingale said flatly."
+      }
+    ]
+  },
+  {
+    "word": [
       "flicker"
     ],
     "phonetic": "/ˈflɪkə/",
@@ -1501,33 +1486,12 @@
   },
   {
     "word": [
-      "knock"
-    ],
-    "phonetic": "/nɒk/",
-    "english_synonyms": [
-      "tap",
-      "rap",
-      "bang"
-    ],
-    "english_explanations": [
-      "to hit a door, window, or surface to attract attention"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "敲；击",
-        "english": "to hit a door, window, or surface to attract attention",
-        "example": "Heart Fire, Part I Roland knocked at the door, and only when Nightingale answered did he push it open and step inside."
-      }
-    ]
-  },
-  {
-    "word": [
       "lantern"
     ],
     "phonetic": "/ˈlæntən/",
     "english_synonyms": [
-      "lamp"
+      "shielded lamp",
+      "hand lamp"
     ],
     "english_explanations": [
       "a lamp in a case that protects the flame, often with a handle"
@@ -1581,28 +1545,6 @@
         "meaning": "以免；惟恐",
         "english": "used after a fear or warning, to say why something must be done so that something bad will not happen",
         "example": "She meant to pull his mind elsewhere, lest he worry himself sick."
-      }
-    ]
-  },
-  {
-    "word": [
-      "lit"
-    ],
-    "phonetic": "/lɪt/",
-    "english_synonyms": [
-      "ablaze",
-      "illuminated",
-      "kindled"
-    ],
-    "english_explanations": [
-      "set burning; made bright with light"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "点亮；照亮",
-        "english": "set burning; made bright with light",
-        "example": "Lit from below by the green glow, the three of them stared at one another, none of them quite understanding what had just happened."
       }
     ]
   },
@@ -1718,7 +1660,7 @@
     "phonetic": "/ˈmɪdnaɪt/",
     "english_synonyms": [
       "twelve at night",
-      "the middle of the night"
+      "middle of the night"
     ],
     "english_explanations": [
       "twelve o'clock at night"
@@ -1898,7 +1840,7 @@
     ],
     "phonetic": "/pɑːm/",
     "english_synonyms": [
-      "the inside of the hand"
+      "inside of the hand"
     ],
     "english_explanations": [
       "the inner surface of the hand between the wrist and the fingers"
@@ -2467,7 +2409,7 @@
         "pos": "v.",
         "meaning": "涌动；汹涌",
         "english": "to move or increase suddenly and strongly, like a wave",
-        "example": "\"Are you dreaming? I'm not going anywhere.\" * * * Roland pressed down the surging thoughts and said quietly, \"I will stay with her to the very end.\""
+        "example": "Roland pressed down the surging thoughts and said quietly, \"I will stay with her to the very end.\""
       }
     ]
   },
@@ -3059,7 +3001,7 @@
         "pos": "phrase",
         "meaning": "坚持住；撑下去",
         "english": "to keep going and not give up in a difficult situation",
-        "example": "\"But Anna is different. Leaving aside the sisters of the Cooperation Association, she is the first person I have seen show a witch such care. She is needed; she is valued; she is treated as an ordinary human being... Your Highness, even if Anna does not hold on through her coming of age, she has already found her Holy Mountain.\""
+        "example": "Your Highness, even if Anna does not hold on through her coming of age, she has already found her Holy Mountain."
       }
     ]
   },

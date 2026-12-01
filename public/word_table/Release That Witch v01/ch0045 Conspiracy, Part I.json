@@ -16,7 +16,7 @@
         "pos": "n.",
         "meaning": "下降；落下",
         "english": "a movement down from a higher place or level",
-        "example": "Conspiracy, Part I When the moon began its descent, Gorlon Wimbledon saw the outline of the King's City wall looming and fading in the night."
+        "example": "When the moon began its descent, Gorlon Wimbledon saw the outline of the King's City wall looming and fading in the night."
       }
     ],
     "roots": [
@@ -47,7 +47,7 @@
         "pos": "n.",
         "meaning": "轮廓；外形",
         "english": "the line or shape showing the outer edge of something",
-        "example": "Conspiracy, Part I When the moon began its descent, Gorlon Wimbledon saw the outline of the King's City wall looming and fading in the night."
+        "example": "When the moon began its descent, Gorlon Wimbledon saw the outline of the King's City wall looming and fading in the night."
       }
     ],
     "roots": [
@@ -78,7 +78,7 @@
         "pos": "v.",
         "meaning": "变暗；逐渐消失",
         "english": "to gradually become less bright, clear or strong",
-        "example": "Conspiracy, Part I When the moon began its descent, Gorlon Wimbledon saw the outline of the King's City wall looming and fading in the night."
+        "example": "When the moon began its descent, Gorlon Wimbledon saw the outline of the King's City wall looming and fading in the night."
       }
     ]
   },
@@ -99,7 +99,7 @@
         "pos": "v.",
         "meaning": "隐现；赫然耸现",
         "english": "to appear as a large, unclear, often threatening shape",
-        "example": "Conspiracy, Part I When the moon began its descent, Gorlon Wimbledon saw the outline of the King's City wall looming and fading in the night."
+        "example": "When the moon began its descent, Gorlon Wimbledon saw the outline of the King's City wall looming and fading in the night."
       }
     ]
   },
@@ -251,42 +251,21 @@
   },
   {
     "word": [
-      "watch"
-    ],
-    "phonetic": "/wɒtʃ/",
-    "english_synonyms": [
-      "guard duty",
-      "sentry"
-    ],
-    "english_explanations": [
-      "the job or group of people guarding a place, especially at night"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "守卫；卫队",
-        "english": "the job or group of people guarding a place, especially at night",
-        "example": "If the plan still stood, Scholar Ang should already have swapped the city watch for his own trusted men, ready to lower the side-gate's drawbridge once the deputy gave the signal."
-      }
-    ]
-  },
-  {
-    "word": [
       "wide-eyed"
     ],
     "phonetic": "/ˌwaɪdˈaɪd/",
     "english_synonyms": [
-      "astonished",
-      "agape"
+      "staring",
+      "astonished"
     ],
     "english_explanations": [
-      "with the eyes opened wide because of wonder or fear"
+      "with the eyes opened very wide, for example through surprise, fear or intense watching"
     ],
     "chinese_translations": [
       {
         "pos": "adj.",
         "meaning": "睁大眼睛的；惊愕的",
-        "english": "with the eyes opened wide because of wonder or fear",
+        "english": "with the eyes opened very wide, for example through surprise, fear or intense watching",
         "example": "He stared ahead wide-eyed, afraid of missing so faint a light."
       }
     ]
@@ -1030,6 +1009,27 @@
   },
   {
     "word": [
+      "frown"
+    ],
+    "phonetic": "/fraʊn/",
+    "english_synonyms": [
+      "scowl",
+      "glower"
+    ],
+    "english_explanations": [
+      "to bring the eyebrows together because you are annoyed, displeased or thinking hard"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "皱眉；蹙额",
+        "english": "to bring the eyebrows together because you are annoyed, displeased or thinking hard",
+        "example": "Gorlon frowned. That meant he could not bring all twenty-odd men into the palace."
+      }
+    ]
+  },
+  {
+    "word": [
       "waver"
     ],
     "phonetic": "/ˈweɪvə/",
@@ -1275,6 +1275,37 @@
   },
   {
     "word": [
+      "gatekeeper"
+    ],
+    "phonetic": "/ˈɡeɪtkiːpə/",
+    "english_synonyms": [
+      "doorkeeper",
+      "guard"
+    ],
+    "english_explanations": [
+      "a person whose job is to guard or control who enters through a gate"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "门卫；守门人",
+        "english": "a person whose job is to guard or control who enters through a gate",
+        "example": "Just as Scholar Ang had said, the gatekeepers marveled that a prince should return to the capital by night, but when Gorlon lied that urgent business followed at his back, they opened the gates and let him within."
+      }
+    ],
+    "roots": [
+      {
+        "root": "gate",
+        "meaning": "大门"
+      },
+      {
+        "root": "keeper",
+        "meaning": "看守人"
+      }
+    ]
+  },
+  {
+    "word": [
       "heir"
     ],
     "phonetic": "/eə/",
@@ -1390,27 +1421,6 @@
   },
   {
     "word": [
-      "claim"
-    ],
-    "phonetic": "/kleɪm/",
-    "english_synonyms": [
-      "assertion",
-      "right"
-    ],
-    "english_explanations": [
-      "a statement that something belongs to you or is true"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "主张；权利要求",
-        "english": "a statement that something belongs to you or is true",
-        "example": "He studied the guard by torchlight: someone familiar after all — a knight in the service of an earl who backed his claim to the throne."
-      }
-    ]
-  },
-  {
-    "word": [
       "in the service of"
     ],
     "english_synonyms": [
@@ -1466,7 +1476,7 @@
         "pos": "phrase",
         "meaning": "陛下（对国王的尊称）",
         "english": "a respectful way of addressing a king",
-        "example": "\"Your Highness, His Majesty summoned a maid this evening. When she came out, she saw our swap of the watch,\""
+        "example": "\"Your Highness, His Majesty summoned a maid this evening."
       }
     ]
   },
@@ -1487,7 +1497,7 @@
         "pos": "v.",
         "meaning": "召见；传唤",
         "english": "to order someone to come",
-        "example": "\"Your Highness, His Majesty summoned a maid this evening. When she came out, she saw our swap of the watch,\""
+        "example": "\"Your Highness, His Majesty summoned a maid this evening."
       }
     ]
   },
@@ -1508,7 +1518,7 @@
         "pos": "n.",
         "meaning": "女仆；侍女",
         "english": "a female servant",
-        "example": "\"Your Highness, His Majesty summoned a maid this evening. When she came out, she saw our swap of the watch,\""
+        "example": "\"Your Highness, His Majesty summoned a maid this evening."
       }
     ]
   },
@@ -1926,7 +1936,7 @@
     "word": [
       "premonition"
     ],
-    "phonetic": "/ˌpriməˈnɪʃn/",
+    "phonetic": "/ˌpreməˈnɪʃn/",
     "english_synonyms": [
       "foreboding",
       "hunch"
@@ -2522,41 +2532,6 @@
         "meaning": "消失；突然不见",
         "english": "to disappear suddenly and completely",
         "example": "Anger stirred in Timothy's eyes and vanished just as quickly."
-      }
-    ]
-  },
-  {
-    "word": [
-      "conspiracy"
-    ],
-    "phonetic": "/kənˈspɪrəsi/",
-    "english_synonyms": [
-      "plot",
-      "scheme"
-    ],
-    "english_explanations": [
-      "a secret plan made by several people to do something harmful"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "阴谋；密谋",
-        "english": "a secret plan made by several people to do something harmful",
-        "example": "Conspiracy, Part I When the moon began its descent, Gorlon Wimbledon saw the outline of the King's City wall looming and fading in the night."
-      }
-    ],
-    "roots": [
-      {
-        "root": "con",
-        "meaning": "共同"
-      },
-      {
-        "root": "spir",
-        "meaning": "呼吸"
-      },
-      {
-        "root": "acy",
-        "meaning": "名词后缀"
       }
     ]
   }

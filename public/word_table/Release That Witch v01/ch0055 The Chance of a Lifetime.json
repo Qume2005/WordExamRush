@@ -1,26 +1,6 @@
 [
   {
     "word": [
-      "lifetime"
-    ],
-    "phonetic": "/ˈlaɪftaɪm/",
-    "english_synonyms": [
-      "life span"
-    ],
-    "english_explanations": [
-      "the period during which a person is alive"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "一生；终身",
-        "english": "the period during which a person is alive",
-        "example": "The Chance of a Lifetime Roland pushed open the office door; Barov had already been waiting inside a long while."
-      }
-    ]
-  },
-  {
-    "word": [
       "resident"
     ],
     "phonetic": "/ˈrezɪdənt/",
@@ -143,7 +123,7 @@
         "pos": "n.",
         "meaning": "野兽；猛兽",
         "english": "an animal, especially a large, dangerous or wild one",
-        "example": "Setting aside the brainless demonic beasts, the likeliest foe he would meet was a patched-together \"mixed host\" of house troops, hired swords, and serfs."
+        "example": "Besides, winter had little trade in it anyway; no one cared to travel as a merchant with demonic beasts liable to appear at any moment, and across the long four months there would likely be only two or three rounds of trading."
       }
     ]
   },
@@ -1661,7 +1641,8 @@
     ],
     "phonetic": "/ˈlɔːdʃɪp/",
     "english_synonyms": [
-      "form of address for a lord"
+      "lord",
+      "nobleman"
     ],
     "english_explanations": [
       "a title of respect given to a nobleman in charge of a place"
@@ -2101,48 +2082,6 @@
   },
   {
     "word": [
-      "administration"
-    ],
-    "phonetic": "/ədˌmɪnɪˈstreɪʃn/",
-    "english_synonyms": [
-      "management",
-      "government"
-    ],
-    "english_explanations": [
-      "the activity of organizing and running a government or business"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "行政；管理",
-        "english": "the activity of organizing and running a government or business",
-        "example": "For the present, keeping Border Town's administration and finances running without his assistant minister was unthinkable."
-      }
-    ]
-  },
-  {
-    "word": [
-      "revenue"
-    ],
-    "phonetic": "/ˈrevənju/",
-    "english_synonyms": [
-      "income",
-      "tax receipts"
-    ],
-    "english_explanations": [
-      "money that a government or company receives, especially from taxes or sales"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "财政收入；税收",
-        "english": "money that a government or company receives, especially from taxes or sales",
-        "example": "\"That will pull revenue down, Your Highness.\""
-      }
-    ]
-  },
-  {
-    "word": [
       "rear"
     ],
     "phonetic": "/rɪə/",
@@ -2347,7 +2286,7 @@
       "at best"
     ],
     "english_synonyms": [
-      "in the most favorable case",
+      "at most",
       "even ideally"
     ],
     "english_explanations": [
@@ -2388,7 +2327,7 @@
     ],
     "english_synonyms": [
       "free from war",
-      "in a state of calm"
+      "calm"
     ],
     "english_explanations": [
       "in a state with no war or disturbance"
@@ -2464,41 +2403,32 @@
   },
   {
     "word": [
-      "on the throne"
+      "recall"
     ],
-    "english_synonyms": [
-      "reigning",
-      "in power"
-    ],
-    "english_explanations": [
-      "reigning as ruler; holding royal power"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "在位；登基为王",
-        "english": "reigning as ruler; holding royal power",
-        "example": "With Timothy on the throne, desperate for every rival to vanish, the recall order itself showed how the haste burned in him."
-      }
-    ]
-  },
-  {
-    "word": [
-      "recall order"
-    ],
+    "phonetic": "/ˈriːkɔːl/",
     "english_synonyms": [
       "summons",
-      "command to return"
+      "order to return"
     ],
     "english_explanations": [
-      "an official command telling someone to come back from a post or place"
+      "an official command telling someone to come back from a place"
     ],
     "chinese_translations": [
       {
-        "pos": "phrase",
-        "meaning": "召回令",
-        "english": "an official command telling someone to come back from a post or place",
-        "example": "With Timothy on the throne, desperate for every rival to vanish, the recall order itself showed how the haste burned in him."
+        "pos": "n.",
+        "meaning": "召回令；召还令",
+        "english": "an official command telling someone to come back from a place",
+        "example": "Why else would the fellow rush the recall documents to his hands through this cursed weather?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "回；再"
+      },
+      {
+        "root": "call",
+        "meaning": "呼唤；召唤"
       }
     ]
   },
