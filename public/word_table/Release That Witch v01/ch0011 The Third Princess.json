@@ -22,6 +22,27 @@
   },
   {
     "word": [
+      "gaze"
+    ],
+    "phonetic": "/ɡeɪz/",
+    "english_synonyms": [
+      "stare",
+      "peer"
+    ],
+    "english_explanations": [
+      "to look steadily at something for a long time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "凝视；注视",
+        "english": "to look steadily at something for a long time",
+        "example": "Gazing out over the boundless water, Garcia Wimbledon smoothed back her wind-tangled hair and said it with mild regret."
+      }
+    ]
+  },
+  {
+    "word": [
       "residence"
     ],
     "phonetic": "/ˈrezɪdəns/",
@@ -110,7 +131,7 @@
         "pos": "n.",
         "meaning": "金额；总数",
         "english": "an amount of money; a total",
-        "example": "\"Gold dragons locked in a chest mean nothing. Left unspent, they are no different from stones. Only when you spend them do they show what they are worth. And the point is this: spending is not losing. Used well, the return will far outstrip the sum itself.\""
+        "example": "Used well, the return will far outstrip the sum itself."
       }
     ]
   },
@@ -202,7 +223,7 @@
     "chinese_translations": [
       {
         "pos": "n.",
-        "meaning": "顶点；山顶",
+        "meaning": "顶点；顶端",
         "english": "the highest point or top of something",
         "example": "The tower rose from the shore like a watcher posted to keep the coast, its summit a round open terrace with a clear view of the whole harbor and every merchant ship that called there."
       }
@@ -225,7 +246,7 @@
         "pos": "adj.",
         "meaning": "有资格的；合格的",
         "english": "qualified and allowed to do or receive something",
-        "example": "\"Must Father declare me eligible before I am allowed to contend? By the same logic, is the one who governs a city best assured of the Graycastle throne? I thought you had understood as much when you saw the Blacksail plan.\""
+        "example": "Must Father declare me eligible before I am allowed to contend?"
       }
     ]
   },
@@ -541,13 +562,13 @@
       "darkness"
     ],
     "english_explanations": [
-      "comparative darkness made by blocking light"
+      "comparative darkness made by blocking light; a position of being outshone by another"
     ],
     "chinese_translations": [
       {
         "pos": "n.",
-        "meaning": "荫；阴暗处",
-        "english": "comparative darkness made by blocking light",
+        "meaning": "荫；阴暗处；使相形见绌之处",
+        "english": "comparative darkness made by blocking light; a position of being outshone by another",
         "example": "To his eye, the bearing she carried put any mere beauty in the shade."
       }
     ]
@@ -716,7 +737,7 @@
         "pos": "adj.",
         "meaning": "心爱的；宠爱的",
         "english": "dearly loved; a much-loved person",
-        "example": "\"I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son. In truth, what does the decree have to do with anything I have done?\""
+        "example": "I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son."
       }
     ],
     "roots": [
@@ -890,7 +911,7 @@
         "pos": "v.",
         "meaning": "宣布；声明",
         "english": "to state or announce officially",
-        "example": "\"Must Father declare me eligible before I am allowed to contend? By the same logic, is the one who governs a city best assured of the Graycastle throne? I thought you had understood as much when you saw the Blacksail plan.\""
+        "example": "Must Father declare me eligible before I am allowed to contend?"
       }
     ],
     "roots": [
@@ -1202,7 +1223,7 @@
         "pos": "n.",
         "meaning": "航行；航程",
         "english": "a long journey by sea or in space",
-        "example": "\"Our fleet cannot put to sea in winter; the currents would leave it crawling. So this voyage will likely be its last.\""
+        "example": "So this voyage will likely be its last."
       }
     ],
     "roots": [
@@ -1389,7 +1410,7 @@
         "pos": "adj.",
         "meaning": "腐烂的；糟糕的",
         "english": "decayed and spoiled; very bad or corrupt",
-        "example": "\"I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son. In truth, what does the decree have to do with anything I have done?\""
+        "example": "I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son."
       }
     ],
     "roots": [
@@ -1441,7 +1462,7 @@
         "pos": "v.",
         "meaning": "爬行；缓慢移动",
         "english": "to move slowly on hands and knees, or advance very slowly",
-        "example": "\"Our fleet cannot put to sea in winter; the currents would leave it crawling. So this voyage will likely be its last.\""
+        "example": "Our fleet cannot put to sea in winter; the currents would leave it crawling."
       }
     ]
   },
@@ -1518,7 +1539,7 @@
         "pos": "v.",
         "meaning": "竞争；争夺",
         "english": "to compete, as for a title or prize",
-        "example": "\"Must Father declare me eligible before I am allowed to contend? By the same logic, is the one who governs a city best assured of the Graycastle throne? I thought you had understood as much when you saw the Blacksail plan.\""
+        "example": "Must Father declare me eligible before I am allowed to contend?"
       }
     ],
     "roots": [
@@ -1630,7 +1651,7 @@
     "chinese_translations": [
       {
         "pos": "prep.",
-        "meaning": "如果有…就除外；只要没有",
+        "meaning": "除非…发生；若非…",
         "english": "unless something happens; except for",
         "example": "\"Barring accidents, they will reach Bluewater Port in three days.\""
       }
@@ -1919,7 +1940,7 @@
         "pos": "n.",
         "meaning": "炼金术士",
         "english": "a person who practiced turning base metals into gold or seeking elixirs",
-        "example": "\"Ah, one thing. If I remember rightly, that pill was bought from the master alchemist Enbis?\""
+        "example": "If I remember rightly, that pill was bought from the master alchemist Enbis?"
       }
     ],
     "roots": [
@@ -2322,7 +2343,7 @@
         "pos": "v.",
         "meaning": "超过；胜过",
         "english": "to go beyond or surpass; to do more than",
-        "example": "\"Gold dragons locked in a chest mean nothing. Left unspent, they are no different from stones. Only when you spend them do they show what they are worth. And the point is this: spending is not losing. Used well, the return will far outstrip the sum itself.\""
+        "example": "Used well, the return will far outstrip the sum itself."
       }
     ],
     "roots": [
@@ -2520,103 +2541,6 @@
   },
   {
     "word": [
-      "subject"
-    ],
-    "phonetic": "/ˈsʌbdʒɪkt/",
-    "english_synonyms": [
-      "vassal",
-      "liege man"
-    ],
-    "english_explanations": [
-      "a person under the rule of a monarch"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "臣民；属下",
-        "english": "a person under the rule of a monarch",
-        "example": "She urged her subjects to put out to sea and join the Blacksail plan too, promising that whatever they seized belonged to the ship's owner, and that Bluewater Port would never levy a tax on such gains."
-      }
-    ],
-    "roots": [
-      {
-        "root": "sub",
-        "meaning": "在…之下"
-      },
-      {
-        "root": "ject",
-        "meaning": "投掷"
-      }
-    ]
-  },
-  {
-    "word": [
-      "current"
-    ],
-    "phonetic": "/ˈkʌrənt/",
-    "english_synonyms": [
-      "flow",
-      "stream"
-    ],
-    "english_explanations": [
-      "a flowing movement of water, air, or electricity"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "水流；洋流",
-        "english": "a flowing movement of water, air, or electricity",
-        "example": "\"Our fleet cannot put to sea in winter; the currents would leave it crawling. So this voyage will likely be its last.\""
-      }
-    ],
-    "roots": [
-      {
-        "root": "curr",
-        "meaning": "跑；流"
-      },
-      {
-        "root": "ent",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "initial"
-    ],
-    "phonetic": "/ɪˈnɪʃl/",
-    "english_synonyms": [
-      "first",
-      "opening"
-    ],
-    "english_explanations": [
-      "happening at the beginning; first"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "最初的；开始的",
-        "english": "happening at the beginning; first",
-        "example": "Five years of management had given the port's trade a firm shape; the shipyard put a three-masted vessel in the water every six months, and he had won her initial trust."
-      }
-    ],
-    "roots": [
-      {
-        "root": "in",
-        "meaning": "进入"
-      },
-      {
-        "root": "it",
-        "meaning": "走"
-      },
-      {
-        "root": "ial",
-        "meaning": "形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "vast"
     ],
     "phonetic": "/vɑːst/",
@@ -2669,27 +2593,6 @@
   },
   {
     "word": [
-      "issue"
-    ],
-    "phonetic": "/ˈɪʃuː/",
-    "english_synonyms": [
-      "pronounce",
-      "release"
-    ],
-    "english_explanations": [
-      "to give out officially, as an order or statement"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "颁布；发布",
-        "english": "to give out officially, as an order or statement",
-        "example": "\"How is it you foresaw all this before the king ever issued the Throne-Contest Decree?\""
-      }
-    ]
-  },
-  {
-    "word": [
       "scheme"
     ],
     "phonetic": "/skiːm/",
@@ -2705,7 +2608,7 @@
         "pos": "n.",
         "meaning": "计划；阴谋",
         "english": "a secret or clever plan, often dishonest",
-        "example": "\"I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son. In truth, what does the decree have to do with anything I have done?\""
+        "example": "\"Setting that aside,\" she said, pouring herself a cup of tea, \"our last little scheme appears to have failed.\""
       }
     ]
   },
@@ -2741,27 +2644,6 @@
       {
         "root": "d",
         "meaning": "过去分词"
-      }
-    ]
-  },
-  {
-    "word": [
-      "hang"
-    ],
-    "phonetic": "/hæŋ/",
-    "english_synonyms": [
-      "execute",
-      "string up"
-    ],
-    "english_explanations": [
-      "to kill a person by suspending them from a rope around the neck"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "绞死；施以绞刑",
-        "english": "to kill a person by suspending them from a rope around the neck",
-        "example": "In these years she had gathered a host of seasoned sailors, fierce fighting men, and the devotion of the populace, for if she ever lost her hold on power, every cutthroat who had shared in the plunder would hang from a gallows."
       }
     ]
   },
@@ -2842,7 +2724,7 @@
         "pos": "phrase",
         "meaning": "凭空想出；虚构",
         "english": "to invent a plan or idea, often one strange or unexpected",
-        "example": "\"I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son. In truth, what does the decree have to do with anything I have done?\""
+        "example": "I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son."
       }
     ]
   },
@@ -2862,13 +2744,13 @@
         "pos": "phrase",
         "meaning": "为…铺平道路",
         "english": "to prepare conditions that make something easier to happen or succeed",
-        "example": "\"I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son. In truth, what does the decree have to do with anything I have done?\""
+        "example": "I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son."
       }
     ]
   },
   {
     "word": [
-      "if i remember rightly"
+      "if I remember rightly"
     ],
     "english_synonyms": [
       "if I recall correctly",
@@ -2882,7 +2764,7 @@
         "pos": "phrase",
         "meaning": "如果我没记错的话",
         "english": "used to say you believe something is so, though you are not completely certain",
-        "example": "\"Ah, one thing. If I remember rightly, that pill was bought from the master alchemist Enbis?\""
+        "example": "If I remember rightly, that pill was bought from the master alchemist Enbis?"
       }
     ]
   },
@@ -2942,7 +2824,7 @@
         "pos": "phrase",
         "meaning": "被除掉；被消灭",
         "english": "killed or got rid of completely",
-        "example": "\"No news means our dear brothers had done away with them. As expected. Those were pieces dropped on the board in passing, of no consequence to the game, only something to while away the wait. Still...\""
+        "example": "No news means our dear brothers had done away with them."
       }
     ]
   },
@@ -3084,7 +2966,7 @@
         "pos": "v.",
         "meaning": "统治；治理",
         "english": "to rule or control a city, country, or people",
-        "example": "The one who governs a city best wins the Graycastle throne?"
+        "example": "By the same logic, is the one who governs a city best assured of the Graycastle throne?"
       }
     ]
   },

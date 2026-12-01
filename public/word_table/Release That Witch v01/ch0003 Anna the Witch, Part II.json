@@ -96,79 +96,6 @@
   },
   {
     "word": [
-      "coat"
-    ],
-    "phonetic": "/kəʊt/",
-    "english_synonyms": [
-      "jacket",
-      "cloak"
-    ],
-    "english_explanations": [
-      "a piece of clothing with sleeves, worn outdoors over other clothes"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "外套；大衣",
-        "english": "a piece of clothing with sleeves, worn outdoors over other clothes",
-        "example": "The dungeon was cold enough to show a man's breath, and Roland, in his wool coat with a silk lining beneath, felt nothing of it."
-      }
-    ]
-  },
-  {
-    "word": [
-      "knock"
-    ],
-    "phonetic": "/nɒk/",
-    "english_synonyms": [
-      "bump",
-      "strike"
-    ],
-    "english_explanations": [
-      "to hit something with a blow and make it move or fall"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "敲；碰撞；碰倒",
-        "english": "to hit something with a blow and make it move or fall",
-        "example": "Barov shot up in alarm and knocked over the cup of milk he had not drunk."
-      }
-    ]
-  },
-  {
-    "word": [
-      "grateful"
-    ],
-    "phonetic": "/ˈɡreɪtfl/",
-    "english_synonyms": [
-      "thankful",
-      "appreciative"
-    ],
-    "english_explanations": [
-      "feeling thankful for kindness received"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "感激的；表示感谢的",
-        "english": "feeling thankful for kindness received",
-        "example": "For once he was grateful for the fourth prince's unreasonable ways."
-      }
-    ],
-    "roots": [
-      {
-        "root": "grate",
-        "meaning": "使高兴；感激（拉丁 gratus）"
-      },
-      {
-        "root": "-ful",
-        "meaning": "充满…的；形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "impression"
     ],
     "phonetic": "/ɪmˈpreʃn/",
@@ -200,26 +127,6 @@
       {
         "root": "-ion",
         "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "shake"
-    ],
-    "phonetic": "/ʃeɪk/",
-    "english_synonyms": [
-      "tremble"
-    ],
-    "english_explanations": [
-      "to move quickly up and down or from side to side"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "摇动；摇头；颤抖",
-        "english": "to move quickly up and down or from side to side",
-        "example": "I'm not too sure myself,\" the minister's assistant said, shaking his head."
       }
     ]
   },
@@ -294,27 +201,6 @@
         "meaning": "敢；敢于",
         "english": "to have the boldness to do something risky",
         "example": "\"If you dare not face evil, where would you find the courage to conquer it? I thought you understood that.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "darkness"
-    ],
-    "phonetic": "/ˈdɑːknəs/",
-    "english_synonyms": [
-      "blackness",
-      "gloom"
-    ],
-    "english_explanations": [
-      "the state of having little or no light"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "黑暗；漆黑",
-        "english": "the state of having little or no light",
-        "example": "Darkness receded, and Roland saw the witch curled in the corner."
       }
     ]
   },
@@ -437,7 +323,7 @@
         "pos": "v.",
         "meaning": "饶恕；放过；不伤害",
         "english": "to not harm someone you have power over",
-        "example": "\"They moved in haste; they were likely on the road. Had that witch died, well and good, but she lives! Those madwomen steal even infants. They will hardly spare one of their fallen kind.\""
+        "example": "They will hardly spare one of their fallen kind."
       }
     ]
   },
@@ -569,26 +455,6 @@
   },
   {
     "word": [
-      "autumn"
-    ],
-    "phonetic": "/ˈɔːtəm/",
-    "english_synonyms": [
-      "fall"
-    ],
-    "english_explanations": [
-      "the season between summer and winter"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "秋天；秋季",
-        "english": "the season between summer and winter",
-        "example": "It was late autumn now."
-      }
-    ]
-  },
-  {
-    "word": [
       "beneath"
     ],
     "phonetic": "/bɪˈniːθ/",
@@ -610,26 +476,6 @@
   },
   {
     "word": [
-      "pat"
-    ],
-    "phonetic": "/pæt/",
-    "english_synonyms": [
-      "tap"
-    ],
-    "english_explanations": [
-      "to touch someone lightly and repeatedly with your open hand"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "轻拍；轻抚",
-        "english": "to touch someone lightly and repeatedly with your open hand",
-        "example": "Roland patted the knight's shoulder, telling him there was no need for such alarm."
-      }
-    ]
-  },
-  {
-    "word": [
       "twist"
     ],
     "phonetic": "/twɪst/",
@@ -646,79 +492,6 @@
         "meaning": "扭动；（脸）扭曲；缠绕",
         "english": "to turn or squeeze out of the usual shape",
         "example": "The man's face twisted with disgust."
-      }
-    ]
-  },
-  {
-    "word": [
-      "dig"
-    ],
-    "phonetic": "/dɪɡ/",
-    "english_synonyms": [
-      "excavate",
-      "scoop"
-    ],
-    "english_explanations": [
-      "to break up and move soil, or make a hole, with a tool or hands"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "挖；掘",
-        "english": "to break up and move soil, or make a hole, with a tool or hands",
-        "example": "He figured they had dug out a great pit shaped like an inverted cone, then stacked it up level by level with stone."
-      }
-    ]
-  },
-  {
-    "word": [
-      "prisoner"
-    ],
-    "phonetic": "/ˈprɪznə/",
-    "english_synonyms": [
-      "captive",
-      "convict"
-    ],
-    "english_explanations": [
-      "a person kept in a prison or held captive"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "囚犯；俘虏",
-        "english": "a person kept in a prison or held captive",
-        "example": "The barren land could not feed many prisoners, and most who entered faced judgment within days: release, or execution."
-      }
-    ],
-    "roots": [
-      {
-        "root": "prison",
-        "meaning": "监禁；监狱（拉丁 prehendere 抓住）"
-      },
-      {
-        "root": "-er",
-        "meaning": "…的人；名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "wrap"
-    ],
-    "phonetic": "/ræp/",
-    "english_synonyms": [
-      "envelop",
-      "bind"
-    ],
-    "english_explanations": [
-      "to cover something completely by folding something around it"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "包；裹；缠绕",
-        "english": "to cover something completely by folding something around it",
-        "example": "She had only a thin garment that did not even wrap her fully; the arms and feet left bare had gone bloodless with cold."
       }
     ]
   },
@@ -920,28 +693,7 @@
         "pos": "n.",
         "meaning": "女巫；巫婆",
         "english": "a woman believed to have magic powers, especially evil ones",
-        "example": "Had that witch died, well and good, but she lives!"
-      }
-    ]
-  },
-  {
-    "word": [
-      "stamp"
-    ],
-    "phonetic": "/stæmp/",
-    "english_synonyms": [
-      "stomp",
-      "thump"
-    ],
-    "english_explanations": [
-      "to bring your foot down heavily on the ground"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "跺（脚）；盖章；贴邮票",
-        "english": "to bring your foot down heavily on the ground",
-        "example": "\"Just so, Your Highness,\" Barov said, stamping his foot."
+        "example": "The woman about to hang was the witch, presumably."
       }
     ]
   },
@@ -950,7 +702,9 @@
       "silk"
     ],
     "phonetic": "/sɪlk/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "lustrous fiber from silkworms"
+    ],
     "english_explanations": [
       "fine, soft thread produced by certain worms, or cloth made from it"
     ],
@@ -968,7 +722,9 @@
       "ore"
     ],
     "phonetic": "/ɔː/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "raw mineral rock"
+    ],
     "english_explanations": [
       "rock or mineral from which metal can be obtained"
     ],
@@ -978,27 +734,6 @@
         "meaning": "矿石；矿砂",
         "english": "rock or mineral from which metal can be obtained",
         "example": "\"Half of Border Town's revenue rests on that iron ore. And the magistrate confirmed a man died at the site by witchcraft.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "pale"
-    ],
-    "phonetic": "/peɪl/",
-    "english_synonyms": [
-      "wan",
-      "ashen"
-    ],
-    "english_explanations": [
-      "light in color; whitish, as from fear or illness"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "苍白的；浅色的；暗淡的",
-        "english": "light in color; whitish, as from fear or illness",
-        "example": "Her eyes were pale blue, calm as a lake before a storm."
       }
     ]
   },
@@ -1019,7 +754,7 @@
         "pos": "n.",
         "meaning": "火焰；火舌",
         "english": "burning gas seen as fire",
-        "example": "But she does not fear flames.\" * * * Border Town had only one dungeon."
+        "example": "But she does not fear flames."
       }
     ]
   },
@@ -1130,87 +865,6 @@
   },
   {
     "word": [
-      "fork"
-    ],
-    "phonetic": "/fɔːk/",
-    "english_synonyms": [],
-    "english_explanations": [
-      "a tool with pointed prongs, used for eating or lifting food"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "叉子；餐叉",
-        "english": "a tool with pointed prongs, used for eating or lifting food",
-        "example": "Roland turned the silver fork over in his fingers, thinking."
-      }
-    ]
-  },
-  {
-    "word": [
-      "wipe"
-    ],
-    "phonetic": "/waɪp/",
-    "english_synonyms": [
-      "rub",
-      "swab"
-    ],
-    "english_explanations": [
-      "to clean or dry a surface by rubbing it with a cloth or hand"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "擦；揩；抹",
-        "english": "to clean or dry a surface by rubbing it with a cloth or hand",
-        "example": "Anna the Witch, Part II Roland swallowed the last slice of fried egg and wiped his mouth with the napkin."
-      }
-    ]
-  },
-  {
-    "word": [
-      "slice"
-    ],
-    "phonetic": "/slaɪs/",
-    "english_synonyms": [
-      "piece",
-      "sliver"
-    ],
-    "english_explanations": [
-      "a thin flat piece cut from something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "薄片；一片",
-        "english": "a thin flat piece cut from something",
-        "example": "Anna the Witch, Part II Roland swallowed the last slice of fried egg and wiped his mouth with the napkin."
-      }
-    ]
-  },
-  {
-    "word": [
-      "pause"
-    ],
-    "phonetic": "/pɔːz/",
-    "english_synonyms": [
-      "stop",
-      "halt"
-    ],
-    "english_explanations": [
-      "to stop for a short time before continuing"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "暂停；停顿",
-        "english": "to stop for a short time before continuing",
-        "example": "At the door he paused."
-      }
-    ]
-  },
-  {
-    "word": [
       "crude"
     ],
     "phonetic": "/kruːd/",
@@ -1275,26 +929,6 @@
   },
   {
     "word": [
-      "melt"
-    ],
-    "phonetic": "/melt/",
-    "english_synonyms": [
-      "fuse"
-    ],
-    "english_explanations": [
-      "to change from a solid to a liquid, usually because of heat"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "熔化；融化；消融",
-        "english": "to change from a solid to a liquid, usually because of heat",
-        "example": "\"As though the man had melted. His head and the greater part of his body were spread flat across the ground, like a burnt-out black candle.\""
-      }
-    ]
-  },
-  {
-    "word": [
       "puzzle"
     ],
     "phonetic": "/ˈpʌzl/",
@@ -1332,7 +966,7 @@
         "pos": "n.",
         "meaning": "狂怒；暴怒",
         "english": "extreme anger; wild rage",
-        "example": "Through history, most victims of the witch hunts had been innocent, made scapegoats for the Church and the ignorant crowd to vent their fury on; a few had brought it on themselves."
+        "example": "\"Word was, when the North Slope mine collapsed, she revealed what she was in her flight, and the villagers in their fury seized her.\""
       }
     ]
   },
@@ -1341,7 +975,9 @@
       "wool"
     ],
     "phonetic": "/wʊl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "sheep's fleece"
+    ],
     "english_explanations": [
       "the soft thick hair of sheep, spun into thread and cloth"
     ],
@@ -1351,85 +987,6 @@
         "meaning": "羊毛；毛线；毛料",
         "english": "the soft thick hair of sheep, spun into thread and cloth",
         "example": "The dungeon was cold enough to show a man's breath, and Roland, in his wool coat with a silk lining beneath, felt nothing of it."
-      }
-    ]
-  },
-  {
-    "word": [
-      "stare"
-    ],
-    "phonetic": "/steə/",
-    "english_synonyms": [
-      "gaze",
-      "gape"
-    ],
-    "english_explanations": [
-      "to look fixedly with wide-open eyes for a long time"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "凝视；盯着看",
-        "english": "to look fixedly with wide-open eyes for a long time",
-        "example": "But soon she opened them again and stared straight over."
-      }
-    ]
-  },
-  {
-    "word": [
-      "fry"
-    ],
-    "phonetic": "/fraɪ/",
-    "english_synonyms": [
-      "sauté"
-    ],
-    "english_explanations": [
-      "to cook something in hot oil or fat"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "油炸；油煎",
-        "english": "to cook something in hot oil or fat",
-        "example": "Anna the Witch, Part II Roland swallowed the last slice of fried egg and wiped his mouth with the napkin."
-      }
-    ]
-  },
-  {
-    "word": [
-      "candle"
-    ],
-    "phonetic": "/ˈkændl/",
-    "english_synonyms": [],
-    "english_explanations": [
-      "a stick of wax with a wick that gives light when burning"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "蜡烛",
-        "english": "a stick of wax with a wick that gives light when burning",
-        "example": "\"As though the man had melted. His head and the greater part of his body were spread flat across the ground, like a burnt-out black candle.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "swallow"
-    ],
-    "phonetic": "/ˈswɒləʊ/",
-    "english_synonyms": [
-      "gulp"
-    ],
-    "english_explanations": [
-      "to make food or drink pass down your throat"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "吞下；咽下",
-        "english": "to make food or drink pass down your throat",
-        "example": "Anna the Witch, Part II Roland swallowed the last slice of fried egg and wiped his mouth with the napkin."
       }
     ]
   },
@@ -1469,7 +1026,9 @@
       "granite"
     ],
     "phonetic": "/ˈɡrænɪt/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "hard igneous rock"
+    ],
     "english_explanations": [
       "a very hard grey rock used for building"
     ],
@@ -1487,7 +1046,9 @@
       "cone"
     ],
     "phonetic": "/kəʊn/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "tapering solid shape"
+    ],
     "english_explanations": [
       "a solid shape with a round base tapering to a point"
     ],
@@ -1622,7 +1183,9 @@
       "drainage"
     ],
     "phonetic": "/ˈdreɪnɪdʒ/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "water removal system"
+    ],
     "english_explanations": [
       "systems or ways for carrying waste water away"
     ],
@@ -1794,7 +1357,10 @@
       "torch"
     ],
     "phonetic": "/tɔːtʃ/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "firebrand",
+      "flaming stick"
+    ],
     "english_explanations": [
       "a stick with burning material at one end, used as a light"
     ],
@@ -2085,7 +1651,7 @@
         "pos": "n.",
         "meaning": "地牢；土牢",
         "english": "a dark underground prison, especially in a castle",
-        "example": "But she does not fear flames.\" * * * Border Town had only one dungeon."
+        "example": "Border Town had only one dungeon."
       }
     ]
   },
@@ -2115,7 +1681,10 @@
       "chemist"
     ],
     "phonetic": "/ˈkemɪst/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "pharmacist",
+      "chemical scientist"
+    ],
     "english_explanations": [
       "a scientist who studies substances and how they react"
     ],
@@ -2182,26 +1751,6 @@
   },
   {
     "word": [
-      "sew"
-    ],
-    "phonetic": "/səʊ/",
-    "english_synonyms": [
-      "stitch"
-    ],
-    "english_explanations": [
-      "to join or close something using a needle and thread"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "缝；缝纫；缝补",
-        "english": "to join or close something using a needle and thread",
-        "example": "Roland wanted to order someone to sew his mouth shut."
-      }
-    ]
-  },
-  {
-    "word": [
       "witchcraft"
     ],
     "phonetic": "/ˈwɪtʃkrɑːft/",
@@ -2217,7 +1766,7 @@
         "pos": "n.",
         "meaning": "巫术；魔法",
         "english": "the practice of magic, especially by witches",
-        "example": "\"Half of Border Town's revenue rests on that iron ore. And the magistrate confirmed a man died at the site by witchcraft.\""
+        "example": "Someone must have seen her use witchcraft."
       }
     ],
     "roots": [
@@ -2306,7 +1855,7 @@
         "pos": "n.",
         "meaning": "匆忙；急速",
         "english": "speed of action; doing things too quickly to be careful",
-        "example": "\"They moved in haste; they were likely on the road. Had that witch died, well and good, but she lives! Those madwomen steal even infants. They will hardly spare one of their fallen kind.\""
+        "example": "They moved in haste; they were likely on the road."
       }
     ]
   },
@@ -2389,7 +1938,9 @@
       "stair"
     ],
     "phonetic": "/steə/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "step"
+    ],
     "english_explanations": [
       "one of the steps in a set of steps for climbing between levels"
     ],
@@ -2438,7 +1989,9 @@
       "alchemy"
     ],
     "phonetic": "/ˈælkəmi/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "medieval chemistry"
+    ],
     "english_explanations": [
       "the medieval practice of trying to turn ordinary metals into gold"
     ],
@@ -2512,7 +2065,7 @@
         "pos": "n.",
         "meaning": "餐巾；餐巾纸",
         "english": "a square of cloth or paper used at meals for wiping the mouth",
-        "example": "Anna the Witch, Part II Roland swallowed the last slice of fried egg and wiped his mouth with the napkin."
+        "example": "Roland swallowed the last slice of fried egg and wiped his mouth with the napkin."
       }
     ]
   },
@@ -2629,7 +2182,10 @@
       "gallows"
     ],
     "phonetic": "/ˈɡæləʊz/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "hanging frame",
+      "execution frame"
+    ],
     "english_explanations": [
       "a wooden frame from which criminals are hanged"
     ],
@@ -2700,7 +2256,10 @@
       "villager"
     ],
     "phonetic": "/ˈvɪlɪdʒə/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "country dweller",
+      "rustic"
+    ],
     "english_explanations": [
       "a person who lives in a small country settlement"
     ],
@@ -2784,7 +2343,10 @@
       "sleight"
     ],
     "phonetic": "/slaɪt/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "manual dexterity",
+      "hand trickery"
+    ],
     "english_explanations": [
       "skilful use of the hands so that others see what is not really there"
     ],
@@ -2799,21 +2361,21 @@
   },
   {
     "word": [
-      "invert"
+      "inverted"
     ],
-    "phonetic": "/ɪnˈvɜːt/",
+    "phonetic": "/ɪnˈvɜːtɪd/",
     "english_synonyms": [
-      "upend",
-      "reverse"
+      "upside-down",
+      "overturned"
     ],
     "english_explanations": [
-      "to turn something upside down or inside out"
+      "turned upside down, with the top at the bottom"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "使倒置；使颠倒",
-        "english": "to turn something upside down or inside out",
+        "pos": "adj.",
+        "meaning": "倒置的；颠倒的",
+        "english": "turned upside down, with the top at the bottom",
         "example": "He figured they had dug out a great pit shaped like an inverted cone, then stacked it up level by level with stone."
       }
     ],
@@ -2825,6 +2387,10 @@
       {
         "root": "vert",
         "meaning": "转；翻转（拉丁 vertere）"
+      },
+      {
+        "root": "-ed",
+        "meaning": "形容词后缀"
       }
     ]
   },
@@ -2956,7 +2522,10 @@
       "torchlight"
     ],
     "phonetic": "/ˈtɔːtʃlaɪt/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "torch glow",
+      "flaming light"
+    ],
     "english_explanations": [
       "the light given by burning torches"
     ],
@@ -3015,7 +2584,10 @@
       "madwoman"
     ],
     "phonetic": "/ˈmædwʊmən/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "female lunatic",
+      "insane woman"
+    ],
     "english_explanations": [
       "a woman who behaves in a crazy way"
     ],
@@ -3043,7 +2615,9 @@
       "chromic"
     ],
     "phonetic": "/ˈkrəʊmɪk/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "containing chromium"
+    ],
     "english_explanations": [
       "of or containing the element chromium"
     ],
@@ -3152,7 +2726,9 @@
       "lining"
     ],
     "phonetic": "/ˈlaɪnɪŋ/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "inner layer of cloth"
+    ],
     "english_explanations": [
       "a layer of material sewn onto the inside of a garment"
     ],

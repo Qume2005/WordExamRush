@@ -97,7 +97,10 @@
       "bow"
     ],
     "phonetic": "/baʊ/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "ribbon knot",
+      "decorative knot"
+    ],
     "english_explanations": [
       "a knot of ribbon with two loops, used for decorating"
     ],
@@ -583,7 +586,7 @@
     ],
     "phonetic": "/ɔː/",
     "english_synonyms": [
-      "mineral"
+      "raw mineral rock"
     ],
     "english_explanations": [
       "rock from which metal can be dug out and extracted"
@@ -660,27 +663,6 @@
       {
         "root": "able",
         "meaning": "可…的"
-      }
-    ]
-  },
-  {
-    "word": [
-      "curse"
-    ],
-    "phonetic": "/kɜːs/",
-    "english_synonyms": [
-      "damn",
-      "hex"
-    ],
-    "english_explanations": [
-      "to call on bad things to happen to someone or something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "诅咒；使受苦",
-        "english": "to call on bad things to happen to someone or something",
-        "example": "When they had stuffed her into a sack and dragged her out of the dungeon, she had believed this cursed life would soon find its release."
       }
     ]
   },
@@ -899,7 +881,7 @@
     "chinese_translations": [
       {
         "pos": "v.",
-        "meaning": "捕食；侵害（与 on 连用）",
+        "meaning": "捕食；猎食",
         "english": "to hunt and feed on other living things",
         "example": "If she could eat food like this every day, she would have more courage to resist, even when the demons came to prey on her flesh, wouldn't she?"
       }
@@ -922,27 +904,6 @@
         "meaning": "牛排",
         "english": "a thick flat piece of good meat, usually fried or grilled",
         "example": "When she opened her eyes the next day it was already noon, and lunch arrived by a servant's hand: bread, cheese, and a steak besides."
-      }
-    ]
-  },
-  {
-    "word": [
-      "rub"
-    ],
-    "phonetic": "/rʌb/",
-    "english_synonyms": [
-      "friction",
-      "scraping"
-    ],
-    "english_explanations": [
-      "the act of pressing and moving something against a surface"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "摩擦",
-        "english": "the act of pressing and moving something against a surface",
-        "example": "She had not known that putting on clothes required attendants, still less that clothes could feel so comfortable — soft against her skin, without the least rub of friction."
       }
     ]
   },
@@ -982,7 +943,9 @@
       "cheek"
     ],
     "phonetic": "/tʃiːk/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "side of the face"
+    ],
     "english_explanations": [
       "the soft round part of the face below the eye"
     ],
@@ -1000,7 +963,9 @@
       "sleeve"
     ],
     "phonetic": "/sliːv/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "arm of a garment"
+    ],
     "english_explanations": [
       "the part of a garment that covers the arm"
     ],
@@ -1018,7 +983,9 @@
       "sack"
     ],
     "phonetic": "/sæk/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "large strong bag"
+    ],
     "english_explanations": [
       "a large strong bag for storing or carrying goods"
     ],
@@ -1049,7 +1016,7 @@
         "pos": "v.",
         "meaning": "拖运；搬运",
         "english": "to pull or carry something heavy with effort",
-        "example": "A few iron ingots lay heaped on top; Carter Lannis had hauled them over from the smithy."
+        "example": "Carter Lannis had hauled them over from the smithy."
       }
     ]
   },
@@ -1703,7 +1670,9 @@
       "hem"
     ],
     "phonetic": "/hem/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "bottom edge of a garment"
+    ],
     "english_explanations": [
       "the folded edge at the bottom of a skirt or sleeve openings"
     ],
@@ -1889,7 +1858,7 @@
     "chinese_translations": [
       {
         "pos": "adj.",
-        "meaning": "燃着的（与 set 连用）",
+        "meaning": "燃着的；烧着的",
         "english": "burning; on fire",
         "example": "Dampened with the right amount of water, the earth was hard to set alight yet plastic enough that a small trowel could carve it into whatever shape was wanted."
       }
@@ -2233,7 +2202,9 @@
       "trowel"
     ],
     "phonetic": "/ˈtraʊəl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "small hand shovel"
+    ],
     "english_explanations": [
       "a small hand tool with a flat blade for digging or spreading"
     ],
@@ -2271,7 +2242,9 @@
       "freckle"
     ],
     "phonetic": "/ˈfrekl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "small brown skin spot"
+    ],
     "english_explanations": [
       "a small light-brown spot on the skin"
     ],
@@ -2460,28 +2433,6 @@
   },
   {
     "word": [
-      "grant"
-    ],
-    "phonetic": "/ɡrɑːnt/",
-    "english_synonyms": [
-      "bestow",
-      "confer",
-      "give"
-    ],
-    "english_explanations": [
-      "to give someone something they deserve or have asked for"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "授予；赐予",
-        "english": "to give someone something they deserve or have asked for",
-        "example": "Roland suspected that magic power, beyond granting witches their gifts, also improved their bodies."
-      }
-    ]
-  },
-  {
-    "word": [
       "suspect"
     ],
     "phonetic": "/səˈspekt/",
@@ -2509,37 +2460,6 @@
       {
         "root": "pect",
         "meaning": "看（spect 的变体）"
-      }
-    ]
-  },
-  {
-    "word": [
-      "contract"
-    ],
-    "phonetic": "/ˈkɒntrækt/",
-    "english_synonyms": [
-      "agreement",
-      "deed"
-    ],
-    "english_explanations": [
-      "a written agreement that has the force of law"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "合同；契约",
-        "english": "a written agreement that has the force of law",
-        "example": "He sent everyone else out, then laid a contract before her."
-      }
-    ],
-    "roots": [
-      {
-        "root": "con",
-        "meaning": "共同；相互"
-      },
-      {
-        "root": "tract",
-        "meaning": "拉；收缩"
       }
     ]
   },
@@ -2590,7 +2510,9 @@
     "word": [
       "Your Highness"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "form of address to a prince or princess"
+    ],
     "english_explanations": [
       "a formal way of addressing a prince or princess directly"
     ],
@@ -2607,7 +2529,9 @@
     "word": [
       "taste bud"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "flavor receptor on the tongue"
+    ],
     "english_explanations": [
       "one of the tiny sense organs on the tongue that detect flavours"
     ],
@@ -2775,7 +2699,7 @@
         "pos": "phrase",
         "meaning": "插嘴；打断",
         "english": "to interrupt someone while they are speaking",
-        "example": "\"You mean the demons'—\" \"No, no, Miss Anna,\" Roland cut in."
+        "example": "\"No, no, Miss Anna,\" Roland cut in."
       }
     ]
   },
@@ -2901,7 +2825,10 @@
       "maid"
     ],
     "phonetic": "/meɪd/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "housemaid",
+      "female servant"
+    ],
     "english_explanations": [
       "a female worker who cleans and serves in a house"
     ],
@@ -2911,6 +2838,78 @@
         "meaning": "女仆",
         "english": "a female worker who cleans and serves in a house",
         "example": "During the bath she had indeed overheard the maids whispering exactly that, but she did not think herself worth such a price."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cursed"
+    ],
+    "phonetic": "/kɜːsd/",
+    "english_synonyms": [
+      "damned",
+      "hexed"
+    ],
+    "english_explanations": [
+      "affected by a curse; used to show anger at something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "该死的；可恨的",
+        "english": "affected by a curse; used to show anger at something",
+        "example": "When they had stuffed her into a sack and dragged her out of the dungeon, she had believed this cursed life would soon find its release."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unclean"
+    ],
+    "phonetic": "/ˌʌnˈkliːn/",
+    "english_synonyms": [
+      "impure",
+      "filthy"
+    ],
+    "english_explanations": [
+      "not clean or pure, often in a moral or religious sense"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不洁的；污秽的",
+        "english": "not clean or pure, often in a moral or religious sense",
+        "example": "A bloodline tainted by the demons, an unclean creature fallen of its own will: anyone who learned her true nature would shun her on sight."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "不；相反"
+      },
+      {
+        "root": "clean",
+        "meaning": "干净的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "burned to ash"
+    ],
+    "english_synonyms": [
+      "burn completely",
+      "be consumed by fire"
+    ],
+    "english_explanations": [
+      "to be destroyed completely by fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "烧成灰烬",
+        "english": "to be destroyed completely by fire",
+        "example": "A mage robe out of a game looked impressive enough, but it hampered her at every turn, and a fully enclosing hem caught sparks easily and burned to ash."
       }
     ]
   }

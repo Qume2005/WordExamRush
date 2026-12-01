@@ -24,7 +24,9 @@
     "word": [
       "sleeve"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "arm of a garment"
+    ],
     "english_explanations": [
       "the part of a garment that covers the arm"
     ],
@@ -83,7 +85,10 @@
     "word": [
       "gallows"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "hanging frame",
+      "execution frame"
+    ],
     "english_explanations": [
       "a wooden frame from which criminals were hanged in former times"
     ],
@@ -101,7 +106,10 @@
     "word": [
       "swivel"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "pivoting device",
+      "rotating joint"
+    ],
     "english_explanations": [
       "a device that turns freely around a central point"
     ],
@@ -119,7 +127,10 @@
     "word": [
       "hood"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "cowl",
+      "head covering"
+    ],
     "english_explanations": [
       "a part of a garment that covers the head"
     ],
@@ -157,7 +168,10 @@
     "word": [
       "stake"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "pointed post",
+      "wooden pole"
+    ],
     "english_explanations": [
       "a strong pointed post fixed upright in the ground"
     ],
@@ -195,7 +209,10 @@
     "word": [
       "bishop"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "senior clergyman",
+      "high church official"
+    ],
     "english_explanations": [
       "a senior clergyman in charge of the churches of a district"
     ],
@@ -213,7 +230,10 @@
     "word": [
       "knight"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "cavalier",
+      "mounted warrior"
+    ],
     "english_explanations": [
       "a man of noble rank who in former times served a king or lord as a mounted warrior"
     ],
@@ -251,7 +271,10 @@
     "word": [
       "throne"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "royal seat",
+      "crown"
+    ],
     "english_explanations": [
       "the seat of a king or queen; royal power itself"
     ],
@@ -289,7 +312,9 @@
     "word": [
       "medieval"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "of the Middle Ages"
+    ],
     "english_explanations": [
       "belonging to the Middle Ages of European history"
     ],
@@ -317,7 +342,10 @@
     "word": [
       "armor"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "protective body covering",
+      "battle plating"
+    ],
     "english_explanations": [
       "the metal covering worn by soldiers of the past to protect the body in battle"
     ],
@@ -355,7 +383,10 @@
     "word": [
       "hemp"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "fibre plant",
+      "cannabis"
+    ],
     "english_explanations": [
       "a plant with tough fibres used for making cord and cloth"
     ],
@@ -373,7 +404,10 @@
     "word": [
       "smock"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "loose overall",
+      "work garment"
+    ],
     "english_explanations": [
       "a loose plain garment worn over the clothes for protection"
     ],
@@ -391,7 +425,10 @@
     "word": [
       "feudal"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "seigneurial",
+      "of lords and vassals"
+    ],
     "english_explanations": [
       "relating to the old European system in which lords held land from the king and peasants served them"
     ],
@@ -530,7 +567,10 @@
     "word": [
       "scaffold"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "execution platform",
+      "raised work platform"
+    ],
     "english_explanations": [
       "a platform on which executions were once carried out; a raised structure for workers"
     ],
@@ -697,7 +737,10 @@
     "word": [
       "handful"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "small number",
+      "sprinkling"
+    ],
     "english_explanations": [
       "a small number or amount; as much as one hand can hold"
     ],
@@ -773,40 +816,33 @@
   },
   {
     "word": [
-      "expose"
+      "exposed"
     ],
     "english_synonyms": [
-      "uncover",
-      "reveal"
+      "uncovered",
+      "bare"
     ],
     "english_explanations": [
-      "to leave something without protection or covering"
+      "not covered or protected, leaving skin or a surface open to view"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "使暴露；显露",
-        "english": "to leave something without protection or covering",
+        "pos": "adj.",
+        "meaning": "裸露的；无遮蔽的",
+        "english": "not covered or protected, leaving skin or a surface open to view",
         "example": "The body was gaunt, the exposed ankles looking as if a hand could snap them."
       }
     ],
-    "phonetic": "/ɪkˈspəʊz/",
-    "roots": [
-      {
-        "root": "ex-",
-        "meaning": "向外"
-      },
-      {
-        "root": "pose",
-        "meaning": "放置"
-      }
-    ]
+    "phonetic": "/ɪkˈspəʊzd/"
   },
   {
     "word": [
       "execute"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "put to death",
+      "kill as legal punishment"
+    ],
     "english_explanations": [
       "to kill someone as a legal punishment"
     ],
@@ -876,7 +912,10 @@
     "word": [
       "territorial"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "regional",
+      "land-based"
+    ],
     "english_explanations": [
       "relating to the land ruled by a lord or a state"
     ],
@@ -967,7 +1006,10 @@
     "word": [
       "assassination"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "political murder",
+      "targeted killing"
+    ],
     "english_explanations": [
       "the murder of an important person for political reasons"
     ],
@@ -1161,7 +1203,10 @@
     "word": [
       "lest"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "for fear that",
+      "in case"
+    ],
     "english_explanations": [
       "used to say why something is done, so that an unwanted thing will not happen"
     ],
@@ -1430,7 +1475,10 @@
     "word": [
       "complexion"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "skin colouring",
+      "facial tone"
+    ],
     "english_explanations": [
       "the natural colour and appearance of the skin of the face"
     ],
@@ -1796,7 +1844,10 @@
     "word": [
       "wretch"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "poor soul",
+      "unfortunate person"
+    ],
     "english_explanations": [
       "a person who is unhappy, poor or deserving of pity"
     ],
@@ -1835,7 +1886,10 @@
     "word": [
       "transmigration"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "rebirth of the soul",
+      "metempsychosis"
+    ],
     "english_explanations": [
       "the passing of a soul into another body after death"
     ],
@@ -1888,7 +1942,10 @@
     "word": [
       "full-blown"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "fully developed",
+      "complete"
+    ],
     "english_explanations": [
       "complete or developed to the fullest degree"
     ],
@@ -2411,6 +2468,296 @@
         "meaning": "活脱脱出自；简直像是从……里出来的",
         "english": "exactly like something from a particular place or situation",
         "example": "A circle of people sat around him, staring unblinking, and a few of the women, dressed like medieval noblewomen straight out of a European costume drama, were tittering behind their hands."
+      }
+    ]
+  },
+  {
+    "word": [
+      "prompt"
+    ],
+    "english_synonyms": [
+      "cue",
+      "urge"
+    ],
+    "english_explanations": [
+      "to say something to encourage or remind a person to speak or act"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "催促；提示",
+        "english": "to say something to encourage or remind a person to speak or act",
+        "example": "\"Your Highness?\" Gandalf prompted gingerly."
+      }
+    ],
+    "phonetic": "/prɒmpt/"
+  },
+  {
+    "word": [
+      "gingerly"
+    ],
+    "english_synonyms": [
+      "cautiously",
+      "carefully"
+    ],
+    "english_explanations": [
+      "in a very careful and cautious way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "小心翼翼地；谨慎地",
+        "english": "in a very careful and cautious way",
+        "example": "\"Your Highness?\" Gandalf prompted gingerly."
+      }
+    ],
+    "phonetic": "/ˈdʒɪndʒəli/"
+  },
+  {
+    "word": [
+      "eyesight"
+    ],
+    "english_synonyms": [
+      "vision",
+      "sight"
+    ],
+    "english_explanations": [
+      "the ability to see"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "视力；目力",
+        "english": "the ability to see",
+        "example": "In this bizarre dream, his eyesight had turned astonishingly sharp."
+      }
+    ],
+    "phonetic": "/ˈaɪsaɪt/"
+  },
+  {
+    "word": [
+      "frown"
+    ],
+    "english_synonyms": [
+      "scowl",
+      "glower"
+    ],
+    "english_explanations": [
+      "to bring the eyebrows together to show anger, worry or thought"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "皱眉；蹙额",
+        "english": "to bring the eyebrows together to show anger, worry or thought",
+        "example": "Cheng Yan frowned."
+      }
+    ],
+    "phonetic": "/fraʊn/"
+  },
+  {
+    "word": [
+      "tangle"
+    ],
+    "english_synonyms": [
+      "jumble",
+      "muddle"
+    ],
+    "english_explanations": [
+      "a confused mass of things mixed together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "乱糟糟的一团；纠结",
+        "english": "a confused mass of things mixed together",
+        "example": "Cheng Yan forced down the tangle of thoughts and walked to the full-length mirror in the bedroom."
+      }
+    ],
+    "phonetic": "/ˈtæŋɡl/"
+  },
+  {
+    "word": [
+      "unclean"
+    ],
+    "english_synonyms": [
+      "impure",
+      "filthy"
+    ],
+    "english_explanations": [
+      "morally or spiritually dirty in religious belief; not clean"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不洁的；污秽的",
+        "english": "morally or spiritually dirty in religious belief; not clean",
+        "example": "The incarnation of the unclean."
+      }
+    ],
+    "phonetic": "/ʌnˈkliːn/"
+  },
+  {
+    "word": [
+      "shiver"
+    ],
+    "english_synonyms": [
+      "tremble",
+      "quiver"
+    ],
+    "english_explanations": [
+      "to shake slightly because of cold or fear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "发抖；战栗",
+        "english": "to shake slightly because of cold or fear",
+        "example": "She shivered in the wind, yet fought to keep her body standing straight."
+      }
+    ],
+    "phonetic": "/ˈʃɪvə/"
+  },
+  {
+    "word": [
+      "sift"
+    ],
+    "english_synonyms": [
+      "sort through",
+      "go through"
+    ],
+    "english_explanations": [
+      "to examine things carefully in order to find what is wanted"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "细查；筛选",
+        "english": "to examine things carefully in order to find what is wanted",
+        "example": "Memory laid out every question he most needed answered, no sifting, no reading, as if he had lived it all himself."
+      }
+    ],
+    "phonetic": "/sɪft/"
+  },
+  {
+    "word": [
+      "dazed"
+    ],
+    "english_synonyms": [
+      "stunned",
+      "bewildered"
+    ],
+    "english_explanations": [
+      "confused and unable to think clearly, especially after a shock"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "茫然的；恍惚的",
+        "english": "confused and unable to think clearly, especially after a shock",
+        "example": "Cheng Yan was dazed for a moment."
+      }
+    ],
+    "phonetic": "/deɪzd/"
+  },
+  {
+    "word": [
+      "reenact"
+    ],
+    "english_synonyms": [
+      "recreate",
+      "imitate"
+    ],
+    "english_explanations": [
+      "to repeat or copy an action or behaviour from the past"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "重演；再现",
+        "english": "to repeat or copy an action or behaviour from the past",
+        "example": "Cheng Yan had combed through the prince's manner in his memories and reenacted that willful, spoiled-brat streak to the letter."
+      }
+    ],
+    "phonetic": "/ˌriːɪˈnækt/"
+  },
+  {
+    "word": [
+      "took shape"
+    ],
+    "english_synonyms": [
+      "crystallized",
+      "materialized"
+    ],
+    "english_explanations": [
+      "developed into a clear and definite form or idea"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "成形；具体化",
+        "english": "developed into a clear and definite form or idea",
+        "example": "The instant the thought took shape, memory flooded his mind as though a circuit had just been switched on, and the answer surfaced in the same breath."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stood out"
+    ],
+    "english_synonyms": [
+      "was conspicuous",
+      "drew attention"
+    ],
+    "english_explanations": [
+      "was very easy to notice, looking clearly better or different"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "显眼；突出",
+        "english": "was very easy to notice, looking clearly better or different",
+        "example": "Normally he could not read what was on the screen without glasses, yet every detail of the scaffold, more than fifty meters off, stood out crisp and clear."
+      }
+    ]
+  },
+  {
+    "word": [
+      "staying put"
+    ],
+    "english_synonyms": [
+      "remaining in place",
+      "not moving"
+    ],
+    "english_explanations": [
+      "remaining where one is instead of leaving or moving on"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "待在原地；按兵不动",
+        "english": "remaining where one is instead of leaving or moving on",
+        "example": "Why would a prince, whose place was the King's City, come to this out-of-the-way corner instead of staying put?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pulling off"
+    ],
+    "english_synonyms": [
+      "bringing off",
+      "managing to do"
+    ],
+    "english_explanations": [
+      "succeeding in doing something difficult or impressive"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "成功做到；办成",
+        "english": "succeeding in doing something difficult or impressive",
+        "example": "For a man who spent ninety percent of his waking hours with a computer, pulling off a performance like that in public was well above his usual standard."
       }
     ]
   }

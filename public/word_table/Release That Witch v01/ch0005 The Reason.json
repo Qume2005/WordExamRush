@@ -4,7 +4,9 @@
       "thermodynamics"
     ],
     "phonetic": "/ˌθɜːməʊdaɪˈnæmɪks/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "science of heat and energy"
+    ],
     "english_explanations": [
       "the science of heat, energy and how they move and change"
     ],
@@ -32,7 +34,10 @@
       "physics"
     ],
     "phonetic": "/ˈfɪzɪks/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "natural science",
+      "science of matter and energy"
+    ],
     "english_explanations": [
       "the science of matter, energy, motion and force"
     ],
@@ -70,7 +75,7 @@
     "word": [
       "irreversible"
     ],
-    "phonetic": "/ˌɪrɪˈvɜːsəbl/",
+    "phonetic": "/ɪˌrɪˈvɜːsəbl/",
     "english_synonyms": [
       "irrevocable",
       "permanent"
@@ -83,7 +88,7 @@
         "pos": "adj.",
         "meaning": "不可逆的；不可挽回的",
         "english": "impossible to change or turn back",
-        "example": "to one of higher temperature without producing other effects; or to extract heat from a single source and convert it completely into useful work without producing other effects; or, in any irreversible process, for the increment of entropy to be anything but greater than zero.\""
+        "example": "in any irreversible process, for the increment of entropy to be anything but greater than zero."
       }
     ],
     "roots": [
@@ -122,7 +127,7 @@
         "pos": "n.",
         "meaning": "增量；增加额",
         "english": "an increase, especially a small regular one",
-        "example": "without producing other effects; or to extract heat from a single source and convert it completely into useful work without producing other effects; or, in any irreversible process, for the increment of entropy to be anything but greater than zero.\""
+        "example": "for the increment of entropy to be anything but greater than zero."
       }
     ],
     "roots": [
@@ -145,7 +150,10 @@
       "entropy"
     ],
     "phonetic": "/ˈentrəpi/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "measure of disorder",
+      "degree of disorder"
+    ],
     "english_explanations": [
       "a measure of the disorder of a system, which only increases"
     ],
@@ -541,27 +549,6 @@
   },
   {
     "word": [
-      "phrase"
-    ],
-    "phonetic": "/freɪz/",
-    "english_synonyms": [
-      "expression",
-      "wording"
-    ],
-    "english_explanations": [
-      "a group of words forming a short expression"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "短语；说法",
-        "english": "a group of words forming a short expression",
-        "example": "Roland sneered at the phrase."
-      }
-    ]
-  },
-  {
-    "word": [
       "demon"
     ],
     "phonetic": "/ˈdiːmən/",
@@ -645,52 +632,13 @@
   },
   {
     "word": [
-      "tear"
-    ],
-    "phonetic": "/teə(r)/",
-    "english_synonyms": [
-      "rip",
-      "rend"
-    ],
-    "english_explanations": [
-      "to pull something apart or into pieces by force"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "撕；撕下",
-        "english": "to pull something apart or off by force",
-        "example": "He hummed a little tune as he tore the note off and tossed it into the fireplace, then watched it crumble to ash in the flames."
-      }
-    ]
-  },
-  {
-    "word": [
-      "tune"
-    ],
-    "phonetic": "/tjuːn/",
-    "english_synonyms": [
-      "melody",
-      "song"
-    ],
-    "english_explanations": [
-      "a series of musical notes; a melody"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "曲调；曲子",
-        "english": "a series of musical notes; a melody",
-        "example": "He hummed a little tune as he tore the note off and tossed it into the fireplace, then watched it crumble to ash in the flames."
-      }
-    ]
-  },
-  {
-    "word": [
       "hum"
     ],
     "phonetic": "/hʌm/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "drone",
+      "croon"
+    ],
     "english_explanations": [
       "to sing with the lips closed, making a steady low sound"
     ],
@@ -699,27 +647,6 @@
         "pos": "v.",
         "meaning": "哼（曲子）",
         "english": "to sing with the lips closed, making a steady low sound",
-        "example": "He hummed a little tune as he tore the note off and tossed it into the fireplace, then watched it crumble to ash in the flames."
-      }
-    ]
-  },
-  {
-    "word": [
-      "toss"
-    ],
-    "phonetic": "/tɒs/",
-    "english_synonyms": [
-      "throw",
-      "fling"
-    ],
-    "english_explanations": [
-      "to throw something lightly or carelessly"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "扔；抛",
-        "english": "to throw something lightly or carelessly",
         "example": "He hummed a little tune as he tore the note off and tossed it into the fireplace, then watched it crumble to ash in the flames."
       }
     ]
@@ -787,27 +714,6 @@
   },
   {
     "word": [
-      "ash"
-    ],
-    "phonetic": "/æʃ/",
-    "english_synonyms": [
-      "cinders",
-      "residue"
-    ],
-    "english_explanations": [
-      "the grey powder left after something burns completely"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "灰；灰烬",
-        "english": "the grey powder left after something burns completely",
-        "example": "He hummed a little tune as he tore the note off and tossed it into the fireplace, then watched it crumble to ash in the flames."
-      }
-    ]
-  },
-  {
-    "word": [
       "flame"
     ],
     "phonetic": "/fleɪm/",
@@ -844,26 +750,6 @@
         "pos": "v.",
         "meaning": "掐灭；熄灭",
         "english": "to put out a flame; to end something suddenly",
-        "example": "There was a pleasure in that, like snuffing out a cage."
-      }
-    ]
-  },
-  {
-    "word": [
-      "cage"
-    ],
-    "phonetic": "/keɪdʒ/",
-    "english_synonyms": [
-      "enclosure"
-    ],
-    "english_explanations": [
-      "a framework of bars for confining animals or people"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "笼子；牢笼",
-        "english": "a framework of bars for confining animals or people",
         "example": "There was a pleasure in that, like snuffing out a cage."
       }
     ]
@@ -948,7 +834,9 @@
     "word": [
       "business as usual"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "normal routine"
+    ],
     "english_explanations": [
       "things carried on in the normal way despite what has happened"
     ],
@@ -977,68 +865,6 @@
         "meaning": "按章办事；循规蹈矩",
         "english": "strictly following the official rules; in the proper way",
         "example": "The minister's assistant watched the prince's inexplicable little ritual, entirely at a loss, but at least it was business as usual: the man never did anything by the book."
-      }
-    ]
-  },
-  {
-    "word": [
-      "noon"
-    ],
-    "phonetic": "/nuːn/",
-    "english_synonyms": [
-      "midday"
-    ],
-    "english_explanations": [
-      "twelve o'clock in the middle of the day"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "正午；中午",
-        "english": "twelve o'clock in the middle of the day",
-        "example": "\"It is done. The 'witch' was hanged at noon.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "witch"
-    ],
-    "phonetic": "/wɪtʃ/",
-    "english_synonyms": [
-      "sorceress",
-      "hag"
-    ],
-    "english_explanations": [
-      "a woman who is believed to have magical powers"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "女巫",
-        "english": "a woman who is believed to have magical powers",
-        "example": "\"It is done. The 'witch' was hanged at noon.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "tap"
-    ],
-    "phonetic": "/tæp/",
-    "english_synonyms": [
-      "pat",
-      "rap"
-    ],
-    "english_explanations": [
-      "to hit something lightly and quickly"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "轻敲；轻叩",
-        "english": "to hit something lightly and quickly",
-        "example": "Roland tapped his pen lightly."
       }
     ]
   },
@@ -1209,7 +1035,9 @@
     "word": [
       "hush money"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "payment for silence"
+    ],
     "english_explanations": [
       "payment made to buy someone's silence about a secret"
     ],
@@ -1430,27 +1258,6 @@
   },
   {
     "word": [
-      "era"
-    ],
-    "phonetic": "/ˈɪərə/",
-    "english_synonyms": [
-      "age",
-      "epoch"
-    ],
-    "english_explanations": [
-      "a period of time in history with particular features"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "时代；年代",
-        "english": "a period of time in history with particular features",
-        "example": "In any era, talent mattered above all."
-      }
-    ]
-  },
-  {
-    "word": [
       "above all"
     ],
     "english_synonyms": [
@@ -1517,7 +1324,7 @@
         "pos": "phrase",
         "meaning": "汇总；整理（数据）",
         "english": "to compile or assemble from separate parts or figures",
-        "example": "\"Next, put together the past year of Border Town's trade, taxes, and necessary expenses, and show me the totals. And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale.\""
+        "example": "Next, put together the past year of Border Town's trade, taxes, and necessary expenses, and show me the totals."
       }
     ]
   },
@@ -1539,7 +1346,7 @@
         "pos": "n.",
         "meaning": "费用；开支",
         "english": "money spent on something; spending",
-        "example": "\"Next, put together the past year of Border Town's trade, taxes, and necessary expenses, and show me the totals. And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale.\""
+        "example": "Next, put together the past year of Border Town's trade, taxes, and necessary expenses, and show me the totals."
       }
     ]
   },
@@ -1560,7 +1367,7 @@
         "pos": "n.",
         "meaning": "工场；车间",
         "english": "a room or building where goods are made or repaired",
-        "example": "\"Next, put together the past year of Border Town's trade, taxes, and necessary expenses, and show me the totals. And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale.\""
+        "example": "And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale."
       }
     ],
     "roots": [
@@ -1591,7 +1398,7 @@
         "pos": "n.",
         "meaning": "炼铁厂；铁工厂",
         "english": "a factory where iron is made or worked",
-        "example": "\"Next, put together the past year of Border Town's trade, taxes, and necessary expenses, and show me the totals. And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale.\""
+        "example": "And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale."
       }
     ],
     "roots": [
@@ -1622,7 +1429,7 @@
         "pos": "n.",
         "meaning": "纺织品；织物",
         "english": "woven cloth, or a type of woven material",
-        "example": "\"Next, put together the past year of Border Town's trade, taxes, and necessary expenses, and show me the totals. And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale.\""
+        "example": "And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale."
       }
     ],
     "roots": [
@@ -1652,7 +1459,7 @@
         "pos": "n.",
         "meaning": "陶器；制陶业",
         "english": "things made from baked clay; the craft of making them",
-        "example": "\"Next, put together the past year of Border Town's trade, taxes, and necessary expenses, and show me the totals. And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale.\""
+        "example": "And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale."
       }
     ],
     "roots": [
@@ -1686,62 +1493,38 @@
         "pos": "phrase",
         "meaning": "诸如此类；等等",
         "english": "and other things of the same kind",
-        "example": "\"Next, put together the past year of Border Town's trade, taxes, and necessary expenses, and show me the totals. And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale.\""
+        "example": "And the workshops in town, the ironworks, textiles, pottery and the like, count those up as well, numbers and scale."
       }
     ]
   },
   {
     "word": [
-      "compiling"
+      "compile"
     ],
-    "phonetic": "/kəmˈpaɪlɪŋ/",
+    "phonetic": "/kəmˈpaɪl/",
     "english_synonyms": [
-      "assembling",
-      "gathering"
+      "assemble",
+      "gather"
     ],
     "english_explanations": [
-      "collecting information from several places and arranging it together"
+      "to collect information or things and arrange them in one place"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
         "meaning": "汇编；收集整理",
-        "english": "collecting information from several places and arranging it together",
+        "english": "to collect information or things and arrange them in one place",
         "example": "\"Compiling the records will take three days, but...\""
       }
     ],
     "roots": [
       {
-        "root": "com-",
-        "meaning": "共同；聚拢"
+        "root": "com",
+        "meaning": "共同；一起"
       },
       {
-        "root": "pil",
-        "meaning": "堆集；聚拢（拉丁 pilare）"
-      },
-      {
-        "root": "-ing",
-        "meaning": "现在分词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "nod"
-    ],
-    "phonetic": "/nɒd/",
-    "english_synonyms": [
-      "bob"
-    ],
-    "english_explanations": [
-      "to bend the head down and up again, as a signal of agreement"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "点头",
-        "english": "to bend the head down and up again, as a signal of agreement",
-        "example": "Barov nodded first, then looked as though he was holding something back."
+        "root": "pile",
+        "meaning": "堆；堆积"
       }
     ]
   },
@@ -1770,15 +1553,18 @@
       "tongue"
     ],
     "phonetic": "/tʌŋ/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "eloquence",
+      "gift of speech"
+    ],
     "english_explanations": [
       "the organ of speech in the mouth; a manner of speaking"
     ],
     "chinese_translations": [
       {
         "pos": "n.",
-        "meaning": "舌头；口才",
-        "english": "the organ of speech in the mouth; a manner of speaking",
+        "meaning": "口才；说话能力",
+        "english": "the ability to speak in a persuasive, clever way",
         "example": "Time to find out how well his silver tongue held up, Roland thought."
       }
     ]
@@ -1971,27 +1757,6 @@
   },
   {
     "word": [
-      "blank"
-    ],
-    "phonetic": "/blæŋk/",
-    "english_synonyms": [
-      "empty",
-      "vacant"
-    ],
-    "english_explanations": [
-      "showing no expression or thought"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "茫然的；空白的",
-        "english": "showing no expression or thought",
-        "example": "So I have to try a different way,\" Roland said, his face blank as he watched the man step by step into the trap he had laid."
-      }
-    ]
-  },
-  {
-    "word": [
       "step by step"
     ],
     "english_synonyms": [
@@ -2006,27 +1771,6 @@
         "pos": "phrase",
         "meaning": "一步一步地；逐步地",
         "english": "advancing gradually, one small stage after another",
-        "example": "So I have to try a different way,\" Roland said, his face blank as he watched the man step by step into the trap he had laid."
-      }
-    ]
-  },
-  {
-    "word": [
-      "trap"
-    ],
-    "phonetic": "/træp/",
-    "english_synonyms": [
-      "snare",
-      "pitfall"
-    ],
-    "english_explanations": [
-      "a trick to catch someone or make them do something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "陷阱；圈套",
-        "english": "a trick to catch someone or make them do something",
         "example": "So I have to try a different way,\" Roland said, his face blank as he watched the man step by step into the trap he had laid."
       }
     ]
@@ -2070,7 +1814,9 @@
     "word": [
       "Minister of Finance"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "chief money official"
+    ],
     "english_explanations": [
       "the official in charge of the treasury and public spending"
     ],
@@ -2162,28 +1908,6 @@
       {
         "root": "-al",
         "meaning": "形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "route"
-    ],
-    "phonetic": "/ruːt/",
-    "english_synonyms": [
-      "path",
-      "way",
-      "course"
-    ],
-    "english_explanations": [
-      "a way from one place to another; a chosen course of action"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "路线；途径",
-        "english": "a way from one place to another; a chosen course of action",
-        "example": "The sentimental route did not suit him either."
       }
     ]
   },
@@ -2389,7 +2113,7 @@
     ],
     "phonetic": "/ˈrɪdl/",
     "english_synonyms": [
-      "permeate",
+      "perforate",
       "pockmark"
     ],
     "english_explanations": [
@@ -2556,7 +2280,7 @@
         "pos": "adv.",
         "meaning": "出色地；辉煌地",
         "english": "very well; impressively",
-        "example": "\"However splendidly my brothers and sisters govern their territories, all of it remains the Church's to swallow whole. They already proclaim the divine right of kings. If only one crowned by the Pope may count as a lawful king, will the true ruler of this land still be us?\""
+        "example": "However splendidly my brothers and sisters govern their territories, all of it remains the Church's to swallow whole."
       }
     ],
     "roots": [
@@ -2587,7 +2311,7 @@
         "pos": "v.",
         "meaning": "统治；治理",
         "english": "to rule or control a place and its people",
-        "example": "\"However splendidly my brothers and sisters govern their territories, all of it remains the Church's to swallow whole. They already proclaim the divine right of kings. If only one crowned by the Pope may count as a lawful king, will the true ruler of this land still be us?\""
+        "example": "However splendidly my brothers and sisters govern their territories, all of it remains the Church's to swallow whole."
       }
     ]
   },
@@ -2608,7 +2332,7 @@
         "pos": "v.",
         "meaning": "吞下；吞并",
         "english": "to take food or drink down the throat; to absorb something completely",
-        "example": "\"However splendidly my brothers and sisters govern their territories, all of it remains the Church's to swallow whole. They already proclaim the divine right of kings. If only one crowned by the Pope may count as a lawful king, will the true ruler of this land still be us?\""
+        "example": "However splendidly my brothers and sisters govern their territories, all of it remains the Church's to swallow whole."
       }
     ]
   },
@@ -2711,7 +2435,7 @@
         "pos": "adj.",
         "meaning": "合法的；法定的",
         "english": "allowed or recognized by law",
-        "example": "\"However splendidly my brothers and sisters govern their territories, all of it remains the Church's to swallow whole. They already proclaim the divine right of kings. If only one crowned by the Pope may count as a lawful king, will the true ruler of this land still be us?\""
+        "example": "If only one crowned by the Pope may count as a lawful king, will the true ruler of this land still be us?"
       }
     ],
     "roots": [
@@ -2742,7 +2466,7 @@
         "pos": "n.",
         "meaning": "统治者",
         "english": "a person who rules a country",
-        "example": "\"However splendidly my brothers and sisters govern their territories, all of it remains the Church's to swallow whole. They already proclaim the divine right of kings. If only one crowned by the Pope may count as a lawful king, will the true ruler of this land still be us?\""
+        "example": "If only one crowned by the Pope may count as a lawful king, will the true ruler of this land still be us?"
       }
     ],
     "roots": [
@@ -2760,7 +2484,9 @@
     "word": [
       "Your Highness"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "formal royal address"
+    ],
     "english_explanations": [
       "a title used when addressing a prince or princess"
     ],
@@ -2770,27 +2496,6 @@
         "meaning": "殿下（对王子、公主的尊称）",
         "english": "a title used when addressing a prince or princess",
         "example": "\"Your Highness, I do not understand...\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "pause"
-    ],
-    "phonetic": "/pɔːz/",
-    "english_synonyms": [
-      "halt",
-      "stop"
-    ],
-    "english_explanations": [
-      "to stop speaking or acting for a short time"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "停顿；中止",
-        "english": "to stop speaking or acting for a short time",
-        "example": "Roland paused. \"But Father could see in me a different hope: a kingdom with no papal leash, where the crown alone holds every right."
       }
     ]
   },
@@ -2862,7 +2567,7 @@
         "pos": "adv.",
         "meaning": "同样地；也",
         "english": "in the same way; also",
-        "example": "\"And likewise: if he grasps that these people of strange abilities are the lever for moving against the Church, then the hunting decree is a joke on paper. On one side, no chance at all. On the other, a chance that is not zero. Would you say I shouldn't take that risk?\""
+        "example": "And likewise: if he grasps that these people of strange abilities are the lever for moving against the Church, then the hunting decree is a joke on paper."
       }
     ]
   },
@@ -2884,7 +2589,7 @@
         "pos": "v.",
         "meaning": "领会；理解",
         "english": "to succeed in understanding something",
-        "example": "\"And likewise: if he grasps that these people of strange abilities are the lever for moving against the Church, then the hunting decree is a joke on paper. On one side, no chance at all. On the other, a chance that is not zero. Would you say I shouldn't take that risk?\""
+        "example": "And likewise: if he grasps that these people of strange abilities are the lever for moving against the Church, then the hunting decree is a joke on paper."
       }
     ]
   },
@@ -2905,7 +2610,7 @@
         "pos": "n.",
         "meaning": "杠杆；（喻）手段",
         "english": "a bar used for lifting; something used to gain an advantage",
-        "example": "\"And likewise: if he grasps that these people of strange abilities are the lever for moving against the Church, then the hunting decree is a joke on paper. On one side, no chance at all. On the other, a chance that is not zero. Would you say I shouldn't take that risk?\""
+        "example": "And likewise: if he grasps that these people of strange abilities are the lever for moving against the Church, then the hunting decree is a joke on paper."
       }
     ],
     "roots": [
@@ -2937,7 +2642,7 @@
         "pos": "n.",
         "meaning": "法令；敕令",
         "english": "an official order given by a ruler or authority",
-        "example": "\"And likewise: if he grasps that these people of strange abilities are the lever for moving against the Church, then the hunting decree is a joke on paper. On one side, no chance at all. On the other, a chance that is not zero. Would you say I shouldn't take that risk?\""
+        "example": "And likewise: if he grasps that these people of strange abilities are the lever for moving against the Church, then the hunting decree is a joke on paper."
       }
     ],
     "roots": [
@@ -2967,7 +2672,7 @@
         "pos": "phrase",
         "meaning": "纸面上；理论上",
         "english": "in theory rather than in practice",
-        "example": "\"And likewise: if he grasps that these people of strange abilities are the lever for moving against the Church, then the hunting decree is a joke on paper. On one side, no chance at all. On the other, a chance that is not zero. Would you say I shouldn't take that risk?\""
+        "example": "And likewise: if he grasps that these people of strange abilities are the lever for moving against the Church, then the hunting decree is a joke on paper."
       }
     ]
   },
@@ -3039,7 +2744,7 @@
         "pos": "v.",
         "meaning": "撤走；退下",
         "english": "to move away or go back; to leave a place",
-        "example": "Or higher still, say... the King's Hand?\" * * * Watching Barov withdraw, Roland let out a soft breath."
+        "example": "Watching Barov withdraw, Roland let out a soft breath."
       }
     ],
     "roots": [
@@ -3188,21 +2893,21 @@
   },
   {
     "word": [
-      "spoil"
+      "spoiled"
     ],
-    "phonetic": "/spɔɪl/",
+    "phonetic": "/spɔɪld/",
     "english_synonyms": [
-      "pamper",
-      "indulge"
+      "pampered",
+      "overindulged"
     ],
     "english_explanations": [
-      "to harm a child's character by granting every wish"
+      "used to having whatever one wants because of being overindulged"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "宠坏；溺爱",
-        "english": "to harm a child's character by granting every wish",
+        "pos": "adj.",
+        "meaning": "被宠坏的；娇惯坏的",
+        "english": "used to having whatever one wants because of being overindulged",
         "example": "It was a crude plan, exactly the sort a spoiled young lord would hatch, and it both matched the fourth prince's hatred of the Church and paved the way for drawing more witches to him later."
       }
     ]
@@ -3253,18 +2958,20 @@
   },
   {
     "word": [
-      "paved"
+      "paved the way"
     ],
-    "phonetic": "/peɪvd/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "prepared the way",
+      "made it easier"
+    ],
     "english_explanations": [
-      "covered a road with hard material; made progress easier (pave the way for)"
+      "to make it easier for something to happen or develop later"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "铺（路）；为…铺平道路",
-        "english": "covered a road with hard material; made progress easier (pave the way for)",
+        "pos": "phrase",
+        "meaning": "为…铺平道路；为…创造条件",
+        "english": "to make it easier for something to happen or develop later",
         "example": "It was a crude plan, exactly the sort a spoiled young lord would hatch, and it both matched the fourth prince's hatred of the Church and paved the way for drawing more witches to him later."
       }
     ]
@@ -3327,7 +3034,7 @@
         "pos": "v.",
         "meaning": "提取；抽出",
         "english": "to remove or take out something, often with effort",
-        "example": "to extract heat from a single source and convert it completely into useful work without producing other effects"
+        "example": "The Second Law of Thermodynamics: it is impossible to transfer heat from a body of lower temperature to one of higher temperature without producing other effects; or to extract heat from a single source and convert it completely into useful work without producing other effects;"
       }
     ],
     "roots": [
@@ -3358,7 +3065,7 @@
         "pos": "v.",
         "meaning": "转换；转化",
         "english": "to change from one form or use into another",
-        "example": "Law of Thermodynamics: it is impossible to transfer heat from a body of lower temperature to one of higher temperature without producing other effects; or to extract heat from a single source and convert it completely into useful work without producing other effects; or, in any irreversible process, for the increment of entropy to be anything but greater than zero.\""
+        "example": "The Second Law of Thermodynamics: it is impossible to transfer heat from a body of lower temperature to one of higher temperature without producing other effects; or to extract heat from a single source and convert it completely into useful work without producing other effects;"
       }
     ],
     "roots": [
@@ -3390,27 +3097,6 @@
         "meaning": "巨款；财富",
         "english": "a very large amount of money; luck",
         "example": "To them it was a small fortune."
-      }
-    ]
-  },
-  {
-    "word": [
-      "sink"
-    ],
-    "phonetic": "/sɪŋk/",
-    "english_synonyms": [
-      "descend",
-      "drop"
-    ],
-    "english_explanations": [
-      "to go down below a surface or into a low state"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "下沉；陷入",
-        "english": "to go down below a surface or into a low state",
-        "example": "In the end all things sank into nothing, and the universe would fall silent and dead."
       }
     ]
   }

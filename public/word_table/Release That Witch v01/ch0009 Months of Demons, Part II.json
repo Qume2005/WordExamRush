@@ -25,7 +25,10 @@
       "exception"
     ],
     "phonetic": "/ɪkˈsepʃn/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "anomaly",
+      "unusual case"
+    ],
     "english_explanations": [
       "a case that does not follow the general rule"
     ],
@@ -57,7 +60,10 @@
       "reward"
     ],
     "phonetic": "/rɪˈwɔːd/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "prize",
+      "recompense"
+    ],
     "english_explanations": [
       "something given in return for good work or a service",
       "to give someone something in return for good work"
@@ -74,27 +80,6 @@
         "meaning": "酬谢；奖赏",
         "english": "to give someone something in return for good work",
         "example": "\"That will be all for today. Carter, reward each of them ten silver wolves, and take them down.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "shake"
-    ],
-    "phonetic": "/ʃeɪk/",
-    "english_synonyms": [
-      "jolt",
-      "tremble"
-    ],
-    "english_explanations": [
-      "to move quickly from side to side or up and down"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "摇动；摇晃",
-        "english": "to move quickly from side to side or up and down",
-        "example": "That is the simplest earth wall,\" Carter said, shaking his head again and again."
       }
     ]
   },
@@ -135,28 +120,13 @@
   },
   {
     "word": [
-      "knee"
-    ],
-    "phonetic": "/niː/",
-    "english_synonyms": [],
-    "english_explanations": [
-      "the joint in the middle of the leg where it bends"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "膝盖",
-        "english": "the joint in the middle of the leg where it bends",
-        "example": "The knight dropped to one knee."
-      }
-    ]
-  },
-  {
-    "word": [
       "seal"
     ],
     "phonetic": "/siːl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "enclose",
+      "lock away"
+    ],
     "english_explanations": [
       "to close something completely so nothing can get in or out"
     ],
@@ -228,7 +198,7 @@
         "pos": "v.",
         "meaning": "恢复；复原",
         "english": "to return to your usual state of health or mood",
-        "example": "\"I will protect you to the death!\" * * * In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
+        "example": "In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
       }
     ],
     "roots": [
@@ -247,7 +217,10 @@
       "knight"
     ],
     "phonetic": "/naɪt/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "cavalier",
+      "mounted warrior"
+    ],
     "english_explanations": [
       "a soldier of noble rank serving a king or lord"
     ],
@@ -286,7 +259,10 @@
       "brick"
     ],
     "phonetic": "/brɪk/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "masonry block",
+      "baked-clay block"
+    ],
     "english_explanations": [
       "a hard block of baked clay used for building"
     ],
@@ -295,7 +271,7 @@
         "pos": "n.",
         "meaning": "砖",
         "english": "a hard block of baked clay used for building",
-        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+        "example": "A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one."
       }
     ]
   },
@@ -304,7 +280,10 @@
       "powder"
     ],
     "phonetic": "/ˈpaʊdə/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "fine dust",
+      "tiny grains"
+    ],
     "english_explanations": [
       "a dry substance made of many tiny grains"
     ],
@@ -319,21 +298,22 @@
   },
   {
     "word": [
-      "wound"
+      "wounded"
     ],
-    "phonetic": "/wuːnd/",
+    "phonetic": "/ˈwuːndɪd/",
     "english_synonyms": [
-      "injury"
+      "injured",
+      "hurt"
     ],
     "english_explanations": [
-      "an injury to the body, especially a cut or hole"
+      "hurt in a battle or accident"
     ],
     "chinese_translations": [
       {
-        "pos": "n.",
-        "meaning": "创伤；伤员",
-        "english": "an injury to the body, especially a cut or hole",
-        "example": "Without solid walls to stand behind, local guardsmen alone would break once their dead and wounded passed one in ten.\""
+        "pos": "adj.",
+        "meaning": "受伤的；（总称）伤员",
+        "english": "hurt in a battle or accident",
+        "example": "Without solid walls to stand behind, local guardsmen alone would break once their dead and wounded passed one in ten."
       }
     ]
   },
@@ -342,7 +322,10 @@
       "tunnel"
     ],
     "phonetic": "/ˈtʌnl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "passage",
+      "burrow"
+    ],
     "english_explanations": [
       "a passage dug beneath the surface, as through a hill"
     ],
@@ -360,7 +343,9 @@
       "palm"
     ],
     "phonetic": "/pɑːm/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "inside of the hand"
+    ],
     "english_explanations": [
       "the inner surface of the hand"
     ],
@@ -398,7 +383,11 @@
       "bitter"
     ],
     "phonetic": "/ˈbɪtə/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "sharp",
+      "harsh",
+      "painful"
+    ],
     "english_explanations": [
       "having a sharp, unpleasant taste; full of pain or regret"
     ],
@@ -447,7 +436,10 @@
       "gravity"
     ],
     "phonetic": "/ˈɡrævəti/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "gravitational force",
+      "pull of the earth"
+    ],
     "english_explanations": [
       "the natural force that draws things toward the ground"
     ],
@@ -496,7 +488,10 @@
       "overnight"
     ],
     "phonetic": "/ˌəʊvəˈnaɪt/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "in one night",
+      "very quickly"
+    ],
     "english_explanations": [
       "during or as if during a single night"
     ],
@@ -505,7 +500,7 @@
         "pos": "adv.",
         "meaning": "一夜之间",
         "english": "during or as if during a single night",
-        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+        "example": "A city rising overnight exists only in myths and legends."
       }
     ],
     "roots": [
@@ -576,7 +571,10 @@
       "mason"
     ],
     "phonetic": "/ˈmeɪsn/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "stoneworker",
+      "stone builder"
+    ],
     "english_explanations": [
       "a worker who builds with stone"
     ],
@@ -585,7 +583,7 @@
         "pos": "n.",
         "meaning": "石匠；泥瓦匠",
         "english": "a worker who builds with stone",
-        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+        "example": "Stone like that, all irregular edges and angles, cannot be stacked as it is; masons must work it into a bricklike block before use."
       }
     ]
   },
@@ -594,7 +592,9 @@
       "sweat"
     ],
     "phonetic": "/swet/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "perspiration"
+    ],
     "english_explanations": [
       "the salty liquid that comes out through the skin"
     ],
@@ -664,7 +664,7 @@
         "pos": "n.",
         "meaning": "神话",
         "english": "an old story about gods or heroes that may not be true",
-        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+        "example": "A city rising overnight exists only in myths and legends."
       }
     ]
   },
@@ -765,7 +765,10 @@
       "bolt"
     ],
     "phonetic": "/bəʊlt/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "quarrel",
+      "short heavy arrow"
+    ],
     "english_explanations": [
       "a short, heavy arrow shot from a crossbow"
     ],
@@ -882,7 +885,7 @@
         "pos": "adv.",
         "meaning": "相当地；可观地",
         "english": "by a large amount; to an important degree",
-        "example": "\"I will protect you to the death!\" * * * In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
+        "example": "In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
       }
     ]
   },
@@ -912,7 +915,9 @@
       "cheek"
     ],
     "phonetic": "/tʃiːk/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "side of the face"
+    ],
     "english_explanations": [
       "the side of the face below the eye"
     ],
@@ -927,30 +932,12 @@
   },
   {
     "word": [
-      "melt"
-    ],
-    "phonetic": "/melt/",
-    "english_synonyms": [
-      "thaw"
-    ],
-    "english_explanations": [
-      "to turn from solid into liquid through heat"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "熔化；融化",
-        "english": "to turn from solid into liquid through heat",
-        "example": "\"Next, then. Let's try using it to melt an iron ingot.\""
-      }
-    ]
-  },
-  {
-    "word": [
       "sigh"
     ],
     "phonetic": "/saɪ/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "exhale"
+    ],
     "english_explanations": [
       "to breathe out slowly and audibly, showing tiredness or relief"
     ],
@@ -959,7 +946,7 @@
         "pos": "v.",
         "meaning": "叹气；叹息",
         "english": "to breathe out slowly and audibly, showing tiredness or relief",
-        "example": "Roland sighed. \"That... witches are evil, yes, but Anna..."
+        "example": "Roland sighed. \"That... witches are evil, yes, but Anna... Miss Anna does not appear to be. As your knight, I must speak honestly of what I see.\""
       }
     ]
   },
@@ -968,7 +955,10 @@
       "cough"
     ],
     "phonetic": "/kɒf/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "hack",
+      "clear one's throat"
+    ],
     "english_explanations": [
       "to push air out of the throat with a sudden loud sound"
     ],
@@ -986,7 +976,9 @@
       "cement"
     ],
     "phonetic": "/sɪˈment/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "grey bonding powder"
+    ],
     "english_explanations": [
       "a grey powder that hardens like stone when mixed with water"
     ],
@@ -1250,7 +1242,10 @@
       "toddler"
     ],
     "phonetic": "/ˈtɒdlə/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "young child",
+      "small child"
+    ],
     "english_explanations": [
       "a very young child who has just learned to walk"
     ],
@@ -1268,7 +1263,9 @@
       "calcium"
     ],
     "phonetic": "/ˈkælsiəm/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "metallic element in bones"
+    ],
     "english_explanations": [
       "a pale metal chemical element found in bones and limestone"
     ],
@@ -1327,7 +1324,9 @@
       "limestone"
     ],
     "phonetic": "/ˈlaɪmstəʊn/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "calcium-rich rock"
+    ],
     "english_explanations": [
       "a white or grey rock rich in calcium, used in making cement"
     ],
@@ -1355,7 +1354,10 @@
       "nod"
     ],
     "phonetic": "/nɒd/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "bob",
+      "signal assent"
+    ],
     "english_explanations": [
       "to move your head down and up again to show agreement"
     ],
@@ -1373,7 +1375,10 @@
       "hydraulic"
     ],
     "phonetic": "/haɪˈdrɒlɪk/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "water-powered",
+      "pressure-driven"
+    ],
     "english_explanations": [
       "worked or moved by the pressure of water or liquid"
     ],
@@ -1456,7 +1461,10 @@
       "bead"
     ],
     "phonetic": "/biːd/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "droplet",
+      "tiny ball"
+    ],
     "english_explanations": [
       "a small drop of liquid, or a little ball with a hole for threading"
     ],
@@ -1485,7 +1493,7 @@
         "pos": "n.",
         "meaning": "麦芽酒；淡色啤酒",
         "english": "a type of beer, traditionally darker and stronger",
-        "example": "\"I will protect you to the death!\" * * * In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
+        "example": "In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
       }
     ]
   },
@@ -1529,7 +1537,10 @@
       "sip"
     ],
     "phonetic": "/sɪp/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "drink slowly",
+      "nurse"
+    ],
     "english_explanations": [
       "to drink a little at a time"
     ],
@@ -1538,7 +1549,7 @@
         "pos": "v.",
         "meaning": "小口喝；啜饮",
         "english": "to drink a little at a time",
-        "example": "\"I will protect you to the death!\" * * * In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
+        "example": "In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
       }
     ]
   },
@@ -1568,7 +1579,10 @@
       "utmost"
     ],
     "phonetic": "/ˈʌtməʊst/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "maximum",
+      "greatest degree"
+    ],
     "english_explanations": [
       "the greatest possible degree or amount"
     ],
@@ -1617,7 +1631,9 @@
       "clap"
     ],
     "phonetic": "/klæp/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "applaud"
+    ],
     "english_explanations": [
       "to hit your hands together repeatedly to show praise"
     ],
@@ -1669,7 +1685,10 @@
       "pastry"
     ],
     "phonetic": "/ˈpeɪstri/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "sweet baked good",
+      "baked treat"
+    ],
     "english_explanations": [
       "a sweet baked food made of dough"
     ],
@@ -1678,7 +1697,7 @@
         "pos": "n.",
         "meaning": "糕点；酥皮点心",
         "english": "a sweet baked food made of dough",
-        "example": "\"I will protect you to the death!\" * * * In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
+        "example": "In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
       }
     ]
   },
@@ -1687,7 +1706,10 @@
       "rubble"
     ],
     "phonetic": "/ˈrʌbl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "debris",
+      "broken stone"
+    ],
     "english_explanations": [
       "broken stone or bricks left from building work"
     ],
@@ -1705,7 +1727,9 @@
       "sapphire"
     ],
     "phonetic": "/ˈsæfaɪə/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "blue gemstone"
+    ],
     "english_explanations": [
       "a bright blue precious stone"
     ],
@@ -1789,7 +1813,10 @@
       "binder"
     ],
     "phonetic": "/ˈbaɪndə/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "adhesive",
+      "binding agent"
+    ],
     "english_explanations": [
       "a material that holds other materials together"
     ],
@@ -1894,7 +1921,10 @@
       "carbonate"
     ],
     "phonetic": "/ˈkɑːbənət/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "carbon-oxygen compound",
+      "mineral salt"
+    ],
     "english_explanations": [
       "a salt or compound formed with carbon and oxygen"
     ],
@@ -1922,7 +1952,9 @@
       "crossbow"
     ],
     "phonetic": "/ˈkrɒsbəʊ/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "mechanical bow"
+    ],
     "english_explanations": [
       "a weapon like a bow fixed on a stock that shoots short, heavy arrows"
     ],
@@ -1970,7 +2002,10 @@
       "chisel"
     ],
     "phonetic": "/ˈtʃɪzl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "carve",
+      "cut"
+    ],
     "english_explanations": [
       "to cut or shape stone or wood with a sharp-edged metal tool"
     ],
@@ -1979,7 +2014,7 @@
         "pos": "v.",
         "meaning": "凿；修凿",
         "english": "to cut or shape stone or wood with a sharp-edged metal tool",
-        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+        "example": "A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one."
       }
     ]
   },
@@ -2168,7 +2203,10 @@
       "ingot"
     ],
     "phonetic": "/ˈɪŋɡət/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "metal block",
+      "cast bar"
+    ],
     "english_explanations": [
       "a block of metal, usually rectangular, made by casting"
     ],
@@ -2307,7 +2345,10 @@
       "calcine"
     ],
     "phonetic": "/ˈkælsaɪn/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "roast",
+      "burn"
+    ],
     "english_explanations": [
       "to heat a substance strongly so that it changes chemically"
     ],
@@ -2335,7 +2376,10 @@
       "lifelessness"
     ],
     "phonetic": "/ˈlaɪfləsnəs/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "deadness",
+      "absence of life"
+    ],
     "english_explanations": [
       "the state of having no energy or signs of life"
     ],
@@ -2385,36 +2429,6 @@
   },
   {
     "word": [
-      "concern"
-    ],
-    "phonetic": "/kənˈsɜːn/",
-    "english_synonyms": [
-      "worry"
-    ],
-    "english_explanations": [
-      "to be about, involve, or interest oneself in something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "关心；在意",
-        "english": "to be about, involve, or interest oneself in something",
-        "example": "Border Town did not concern itself with origins."
-      }
-    ],
-    "roots": [
-      {
-        "root": "con-",
-        "meaning": "共同"
-      },
-      {
-        "root": "cern",
-        "meaning": "区分；观察"
-      }
-    ]
-  },
-  {
-    "word": [
       "origin"
     ],
     "phonetic": "/ˈɒrɪdʒɪn/",
@@ -2431,16 +2445,6 @@
         "meaning": "出身；起源",
         "english": "the point or background from which something or someone comes",
         "example": "Border Town did not concern itself with origins."
-      }
-    ],
-    "roots": [
-      {
-        "root": "ori",
-        "meaning": "升起"
-      },
-      {
-        "root": "gin",
-        "meaning": "产生"
       }
     ]
   },
@@ -2477,79 +2481,6 @@
   },
   {
     "word": [
-      "host"
-    ],
-    "phonetic": "/həʊst/",
-    "english_synonyms": [
-      "multitude",
-      "crowd"
-    ],
-    "english_explanations": [
-      "a very large number of people or things"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "大批；一大群",
-        "english": "a very large number of people or things",
-        "example": "A wall takes a great host of workers, rammed up from the foundations with mixed earth, tamped down once every foot or two of fill, or the height itself risks collapse."
-      }
-    ]
-  },
-  {
-    "word": [
-      "survey"
-    ],
-    "phonetic": "/səˈveɪ/",
-    "english_synonyms": [
-      "inspect",
-      "measure"
-    ],
-    "english_explanations": [
-      "to examine and measure an area of land"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "勘察；测量",
-        "english": "to examine and measure an area of land",
-        "example": "He had surveyed the area around Border Town (though not in person), and the memory still held clear images: at their nearest, the foot of North Slope hill and the Redwater River were barely six hundred meters apart, a natural defile."
-      }
-    ],
-    "roots": [
-      {
-        "root": "sur-",
-        "meaning": "在上面"
-      },
-      {
-        "root": "vey",
-        "meaning": "看"
-      }
-    ]
-  },
-  {
-    "word": [
-      "bob"
-    ],
-    "phonetic": "/bɒb/",
-    "english_synonyms": [
-      "bounce",
-      "dip"
-    ],
-    "english_explanations": [
-      "to move up and down with short, light movements"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "上下摆动；浮动",
-        "english": "to move up and down with short, light movements",
-        "example": "A small tuft of flame had appeared quietly in her palm, its tip bobbing up and down though there was no wind, as if nodding to her."
-      }
-    ]
-  },
-  {
-    "word": [
       "legend"
     ],
     "phonetic": "/ˈledʒənd/",
@@ -2564,7 +2495,7 @@
         "pos": "n.",
         "meaning": "传说；传奇",
         "english": "an old, well-known story that may not be true",
-        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+        "example": "A city rising overnight exists only in myths and legends."
       }
     ],
     "roots": [
@@ -2644,7 +2575,10 @@
     "word": [
       "Your Highness"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "Your Majesty",
+      "Your Grace"
+    ],
     "english_explanations": [
       "a respectful title for speaking to a prince or other royal"
     ],
@@ -2719,7 +2653,10 @@
     "word": [
       "what if"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "suppose that",
+      "imagine that"
+    ],
     "english_explanations": [
       "used to ask about a possible situation or suggestion"
     ],
@@ -2736,7 +2673,10 @@
     "word": [
       "as for"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "speaking of",
+      "when it comes to"
+    ],
     "english_explanations": [
       "used to begin talking about a particular person or thing"
     ],
@@ -2810,7 +2750,10 @@
     "word": [
       "in person"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "face to face",
+      "in the flesh"
+    ],
     "english_explanations": [
       "physically present, not acting through someone else"
     ],
@@ -2925,7 +2868,10 @@
     "word": [
       "rush to conclusions"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "jump to judgements",
+      "decide too hastily"
+    ],
     "english_explanations": [
       "to decide something too quickly, without enough thought"
     ],
@@ -2942,7 +2888,10 @@
     "word": [
       "index finger"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "first digit",
+      "the pointing digit"
+    ],
     "english_explanations": [
       "the pointing digit next to the thumb"
     ],
@@ -2952,6 +2901,67 @@
         "meaning": "食指",
         "english": "the pointing digit next to the thumb",
         "example": "At last it settled at the top of her index finger and grew still."
+      }
+    ]
+  },
+  {
+    "word": [
+      "undressed"
+    ],
+    "phonetic": "/ʌnˈdrest/",
+    "english_synonyms": [
+      "rough",
+      "uncut",
+      "unfinished"
+    ],
+    "english_explanations": [
+      "not cut or shaped into a smooth, regular form"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "未修凿的；未加工的",
+        "english": "not cut or shaped into a smooth, regular form",
+        "example": "Rubble stone is undressed stone, left in the natural shape it comes out of the ground with."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fingertip"
+    ],
+    "phonetic": "/ˈfɪŋɡətɪp/",
+    "english_synonyms": [
+      "tip of the finger"
+    ],
+    "english_explanations": [
+      "the end or tip of a finger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "指尖",
+        "english": "the end or tip of a finger",
+        "example": "She wagged her finger, and the flame, like a toddler taking its first steps, moved slowly toward her fingertip."
+      }
+    ]
+  },
+  {
+    "word": [
+      "searched his memory"
+    ],
+    "english_synonyms": [
+      "tried to recall"
+    ],
+    "english_explanations": [
+      "tried hard to remember something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "搜寻记忆；努力回想",
+        "english": "tried hard to remember something",
+        "example": "Roland searched his memory."
       }
     ]
   }

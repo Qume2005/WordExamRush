@@ -236,7 +236,9 @@
       "anime"
     ],
     "phonetic": "/ˈænɪmeɪ/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "Japanese animation"
+    ],
     "english_explanations": [
       "a style of Japanese film animation"
     ],
@@ -286,7 +288,7 @@
         "pos": "prep.",
         "meaning": "在…下方",
         "english": "in or to a position under something",
-        "example": "Training, Part II Firelight rose from beneath her feet, then quickly faded."
+        "example": "Firelight rose from beneath her feet, then quickly faded."
       }
     ]
   },
@@ -295,7 +297,9 @@
       "palm"
     ],
     "phonetic": "/pɑːm/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "inner surface of the hand"
+    ],
     "english_explanations": [
       "the inner surface of the hand between the wrist and fingers"
     ],
@@ -881,7 +885,9 @@
       "sleeve"
     ],
     "phonetic": "/sliːv/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "arm of a garment"
+    ],
     "english_explanations": [
       "the part of a garment that covers the arm"
     ],
@@ -1044,7 +1050,10 @@
       "maid"
     ],
     "phonetic": "/meɪd/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "housemaid",
+      "female servant"
+    ],
     "english_explanations": [
       "a female worker who cleans and serves in a house"
     ],
@@ -1074,7 +1083,7 @@
         "pos": "v.",
         "meaning": "逐渐消失；褪色",
         "english": "to slowly disappear or lose color and brightness",
-        "example": "Training, Part II Firelight rose from beneath her feet, then quickly faded."
+        "example": "Firelight rose from beneath her feet, then quickly faded."
       }
     ]
   },
@@ -1240,7 +1249,10 @@
       "ale"
     ],
     "phonetic": "/eɪl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "beer",
+      "brew"
+    ],
     "english_explanations": [
       "a type of beer made in the old manner"
     ],
@@ -1425,7 +1437,10 @@
       "pastry"
     ],
     "phonetic": "/ˈpeɪstri/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "confection",
+      "sweet baked good"
+    ],
     "english_explanations": [
       "a sweet baked food made of dough"
     ],
@@ -1518,7 +1533,7 @@
         "pos": "n.",
         "meaning": "贵族（阶层）",
         "english": "people of the highest social class",
-        "example": "\"Let's have afternoon tea first.\" * * * Roland knew the nobility of the Kingdom of Graycastle had no habit of taking afternoon tea."
+        "example": "Roland knew the nobility of the Kingdom of Graycastle had no habit of taking afternoon tea."
       }
     ],
     "roots": [
@@ -2087,7 +2102,10 @@
       "hibernate"
     ],
     "phonetic": "/ˈhaɪbəneɪt/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "overwinter",
+      "pass the winter sleeping"
+    ],
     "english_explanations": [
       "to sleep through the winter like some animals do"
     ],
@@ -2147,7 +2165,9 @@
       "fingertip"
     ],
     "phonetic": "/ˈfɪŋɡətɪp/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "tip of the finger"
+    ],
     "english_explanations": [
       "the very end of a finger"
     ],
@@ -2226,7 +2246,7 @@
         "pos": "n.",
         "meaning": "火光",
         "english": "the light of a fire",
-        "example": "Training, Part II Firelight rose from beneath her feet, then quickly faded."
+        "example": "Firelight rose from beneath her feet, then quickly faded."
       }
     ],
     "roots": [
@@ -2357,30 +2377,11 @@
   },
   {
     "word": [
-      "range"
-    ],
-    "phonetic": "/reɪndʒ/",
-    "english_synonyms": [
-      "ridge",
-      "chain"
-    ],
-    "english_explanations": [
-      "a line or group of mountains; the area something covers"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "山脉；范围",
-        "english": "a line or group of mountains; the area something covers",
-        "example": "\"Never mind that the Dragonspine Mountains cannot be crossed at all; even drawing near the range exposes one to the evil aura. At best it brings unbearable headaches; at worst it unmakes the mind. Unless...\""
-      }
-    ]
-  },
-  {
-    "word": [
       "Your Highness"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "form of address to a prince or princess"
+    ],
     "english_explanations": [
       "a formal way of addressing a prince or princess directly"
     ],
@@ -2663,6 +2664,247 @@
         "meaning": "四王子（排行第四的王子）",
         "english": "a title for a king's son, showing his place among the royal children",
         "example": "Before now this would have been unthinkable: the Fourth Prince, patient enough to read such a stack of tedious reports."
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": [
+      "diabolical",
+      "devilish"
+    ],
+    "english_explanations": [
+      "connected with demons or evil spirits"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的；凶残的",
+        "english": "connected with demons or evil spirits",
+        "example": "\"And demonic beasts? Surely you've seen a demonic beast at least?\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "demon",
+        "meaning": "恶魔"
+      },
+      {
+        "root": "ic",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "mutate"
+    ],
+    "phonetic": "/mjuːˈteɪt/",
+    "english_synonyms": [
+      "transform",
+      "metamorphose"
+    ],
+    "english_explanations": [
+      "to change into a different form or kind, especially in a biological way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "变异；突变",
+        "english": "to change into a different form or kind, especially in a biological way",
+        "example": "Some animals mutated into powerful demonic beasts and attacked humankind."
+      }
+    ],
+    "roots": [
+      {
+        "root": "mut",
+        "meaning": "改变"
+      },
+      {
+        "root": "ate",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "uncivilized"
+    ],
+    "phonetic": "/ʌnˈsɪvəlaɪzd/",
+    "english_synonyms": [
+      "primitive",
+      "barbarous"
+    ],
+    "english_explanations": [
+      "not having a developed or civilized society or culture"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "未开化的；不文明的",
+        "english": "not having a developed or civilized society or culture",
+        "example": "Roland searched his memory; there did seem to be such a term — he had never taken tales of monsters or evil witches seriously, writing them off as the nonsense of an uncivilized world."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "不；否定"
+      },
+      {
+        "root": "civilized",
+        "meaning": "文明的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "appetizing"
+    ],
+    "phonetic": "/ˈæpɪtaɪzɪŋ/",
+    "english_synonyms": [
+      "mouth-watering",
+      "tasty"
+    ],
+    "english_explanations": [
+      "looking or smelling so good that you want to eat it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "开胃的；令人食欲大增的",
+        "english": "looking or smelling so good that you want to eat it",
+        "example": "She could not have named the pastries, but the pairing of pure white and bright red was appetizing in itself, and the fine piped lines ringing the edge of each cake carved another deep notch into her picture of the world."
+      }
+    ]
+  },
+  {
+    "word": [
+      "equanimity"
+    ],
+    "phonetic": "/ˌekwəˈnɪməti/",
+    "english_synonyms": [
+      "composure",
+      "calmness",
+      "poise"
+    ],
+    "english_explanations": [
+      "a calm and steady state of mind, even under stress"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "镇定；泰然自若",
+        "english": "a calm and steady state of mind, even under stress",
+        "example": "He was in no state to face a naked girl with equanimity, least of all one whose figure carried that peculiar charm when she turned into living flame."
+      }
+    ],
+    "roots": [
+      {
+        "root": "equ",
+        "meaning": "相等"
+      },
+      {
+        "root": "anim",
+        "meaning": "心神；精神"
+      },
+      {
+        "root": "ity",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "displeased"
+    ],
+    "phonetic": "/ˌdɪsˈpliːzd/",
+    "english_synonyms": [
+      "annoyed",
+      "discontented"
+    ],
+    "english_explanations": [
+      "unhappy or annoyed about something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不高兴的；恼怒的",
+        "english": "unhappy or annoyed about something",
+        "example": "Roland rapped the table, displeased."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis",
+        "meaning": "不；相反"
+      },
+      {
+        "root": "pleased",
+        "meaning": "高兴的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "burned to ash"
+    ],
+    "english_synonyms": [
+      "burn completely",
+      "be consumed by fire"
+    ],
+    "english_explanations": [
+      "to be destroyed completely by fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "烧成灰烬",
+        "english": "to be destroyed completely by fire",
+        "example": "The witch uniform lay folded neatly to one side; if she had not insisted on that from the start, the clothes would long since have burned to ash in the flames."
+      }
+    ]
+  },
+  {
+    "word": [
+      "searched his memory"
+    ],
+    "english_synonyms": [
+      "tried to recall",
+      "racked one's brain"
+    ],
+    "english_explanations": [
+      "to try hard to remember something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "搜寻记忆；竭力回想",
+        "english": "to try hard to remember something",
+        "example": "Roland searched his memory; there did seem to be such a term — he had never taken tales of monsters or evil witches seriously, writing them off as the nonsense of an uncivilized world."
+      }
+    ]
+  },
+  {
+    "word": [
+      "steal a glance"
+    ],
+    "english_synonyms": [
+      "peek",
+      "sneak a look"
+    ],
+    "english_explanations": [
+      "to look at someone or something quickly and secretly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "偷偷看一眼",
+        "english": "to look at someone or something quickly and secretly",
+        "example": "Here Barov even turned his head to steal a glance toward the back garden."
       }
     ]
   }

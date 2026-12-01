@@ -17,7 +17,7 @@
         "pos": "v.",
         "meaning": "拒绝；不肯",
         "english": "to say that you will not do or accept something",
-        "example": "\"Isn't that all Church propaganda? If we want them to keep their hands off this place, I say we go the other way. They preach that witches are evil, so we will simply refuse to hunt witches, and we will tell the people of the domain the whole thing is shameless rumor spread by the Church.\""
+        "example": "They preach that witches are evil, so we will simply refuse to hunt witches, and we will tell the people of the domain the whole thing is shameless rumor spread by the Church."
       }
     ]
   },
@@ -131,27 +131,6 @@
   },
   {
     "word": [
-      "coat"
-    ],
-    "phonetic": "/kəʊt/",
-    "english_synonyms": [
-      "jacket",
-      "cloak"
-    ],
-    "english_explanations": [
-      "a piece of clothing with sleeves, worn outdoors over other clothes"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "外套；大衣",
-        "english": "a piece of clothing with sleeves, worn outdoors over other clothes",
-        "example": "He drew a coin from inside his coat and set it before Roland."
-      }
-    ]
-  },
-  {
-    "word": [
       "impression"
     ],
     "phonetic": "/ɪmˈpreʃn/",
@@ -209,70 +188,6 @@
   },
   {
     "word": [
-      "instant"
-    ],
-    "phonetic": "/ˈɪnstənt/",
-    "english_synonyms": [
-      "moment",
-      "second",
-      "flash"
-    ],
-    "english_explanations": [
-      "a very short period of time"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "瞬间；片刻",
-        "english": "a very short period of time",
-        "example": "For an instant it made him think of a hand warmer."
-      }
-    ]
-  },
-  {
-    "word": [
-      "trap"
-    ],
-    "phonetic": "/træp/",
-    "english_synonyms": [
-      "confine",
-      "catch"
-    ],
-    "english_explanations": [
-      "to keep someone from escaping or moving freely"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "困住；使受困；套住",
-        "english": "to keep someone from escaping or moving freely",
-        "example": "There the magic power does not lash back at its bearer, and she is no longer trapped by surging desire."
-      }
-    ]
-  },
-  {
-    "word": [
-      "fighter"
-    ],
-    "phonetic": "/ˈfaɪtə/",
-    "english_synonyms": [
-      "warrior",
-      "combatant"
-    ],
-    "english_explanations": [
-      "someone who fights, especially as a soldier"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "战士；斗士",
-        "english": "someone who fights, especially as a soldier",
-        "example": "The eldest brother was a strong fighter, the second brother sly and scheming, the third sister fierce enough to scare anyone to death, the fifth sister alarmingly clever."
-      }
-    ]
-  },
-  {
-    "word": [
       "domain"
     ],
     "phonetic": "/dəˈmeɪn/",
@@ -289,7 +204,7 @@
         "pos": "n.",
         "meaning": "领地；领土；领域",
         "english": "the lands ruled by a lord or ruler",
-        "example": "\"Isn't that all Church propaganda? If we want them to keep their hands off this place, I say we go the other way. They preach that witches are evil, so we will simply refuse to hunt witches, and we will tell the people of the domain the whole thing is shameless rumor spread by the Church.\""
+        "example": "They preach that witches are evil, so we will simply refuse to hunt witches, and we will tell the people of the domain the whole thing is shameless rumor spread by the Church."
       }
     ]
   },
@@ -333,7 +248,7 @@
         "pos": "n.",
         "meaning": "印章；印记；徽记",
         "english": "a design pressed or carved on something to show who made or owns it",
-        "example": "\"The pattern on it... is the seal of the Holy Mountain and the Demon Eye. The mark of the Witch Cooperation Association.\""
+        "example": "The pattern on it... is the seal of the Holy Mountain and the Demon Eye."
       }
     ]
   },
@@ -457,27 +372,6 @@
   },
   {
     "word": [
-      "gather"
-    ],
-    "phonetic": "/ˈɡæðə/",
-    "english_synonyms": [
-      "collect",
-      "assemble"
-    ],
-    "english_explanations": [
-      "to bring things or people together into one place or group"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "聚集；集合；收集",
-        "english": "to bring things or people together into one place or group",
-        "example": "It means to gather every witch together and seek the Holy Mountain as one."
-      }
-    ]
-  },
-  {
-    "word": [
       "noble"
     ],
     "phonetic": "/ˈnəʊbl/",
@@ -536,7 +430,7 @@
         "pos": "n.",
         "meaning": "接待；迎接；接待处",
         "english": "the act of welcoming visitors; the area where visitors are received",
-        "example": "Novels really did lie. * * * Barov, waiting in the reception hall, had long since stopped being able to sit still."
+        "example": "Barov, waiting in the reception hall, had long since stopped being able to sit still."
       }
     ],
     "roots": [
@@ -608,28 +502,6 @@
   },
   {
     "word": [
-      "clever"
-    ],
-    "phonetic": "/ˈklevə/",
-    "english_synonyms": [
-      "smart",
-      "bright",
-      "intelligent"
-    ],
-    "english_explanations": [
-      "good at learning, thinking quickly, or finding ways to do things"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "聪明的；机敏的",
-        "english": "good at learning, thinking quickly, or finding ways to do things",
-        "example": "The eldest brother was a strong fighter, the second brother sly and scheming, the third sister fierce enough to scare anyone to death, the fifth sister alarmingly clever."
-      }
-    ]
-  },
-  {
-    "word": [
       "resist"
     ],
     "phonetic": "/rɪˈzɪst/",
@@ -656,26 +528,6 @@
       {
         "root": "sist",
         "meaning": "站立；坚持（拉丁 stare）"
-      }
-    ]
-  },
-  {
-    "word": [
-      "coin"
-    ],
-    "phonetic": "/kɔɪn/",
-    "english_synonyms": [
-      "piece of money"
-    ],
-    "english_explanations": [
-      "a flat round piece of metal used as money"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "硬币",
-        "english": "a flat round piece of metal used as money",
-        "example": "This was no coin in common use."
       }
     ]
   },
@@ -772,7 +624,7 @@
         "pos": "n.",
         "meaning": "宣传（多指鼓吹性、片面的言论）",
         "english": "information spread to persuade people to believe a cause, often biased or false",
-        "example": "\"Isn't that all Church propaganda? If we want them to keep their hands off this place, I say we go the other way. They preach that witches are evil, so we will simply refuse to hunt witches, and we will tell the people of the domain the whole thing is shameless rumor spread by the Church.\""
+        "example": "Isn't that all Church propaganda?"
       }
     ]
   },
@@ -841,31 +693,12 @@
   },
   {
     "word": [
-      "hurry"
-    ],
-    "phonetic": "/ˈhʌri/",
-    "english_synonyms": [
-      "rush",
-      "haste"
-    ],
-    "english_explanations": [
-      "great speed of movement or action"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "匆忙；急忙",
-        "english": "great speed of movement or action",
-        "example": "They left in a hurry and did not clear away their traces."
-      }
-    ]
-  },
-  {
-    "word": [
       "lip"
     ],
     "phonetic": "/lɪp/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "edge of the mouth"
+    ],
     "english_explanations": [
       "one of the soft edges of the mouth"
     ],
@@ -921,31 +754,13 @@
   },
   {
     "word": [
-      "neighbor"
-    ],
-    "phonetic": "/ˈneɪbə/",
-    "english_synonyms": [
-      "adjoining",
-      "nearby"
-    ],
-    "english_explanations": [
-      "next to or near another place"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "邻近的；接壤的",
-        "english": "next to or near another place",
-        "example": "Roland racked his memory and came up with nothing of value: courtly gossip, the political situation, diplomacy with neighboring lands."
-      }
-    ]
-  },
-  {
-    "word": [
       "throne"
     ],
     "phonetic": "/θrəʊn/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "royal seat",
+      "crown"
+    ],
     "english_explanations": [
       "the special chair of a king or queen; royal power itself"
     ],
@@ -955,26 +770,6 @@
         "meaning": "王座；王位",
         "english": "the special chair of a king or queen; royal power itself",
         "example": "So this man truly had no claim on the throne."
-      }
-    ]
-  },
-  {
-    "word": [
-      "pour"
-    ],
-    "phonetic": "/pɔː/",
-    "english_synonyms": [
-      "decant"
-    ],
-    "english_explanations": [
-      "to make a liquid flow out of a container into a cup or elsewhere"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "倒；灌；倾倒",
-        "english": "to make a liquid flow out of a container into a cup or elsewhere",
-        "example": "He poured the minister's assistant a full cup first and pushed it over to him."
       }
     ]
   },
@@ -1055,28 +850,6 @@
   },
   {
     "word": [
-      "scare"
-    ],
-    "phonetic": "/skeə/",
-    "english_synonyms": [
-      "frighten",
-      "alarm",
-      "terrify"
-    ],
-    "english_explanations": [
-      "to make someone feel afraid"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "惊吓；使害怕",
-        "english": "to make someone feel afraid",
-        "example": "The eldest brother was a strong fighter, the second brother sly and scheming, the third sister fierce enough to scare anyone to death, the fifth sister alarmingly clever."
-      }
-    ]
-  },
-  {
-    "word": [
       "demon"
     ],
     "phonetic": "/ˈdiːmən/",
@@ -1094,28 +867,6 @@
         "meaning": "恶魔；魔鬼",
         "english": "an evil spirit or creature in stories and religion",
         "example": "\"Evil witches, envoys of the demons.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "slice"
-    ],
-    "phonetic": "/slaɪs/",
-    "english_synonyms": [
-      "piece",
-      "slab",
-      "portion"
-    ],
-    "english_explanations": [
-      "a thin flat piece cut from something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "薄片；一片",
-        "english": "a thin flat piece cut from something",
-        "example": "By then breakfast sat on the table: a plate of fried bread slices, a plate of fried eggs, a jug of milk."
       }
     ]
   },
@@ -1231,27 +982,6 @@
   },
   {
     "word": [
-      "punish"
-    ],
-    "phonetic": "/ˈpʌnɪʃ/",
-    "english_synonyms": [
-      "penalize",
-      "discipline"
-    ],
-    "english_explanations": [
-      "to make someone suffer for doing wrong"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "惩罚；处罚",
-        "english": "to make someone suffer for doing wrong",
-        "example": "I would say only Hell would refrain from punishing such fallen creatures.\""
-      }
-    ]
-  },
-  {
-    "word": [
       "bundle"
     ],
     "phonetic": "/ˈbʌndl/",
@@ -1278,36 +1008,6 @@
       {
         "root": "-le",
         "meaning": "名词后缀；小"
-      }
-    ]
-  },
-  {
-    "word": [
-      "triangle"
-    ],
-    "phonetic": "/ˈtraɪæŋɡl/",
-    "english_synonyms": [
-      "three-sided shape"
-    ],
-    "english_explanations": [
-      "a flat shape with three straight sides and three corners"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "三角形",
-        "english": "a flat shape with three straight sides and three corners",
-        "example": "At its center, a mountain design was indeed carved: three triangles side by side, with an eye set in the middle of the three triangles."
-      }
-    ],
-    "roots": [
-      {
-        "root": "tri",
-        "meaning": "三"
-      },
-      {
-        "root": "angle",
-        "meaning": "角"
       }
     ]
   },
@@ -1356,57 +1056,6 @@
   },
   {
     "word": [
-      "dislike"
-    ],
-    "phonetic": "/dɪsˈlaɪk/",
-    "english_synonyms": [
-      "hate",
-      "loathe"
-    ],
-    "english_explanations": [
-      "to consider someone or something unpleasant and not enjoy them"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "不喜欢；厌恶",
-        "english": "to consider someone or something unpleasant and not enjoy them",
-        "example": "\"Your Highness, such questions can wait for another day. I know you dislike the Church, but resisting it this way will only backfire.\""
-      }
-    ],
-    "roots": [
-      {
-        "root": "dis-",
-        "meaning": "不；相反"
-      },
-      {
-        "root": "like",
-        "meaning": "喜欢"
-      }
-    ]
-  },
-  {
-    "word": [
-      "fry"
-    ],
-    "phonetic": "/fraɪ/",
-    "english_synonyms": [
-      "sauté"
-    ],
-    "english_explanations": [
-      "to cook something in hot oil or fat"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "油炸；油煎",
-        "english": "to cook something in hot oil or fat",
-        "example": "By then breakfast sat on the table: a plate of fried bread slices, a plate of fried eggs, a jug of milk."
-      }
-    ]
-  },
-  {
-    "word": [
       "gossip"
     ],
     "phonetic": "/ˈɡɒsɪp/",
@@ -1424,27 +1073,6 @@
         "meaning": "流言蜚语；小道消息",
         "english": "talk about other people’s private lives, often casual or untrue",
         "example": "Roland racked his memory and came up with nothing of value: courtly gossip, the political situation, diplomacy with neighboring lands."
-      }
-    ]
-  },
-  {
-    "word": [
-      "maid"
-    ],
-    "phonetic": "/meɪd/",
-    "english_synonyms": [
-      "servant",
-      "housekeeper"
-    ],
-    "english_explanations": [
-      "a female servant who works in a house"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "女仆；侍女",
-        "english": "a female servant who works in a house",
-        "example": "Early the next morning the maid Tyre reminded him, again and again, that the minister's assistant wished to see him."
       }
     ]
   },
@@ -1649,7 +1277,7 @@
         "pos": "n.",
         "meaning": "谣言；传闻",
         "english": "information passed around that may not be true",
-        "example": "\"Isn't that all Church propaganda? If we want them to keep their hands off this place, I say we go the other way. They preach that witches are evil, so we will simply refuse to hunt witches, and we will tell the people of the domain the whole thing is shameless rumor spread by the Church.\""
+        "example": "I thought you could tell rumor from fact."
       }
     ]
   },
@@ -1744,7 +1372,7 @@
         "pos": "v.",
         "meaning": "布道；宣讲；鼓吹",
         "english": "to promote a belief or course of action, especially in a sermon",
-        "example": "\"Isn't that all Church propaganda? If we want them to keep their hands off this place, I say we go the other way. They preach that witches are evil, so we will simply refuse to hunt witches, and we will tell the people of the domain the whole thing is shameless rumor spread by the Church.\""
+        "example": "They preach that witches are evil, so we will simply refuse to hunt witches, and we will tell the people of the domain the whole thing is shameless rumor spread by the Church."
       }
     ]
   },
@@ -1946,27 +1574,6 @@
   },
   {
     "word": [
-      "clap"
-    ],
-    "phonetic": "/klæp/",
-    "english_synonyms": [
-      "applaud",
-      "slap"
-    ],
-    "english_explanations": [
-      "to hit your hands together to show approval"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "拍手；鼓掌；轻拍",
-        "english": "to hit your hands together to show approval",
-        "example": "Roland clapped his hands and ordered breakfast served."
-      }
-    ]
-  },
-  {
-    "word": [
       "curl"
     ],
     "phonetic": "/kɜːl/",
@@ -2122,7 +1729,7 @@
         "pos": "adj.",
         "meaning": "无耻的；不要脸的",
         "english": "showing no shame or guilt about bad behavior",
-        "example": "\"Isn't that all Church propaganda? If we want them to keep their hands off this place, I say we go the other way. They preach that witches are evil, so we will simply refuse to hunt witches, and we will tell the people of the domain the whole thing is shameless rumor spread by the Church.\""
+        "example": "They preach that witches are evil, so we will simply refuse to hunt witches, and we will tell the people of the domain the whole thing is shameless rumor spread by the Church."
       }
     ]
   },
@@ -2494,41 +2101,6 @@
   },
   {
     "word": [
-      "alarmingly"
-    ],
-    "phonetic": "/əˈlɑːmɪŋli/",
-    "english_synonyms": [
-      "worryingly",
-      "frighteningly"
-    ],
-    "english_explanations": [
-      "in a way that causes worry or fear"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adv.",
-        "meaning": "惊人地；令人担忧地",
-        "english": "in a way that causes worry or fear",
-        "example": "The eldest brother was a strong fighter, the second brother sly and scheming, the third sister fierce enough to scare anyone to death, the fifth sister alarmingly clever."
-      }
-    ],
-    "roots": [
-      {
-        "root": "alarm",
-        "meaning": "警报；惊慌"
-      },
-      {
-        "root": "-ing",
-        "meaning": "形容词后缀"
-      },
-      {
-        "root": "-ly",
-        "meaning": "副词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "courtly"
     ],
     "phonetic": "/ˈkɔːtli/",
@@ -2876,58 +2448,6 @@
   },
   {
     "word": [
-      "novel"
-    ],
-    "phonetic": "/ˈnɒvl/",
-    "english_synonyms": [
-      "fiction",
-      "storybook"
-    ],
-    "english_explanations": [
-      "a long written story about imaginary people and events"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "小说",
-        "english": "a long written story about imaginary people and events",
-        "example": "Novels really did lie. * * * Barov, waiting in the reception hall, had long since stopped being able to sit still."
-      }
-    ],
-    "roots": [
-      {
-        "root": "nov",
-        "meaning": "新的（拉丁 novus）"
-      },
-      {
-        "root": "-el",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "freeze"
-    ],
-    "phonetic": "/friːz/",
-    "english_synonyms": [
-      "stop dead",
-      "halt"
-    ],
-    "english_explanations": [
-      "to stop moving suddenly because of fear or shock"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "（因惊吓）呆住；愣住；结冰",
-        "english": "to stop moving suddenly because of fear or shock",
-        "example": "Barov froze. \"But... but witches truly are...\""
-      }
-    ]
-  },
-  {
-    "word": [
       "utterly"
     ],
     "phonetic": "/ˈʌtəli/",
@@ -2960,53 +2480,42 @@
   },
   {
     "word": [
-      "wipe"
+      "abuse"
     ],
-    "phonetic": "/waɪp/",
+    "phonetic": "/əˈbjuːz/",
     "english_synonyms": [
-      "rub",
-      "clean",
-      "swab"
+      "misuse",
+      "exploit"
     ],
     "english_explanations": [
-      "to clean or dry a surface by rubbing it with a cloth or hand"
+      "to use power or something valuable for a wrong purpose"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
-        "meaning": "擦；揩；抹",
-        "english": "to clean or dry a surface by rubbing it with a cloth or hand",
-        "example": "Barov wiped his forehead."
+        "meaning": "滥用；妄用（权力等）",
+        "english": "to use power or something valuable for a wrong purpose",
+        "example": "The prince's memories of Church officials abusing their power confirmed his view."
       }
     ]
   },
   {
     "word": [
-      "forehead"
+      "fell silent"
     ],
-    "phonetic": "/ˈfɔːhed/",
     "english_synonyms": [
-      "brow"
+      "went quiet",
+      "stopped speaking"
     ],
     "english_explanations": [
-      "the part of the face above the eyes and below the hair"
+      "suddenly became quiet and no longer spoke"
     ],
     "chinese_translations": [
       {
-        "pos": "n.",
-        "meaning": "前额；额头",
-        "english": "the part of the face above the eyes and below the hair",
-        "example": "Barov wiped his forehead."
-      }
-    ],
-    "roots": [
-      {
-        "root": "fore-",
-        "meaning": "前；先"
-      },
-      {
-        "root": "head",
-        "meaning": "头"
+        "pos": "phrase",
+        "meaning": "陷入沉默；安静下来",
+        "english": "suddenly became quiet and no longer spoke",
+        "example": "The minister's assistant fell silent for a moment, as if working out whether the prince was amusing himself at his expense."
       }
     ]
   },
@@ -3084,7 +2593,7 @@
         "pos": "phrase",
         "meaning": "早已；很久以前就",
         "english": "already at a much earlier time, and still so",
-        "example": "Novels really did lie. * * * Barov, waiting in the reception hall, had long since stopped being able to sit still."
+        "example": "Barov, waiting in the reception hall, had long since stopped being able to sit still."
       }
     ]
   },
@@ -3275,13 +2784,13 @@
       "made for"
     ],
     "english_explanations": [
-      "(not cut out for/to do) not naturally suited to a job or role"
+      "(in negatives) naturally suited to a job or role"
     ],
     "chinese_translations": [
       {
         "pos": "phrase",
-        "meaning": "（天生）适合；（not cut out）不是那块料",
-        "english": "(not cut out for/to do) not naturally suited to a job or role",
+        "meaning": "天生适合；（否定用法时）不是那块料",
+        "english": "(in negatives) naturally suited to a job or role",
         "example": "Clearly the fourth prince was not cut out to lead."
       }
     ]

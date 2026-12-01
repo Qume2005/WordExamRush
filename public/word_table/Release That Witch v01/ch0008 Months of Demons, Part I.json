@@ -1,12 +1,13 @@
 [
   {
     "word": [
-      "associate"
+      "associated"
     ],
-    "phonetic": "/əˈsəʊʃieɪt/",
+    "phonetic": "/əˈsəʊʃieɪtɪd/",
     "english_synonyms": [
       "linked",
-      "connected"
+      "connected",
+      "related"
     ],
     "english_explanations": [
       "connected with or occurring together with something else"
@@ -38,26 +39,6 @@
         "meaning": "居民",
         "english": "a person who lives in a particular place",
         "example": "In other words, a full year of the town's mining output bought exactly one year of food for its two thousand residents."
-      }
-    ]
-  },
-  {
-    "word": [
-      "hunter"
-    ],
-    "phonetic": "/ˈhʌntə/",
-    "english_synonyms": [
-      "huntsman"
-    ],
-    "english_explanations": [
-      "a person who tracks and kills wild animals"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "猎人",
-        "english": "a person who tracks and kills wild animals",
-        "example": "\"These two are Border Town's patrol captains; the beacon fires are lit by their hands every year. The hunter says he has fought a demonic beast and struck off one beast's head with his own hand.\""
       }
     ]
   },
@@ -140,7 +121,10 @@
       "column"
     ],
     "phonetic": "/ˈkɒləm/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "vertical list",
+      "table division"
+    ],
     "english_explanations": [
       "one of the vertical lines of facts in a table"
     ],
@@ -150,45 +134,6 @@
         "meaning": "列；栏",
         "english": "one of the vertical lines of facts in a table",
         "example": "Turning to the grain column, Roland frowned."
-      }
-    ]
-  },
-  {
-    "word": [
-      "shake"
-    ],
-    "phonetic": "/ʃeɪk/",
-    "english_synonyms": [
-      "jolt",
-      "tremble"
-    ],
-    "english_explanations": [
-      "to move quickly from side to side or up and down"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "摇动；摇晃",
-        "english": "to move quickly from side to side or up and down",
-        "example": "\"Since you came as a pair, let your partner answer,\" Roland said, shaking his head behind his hand."
-      }
-    ]
-  },
-  {
-    "word": [
-      "knee"
-    ],
-    "phonetic": "/niː/",
-    "english_synonyms": [],
-    "english_explanations": [
-      "the joint in the middle of the leg where it bends"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "膝盖",
-        "english": "the joint in the middle of the leg where it bends",
-        "example": "Thankfully, the moment he stepped forward he dropped to one knee."
       }
     ]
   },
@@ -269,7 +214,10 @@
       "bow"
     ],
     "phonetic": "/baʊ/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "stoop",
+      "bend"
+    ],
     "english_explanations": [
       "to bend the upper body forward to show respect"
     ],
@@ -279,27 +227,6 @@
         "meaning": "鞠躬；欠身",
         "english": "to bend the upper body forward to show respect",
         "example": "The three of them bowed together."
-      }
-    ]
-  },
-  {
-    "word": [
-      "toy"
-    ],
-    "phonetic": "/tɔɪ/",
-    "english_synonyms": [
-      "play with",
-      "fiddle with"
-    ],
-    "english_explanations": [
-      "to treat a person or thing carelessly, as if for amusement"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "玩弄；戏耍",
-        "english": "to treat a person or thing carelessly, as if for amusement",
-        "example": "It was toying with its prey.\""
       }
     ]
   },
@@ -326,31 +253,13 @@
   },
   {
     "word": [
-      "fool"
-    ],
-    "phonetic": "/fuːl/",
-    "english_synonyms": [
-      "idiot",
-      "simpleton"
-    ],
-    "english_explanations": [
-      "a person who acts in a silly or senseless way"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "傻瓜；蠢人",
-        "english": "a person who acts in a silly or senseless way",
-        "example": "A fool who had cut himself off from the people, plain and simple."
-      }
-    ]
-  },
-  {
-    "word": [
       "knight"
     ],
     "phonetic": "/naɪt/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "cavalier",
+      "mounted warrior"
+    ],
     "english_explanations": [
       "a soldier of noble rank serving a king or lord"
     ],
@@ -368,7 +277,9 @@
       "copper"
     ],
     "phonetic": "/ˈkɒpə/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "reddish-brown metal"
+    ],
     "english_explanations": [
       "a soft reddish metal dug from the ground"
     ],
@@ -408,7 +319,10 @@
       "tunnel"
     ],
     "phonetic": "/ˈtʌnl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "passage",
+      "burrow"
+    ],
     "english_explanations": [
       "a passage dug beneath the surface, as through a hill"
     ],
@@ -458,68 +372,6 @@
         "meaning": "人们；民众",
         "english": "people in general, especially ordinary people",
         "example": "If Longsong Stronghold had treated these border folk warm as a spring breeze, keeping them here himself would have been hard; but it seemed the crowd cowering behind the walls were no better."
-      }
-    ]
-  },
-  {
-    "word": [
-      "sink"
-    ],
-    "phonetic": "/sɪŋk/",
-    "english_synonyms": [
-      "invest"
-    ],
-    "english_explanations": [
-      "to put money into something, hoping to profit from it"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "投入（资金）",
-        "english": "to put money into something, hoping to profit from it",
-        "example": "If a territory might be abandoned at any moment, who would ever sink money into land there, who would produce in peace?"
-      }
-    ]
-  },
-  {
-    "word": [
-      "branch"
-    ],
-    "phonetic": "/brɑːntʃ/",
-    "english_synonyms": [
-      "tributary",
-      "offshoot"
-    ],
-    "english_explanations": [
-      "a part that grows or runs out from a main stem, stream, or line"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "支流；分支",
-        "english": "a part that grows or runs out from a main stem, stream, or line",
-        "example": "Branches of the Redwater River ran through nearly the whole kingdom; the transport routes were hardly cut off."
-      }
-    ]
-  },
-  {
-    "word": [
-      "clever"
-    ],
-    "phonetic": "/ˈklevə/",
-    "english_synonyms": [
-      "smart",
-      "intelligent"
-    ],
-    "english_explanations": [
-      "quick to learn, understand, or think of ideas"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "聪明的；机敏的",
-        "english": "quick to learn, understand, or think of ideas",
-        "example": "A wolf-kind is cleverer; its running speed is terrifying, and to kill one you must lay traps in advance.\""
       }
     ]
   },
@@ -608,28 +460,13 @@
   },
   {
     "word": [
-      "farmer"
-    ],
-    "phonetic": "/ˈfɑːmə/",
-    "english_synonyms": [],
-    "english_explanations": [
-      "a person who grows crops or raises animals on land"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "农民",
-        "english": "a person who grows crops or raises animals on land",
-        "example": "\"Take your men and find me some local guardsmen, hunters, or farmers. They must have lived here five years or more and lived through the Months of Demons. Anyone who has fought a demonic beast is best of all.\""
-      }
-    ]
-  },
-  {
-    "word": [
       "patrol"
     ],
     "phonetic": "/pəˈtrəʊl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "round",
+      "circuit"
+    ],
     "english_explanations": [
       "the action of going around an area to guard it"
     ],
@@ -688,7 +525,10 @@
       "ore"
     ],
     "phonetic": "/ɔː/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "raw mineral rock",
+      "metal-bearing rock"
+    ],
     "english_explanations": [
       "rock dug from the ground that holds metal in it"
     ],
@@ -706,7 +546,10 @@
       "import"
     ],
     "phonetic": "/ˈɪmpɔːt/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "incoming goods",
+      "bringing in of goods"
+    ],
     "english_explanations": [
       "goods brought in from elsewhere for sale or use"
     ],
@@ -796,7 +639,10 @@
       "bolt"
     ],
     "phonetic": "/bəʊlt/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "quarrel",
+      "short heavy arrow"
+    ],
     "english_explanations": [
       "a short, heavy arrow shot from a crossbow"
     ],
@@ -814,7 +660,10 @@
       "mineral"
     ],
     "phonetic": "/ˈmɪnərəl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "geological material",
+      "natural earth substance"
+    ],
     "english_explanations": [
       "a natural substance dug from the ground, such as a metal or gem"
     ],
@@ -853,7 +702,11 @@
       "disposal"
     ],
     "phonetic": "/dɪˈspəʊzl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "command",
+      "control",
+      "use"
+    ],
     "english_explanations": [
       "availability for someone to use as they wish"
     ],
@@ -905,7 +758,9 @@
       "ruby"
     ],
     "phonetic": "/ˈruːbi/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "deep red gemstone"
+    ],
     "english_explanations": [
       "a deep red precious stone"
     ],
@@ -915,27 +770,6 @@
         "meaning": "红宝石",
         "english": "a deep red precious stone",
         "example": "The mines yielded every kind of ore: iron, copper, sulfur, crystal, ruby, sapphire."
-      }
-    ]
-  },
-  {
-    "word": [
-      "rub"
-    ],
-    "phonetic": "/rʌb/",
-    "english_synonyms": [
-      "wipe",
-      "graze"
-    ],
-    "english_explanations": [
-      "to press and move your hand or fingers over a surface again and again"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "揉；摩擦",
-        "english": "to press and move your hand or fingers over a surface again and again",
-        "example": "The knight took his leave, and Roland rubbed his forehead and went back to the compiled files."
       }
     ]
   },
@@ -956,48 +790,28 @@
         "pos": "v.",
         "meaning": "扫荡；清扫",
         "english": "to pass through an area and clear it completely",
-        "example": "\"Your Highness, they can be. To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down. Every year, once the Months of Demons pass, Longsong Stronghold sends out cavalry to sweep the land route clean of the beasts that remain.\""
+        "example": "Every year, once the Months of Demons pass, Longsong Stronghold sends out cavalry to sweep the land route clean of the beasts that remain."
       }
     ]
   },
   {
     "word": [
-      "melt"
+      "puzzled"
     ],
-    "phonetic": "/melt/",
+    "phonetic": "/ˈpʌzld/",
     "english_synonyms": [
-      "thaw"
+      "confused",
+      "perplexed"
     ],
     "english_explanations": [
-      "to turn from solid into liquid, as ice or snow does in warmth"
+      "confused because something is hard to understand"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "融化",
-        "english": "to turn from solid into liquid, as ice or snow does in warmth",
-        "example": "\"The Months of Demons only end when the snow melts?\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "puzzle"
-    ],
-    "phonetic": "/ˈpʌzl/",
-    "english_synonyms": [
-      "confuse",
-      "perplex"
-    ],
-    "english_explanations": [
-      "to confuse someone because something is hard to explain"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "使困惑",
-        "english": "to confuse someone because something is hard to explain",
-        "example": "Roland asked, puzzled. \"Yes,\" the guard explained."
+        "pos": "adj.",
+        "meaning": "感到困惑的",
+        "english": "confused because something is hard to understand",
+        "example": "\"Depends on the sun?\" Roland asked, puzzled."
       }
     ]
   },
@@ -1202,7 +1016,10 @@
       "breeze"
     ],
     "phonetic": "/briːz/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "gentle wind",
+      "light wind"
+    ],
     "english_explanations": [
       "a light, gentle wind"
     ],
@@ -1261,7 +1078,10 @@
       "cavalry"
     ],
     "phonetic": "/ˈkævəlri/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "horsemen",
+      "mounted soldiers"
+    ],
     "english_explanations": [
       "soldiers fighting on horseback"
     ],
@@ -1270,7 +1090,7 @@
         "pos": "n.",
         "meaning": "骑兵",
         "english": "soldiers fighting on horseback",
-        "example": "\"Your Highness, they can be. To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down. Every year, once the Months of Demons pass, Longsong Stronghold sends out cavalry to sweep the land route clean of the beasts that remain.\""
+        "example": "Every year, once the Months of Demons pass, Longsong Stronghold sends out cavalry to sweep the land route clean of the beasts that remain."
       }
     ]
   },
@@ -1331,7 +1151,7 @@
         "pos": "n.",
         "meaning": "烽火；信标",
         "english": "a fire lit on a high place as a signal or warning",
-        "example": "Misty Forest, we light... light the beacon, fall back along the... the small trails, and board a fast boat kept ready be... beforehand.\""
+        "example": "These two are Border Town's patrol captains; the beacon fires are lit by their hands every year."
       }
     ]
   },
@@ -1340,7 +1160,10 @@
       "nod"
     ],
     "phonetic": "/nɒd/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "bob",
+      "signal assent"
+    ],
     "english_explanations": [
       "to move your head down and up again to show agreement"
     ],
@@ -1409,7 +1232,10 @@
       "magistrate"
     ],
     "phonetic": "/ˈmædʒɪstrət/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "civil officer",
+      "judge"
+    ],
     "english_explanations": [
       "a civil officer who governs a region or hears cases in court"
     ],
@@ -1447,7 +1273,10 @@
       "artery"
     ],
     "phonetic": "/ˈɑːtəri/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "main route",
+      "thoroughfare"
+    ],
     "english_explanations": [
       "a blood vessel that carries blood from the heart",
       "a main route that carries traffic or supplies"
@@ -1466,7 +1295,10 @@
       "mutation"
     ],
     "phonetic": "/mjuːˈteɪʃn/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "genetic change",
+      "alteration"
+    ],
     "english_explanations": [
       "a sudden change in the form or qualities of a living thing"
     ],
@@ -1505,7 +1337,7 @@
         "pos": "adv.",
         "meaning": "事先；预先",
         "english": "earlier than the time when something happens",
-        "example": "Misty Forest, we light... light the beacon, fall back along the... the small trails, and board a fast boat kept ready be... beforehand.\""
+        "example": "If they cross the Mis... Misty Forest, we light... light the beacon, fall back along the... the small trails, and board a fast boat kept ready be... beforehand."
       }
     ],
     "roots": [
@@ -1607,7 +1439,9 @@
       "sapphire"
     ],
     "phonetic": "/ˈsæfaɪə/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "blue gemstone"
+    ],
     "english_explanations": [
       "a bright blue precious stone"
     ],
@@ -1625,7 +1459,9 @@
       "sulfur"
     ],
     "phonetic": "/ˈsʌlfə/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "brimstone"
+    ],
     "english_explanations": [
       "a pale yellow substance that burns with a strong smell"
     ],
@@ -1789,7 +1625,10 @@
       "straighten"
     ],
     "phonetic": "/ˈstreɪtn/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "unbend",
+      "stand up straight"
+    ],
     "english_explanations": [
       "to become or make something upright and unbent"
     ],
@@ -1858,7 +1697,9 @@
       "crossbow"
     ],
     "phonetic": "/ˈkrɒsbəʊ/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "mechanical bow"
+    ],
     "english_explanations": [
       "a weapon like a bow fixed on a stock that shoots short, heavy arrows"
     ],
@@ -2209,7 +2050,9 @@
       "ducal"
     ],
     "phonetic": "/ˈdjuːkl/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "of a duke"
+    ],
     "english_explanations": [
       "belonging to or relating to a duke"
     ],
@@ -2309,7 +2152,7 @@
         "pos": "adv.",
         "meaning": "勉强；几乎不",
         "english": "only just; almost not",
-        "example": "Highness,\" the first guard called up was so nervous he could barely get the words out, \"Brian and I are... are both local men, er... after the snow falls, we... we head for the beacon... beacon tower at the North Slope mine."
+        "example": "\"Y-your High... Highness,\" the first guard called up was so nervous he could barely get the words out, \"Brian and I are... are both local men, er... after the snow falls, we... we head for the beacon... beacon tower at the North Slope mine."
       }
     ]
   },
@@ -2339,7 +2182,10 @@
       "boar"
     ],
     "phonetic": "/bɔː/",
-    "english_synonyms": [],
+    "english_synonyms": [
+      "wild pig",
+      "wild swine"
+    ],
     "english_explanations": [
       "a wild pig with tusks"
     ],
@@ -2348,27 +2194,7 @@
         "pos": "n.",
         "meaning": "野猪",
         "english": "a wild pig with tusks",
-        "example": "A boar-kind, for instance, carries hide on its back so hard that even a crossbow bolt at fifty meters can barely pierce it."
-      }
-    ]
-  },
-  {
-    "word": [
-      "issue"
-    ],
-    "phonetic": "/ˈɪʃuː/",
-    "english_synonyms": [
-      "distribute"
-    ],
-    "english_explanations": [
-      "to give out something officially or in supplies"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "发放；分发",
-        "english": "to give out something officially or in supplies",
-        "example": "But the magistrate in charge of supplies at the time, Ferroeno, ruled that the ore we produced in autumn would only buy three months of grain; the fourth month's share would be issued when the next batch of ore arrived."
+        "example": "A boar-kind, and a wolf-kind."
       }
     ]
   },
@@ -2376,7 +2202,10 @@
     "word": [
       "Your Highness"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "Your Majesty",
+      "Your Grace"
+    ],
     "english_explanations": [
       "a respectful title for speaking to a prince or other royal"
     ],
@@ -2444,7 +2273,7 @@
         "pos": "v.",
         "meaning": "定居；扎根",
         "english": "to settle somewhere and make it your permanent home",
-        "example": "Months of Demons, Part I To develop this place properly, he had to put down roots here."
+        "example": "To develop this place properly, he had to put down roots here."
       }
     ]
   },
@@ -2472,7 +2301,10 @@
     "word": [
       "by rights"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "in fairness",
+      "properly speaking"
+    ],
     "english_explanations": [
       "if the situation were treated fairly or correctly"
     ],
@@ -2673,7 +2505,7 @@
         "pos": "v.",
         "meaning": "后撤；退却",
         "english": "to move away from danger or an enemy",
-        "example": "Misty Forest, we light... light the beacon, fall back along the... the small trails, and board a fast boat kept ready be... beforehand.\""
+        "example": "If they cross the Mis... Misty Forest, we light... light the beacon, fall back along the... the small trails, and board a fast boat kept ready be... beforehand."
       }
     ]
   },
@@ -2771,6 +2603,108 @@
         "meaning": "捕杀；消灭（野兽）",
         "english": "to kill an animal, especially to end its suffering",
         "example": "To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "I take it"
+    ],
+    "english_synonyms": [
+      "I suppose",
+      "I assume"
+    ],
+    "english_explanations": [
+      "used to check that what you believe is correct"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "（我想）大概是这样；我猜是",
+        "english": "used to check that what you believe is correct",
+        "example": "Hybrids must be rare, I take it?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "powerfully"
+    ],
+    "phonetic": "/ˈpaʊəfəli/",
+    "english_synonyms": [
+      "strongly",
+      "forcibly"
+    ],
+    "english_explanations": [
+      "in a strong way, with great force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "强壮地；有力地",
+        "english": "in a strong way, with great force",
+        "example": "The third man was powerfully built, standing nearly six feet tall when he straightened, which put Roland under real pressure."
+      }
+    ]
+  },
+  {
+    "word": [
+      "took his leave"
+    ],
+    "english_synonyms": [
+      "departed",
+      "went on his way"
+    ],
+    "english_explanations": [
+      "to say goodbye and go"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "告辞；告退",
+        "english": "to say goodbye and go",
+        "example": "The knight took his leave, and Roland rubbed his forehead and went back to the compiled files."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hold back"
+    ],
+    "english_synonyms": [
+      "restrain",
+      "repel",
+      "keep in check"
+    ],
+    "english_explanations": [
+      "to stop an enemy from advancing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "挡住；遏制",
+        "english": "to stop an enemy from advancing",
+        "example": "Provided he could hold back those damned monsters here, in Border Town."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cast his mind back"
+    ],
+    "english_synonyms": [
+      "recall",
+      "try to remember"
+    ],
+    "english_explanations": [
+      "to think hard about the past"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "回想；追忆",
+        "english": "to think hard about the past",
+        "example": "Roland cast his mind back."
       }
     ]
   }

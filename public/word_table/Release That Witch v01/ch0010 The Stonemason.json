@@ -1071,13 +1071,13 @@
       "ingest"
     ],
     "english_explanations": [
-      "to make food or drink go down the throat"
+      "to make food or drink go down the throat; to gulp from fear or tension"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
         "meaning": "吞下；咽下",
-        "english": "to make food or drink go down the throat",
+        "english": "to make food or drink go down the throat; to gulp from fear or tension",
         "example": "The thought made Karl swallow. Persuade the prince to believe that witches were not evil?"
       }
     ]
@@ -1140,21 +1140,21 @@
   },
   {
     "word": [
-      "tempt"
+      "tempted"
     ],
-    "phonetic": "/tempt/",
+    "phonetic": "/ˈtemptɪd/",
     "english_synonyms": [
-      "entice",
-      "lure"
+      "enticed",
+      "lured"
     ],
     "english_explanations": [
-      "to attract or invite someone to do something, often wrong"
+      "wanting to do or have something, especially something wrong or unwise"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "诱惑；引诱",
-        "english": "to attract or invite someone to do something, often wrong",
+        "pos": "adj.",
+        "meaning": "被诱惑的；受蛊惑的",
+        "english": "wanting to do or have something, especially something wrong or unwise",
         "example": "Tempted by the demons? Unclean? Evil? It was all horseshit!"
       }
     ]
@@ -1325,13 +1325,13 @@
       "harmony"
     ],
     "english_explanations": [
-      "agreement or harmony between people"
+      "agreement between people; a voluntary action done without being asked"
     ],
     "chinese_translations": [
       {
         "pos": "n.",
-        "meaning": "一致；协调",
-        "english": "agreement or harmony between people",
+        "meaning": "一致；自愿",
+        "english": "agreement between people; a voluntary action done without being asked",
         "example": "A crowd milled around the notice board clamoring about something, and at the name Van Burton they all made way of their own accord."
       }
     ],
@@ -2696,27 +2696,6 @@
   },
   {
     "word": [
-      "hang"
-    ],
-    "phonetic": "/hæŋ/",
-    "english_synonyms": [
-      "execute",
-      "string up"
-    ],
-    "english_explanations": [
-      "to kill a person by suspending them from a rope around the neck"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "绞死；施以绞刑",
-        "english": "to kill a person by suspending them from a rope around the neck",
-        "example": "Until a week ago, when she was proven a witch and hanged in the square at the town's center."
-      }
-    ]
-  },
-  {
-    "word": [
       "witness"
     ],
     "phonetic": "/ˈwɪtnəs/",
@@ -2738,27 +2717,6 @@
   },
   {
     "word": [
-      "notice"
-    ],
-    "phonetic": "/ˈnəʊtɪs/",
-    "english_synonyms": [
-      "announcement",
-      "bulletin"
-    ],
-    "english_explanations": [
-      "a written announcement displayed in a public place"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "布告；告示",
-        "english": "a written announcement displayed in a public place",
-        "example": "His whole attention was on the seal and signature at the bottom of the notice."
-      }
-    ]
-  },
-  {
-    "word": [
       "sentence"
     ],
     "phonetic": "/ˈsentəns/",
@@ -2775,28 +2733,6 @@
         "meaning": "判处；判决",
         "english": "to state the punishment given to someone in court",
         "example": "The judge finally ruled that the Guild's leader had built poorly, sentenced him to exile, and ordered the Stonemasons' Guild disbanded."
-      }
-    ]
-  },
-  {
-    "word": [
-      "grant"
-    ],
-    "phonetic": "/ɡrɑːnt/",
-    "english_synonyms": [
-      "award",
-      "bestow",
-      "confer"
-    ],
-    "english_explanations": [
-      "to give someone something officially, as a right or privilege"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "授予；准予",
-        "english": "to give someone something officially, as a right or privilege",
-        "example": "\"Supplementary clause: those with rich experience and outstanding performance may be granted official office.\""
       }
     ]
   },
@@ -2857,27 +2793,6 @@
         "meaning": "学院；学堂",
         "english": "a school or college for special training or study",
         "example": "In this town, Karl ran an academy."
-      }
-    ]
-  },
-  {
-    "word": [
-      "faith"
-    ],
-    "phonetic": "/feɪθ/",
-    "english_synonyms": [
-      "belief",
-      "devotion"
-    ],
-    "english_explanations": [
-      "strong belief in a religion or in someone's goodness"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "信仰；信念",
-        "english": "strong belief in a religion or in someone's goodness",
-        "example": "Even the evolution of the faith, dry enough that he himself found it wearisome, she would read from morning to night with the book in her arms."
       }
     ]
   },
@@ -2944,27 +2859,6 @@
       {
         "root": "ship",
         "meaning": "抽象名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "found"
-    ],
-    "phonetic": "/faʊnd/",
-    "english_synonyms": [
-      "establish",
-      "set up"
-    ],
-    "english_explanations": [
-      "to establish or start a school, town, or organization"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "创建；创办",
-        "english": "to establish or start a school, town, or organization",
-        "example": "He had founded the academy, gained many students, made new neighbors and new friends, but the crime staged in Graycastle stayed printed on his mind."
       }
     ]
   },
@@ -3042,37 +2936,6 @@
         "meaning": "照料；照看",
         "english": "to look after; to care for someone or something",
         "example": "He had also seen the girl help tend a neighbor's sheep: in the sunlight, Anna brushed the lambs' coats with a tenderness like nursing an infant."
-      }
-    ]
-  },
-  {
-    "word": [
-      "content"
-    ],
-    "phonetic": "/kənˈtent/",
-    "english_synonyms": [
-      "satisfied",
-      "pleased"
-    ],
-    "english_explanations": [
-      "satisfied and not wanting more; at ease"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "满足的；满意的",
-        "english": "satisfied and not wanting more; at ease",
-        "example": "He still saw the picture clearly — the girl's smile sweet and content."
-      }
-    ],
-    "roots": [
-      {
-        "root": "con",
-        "meaning": "共同"
-      },
-      {
-        "root": "tent",
-        "meaning": "保持；容纳"
       }
     ]
   },
