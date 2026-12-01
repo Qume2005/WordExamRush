@@ -182,7 +182,7 @@
     ],
     "phonetic": "/ɪkˈsepʃn/",
     "english_synonyms": [
-      "exclusion",
+      "anomaly",
       "deviation"
     ],
     "english_explanations": [
@@ -527,7 +527,7 @@
     ],
     "phonetic": "/lɪp/",
     "english_synonyms": [
-      "mouth edge"
+      "edge of the mouth"
     ],
     "english_explanations": [
       "one of the two soft edges of the mouth"
@@ -779,7 +779,7 @@
     ],
     "phonetic": "/wiːt/",
     "english_synonyms": [
-      "grain"
+      "grain crop for flour"
     ],
     "english_explanations": [
       "a crop grown for its grain, used to make flour and bread"
@@ -830,7 +830,7 @@
     ],
     "phonetic": "/slaɪs/",
     "english_synonyms": [
-      "piece",
+      "sliver",
       "shaving"
     ],
     "english_explanations": [
@@ -965,7 +965,7 @@
     ],
     "phonetic": "/bætʃ/",
     "english_synonyms": [
-      "group",
+      "set",
       "lot"
     ],
     "english_explanations": [
@@ -1531,7 +1531,7 @@
     "phonetic": "/bruːt/",
     "english_synonyms": [
       "raw",
-      "animal"
+      "physical"
     ],
     "english_explanations": [
       "purely physical, without thought or reason"
@@ -1802,13 +1802,13 @@
       "tempt"
     ],
     "english_explanations": [
-      "to attract somebody by offering something desirable"
+      "to attract somebody by arousing a desire for something"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
         "meaning": "诱人；勾起",
-        "english": "to attract somebody by offering something desirable",
+        "english": "to attract somebody by arousing a desire for something",
         "example": "The enticing smell spreading through the air nearly swept him away."
       }
     ]
@@ -1871,7 +1871,7 @@
         "pos": "v.",
         "meaning": "打哈欠",
         "english": "to open the mouth wide and breathe in deeply, as when tired or bored",
-        "example": "Roland yawned. \"A force that fights well must be a force that reads."
+        "example": "Roland yawned. \"A force that fights well must be a force that reads. History has already taught that lesson.\""
       }
     ]
   },
@@ -2315,8 +2315,8 @@
     ],
     "phonetic": "/ˈbrɔːlə/",
     "english_synonyms": [
-      "belligerent",
-      "bruiser"
+      "bruiser",
+      "scrapper"
     ],
     "english_explanations": [
       "a person who fights noisily in public"
@@ -2579,7 +2579,7 @@
         "pos": "phrase",
         "meaning": "殿下（直接称呼）",
         "english": "the formal way to address a prince or princess directly",
-        "example": "The Lessons of History \"What are you doing, Your Highness?\""
+        "example": "\"What are you doing, Your Highness?\""
       }
     ]
   },
@@ -2735,8 +2735,8 @@
     ],
     "phonetic": "/ˌstreɪndʒə ˈstɪl/",
     "english_synonyms": [
-      "even more oddly",
-      "what is odder"
+      "even more surprisingly",
+      "oddly enough"
     ],
     "english_explanations": [
       "used before a statement that is even more surprising than the one before"
@@ -2789,6 +2789,131 @@
         "meaning": "搭帐篷",
         "english": "to set up cloth shelters held up by poles",
         "example": "A burly outlander stepped out of the ranks and began teaching the men how to pitch tents."
+      }
+    ]
+  },
+  {
+    "word": [
+      "knit"
+    ],
+    "phonetic": "/nɪt/",
+    "english_synonyms": [
+      "furrow",
+      "draw together"
+    ],
+    "english_explanations": [
+      "to draw the eyebrows together in tight folds, as when frowning"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "皱起（眉头）",
+        "english": "to draw the eyebrows together in tight folds, as when frowning",
+        "example": "Fanna's brow knitted."
+      }
+    ]
+  },
+  {
+    "word": [
+      "brow"
+    ],
+    "phonetic": "/braʊ/",
+    "english_synonyms": [
+      "forehead"
+    ],
+    "english_explanations": [
+      "the part of the face above the eyes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "眉头；额头",
+        "english": "the part of the face above the eyes",
+        "example": "Fanna's brow knitted."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ended up"
+    ],
+    "phonetic": "/ˌendɪd ˈʌp/",
+    "english_synonyms": [
+      "finally came to be",
+      "finished up"
+    ],
+    "english_explanations": [
+      "to finally be in a place or state after what happened before"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "最终处于；结果落到",
+        "english": "to finally be in a place or state after what happened before",
+        "example": "He ended up near the front of the outermost column."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stirring up"
+    ],
+    "phonetic": "/ˌstɜːrɪŋ ˈʌp/",
+    "english_synonyms": [
+      "provoking",
+      "causing"
+    ],
+    "english_explanations": [
+      "to make trouble or strong feelings start and grow"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "煽动；惹是生非",
+        "english": "to make trouble or strong feelings start and grow",
+        "example": "Fanna glanced at the ringleader, Mad Fist, the most quarrelsome brawler in town, forever stirring up trouble on brute strength alone, now squatting meekly to one side with a sword held to him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "broke out"
+    ],
+    "phonetic": "/ˌbrəʊk ˈaʊt/",
+    "english_synonyms": [
+      "erupted",
+      "burst forth"
+    ],
+    "english_explanations": [
+      "to start suddenly, as fighting or disorder does"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "爆发；突然发生",
+        "english": "to start suddenly, as fighting or disorder does",
+        "example": "Discontent flared in the queues, and scuffling broke out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "worked out"
+    ],
+    "phonetic": "/ˌwɜːkt ˈaʊt/",
+    "english_synonyms": [
+      "figured out",
+      "deduced"
+    ],
+    "english_explanations": [
+      "to reach an understanding of something by thinking about it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "弄清楚；琢磨透",
+        "english": "to reach an understanding of something by thinking about it",
+        "example": "He reckoned he had more or less worked out what His Highness liked."
       }
     ]
   }

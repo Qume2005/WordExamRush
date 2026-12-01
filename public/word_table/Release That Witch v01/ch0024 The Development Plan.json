@@ -712,7 +712,7 @@
     ],
     "phonetic": "/rɪst/",
     "english_synonyms": [
-      "the joint joining hand and forearm"
+      "carpus"
     ],
     "english_explanations": [
       "the narrow part of the body between the hand and the arm"
@@ -728,33 +728,12 @@
   },
   {
     "word": [
-      "demon"
-    ],
-    "phonetic": "/ˈdiːmən/",
-    "english_synonyms": [
-      "devil",
-      "fiend",
-      "evil spirit"
-    ],
-    "english_explanations": [
-      "an evil spirit or cruel supernatural creature"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "恶魔；魔鬼",
-        "english": "an evil supernatural being",
-        "example": "Besides, he had woken into the body with the Months of Demons staring him in the face, his head stuffed almost full of kingdom-building plans; he had found no time yet for the romance-and-revelry life of a noble."
-      }
-    ]
-  },
-  {
-    "word": [
       "eyelid"
     ],
     "phonetic": "/ˈaɪlɪd/",
     "english_synonyms": [
-      "the skin covering the eye"
+      "lid",
+      "movable eye cover"
     ],
     "english_explanations": [
       "the fold of skin that closes over the eye"
@@ -1223,7 +1202,7 @@
         "pos": "adj.",
         "meaning": "闲散的；无所事事的",
         "english": "not in use or not working",
-        "example": "Amusements were scarce and nightlife all but nonexistent; fed and idle, a man's thoughts naturally turned to making babies."
+        "example": "But Roland was determined not to let him sit idle."
       }
     ]
   },
@@ -2433,42 +2412,6 @@
   },
   {
     "word": [
-      "determined"
-    ],
-    "phonetic": "/dɪˈtɜːmɪnd/",
-    "english_synonyms": [
-      "resolute",
-      "firm",
-      "intent"
-    ],
-    "english_explanations": [
-      "having firmly decided to do something and not letting anything stop you"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "坚决的；下定决心的",
-        "english": "firm in one's purpose",
-        "example": "But Roland was determined not to let him sit idle."
-      }
-    ],
-    "roots": [
-      {
-        "root": "de",
-        "meaning": "完全"
-      },
-      {
-        "root": "termin",
-        "meaning": "限定、定"
-      },
-      {
-        "root": "ed",
-        "meaning": "…的（形容词后缀）"
-      }
-    ]
-  },
-  {
-    "word": [
       "convention"
     ],
     "phonetic": "/kənˈvenʃn/",
@@ -2532,92 +2475,6 @@
       {
         "root": "put",
         "meaning": "放"
-      }
-    ]
-  },
-  {
-    "word": [
-      "relevant"
-    ],
-    "phonetic": "/ˈreləvənt/",
-    "english_synonyms": [
-      "pertinent",
-      "applicable",
-      "connected"
-    ],
-    "english_explanations": [
-      "directly connected with the subject being considered"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "相关的；切题的",
-        "english": "closely connected to the matter at hand",
-        "example": "Which means, before she was set at your side, she had at least two or three years of the relevant training.\""
-      }
-    ],
-    "roots": [
-      {
-        "root": "relev",
-        "meaning": "关联"
-      },
-      {
-        "root": "ant",
-        "meaning": "…的（形容词后缀）"
-      }
-    ]
-  },
-  {
-    "word": [
-      "stage"
-    ],
-    "phonetic": "/steɪdʒ/",
-    "english_synonyms": [
-      "orchestrate",
-      "engineer",
-      "fabricate"
-    ],
-    "english_explanations": [
-      "to arrange an event or scene so as to create a false appearance"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "刻意布置；伪装成",
-        "english": "to arrange something to look a certain way",
-        "example": "\"Who would have thought she kept poison in her teeth. All I could do was stage it as an accidental fall.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "address"
-    ],
-    "phonetic": "/əˈdres/",
-    "english_synonyms": [
-      "call",
-      "name",
-      "greet"
-    ],
-    "english_explanations": [
-      "to use a particular name or title when speaking or writing to someone"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "称呼",
-        "english": "to name someone in a specified way",
-        "example": "It was a family letter; the sender addressed Tyre as elder sister, and the contents were ordinary small talk."
-      }
-    ],
-    "roots": [
-      {
-        "root": "ad",
-        "meaning": "朝、向"
-      },
-      {
-        "root": "dress",
-        "meaning": "理直、指向"
       }
     ]
   },

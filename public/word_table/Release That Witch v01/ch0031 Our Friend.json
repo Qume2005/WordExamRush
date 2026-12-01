@@ -230,16 +230,6 @@
         "english": "(of something extreme) to be beyond what the mind can accept",
         "example": "Forgive my bluntness, Your Highness, but it beggars belief.\""
       }
-    ],
-    "roots": [
-      {
-        "root": "beg",
-        "meaning": "乞求"
-      },
-      {
-        "root": "gar",
-        "meaning": "…者"
-      }
     ]
   },
   {
@@ -900,7 +890,7 @@
         "pos": "n.",
         "meaning": "地牢",
         "english": "a dark underground room used to hold prisoners",
-        "example": "\"Your Highness, we have identified the dead. Seven of the eight bodies were members of the old patrol team; the last is unidentified. Of the two who are still alive, one was treated by the witch — no, by Miss Pine — and has yet to wake. The other has been thrown into the dungeon and is under close watch.\""
+        "example": "The other has been thrown into the dungeon and is under close watch."
       }
     ]
   },
@@ -977,7 +967,7 @@
         "pos": "n.",
         "meaning": "例外",
         "english": "a person or thing not included in a general rule",
-        "example": "\"They were all patrol team men, and the one exception carried nothing on him that spoke to identity. If it was a matter of bribery, anyone could have arranged it... My feeling is that this may have nothing to do with Your Highness's brothers and sisters at all.\""
+        "example": "\"They were all patrol team men, and the one exception carried nothing on him that spoke to identity."
       }
     ],
     "roots": [
@@ -1158,7 +1148,7 @@
   },
   {
     "word": [
-      "take it"
+      "I take it"
     ],
     "english_synonyms": [
       "I suppose",
@@ -1382,26 +1372,6 @@
   },
   {
     "word": [
-      "nod"
-    ],
-    "phonetic": "/nɒd/",
-    "english_synonyms": [
-      "gesture agreement"
-    ],
-    "english_explanations": [
-      "to move the head down and up to show yes or agreement"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "点头",
-        "english": "to move the head down and up to show yes or agreement",
-        "example": "Roland nodded; he understood what the knight meant."
-      }
-    ]
-  },
-  {
-    "word": [
       "nothing to do with"
     ],
     "english_synonyms": [
@@ -1566,7 +1536,7 @@
         "pos": "v.",
         "meaning": "欠；亏欠（人情）",
         "english": "to be obliged to give or repay something to someone",
-        "example": "\"I'd say you owe him proper thanks. If he hadn't held up the others all by himself, I would never have noticed so quickly that rats had slipped into the basement. Why he did it, I can't say — but the enemy of my enemy is our friend, no?\""
+        "example": "\"I'd say you owe him proper thanks."
       }
     ]
   },
@@ -2153,27 +2123,6 @@
   },
   {
     "word": [
-      "supper"
-    ],
-    "phonetic": "/ˈsʌpə/",
-    "english_synonyms": [
-      "evening meal",
-      "dinner"
-    ],
-    "english_explanations": [
-      "the main or last meal of the evening"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "晚饭；夜宵",
-        "english": "the main or last meal of the evening",
-        "example": "Nightingale had woken him at midnight, and one look at the scene had nearly brought his supper up."
-      }
-    ]
-  },
-  {
-    "word": [
       "surround"
     ],
     "phonetic": "/səˈraʊnd/",
@@ -2325,7 +2274,7 @@
         "pos": "phrase",
         "meaning": "死者",
         "english": "people who have been killed",
-        "example": "\"Your Highness, we have identified the dead. Seven of the eight bodies were members of the old patrol team; the last is unidentified. Of the two who are still alive, one was treated by the witch — no, by Miss Pine — and has yet to wake. The other has been thrown into the dungeon and is under close watch.\""
+        "example": "\"Your Highness, we have identified the dead."
       }
     ]
   },
@@ -2344,7 +2293,7 @@
         "pos": "phrase",
         "meaning": "敌人的敌人就是朋友",
         "english": "the opponent of your opponent can become your ally",
-        "example": "\"I'd say you owe him proper thanks. If he hadn't held up the others all by himself, I would never have noticed so quickly that rats had slipped into the basement. Why he did it, I can't say — but the enemy of my enemy is our friend, no?\""
+        "example": "Why he did it, I can't say — but the enemy of my enemy is our friend, no?\""
       }
     ]
   },
@@ -2469,7 +2418,7 @@
         "pos": "phrase",
         "meaning": "受到严密监视",
         "english": "being guarded and observed with great care",
-        "example": "\"Your Highness, we have identified the dead. Seven of the eight bodies were members of the old patrol team; the last is unidentified. Of the two who are still alive, one was treated by the witch — no, by Miss Pine — and has yet to wake. The other has been thrown into the dungeon and is under close watch.\""
+        "example": "The other has been thrown into the dungeon and is under close watch."
       }
     ]
   },
@@ -2791,6 +2740,200 @@
       {
         "root": "professional",
         "meaning": "专业的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "dependable"
+    ],
+    "phonetic": "/dɪˈpendəbl/",
+    "english_synonyms": [
+      "reliable",
+      "trustworthy"
+    ],
+    "english_explanations": [
+      "able to be trusted to do what is expected"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "可靠的；靠得住的",
+        "english": "able to be trusted to do what is expected",
+        "example": "Loyal and dependable as the Chief Knight was, and however much he already knew about Anna and Nana being witches, Roland still chose to keep Nightingale's existence hidden."
+      }
+    ],
+    "roots": [
+      {
+        "root": "de-",
+        "meaning": "向下"
+      },
+      {
+        "root": "pend",
+        "meaning": "悬挂"
+      },
+      {
+        "root": "-able",
+        "meaning": "可…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "summon"
+    ],
+    "phonetic": "/ˈsʌmən/",
+    "english_synonyms": [
+      "send for",
+      "call up"
+    ],
+    "english_explanations": [
+      "to order someone to come to a place, often with authority"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "召唤；召来",
+        "english": "to order someone to come to a place, often with authority",
+        "example": "\"I thought you would summon me out.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "slap"
+    ],
+    "phonetic": "/slæp/",
+    "english_synonyms": [
+      "smack",
+      "whack"
+    ],
+    "english_explanations": [
+      "to hit someone or something quickly with the flat part of your hand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拍；掴",
+        "english": "to hit someone or something quickly with the flat part of your hand",
+        "example": "Roland slapped the desk in irritation."
+      }
+    ]
+  },
+  {
+    "word": [
+      "held up"
+    ],
+    "english_synonyms": [
+      "stalled",
+      "kept occupied"
+    ],
+    "english_explanations": [
+      "delayed someone or stopped them from moving or acting"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "拖住；牵制",
+        "english": "delayed someone or stopped them from moving or acting",
+        "example": "If he hadn't held up the others all by himself, I would never have noticed so quickly that rats had slipped into the basement."
+      }
+    ]
+  },
+  {
+    "word": [
+      "took pride in"
+    ],
+    "english_synonyms": [
+      "was proud of"
+    ],
+    "english_explanations": [
+      "felt satisfaction and pleasure in something one does or achieves"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "以…为傲；引以为豪",
+        "english": "felt satisfaction and pleasure in something one does or achieves",
+        "example": "Confronted with something beyond understanding, he was bound to doubt himself — if the sword could reach such perfection, what was everything he took pride in from day to day?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "made contact"
+    ],
+    "english_synonyms": [
+      "got in touch"
+    ],
+    "english_explanations": [
+      "established communication with someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "取得联系；接头",
+        "english": "established communication with someone",
+        "example": "Who masterminded it, who made contact, who paid the bribes — that investigation is yours."
+      }
+    ]
+  },
+  {
+    "word": [
+      "changed the subject"
+    ],
+    "english_synonyms": [
+      "switched topics"
+    ],
+    "english_explanations": [
+      "started talking about something different"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "转移话题；岔开话头",
+        "english": "started talking about something different",
+        "example": "Roland changed the subject."
+      }
+    ]
+  },
+  {
+    "word": [
+      "days off"
+    ],
+    "english_synonyms": [
+      "vacation time",
+      "leave"
+    ],
+    "english_explanations": [
+      "time when one does not have to work"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "休息日；休假",
+        "english": "time when one does not have to work",
+        "example": "Housing with a garden, two days off a week, paid leave every year — er, that means pay while you rest."
+      }
+    ]
+  },
+  {
+    "word": [
+      "helped herself to"
+    ],
+    "english_synonyms": [
+      "took without asking",
+      "served oneself"
+    ],
+    "english_explanations": [
+      "took some of something available as if it belonged to one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "自行取用；随手拿取",
+        "english": "took some of something available as if it belonged to one",
+        "example": "Nightingale picked up Roland's cup, helped herself to a sip without a second thought, and went on."
       }
     ]
   }

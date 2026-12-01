@@ -5,7 +5,7 @@
     ],
     "phonetic": "/ˈsiːlɪŋ/",
     "english_synonyms": [
-      "overhead surface of a room"
+      "overhead inner surface"
     ],
     "english_explanations": [
       "the surface that covers the inside top of a room"
@@ -15,7 +15,7 @@
         "pos": "n.",
         "meaning": "天花板",
         "english": "the surface that covers the inside top of a room",
-        "example": "The Knight When Brian woke, the first thing to meet his eyes was a grey-white ceiling."
+        "example": "When Brian woke, the first thing to meet his eyes was a grey-white ceiling."
       }
     ]
   },
@@ -182,7 +182,7 @@
         "pos": "adj.",
         "meaning": "醒着的",
         "english": "no longer sleeping",
-        "example": "Then he heard someone call out, \"He's awake."
+        "example": "Then he heard someone call out, \"He's awake. Go tell His Highness!\""
       }
     ]
   },
@@ -307,7 +307,7 @@
     ],
     "phonetic": "/ˈhedbɔːd/",
     "english_synonyms": [
-      "top panel of a bed",
+      "bedhead panel",
       "bed-end board"
     ],
     "english_explanations": [
@@ -464,7 +464,7 @@
         "pos": "v.",
         "meaning": "点头",
         "english": "to lower and raise the head slightly, as in agreement",
-        "example": "It was Roland who nodded and said, \"I have heard the full account of what you did."
+        "example": "It was Roland who nodded and said, \"I have heard the full account of what you did. Brian, you are a hero worthy of the name.\""
       }
     ]
   },
@@ -760,7 +760,7 @@
         "pos": "adj.",
         "meaning": "远房的；关系疏远的",
         "english": "far away in space, or not closely connected by family",
-        "example": "The earl of the Elk family had contacted a distant kinsman, one Hillas Mead, Scarface, and through bribes and sown division brought most of the patrol team under his control."
+        "example": "The head of that family is one Lockin Mead, an earl titled by Duke Ryan and a distant uncle of his..."
       }
     ]
   },
@@ -781,7 +781,7 @@
         "pos": "n.",
         "meaning": "伯爵",
         "english": "a British nobleman of high rank, just below a marquess",
-        "example": "The earl of the Elk family had contacted a distant kinsman, one Hillas Mead, Scarface, and through bribes and sown division brought most of the patrol team under his control."
+        "example": "The head of that family is one Lockin Mead, an earl titled by Duke Ryan and a distant uncle of his..."
       }
     ]
   },
@@ -1000,7 +1000,7 @@
         "pos": "n.",
         "meaning": "葬礼",
         "english": "a ceremony for burying or cremating a dead person",
-        "example": "Only after Brian had settled did Roland say, \"Your friend Grey Dog will have a funeral worthy of him."
+        "example": "Only after Brian had settled did Roland say, \"Your friend Grey Dog will have a funeral worthy of him. His family will be provided for; from now on they need not worry about food.\""
       }
     ]
   },
@@ -1812,6 +1812,38 @@
   },
   {
     "word": [
+      "refuse"
+    ],
+    "phonetic": "/rɪˈfjuːz/",
+    "english_synonyms": [
+      "decline",
+      "reject",
+      "turn down"
+    ],
+    "english_explanations": [
+      "to say no to a request or order; to be unwilling to do something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拒绝；不肯",
+        "english": "to say no to a request or order; to be unwilling to do something",
+        "example": "He had thought so at the fiftieth thrust already, but a week of drilling had trained obedience into his body before his mind could refuse the order."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "回；相反"
+      },
+      {
+        "root": "fuse",
+        "meaning": "倒；灌注"
+      }
+    ]
+  },
+  {
+    "word": [
       "militia"
     ],
     "phonetic": "/mɪˈlɪʃə/",
@@ -2112,7 +2144,7 @@
         "pos": "n.",
         "meaning": "骑士",
         "english": "a man granted an honorary rank by a king or lord for service",
-        "example": "You will be my knight, Mr."
+        "example": "\"Yes. You will be my knight, Mr. Brian.\""
       }
     ]
   },
@@ -2329,7 +2361,7 @@
       "Your Highness"
     ],
     "english_synonyms": [
-      "form of address to royalty"
+      "royal form of address"
     ],
     "english_explanations": [
       "a respectful way of speaking to a prince or princess"
@@ -2367,8 +2399,8 @@
       "a deep breath"
     ],
     "english_synonyms": [
-      "one long inhalation",
-      "a slow full draw of air"
+      "slow full inhalation",
+      "long intake of air"
     ],
     "english_explanations": [
       "air taken into the lungs in one slow draw"
@@ -2446,8 +2478,8 @@
       "to the last man"
     ],
     "english_synonyms": [
-      "down to the final one",
-      "with no survivor"
+      "to the final fighter",
+      "leaving no survivor"
     ],
     "english_explanations": [
       "with every single member destroyed, none escaping"

@@ -189,7 +189,8 @@
     ],
     "phonetic": "/səʊl/",
     "english_synonyms": [
-      "the underside of a shoe or foot"
+      "underside",
+      "bottom of a shoe"
     ],
     "english_explanations": [
       "the bottom surface of a shoe or of the foot"
@@ -406,7 +407,7 @@
         "pos": "n.",
         "meaning": "伯爵",
         "english": "a high-ranking nobleman",
-        "example": "of calling such fighting war), he would summon the enfeoffed nobles of his territory, and those nobles would summon the lesser enfeoffed nobles of their own lands: a duke calling his earls, an earl calling his viscounts and barons, and so on down the ladder."
+        "example": "As a rule, when a lord decided to start a war (or a brawl, for Roland would never dream of calling such fighting war), he would summon the enfeoffed nobles of his territory, and those nobles would summon the lesser enfeoffed nobles of their own lands: a duke calling his earls, an earl calling his viscounts and barons"
       }
     ]
   },
@@ -426,7 +427,7 @@
         "pos": "n.",
         "meaning": "子爵",
         "english": "a nobleman of middle rank",
-        "example": "a duke calling his earls, an earl calling his viscounts and barons, and so on down the ladder"
+        "example": "an earl calling his viscounts and barons, and so on down the ladder."
       }
     ]
   },
@@ -446,7 +447,7 @@
         "pos": "adj.",
         "meaning": "受封的；被分封的",
         "english": "granted an estate by a superior lord",
-        "example": "lord decided to start a war (or a brawl, for Roland would never dream of calling such fighting war), he would summon the enfeoffed nobles of his territory, and those nobles would summon the lesser enfeoffed nobles of their own lands: a duke calling his earls, an earl calling his viscounts and barons, and so on down the ladder."
+        "example": "In fact they had nothing to do with Border Town: most were barons enfeoffed by the lord of Longsong Stronghold, their lands lying inside the stronghold's territory."
       }
     ],
     "roots": [
@@ -482,7 +483,7 @@
         "pos": "adj.",
         "meaning": "次等的；较小的",
         "english": "of lower rank or importance",
-        "example": "he would summon the enfeoffed nobles of his territory, and those nobles would summon the lesser enfeoffed nobles of their own lands"
+        "example": "As a rule, when a lord decided to start a war (or a brawl, for Roland would never dream of calling such fighting war), he would summon the enfeoffed nobles of his territory, and those nobles would summon the lesser enfeoffed nobles of their own lands"
       }
     ]
   },
@@ -587,9 +588,9 @@
     ],
     "phonetic": "/kəmˈbaɪnd/",
     "english_synonyms": [
-      "joint",
-      "collective",
-      "total"
+      "taken together",
+      "aggregate",
+      "collective"
     ],
     "english_explanations": [
       "counted or acting together as one total"
@@ -599,7 +600,7 @@
         "pos": "adj.",
         "meaning": "合计的；联合的",
         "english": "regarded together as one amount",
-        "example": "The two of you can watch how I do it first.\" * * * The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
+        "example": "The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
       }
     ]
   },
@@ -752,7 +753,7 @@
         "pos": "adj.",
         "meaning": "难以置信的",
         "english": "very hard to accept as true",
-        "example": "The two of you can watch how I do it first.\" * * * The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
+        "example": "The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
       }
     ],
     "roots": [
@@ -937,7 +938,7 @@
       {
         "pos": "n.",
         "meaning": "码头；船坞",
-        "english": " waterside where ships load goods",
+        "english": "a place at the water's edge where ships are loaded and unloaded",
         "example": "He had also seen the docks piled high with wheat shipped in from elsewhere, carried into the castle batch by batch."
       }
     ]
@@ -1143,7 +1144,7 @@
         "pos": "v.",
         "meaning": "征募；招募",
         "english": "to enrol people into a group or force",
-        "example": "The Militia \"This is who you recruited?\""
+        "example": "This is who you recruited?"
       }
     ]
   },
@@ -2308,7 +2309,7 @@
         "pos": "v.",
         "meaning": "数量上超过",
         "english": "to be more numerous than",
-        "example": "The two of you can watch how I do it first.\" * * * The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
+        "example": "The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
       }
     ],
     "roots": [
@@ -2437,7 +2438,7 @@
     "english_synonyms": [
       "daze",
       "trance",
-      " coma"
+      "coma"
     ],
     "english_explanations": [
       "a state of near unconsciousness; stunned inactivity"
@@ -2527,7 +2528,7 @@
         "pos": "phrase",
         "meaning": "首席骑士",
         "english": "the head officer of a ruler's guard",
-        "example": "First you take them through forming ranks and running—\" It struck Roland that the Chief Knight might never have drilled such things himself, so he changed course."
+        "example": "It struck Roland that the Chief Knight might never have drilled such things himself, so he changed course."
       }
     ]
   },
@@ -2826,7 +2827,7 @@
         "pos": "phrase",
         "meaning": "通常；一般来说",
         "english": "in the ordinary course of things",
-        "example": "As a rule, when a lord decided to start a war (or a brawl, for Roland would never dream of calling such fighting war),"
+        "example": "As a rule, when a lord decided to start a war (or a brawl, for Roland would never dream of calling such fighting war)"
       }
     ]
   },
@@ -2926,7 +2927,122 @@
         "pos": "phrase",
         "meaning": "很可能；完全可能",
         "english": "almost certainly",
-        "example": "The two of you can watch how I do it first.\" * * * The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
+        "example": "The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
+      }
+    ]
+  },
+  {
+    "word": [
+      "conscript"
+    ],
+    "phonetic": "/kənˈskrɪpt/",
+    "english_synonyms": [
+      "draft",
+      "call up",
+      "enrol by force"
+    ],
+    "english_explanations": [
+      "to force people to serve in an army"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "征召入伍；强征",
+        "english": "to force someone to serve in the armed forces",
+        "example": "At the same time they would conscript the commoners and farmers of their lands to fight alongside — which in practice meant hauling grain for the host, and charging in the first line whenever cannon fodder was needed to fill a gap."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "共同"
+      },
+      {
+        "root": "script",
+        "meaning": "写、登记名册"
+      }
+    ]
+  },
+  {
+    "word": [
+      "dangle"
+    ],
+    "phonetic": "/ˈdæŋɡl/",
+    "english_synonyms": [
+      "tempt with a reward",
+      "offer as a lure"
+    ],
+    "english_explanations": [
+      "to offer something tempting in order to persuade someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "晃着引诱；以…为诱饵",
+        "english": "to offer a reward temptingly to persuade someone",
+        "example": "Dangling a carrot on a stick and leading everyone around in circles."
+      }
+    ]
+  },
+  {
+    "word": [
+      "held out"
+    ],
+    "english_synonyms": [
+      "endured",
+      "stuck it out",
+      "hung on"
+    ],
+    "english_explanations": [
+      "managed to keep going and refused to give up"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "撑住；坚持不走",
+        "english": "kept one's position and refused to give up",
+        "example": "Clearly everyone around him felt the same: swaying as they were, most of them held out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "took on"
+    ],
+    "english_synonyms": [
+      "hired",
+      "engaged",
+      "signed up"
+    ],
+    "english_explanations": [
+      "started to employ someone; gave a person a job"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "雇用；聘用",
+        "english": "to employ or engage someone",
+        "example": "Summon that hunter we took on last time."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gone over his head"
+    ],
+    "english_synonyms": [
+      "baffled him",
+      "was beyond him"
+    ],
+    "english_explanations": [
+      "was too difficult or complicated for someone to understand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "超出理解力；听不懂",
+        "english": "too hard for someone to grasp or understand",
+        "example": "Most of the prince's reasoning had gone over his head, but of the decision itself he approved from the bottom of his heart."
       }
     ]
   }

@@ -54,48 +54,6 @@
   },
   {
     "word": [
-      "arrive"
-    ],
-    "phonetic": "/əˈraɪv/",
-    "english_synonyms": [
-      "reach",
-      "turn up"
-    ],
-    "english_explanations": [
-      "to reach a place, or of a time, to come"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "到来；到达",
-        "english": "to reach a place, or of a time, to come",
-        "example": "Adding it all up, Roland found there was simply no way to manage it before the Months of Demons arrived."
-      }
-    ]
-  },
-  {
-    "word": [
-      "hunter"
-    ],
-    "phonetic": "/ˈhʌntə/",
-    "english_synonyms": [
-      "huntsman",
-      "trapper"
-    ],
-    "english_explanations": [
-      "a person who hunts wild animals for food or sport"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "猎人；狩猎者",
-        "english": "a person who hunts wild animals for food or sport",
-        "example": "Roland decided to hand the task to Iron Axe: fifteen years in Border Town, and the best hunter there by common consent. * * * Brian had spent the past half month in a sour mood."
-      }
-    ]
-  },
-  {
-    "word": [
       "tube"
     ],
     "phonetic": "/tjuːb/",
@@ -149,27 +107,6 @@
   },
   {
     "word": [
-      "coat"
-    ],
-    "phonetic": "/kəʊt/",
-    "english_synonyms": [
-      "jacket",
-      "outer garment"
-    ],
-    "english_explanations": [
-      "a piece of clothing with sleeves, worn outdoors over other clothes"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "外套；上衣",
-        "english": "a piece of clothing with sleeves, worn outdoors over other clothes",
-        "example": "Apart from Brian and Grey Dog, the other three rolled up at once, as if long prepared, their outer coats never even removed."
-      }
-    ]
-  },
-  {
-    "word": [
       "glory"
     ],
     "phonetic": "/ˈɡlɔːri/",
@@ -192,63 +129,6 @@
   },
   {
     "word": [
-      "leather"
-    ],
-    "phonetic": "/ˈleðə/",
-    "english_synonyms": [
-      "tanned hide",
-      "hide"
-    ],
-    "english_explanations": [
-      "material made from animal skin, used for clothes and goods"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "皮革",
-        "english": "material made from animal skin, used for clothes and goods",
-        "example": "Every afternoon Brian watched them trot down the street in two columns, brown-and-gray leather armor, ranks ragged at first, tighter with every passing week."
-      }
-    ]
-  },
-  {
-    "word": [
-      "intention"
-    ],
-    "phonetic": "/ɪnˈtenʃn/",
-    "english_synonyms": [
-      "plan",
-      "aim",
-      "purpose"
-    ],
-    "english_explanations": [
-      "what you mean or plan to do"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "意图；打算",
-        "english": "what you mean or plan to do",
-        "example": "Clearly the Fourth Prince, Roland, had no intention of abandoning his fief; he was hunting for ways to fight the demonic beasts."
-      }
-    ],
-    "roots": [
-      {
-        "root": "in-",
-        "meaning": "向内"
-      },
-      {
-        "root": "tent",
-        "meaning": "伸向；倾向"
-      },
-      {
-        "root": "-ion",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "column"
     ],
     "phonetic": "/ˈkɒləm/",
@@ -265,59 +145,6 @@
         "meaning": "纵队；列",
         "english": "a line of people or vehicles moving one behind another",
         "example": "Every afternoon Brian watched them trot down the street in two columns, brown-and-gray leather armor, ranks ragged at first, tighter with every passing week."
-      }
-    ]
-  },
-  {
-    "word": [
-      "shake"
-    ],
-    "phonetic": "/ʃeɪk/",
-    "english_synonyms": [
-      "quiver",
-      "tremble",
-      "sway"
-    ],
-    "english_explanations": [
-      "to move quickly up and down or from side to side"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "摇动；摇",
-        "english": "to move quickly up and down or from side to side",
-        "example": "Grey Dog shook his head hard."
-      }
-    ]
-  },
-  {
-    "word": [
-      "courage"
-    ],
-    "phonetic": "/ˈkʌrɪdʒ/",
-    "english_synonyms": [
-      "bravery",
-      "valour"
-    ],
-    "english_explanations": [
-      "the quality that lets you face danger without fear"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "勇气；胆量",
-        "english": "the quality that lets you face danger without fear",
-        "example": "Brian had taken for granted that he was the man: scouting, swordsmanship, horsemanship, he excelled at all three, and staying behind every winter to light the beacons last proved he lacked no courage."
-      }
-    ],
-    "roots": [
-      {
-        "root": "cour",
-        "meaning": "心"
-      },
-      {
-        "root": "-age",
-        "meaning": "名词后缀"
       }
     ]
   },
@@ -349,48 +176,6 @@
       {
         "root": "vest",
         "meaning": "穿上（礼服）"
-      }
-    ]
-  },
-  {
-    "word": [
-      "dare"
-    ],
-    "phonetic": "/deə/",
-    "english_synonyms": [
-      "venture",
-      "presume"
-    ],
-    "english_explanations": [
-      "to be brave or bold enough to do something risky"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "敢；敢于",
-        "english": "to be brave or bold enough to do something risky",
-        "example": "You... you actually dare... dare scheme for the gra... grain!"
-      }
-    ]
-  },
-  {
-    "word": [
-      "bow"
-    ],
-    "phonetic": "/bəʊ/",
-    "english_synonyms": [
-      "archery weapon",
-      "arrow shooter"
-    ],
-    "english_explanations": [
-      "a weapon for shooting arrows, made of a curved stick and a string"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "弓",
-        "english": "a weapon for shooting arrows, made of a curved stick and a string",
-        "example": "He had meant to recruit Border Town's hunters into a musketeer company — most were expert archers, at home with bow or crossbow alike, and firearms training took little time, so they would be combat-ready fast."
       }
     ]
   },
@@ -504,27 +289,6 @@
   },
   {
     "word": [
-      "outer"
-    ],
-    "phonetic": "/ˈaʊtə/",
-    "english_synonyms": [
-      "external",
-      "exterior"
-    ],
-    "english_explanations": [
-      "on the outside; further from the inside"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "外面的；外层的",
-        "english": "on the outside; further from the inside",
-        "example": "Apart from Brian and Grey Dog, the other three rolled up at once, as if long prepared, their outer coats never even removed."
-      }
-    ]
-  },
-  {
-    "word": [
       "beneath"
     ],
     "phonetic": "/bɪˈniːθ/",
@@ -562,28 +326,6 @@
         "meaning": "贵族；贵族的",
         "english": "a person of high social rank; belonging to that rank",
         "example": "Scar had a noble relative in Longsong Stronghold, a great noble by repute, which gave him high standing in the squad."
-      }
-    ]
-  },
-  {
-    "word": [
-      "climb"
-    ],
-    "phonetic": "/klaɪm/",
-    "english_synonyms": [
-      "ascend",
-      "scale",
-      "mount"
-    ],
-    "english_explanations": [
-      "to go up something using hands and feet"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "攀爬；爬上",
-        "english": "to go up something using hands and feet",
-        "example": "Brian could not well ignore him; he climbed up and asked, \"What is it?\""
       }
     ]
   },
@@ -770,33 +512,6 @@
   },
   {
     "word": [
-      "hammer"
-    ],
-    "phonetic": "/ˈhæmə/",
-    "english_synonyms": [
-      "mallet",
-      "maul"
-    ],
-    "english_explanations": [
-      "a tool with a heavy metal head, used for hitting and shaping"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "锤子；铁锤",
-        "english": "a tool with a heavy metal head, used for hitting and shaping",
-        "example": "In the end there was nothing for it but the old way: a smith's hands, hammer blow by hammer blow."
-      },
-      {
-        "pos": "v.",
-        "meaning": "锤打；锻打",
-        "english": "to hit something, especially metal, many times",
-        "example": "The smiths needed only to hammer out a rough tube; Anna then closed the seams across the board, with results close to a seamless tube cut by a boring bar."
-      }
-    ]
-  },
-  {
-    "word": [
       "satisfaction"
     ],
     "phonetic": "/ˌsætɪsˈfækʃn/",
@@ -898,49 +613,6 @@
   },
   {
     "word": [
-      "lean"
-    ],
-    "phonetic": "/liːn/",
-    "english_synonyms": [
-      "tilt",
-      "incline",
-      "rest"
-    ],
-    "english_explanations": [
-      "to bend your body towards something for support or closeness"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "俯身；倾靠",
-        "english": "to bend your body towards something for support or closeness",
-        "example": "Scar leaned close to Brian, close enough that he could smell the man's rancid breath."
-      }
-    ]
-  },
-  {
-    "word": [
-      "alike"
-    ],
-    "phonetic": "/əˈlaɪk/",
-    "english_synonyms": [
-      "equally",
-      "in the same way"
-    ],
-    "english_explanations": [
-      "used to say that two things are treated in the same way"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adv.",
-        "meaning": "同样地；一样地",
-        "english": "used to say that two things are treated in the same way",
-        "example": "He had meant to recruit Border Town's hunters into a musketeer company — most were expert archers, at home with bow or crossbow alike, and firearms training took little time, so they would be combat-ready fast."
-      }
-    ]
-  },
-  {
-    "word": [
       "grip"
     ],
     "phonetic": "/ɡrɪp/",
@@ -958,27 +630,6 @@
         "meaning": "紧握；抓牢",
         "english": "to hold something very tightly",
         "example": "Did His Highness truly think people who had never gripped a blade would fight better than he would?"
-      }
-    ]
-  },
-  {
-    "word": [
-      "hunger"
-    ],
-    "phonetic": "/ˈhʌŋɡə/",
-    "english_synonyms": [
-      "starvation",
-      "famine"
-    ],
-    "english_explanations": [
-      "the state of not having enough food"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "饥饿",
-        "english": "the state of not having enough food",
-        "example": "To throw the townsfolk to hunger and death over the Duke's private grudge?"
       }
     ]
   },
@@ -1128,27 +779,6 @@
   },
   {
     "word": [
-      "wheat"
-    ],
-    "phonetic": "/wiːt/",
-    "english_synonyms": [
-      "cereal crop",
-      "corn"
-    ],
-    "english_explanations": [
-      "a crop grown for its grain, used to make flour and bread"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "小麦",
-        "english": "a crop grown for its grain, used to make flour and bread",
-        "example": "Seeing he could not stop it, he changed tack: \"But the wheat has all been moved into the Prince's castle."
-      }
-    ]
-  },
-  {
-    "word": [
       "scout"
     ],
     "phonetic": "/skaʊt/",
@@ -1218,26 +848,6 @@
   },
   {
     "word": [
-      "melt"
-    ],
-    "phonetic": "/melt/",
-    "english_synonyms": [
-      "molten metal"
-    ],
-    "english_explanations": [
-      "liquid metal produced by heating"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "熔融金属；熔液",
-        "english": "liquid metal produced by heating",
-        "example": "With temperature no longer the limiting factor, the ordinary stir-steel process could turn out small batches of steel quickly and easily — an iron rod stirred fast through the melt, letting the excess carbon and other impurities in the pig iron meet the air and oxidize, repeated several times until the melt cooled into high-quality steel."
-      }
-    ]
-  },
-  {
-    "word": [
       "waist"
     ],
     "phonetic": "/weɪst/",
@@ -1254,28 +864,6 @@
         "meaning": "腰；腰部",
         "english": "the narrow middle part of the body between ribs and hips",
         "example": "A black dagger had gone in behind Grey Dog's waist, the blade swallowed to the hilt."
-      }
-    ]
-  },
-  {
-    "word": [
-      "dull"
-    ],
-    "phonetic": "/dʌl/",
-    "english_synonyms": [
-      "boring",
-      "tedious",
-      "monotonous"
-    ],
-    "english_explanations": [
-      "not interesting or exciting"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "枯燥的；单调的",
-        "english": "not interesting or exciting",
-        "example": "And he himself went on performing the same dull duties daily, with no hope of promotion in sight."
       }
     ]
   },
@@ -1384,7 +972,7 @@
         "pos": "adj.",
         "meaning": "酸的；愠怒阴沉的",
         "english": "bad-tempered and gloomy",
-        "example": "Roland decided to hand the task to Iron Axe: fifteen years in Border Town, and the best hunter there by common consent. * * * Brian had spent the past half month in a sour mood."
+        "example": "Brian had spent the past half month in a sour mood."
       }
     ]
   },
@@ -1428,37 +1016,6 @@
         "meaning": "依恋；眷恋",
         "english": "a feeling of being fond of and tied to someone or something",
         "example": "A chill went through Brian: apart from himself and Grey Dog, raised here since childhood, most of them had come from all over the kingdom and felt no attachment at all to the little town."
-      }
-    ]
-  },
-  {
-    "word": [
-      "backyard"
-    ],
-    "phonetic": "/ˌbækˈjɑːd/",
-    "english_synonyms": [
-      "rear yard",
-      "garden"
-    ],
-    "english_explanations": [
-      "the yard behind a house"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "后院",
-        "english": "the yard behind a house",
-        "example": "Four or five days of labor in the backyard did produce the harder drill bit without trouble."
-      }
-    ],
-    "roots": [
-      {
-        "root": "back",
-        "meaning": "后"
-      },
-      {
-        "root": "yard",
-        "meaning": "院子"
       }
     ]
   },
@@ -1648,27 +1205,6 @@
       {
         "root": "-ice",
         "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "crawl"
-    ],
-    "phonetic": "/krɔːl/",
-    "english_synonyms": [
-      "creep",
-      "scramble"
-    ],
-    "english_explanations": [
-      "to move forward on hands and knees, or very slowly"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "爬行；匍匐",
-        "english": "to move forward on hands and knees, or very slowly",
-        "example": "Didn't you crawl in there as a child?"
       }
     ]
   },
@@ -1978,7 +1514,7 @@
         "pos": "n.",
         "meaning": "接缝；焊缝",
         "english": "the line where two pieces are joined",
-        "example": "The smiths needed only to hammer out a rough tube; Anna then closed the seams across the board, with results close to a seamless tube cut by a boring bar."
+        "example": "Anna then closed the seams across the board, with results close to a seamless tube cut by a boring bar."
       }
     ]
   },
@@ -2075,7 +1611,7 @@
         "pos": "n.",
         "meaning": "方针；做法；路子",
         "english": "the direction or method you choose; the course you take",
-        "example": "Seeing he could not stop it, he changed tack: \"But the wheat has all been moved into the Prince's castle."
+        "example": "Seeing he could not stop it, he changed tack: \"But the wheat has all been moved into the Prince's castle. His personal knights guard the gates. How would you ever get in?\""
       }
     ]
   },
@@ -2236,7 +1772,7 @@
         "pos": "adj.",
         "meaning": "无缝的",
         "english": "without any joints or lines where parts meet",
-        "example": "The smiths needed only to hammer out a rough tube; Anna then closed the seams across the board, with results close to a seamless tube cut by a boring bar."
+        "example": "Anna then closed the seams across the board, with results close to a seamless tube cut by a boring bar."
       }
     ],
     "roots": [
@@ -2288,7 +1824,7 @@
     "phonetic": "/trɒt/",
     "english_synonyms": [
       "jog",
-      "run at a steady pace"
+      "canter"
     ],
     "english_explanations": [
       "to move at a pace faster than walking, with short steps"
@@ -2676,7 +2212,7 @@
         "pos": "v.",
         "meaning": "咕哝；含糊地说",
         "english": "to speak unclearly with the mouth almost closed",
-        "example": "Grey Dog, woken too, mumbled, \"It's... it's so late."
+        "example": "Grey Dog, woken too, mumbled, \"It's... it's so late. Aren't... aren't you... sleeping?\""
       }
     ]
   },
@@ -2887,7 +2423,7 @@
         "pos": "adj.",
         "meaning": "受惊的；吓一跳的",
         "english": "suddenly slightly shocked by something unexpected",
-        "example": "Grey Dog said, startled."
+        "example": "\"Wh... what? Knights?\" Grey Dog said, startled."
       }
     ]
   },
@@ -3088,41 +2624,6 @@
         "meaning": "封地；采邑",
         "english": "land granted by a ruler to a noble in return for service",
         "example": "The job has the Duke's word behind it: burn the grain the Fourth Prince bought, and he holds an investiture ceremony for us and grants us a fief east of the stronghold."
-      }
-    ]
-  },
-  {
-    "word": [
-      "horsemanship"
-    ],
-    "phonetic": "/ˈhɔːsmənʃɪp/",
-    "english_synonyms": [
-      "riding skill",
-      "equestrian skill"
-    ],
-    "english_explanations": [
-      "skill in riding and controlling horses"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "骑术",
-        "english": "skill in riding and controlling horses",
-        "example": "Brian had taken for granted that he was the man: scouting, swordsmanship, horsemanship, he excelled at all three, and staying behind every winter to light the beacons last proved he lacked no courage."
-      }
-    ],
-    "roots": [
-      {
-        "root": "horse",
-        "meaning": "马"
-      },
-      {
-        "root": "man",
-        "meaning": "人"
-      },
-      {
-        "root": "-ship",
-        "meaning": "技艺后缀"
       }
     ]
   },
@@ -3371,27 +2872,6 @@
   },
   {
     "word": [
-      "governor"
-    ],
-    "phonetic": "/ˈɡʌvənə/",
-    "english_synonyms": [
-      "speed controller",
-      "regulator"
-    ],
-    "english_explanations": [
-      "a device that keeps an engine's speed or output steady"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "调速器；调节器",
-        "english": "a device that keeps an engine's speed or output steady",
-        "example": "To improve on that, he would first have to build a centrifugal governor to control the engine's output, then gear trains to damp the tremor and tune the drill's rotation rate."
-      }
-    ]
-  },
-  {
-    "word": [
       "bore"
     ],
     "phonetic": "/bɔː/",
@@ -3431,6 +2911,28 @@
         "meaning": "密谋；图谋",
         "english": "to make secret plans to do something",
         "example": "You... you actually dare... dare scheme for the gra... grain!"
+      }
+    ]
+  },
+  {
+    "word": [
+      "defy"
+    ],
+    "phonetic": "/dɪˈfaɪ/",
+    "english_synonyms": [
+      "oppose",
+      "resist",
+      "go against"
+    ],
+    "english_explanations": [
+      "to refuse to obey or to be so surprising that it seems impossible"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "违抗；使难以置信",
+        "english": "to refuse to obey or to be so surprising that it seems impossible",
+        "example": "It defied belief."
       }
     ]
   },
@@ -3499,7 +3001,10 @@
     "word": [
       "Fourth Prince"
     ],
-    "english_synonyms": [],
+    "english_synonyms": [
+      "title of a king's son",
+      "royal birth-order title"
+    ],
     "english_explanations": [
       "a title for a king's son, numbered by birth order among the royal children"
     ],
@@ -3529,7 +3034,7 @@
         "pos": "phrase",
         "meaning": "殿下（对王子、公爵的尊称）",
         "english": "the respectful title used when speaking to or about a prince or duke",
-        "example": "Forgotten by His Highness the Prince."
+        "example": "Did His Highness truly think people who had never gripped a blade would fight better than he would?"
       }
     ]
   },
@@ -3650,7 +3155,7 @@
         "pos": "phrase",
         "meaning": "锤打成形；千锤百炼地做成",
         "english": "to shape metal by repeated blows; to produce with great effort",
-        "example": "The smiths needed only to hammer out a rough tube; Anna then closed the seams across the board, with results close to a seamless tube cut by a boring bar."
+        "example": "The smiths needed only to hammer out a rough tube"
       }
     ]
   },
@@ -3676,42 +3181,42 @@
   },
   {
     "word": [
-      "rule"
+      "ruled out"
     ],
-    "phonetic": "/ruːl/",
+    "phonetic": "/ˌruːld ˈaʊt/",
     "english_synonyms": [
-      "exclude",
-      "eliminate"
+      "excluded",
+      "eliminated"
     ],
     "english_explanations": [
-      "to exclude or make impossible — used with 'out'"
+      "shown to be impossible or not worth considering"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "排除（与 out 连用）；排除…的可能",
-        "english": "to exclude or make impossible — used with 'out'",
+        "pos": "phrase",
+        "meaning": "排除；彻底消除可能",
+        "english": "shown to be impossible or not worth considering",
         "example": "The risk of a barrel bursting could be all but ruled out."
       }
     ]
   },
   {
     "word": [
-      "top"
+      "topped out"
     ],
-    "phonetic": "/tɒp/",
+    "phonetic": "/ˌtɒpt ˈaʊt/",
     "english_synonyms": [
-      "peak",
-      "cap"
+      "reached its limit",
+      "peaked"
     ],
     "english_explanations": [
-      "to reach the highest level or amount, and go no higher"
+      "reached the highest level or amount and went no higher"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
+        "pos": "phrase",
         "meaning": "达到上限；封顶",
-        "english": "to reach the highest level or amount, and go no higher",
+        "english": "reached the highest level or amount and went no higher",
         "example": "With Border Town's number of smithies, output topped out at three to four barrels a month, and that only with the second steam engine shelved."
       }
     ]

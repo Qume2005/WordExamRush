@@ -1,86 +1,6 @@
 [
   {
     "word": [
-      "visible"
-    ],
-    "phonetic": "/ˈvɪzəbl/",
-    "english_synonyms": [
-      "obvious",
-      "noticeable"
-    ],
-    "english_explanations": [
-      "able to be seen clearly"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "可见的；看得见的",
-        "english": "able to be seen clearly",
-        "example": "Flame spurted from her fingertip, and the joint melted at a speed visible to the naked eye."
-      }
-    ],
-    "roots": [
-      {
-        "root": "vis",
-        "meaning": "看"
-      },
-      {
-        "root": "-ible",
-        "meaning": "可…的"
-      }
-    ]
-  },
-  {
-    "word": [
-      "spin"
-    ],
-    "phonetic": "/spɪn/",
-    "english_synonyms": [
-      "whirl",
-      "reel"
-    ],
-    "english_explanations": [
-      "to turn quickly around a central point"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "（使）旋转",
-        "english": "to turn quickly around a central point",
-        "example": "The two rods worked back and forth, spinning the wheel at speed, and as the fire rose the rotation quickly climbed to its peak."
-      },
-      {
-        "pos": "v.",
-        "meaning": "（头脑）发晕",
-        "english": "to feel as if your head is turning around",
-        "example": "Even Anna's head spun at so many made-up words."
-      }
-    ]
-  },
-  {
-    "word": [
-      "merely"
-    ],
-    "phonetic": "/ˈmɪəli/",
-    "english_synonyms": [
-      "only",
-      "simply",
-      "just"
-    ],
-    "english_explanations": [
-      "only, and nothing more"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adv.",
-        "meaning": "仅仅；只不过",
-        "english": "only, and nothing more",
-        "example": "That was also how the barrel of a muzzle-loading flintlock was made; the barrel merely required straightening, rifling of the bore, and more besides, which made it somewhat more complex."
-      }
-    ]
-  },
-  {
-    "word": [
       "privacy"
     ],
     "phonetic": "/ˈprɪvəsi/",
@@ -143,27 +63,6 @@
   },
   {
     "word": [
-      "stretch"
-    ],
-    "phonetic": "/stretʃ/",
-    "english_synonyms": [
-      "extend",
-      "reach out"
-    ],
-    "english_explanations": [
-      "to put out an arm or finger, or make something longer"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "伸出；伸展",
-        "english": "to put out an arm or finger, or make something longer",
-        "example": "Anna stretched out a finger and pressed it to the seam where the plates met."
-      }
-    ]
-  },
-  {
-    "word": [
       "principle"
     ],
     "phonetic": "/ˈprɪnsəpl/",
@@ -210,37 +109,6 @@
       {
         "root": "-ical",
         "meaning": "形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "difficulty"
-    ],
-    "phonetic": "/ˈdɪfɪkəlti/",
-    "english_synonyms": [
-      "trouble",
-      "problem"
-    ],
-    "english_explanations": [
-      "a thing that is hard to do or deal with"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "困难；难点",
-        "english": "a thing that is hard to do or deal with",
-        "example": "The difficulty lay in sealing the cylinder against the piston, and in making the steam pipes."
-      }
-    ],
-    "roots": [
-      {
-        "root": "difficult",
-        "meaning": "困难的"
-      },
-      {
-        "root": "-y",
-        "meaning": "名词后缀"
       }
     ]
   },
@@ -312,37 +180,6 @@
   },
   {
     "word": [
-      "unlikely"
-    ],
-    "phonetic": "/ʌnˈlaɪkli/",
-    "english_synonyms": [
-      "improbable",
-      "doubtful"
-    ],
-    "english_explanations": [
-      "not expected to happen or be true"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "不大可能的",
-        "english": "not expected to happen or be true",
-        "example": "The letter was unlikely to be Nightingale's forgery, for only someone who had taken part in the scheme would know the first assassination plan in such detail."
-      }
-    ],
-    "roots": [
-      {
-        "root": "un-",
-        "meaning": "不"
-      },
-      {
-        "root": "likely",
-        "meaning": "可能的"
-      }
-    ]
-  },
-  {
-    "word": [
       "seal"
     ],
     "phonetic": "/siːl/",
@@ -364,26 +201,6 @@
   },
   {
     "word": [
-      "slide"
-    ],
-    "phonetic": "/slaɪd/",
-    "english_synonyms": [
-      "glide"
-    ],
-    "english_explanations": [
-      "a smooth movement along a surface"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "滑；滑动",
-        "english": "a smooth movement along a surface",
-        "example": "The piston began driving the connecting rod outward, and at the top of its travel a second rod pulled the slide valve, letting steam push the piston back in."
-      }
-    ]
-  },
-  {
-    "word": [
       "craft"
     ],
     "phonetic": "/krɑːft/",
@@ -400,100 +217,6 @@
         "meaning": "手艺；工艺",
         "english": "skill in making things by hand",
         "example": "But Anna's ability covered the gap in craft perfectly."
-      }
-    ]
-  },
-  {
-    "word": [
-      "devil"
-    ],
-    "phonetic": "/ˈdevl/",
-    "english_synonyms": [
-      "demon",
-      "evil spirit"
-    ],
-    "english_explanations": [
-      "an evil spirit, especially in religion"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "魔鬼",
-        "english": "an evil spirit, especially in religion",
-        "example": "If the Devil could be drawn to a thing like this, it went against all reason."
-      }
-    ]
-  },
-  {
-    "word": [
-      "polish"
-    ],
-    "phonetic": "/ˈpɒlɪʃ/",
-    "english_synonyms": [
-      "buff",
-      "shine"
-    ],
-    "english_explanations": [
-      "to make a surface smooth and shiny by rubbing"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "磨光；抛光",
-        "english": "to make a surface smooth and shiny by rubbing",
-        "example": "With a little polishing to wear away the flow marks of the molten iron, the two plates would be almost indistinguishable from a single forged piece."
-      }
-    ]
-  },
-  {
-    "word": [
-      "drag"
-    ],
-    "phonetic": "/dræɡ/",
-    "english_synonyms": [
-      "tow",
-      "haul"
-    ],
-    "english_explanations": [
-      "to pull something heavy along"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "拖；拽",
-        "english": "to pull something heavy along",
-        "example": "If that was no lie, then when it replaced horses dragging a war chariot, with raw strength like that, ten knights together might not be its match."
-      }
-    ]
-  },
-  {
-    "word": [
-      "succeed"
-    ],
-    "phonetic": "/səkˈsiːd/",
-    "english_synonyms": [
-      "triumph",
-      "prevail"
-    ],
-    "english_explanations": [
-      "to manage to do what you tried to do"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "成功",
-        "english": "to manage to do what you tried to do",
-        "example": "Well, you have already succeeded, he thought; otherwise he would never have become Roland Wimbledon."
-      }
-    ],
-    "roots": [
-      {
-        "root": "suc-",
-        "meaning": "下面；接近"
-      },
-      {
-        "root": "ceed",
-        "meaning": "行走"
       }
     ]
   },
@@ -541,129 +264,6 @@
         "meaning": "塞入；悄悄放进",
         "english": "to put something somewhere quietly and quickly",
         "example": "Nightingale rolled up the parchment and slipped it into her robe."
-      }
-    ]
-  },
-  {
-    "word": [
-      "involve"
-    ],
-    "phonetic": "/ɪnˈvɒlv/",
-    "english_synonyms": [
-      "entail",
-      "include"
-    ],
-    "english_explanations": [
-      "to have something as a necessary part"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "涉及；需要",
-        "english": "to have something as a necessary part",
-        "example": "Making it involved nothing special: heat a long iron plate red-hot, set it into a grooved mold, and hammer it into shape blow by blow."
-      }
-    ],
-    "roots": [
-      {
-        "root": "in-",
-        "meaning": "进入"
-      },
-      {
-        "root": "volve",
-        "meaning": "卷；转"
-      }
-    ]
-  },
-  {
-    "word": [
-      "peaceful"
-    ],
-    "phonetic": "/ˈpiːsfl/",
-    "english_synonyms": [
-      "calm",
-      "tranquil"
-    ],
-    "english_explanations": [
-      "quiet and calm, without trouble or fighting"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "平静的；安宁的",
-        "english": "quiet and calm, without trouble or fighting",
-        "example": "\"Addressed to your head maid, Tyre. Tsk tsk. It seems your harem is far from peaceful.\""
-      }
-    ],
-    "roots": [
-      {
-        "root": "peace",
-        "meaning": "和平"
-      },
-      {
-        "root": "-ful",
-        "meaning": "形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "acceptable"
-    ],
-    "phonetic": "/əkˈseptəbl/",
-    "english_synonyms": [
-      "satisfactory",
-      "passable"
-    ],
-    "english_explanations": [
-      "good enough to be allowed or approved"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "可接受的；过得去的",
-        "english": "good enough to be allowed or approved",
-        "example": "Without enough points put into metalworking, hammering out an acceptable cylinder by hand was nothing short of fantasy."
-      }
-    ],
-    "roots": [
-      {
-        "root": "accept",
-        "meaning": "接受"
-      },
-      {
-        "root": "-able",
-        "meaning": "可…的"
-      }
-    ]
-  },
-  {
-    "word": [
-      "address"
-    ],
-    "phonetic": "/əˈdres/",
-    "english_synonyms": [
-      "direct to"
-    ],
-    "english_explanations": [
-      "to write on a letter the name of the person it is sent to"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "写收件人；致函给",
-        "english": "to write on a letter the name of the person it is sent to",
-        "example": "\"Addressed to your head maid, Tyre. Tsk tsk. It seems your harem is far from peaceful.\""
-      }
-    ],
-    "roots": [
-      {
-        "root": "ad-",
-        "meaning": "朝向"
-      },
-      {
-        "root": "dress",
-        "meaning": "理顺；处理"
       }
     ]
   },
@@ -772,36 +372,6 @@
   },
   {
     "word": [
-      "signature"
-    ],
-    "phonetic": "/ˈsɪɡnətʃə/",
-    "english_synonyms": [
-      "autograph"
-    ],
-    "english_explanations": [
-      "a name written in its owner's own hand as a mark"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "签名",
-        "english": "a name written in its owner's own hand as a mark",
-        "example": "The letter bore no signature, but judged by its contents, nine times out of ten it was the work of those dear brother and sister of his."
-      }
-    ],
-    "roots": [
-      {
-        "root": "sign",
-        "meaning": "标记"
-      },
-      {
-        "root": "-ature",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "identical"
     ],
     "phonetic": "/aɪˈdentɪkl/",
@@ -832,27 +402,6 @@
       {
         "root": "-al",
         "meaning": "形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "skip"
-    ],
-    "phonetic": "/skɪp/",
-    "english_synonyms": [
-      "leave out",
-      "bypass"
-    ],
-    "english_explanations": [
-      "to not do or deal with something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "跳过；略过",
-        "english": "to not do or deal with something",
-        "example": "Standing on the shoulders of giants, he had skipped the entire Newcomen engine, Watt engine, improved engine route; his first test article was already a high-pressure engine with double connecting rods and a slide valve."
       }
     ]
   },
@@ -918,42 +467,11 @@
   },
   {
     "word": [
-      "examine"
-    ],
-    "phonetic": "/ɪɡˈzæmɪn/",
-    "english_synonyms": [
-      "inspect",
-      "study"
-    ],
-    "english_explanations": [
-      "to look at something closely and carefully"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "检查；审视",
-        "english": "to look at something closely and carefully",
-        "example": "Roland examined the joint closely and found the result exactly as he had imagined: a flawless, perfect weld."
-      }
-    ],
-    "roots": [
-      {
-        "root": "ex-",
-        "meaning": "出；完全"
-      },
-      {
-        "root": "amine",
-        "meaning": "称量；掂量"
-      }
-    ]
-  },
-  {
-    "word": [
       "rifle"
     ],
     "phonetic": "/ˈraɪfl/",
     "english_synonyms": [
-      "cut grooves in a gun"
+      "groove a barrel"
     ],
     "english_explanations": [
       "to cut spiral lines inside a gun barrel"
@@ -989,58 +507,6 @@
   },
   {
     "word": [
-      "hammer"
-    ],
-    "phonetic": "/ˈhæmə/",
-    "english_synonyms": [
-      "pound",
-      "strike"
-    ],
-    "english_explanations": [
-      "to hit something repeatedly with a heavy tool"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "锤打；敲打",
-        "english": "to hit something repeatedly with a heavy tool",
-        "example": "Making it involved nothing special: heat a long iron plate red-hot, set it into a grooved mold, and hammer it into shape blow by blow."
-      }
-    ]
-  },
-  {
-    "word": [
-      "workshop"
-    ],
-    "phonetic": "/ˈwɜːkʃɒp/",
-    "english_synonyms": [
-      "factory",
-      "work room"
-    ],
-    "english_explanations": [
-      "a room or building where things are made or repaired"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "车间；工场",
-        "english": "a room or building where things are made or repaired",
-        "example": "The other large parts were the same: they could be made as small pieces and joined afterward, so even a workshop as small as the smithy could turn out every part a steam engine required."
-      }
-    ],
-    "roots": [
-      {
-        "root": "work",
-        "meaning": "工作"
-      },
-      {
-        "root": "shop",
-        "meaning": "工场"
-      }
-    ]
-  },
-  {
-    "word": [
       "rod"
     ],
     "phonetic": "/rɒd/",
@@ -1057,27 +523,6 @@
         "meaning": "杆；杆件",
         "english": "a long thin straight bar, especially of metal",
         "example": "The two rods worked back and forth, spinning the wheel at speed, and as the fire rose the rotation quickly climbed to its peak."
-      }
-    ]
-  },
-  {
-    "word": [
-      "pile"
-    ],
-    "phonetic": "/paɪl/",
-    "english_synonyms": [
-      "heap",
-      "stack"
-    ],
-    "english_explanations": [
-      "things placed one on top of another"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "堆",
-        "english": "things placed one on top of another",
-        "example": "But how was a pile of iron lumps supposed to move?"
       }
     ]
   },
@@ -1104,47 +549,6 @@
   },
   {
     "word": [
-      "arrow"
-    ],
-    "phonetic": "/ˈærəʊ/",
-    "english_synonyms": [
-      "dart"
-    ],
-    "english_explanations": [
-      "a thin pointed stick shot from a bow"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "箭",
-        "english": "a thin pointed stick shot from a bow",
-        "example": "It needed no feeding, feared neither cold nor hunger, neither arrows nor blades."
-      }
-    ]
-  },
-  {
-    "word": [
-      "bend"
-    ],
-    "phonetic": "/bend/",
-    "english_synonyms": [
-      "bow",
-      "curve"
-    ],
-    "english_explanations": [
-      "to lean the body forward, or make something curved"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "弯身；使弯曲",
-        "english": "to lean the body forward, or make something curved",
-        "example": "Nightingale bent in a smiling curtsy."
-      }
-    ]
-  },
-  {
-    "word": [
       "witch"
     ],
     "phonetic": "/wɪtʃ/",
@@ -1160,26 +564,6 @@
         "meaning": "女巫",
         "english": "a woman with magic powers",
         "example": "The witch could not be exposed yet, and smithing was decidedly not his strong suit."
-      }
-    ]
-  },
-  {
-    "word": [
-      "hunger"
-    ],
-    "phonetic": "/ˈhʌŋɡə/",
-    "english_synonyms": [
-      "need for food"
-    ],
-    "english_explanations": [
-      "the feeling of needing to eat"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "饥饿",
-        "english": "the feeling of needing to eat",
-        "example": "It needed no feeding, feared neither cold nor hunger, neither arrows nor blades."
       }
     ]
   },
@@ -1284,27 +668,6 @@
       {
         "root": "-ation",
         "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "flame"
-    ],
-    "phonetic": "/fleɪm/",
-    "english_synonyms": [
-      "blaze",
-      "fire"
-    ],
-    "english_explanations": [
-      "burning gas seen as light"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "火焰",
-        "english": "burning gas seen as light",
-        "example": "\"Reduce the flame. Do the back side as well.\""
       }
     ]
   },
@@ -1425,37 +788,6 @@
   },
   {
     "word": [
-      "arrange"
-    ],
-    "phonetic": "/əˈreɪndʒ/",
-    "english_synonyms": [
-      "organize",
-      "set up"
-    ],
-    "english_explanations": [
-      "to plan or prepare the way something will be"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "安排；布置",
-        "english": "to plan or prepare the way something will be",
-        "example": "Coming to Border Town, he had simply promoted her to head maid to have her attend him personally, and her room was arranged next door."
-      }
-    ],
-    "roots": [
-      {
-        "root": "ar-",
-        "meaning": "朝向"
-      },
-      {
-        "root": "range",
-        "meaning": "排列"
-      }
-    ]
-  },
-  {
-    "word": [
       "cylinder"
     ],
     "phonetic": "/ˈsɪlɪndə/",
@@ -1524,27 +856,6 @@
         "meaning": "一扫；扫视",
         "english": "a quick pass of the eyes over something",
         "example": "He unrolled it gently and gave it two sweeps of the eyes."
-      }
-    ]
-  },
-  {
-    "word": [
-      "stir"
-    ],
-    "phonetic": "/stɜː/",
-    "english_synonyms": [
-      "agitate",
-      "whisk"
-    ],
-    "english_explanations": [
-      "to move a liquid or the air with a circular movement"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "搅动；搅起",
-        "english": "to move a liquid or the air with a circular movement",
-        "example": "The great iron wheel had cost him enormous effort to fit, and now it spun like a feather, so fast that standing beside it he could feel the wash of air it stirred against his face."
       }
     ]
   },
@@ -1623,36 +934,6 @@
   },
   {
     "word": [
-      "battlefield"
-    ],
-    "phonetic": "/ˈbætlfiːld/",
-    "english_synonyms": [
-      "combat zone"
-    ],
-    "english_explanations": [
-      "the place where a battle is fought"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "战场",
-        "english": "the place where a battle is fought",
-        "example": "Fit a ram to its front and it could run wild across a battlefield."
-      }
-    ],
-    "roots": [
-      {
-        "root": "battle",
-        "meaning": "战斗"
-      },
-      {
-        "root": "field",
-        "meaning": "场地"
-      }
-    ]
-  },
-  {
-    "word": [
       "gesture"
     ],
     "phonetic": "/ˈdʒestʃə/",
@@ -1684,37 +965,6 @@
   },
   {
     "word": [
-      "foolish"
-    ],
-    "phonetic": "/ˈfuːlɪʃ/",
-    "english_synonyms": [
-      "silly",
-      "unwise"
-    ],
-    "english_explanations": [
-      "not showing good sense; silly"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "愚蠢的",
-        "english": "not showing good sense; silly",
-        "example": "\"Your head maid is not that foolish. She meant to burn it the moment she finished reading. It just so happened I was standing right behind her while she read.\""
-      }
-    ],
-    "roots": [
-      {
-        "root": "fool",
-        "meaning": "傻子"
-      },
-      {
-        "root": "-ish",
-        "meaning": "形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "haul"
     ],
     "phonetic": "/hɔːl/",
@@ -1731,27 +981,6 @@
         "meaning": "拖运；运走",
         "english": "to pull or carry something heavy over a distance",
         "example": "Haul ore, drain water, smelt iron, forge metal."
-      }
-    ]
-  },
-  {
-    "word": [
-      "maid"
-    ],
-    "phonetic": "/meɪd/",
-    "english_synonyms": [
-      "house servant",
-      "domestic servant"
-    ],
-    "english_explanations": [
-      "a female servant working in a house"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "女仆",
-        "english": "a female servant working in a house",
-        "example": "\"Your head maid is not that foolish. She meant to burn it the moment she finished reading. It just so happened I was standing right behind her while she read.\""
       }
     ]
   },
@@ -1783,37 +1012,6 @@
       {
         "root": "-ate",
         "meaning": "动词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "afterward"
-    ],
-    "phonetic": "/ˈɑːftəwəd/",
-    "english_synonyms": [
-      "later",
-      "thereafter"
-    ],
-    "english_explanations": [
-      "at a later time"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adv.",
-        "meaning": "之后；后来",
-        "english": "at a later time",
-        "example": "The other large parts were the same: they could be made as small pieces and joined afterward, so even a workshop as small as the smithy could turn out every part a steam engine required."
-      }
-    ],
-    "roots": [
-      {
-        "root": "after",
-        "meaning": "在…之后"
-      },
-      {
-        "root": "-ward",
-        "meaning": "朝向"
       }
     ]
   },
@@ -1990,7 +1188,7 @@
         "pos": "adj.",
         "meaning": "极好的；辉煌的",
         "english": "very good, grand, or beautiful",
-        "example": "Simply splendid,\" Roland said admiringly."
+        "example": "\"Very good, Miss Anna. Simply splendid,\" Roland said admiringly."
       }
     ],
     "roots": [
@@ -2042,7 +1240,7 @@
         "pos": "n.",
         "meaning": "谣言",
         "english": "information that spreads without being confirmed",
-        "example": "\"So the rumors outside truly cannot be trusted. They say the Fourth Prince is an unlearned boor with a foul temper, yet in truth he is not one whit behind the masters of the court. Are these drawings the design of that iron furnace? You call it a... steam engine, is it?\""
+        "example": "\"So the rumors outside truly cannot be trusted."
       }
     ]
   },
@@ -2127,26 +1325,6 @@
         "meaning": "轰鸣；咆哮声",
         "english": "a very loud, deep sound",
         "example": "The machine let out a piercing roar, its exhaust huffing puffs of white steam; it carried the air of a thing nothing could hold back."
-      }
-    ]
-  },
-  {
-    "word": [
-      "feather"
-    ],
-    "phonetic": "/ˈfeðə/",
-    "english_synonyms": [
-      "plume"
-    ],
-    "english_explanations": [
-      "one of the light things that cover a bird's body"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "羽毛",
-        "english": "one of the light things that cover a bird's body",
-        "example": "The great iron wheel had cost him enormous effort to fit, and now it spun like a feather, so fast that standing beside it he could feel the wash of air it stirred against his face."
       }
     ]
   },
@@ -2246,26 +1424,6 @@
   },
   {
     "word": [
-      "pigeon"
-    ],
-    "phonetic": "/ˈpɪdʒɪn/",
-    "english_synonyms": [
-      "dove"
-    ],
-    "english_explanations": [
-      "a grey bird common in towns"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "鸽子",
-        "english": "a grey bird common in towns",
-        "example": "\"A secret letter sent by carrier pigeon,\" Nightingale said in a tone of mockery."
-      }
-    ]
-  },
-  {
-    "word": [
       "flawless"
     ],
     "phonetic": "/ˈflɔːləs/",
@@ -2313,37 +1471,6 @@
         "meaning": "堆；一堆",
         "english": "a rough pile of things",
         "example": "That could mean only one thing: the strength of this heap of iron before him had reached an astonishing level."
-      }
-    ]
-  },
-  {
-    "word": [
-      "invent"
-    ],
-    "phonetic": "/ɪnˈvent/",
-    "english_synonyms": [
-      "create",
-      "devise"
-    ],
-    "english_explanations": [
-      "to make or think of something that did not exist before"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "发明",
-        "english": "to make or think of something that did not exist before",
-        "example": "In fact, before welding was invented, people could only join small parts with bolts or rivets, and the inside of a cylinder had to be perfectly smooth, which no conventional joint could achieve."
-      }
-    ],
-    "roots": [
-      {
-        "root": "in-",
-        "meaning": "进入； upon"
-      },
-      {
-        "root": "vent",
-        "meaning": "来到；想出"
       }
     ]
   },
@@ -2451,36 +1578,6 @@
   },
   {
     "word": [
-      "outward"
-    ],
-    "phonetic": "/ˈaʊtwəd/",
-    "english_synonyms": [
-      "away from the centre"
-    ],
-    "english_explanations": [
-      "toward the outside"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adv.",
-        "meaning": "向外",
-        "english": "toward the outside",
-        "example": "The piston began driving the connecting rod outward, and at the top of its travel a second rod pulled the slide valve, letting steam push the piston back in."
-      }
-    ],
-    "roots": [
-      {
-        "root": "out",
-        "meaning": "外"
-      },
-      {
-        "root": "-ward",
-        "meaning": "朝向"
-      }
-    ]
-  },
-  {
-    "word": [
       "robe"
     ],
     "phonetic": "/rəʊb/",
@@ -2506,7 +1603,7 @@
     ],
     "phonetic": "/ˈpɪstən/",
     "english_synonyms": [
-      "sliding part of an engine"
+      "sliding engine part"
     ],
     "english_explanations": [
       "a plate that slides inside an engine's cylinder, pushed by steam"
@@ -2647,37 +1744,6 @@
   },
   {
     "word": [
-      "oversized"
-    ],
-    "phonetic": "/ˈəʊvəsaɪzd/",
-    "english_synonyms": [
-      "extra large",
-      "bigger than usual"
-    ],
-    "english_explanations": [
-      "larger than the usual size"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "过大的",
-        "english": "larger than the usual size",
-        "example": "Simply put, it was an oversized kettle."
-      }
-    ],
-    "roots": [
-      {
-        "root": "over-",
-        "meaning": "过度"
-      },
-      {
-        "root": "sized",
-        "meaning": "有…尺寸的"
-      }
-    ]
-  },
-  {
-    "word": [
       "troublesome"
     ],
     "phonetic": "/ˈtrʌblsəm/",
@@ -2724,7 +1790,7 @@
         "pos": "v.",
         "meaning": "焊接",
         "english": "to join metal pieces by melting the edges together",
-        "example": "All Roland had to do was design four plates of identical size in advance, have the smithy cast and grind them, fix the shape with right-angle braces, and have Anna weld them into a square cylinder of very high rigidity."
+        "example": "The two plates met at ninety degrees, welded firmly together."
       },
       {
         "pos": "n.",
@@ -3046,36 +2112,6 @@
   },
   {
     "word": [
-      "firewood"
-    ],
-    "phonetic": "/ˈfaɪəwʊd/",
-    "english_synonyms": [
-      "wood for burning"
-    ],
-    "english_explanations": [
-      "wood cut to be burnt"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "柴火",
-        "english": "wood cut to be burnt",
-        "example": "Roland poured a bucket of water into the steam chamber and had Anna light the firewood."
-      }
-    ],
-    "roots": [
-      {
-        "root": "fire",
-        "meaning": "火"
-      },
-      {
-        "root": "wood",
-        "meaning": "木头"
-      }
-    ]
-  },
-  {
-    "word": [
       "whit"
     ],
     "phonetic": "/wɪt/",
@@ -3133,16 +2169,6 @@
         "meaning": "剧变；动荡",
         "english": "a big, sudden change or disturbance",
         "example": "It said the last failure had greatly displeased their master, that the next move was to be made while Longsong Stronghold was in upheaval, and that another failure would not be tolerated."
-      }
-    ],
-    "roots": [
-      {
-        "root": "up",
-        "meaning": "向上"
-      },
-      {
-        "root": "heaval",
-        "meaning": "举起（heave 的名词化）"
       }
     ]
   },
@@ -3298,7 +2324,7 @@
         "pos": "adj.",
         "meaning": "茫然的；恍惚的",
         "english": "unable to think clearly, especially after a shock",
-        "example": "Anna asked, dazed. The Chief Knight's face was full of disbelief."
+        "example": "\"So this is the power you spoke of... hidden within nature?\" Anna asked, dazed."
       }
     ],
     "roots": [
@@ -3464,7 +2490,7 @@
         "pos": "v.",
         "meaning": "嘀咕；低声说",
         "english": "to speak in a low voice that is hard to hear",
-        "example": "Carter muttered. When the cylinder filled with steam, the sight that thrilled Roland appeared."
+        "example": "\"Isn't this just boiling water? Turns out it really is a furnace.\" Carter muttered."
       }
     ]
   },
@@ -3485,36 +2511,6 @@
         "meaning": "铆钉",
         "english": "a short metal pin used to join two plates",
         "example": "In fact, before welding was invented, people could only join small parts with bolts or rivets, and the inside of a cylinder had to be perfectly smooth, which no conventional joint could achieve."
-      }
-    ]
-  },
-  {
-    "word": [
-      "fingertip"
-    ],
-    "phonetic": "/ˈfɪŋɡətɪp/",
-    "english_synonyms": [
-      "end of the finger"
-    ],
-    "english_explanations": [
-      "the very end of a finger"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "指尖",
-        "english": "the very end of a finger",
-        "example": "Flame spurted from her fingertip, and the joint melted at a speed visible to the naked eye."
-      }
-    ],
-    "roots": [
-      {
-        "root": "finger",
-        "meaning": "手指"
-      },
-      {
-        "root": "tip",
-        "meaning": "尖端"
       }
     ]
   },
@@ -3611,37 +2607,6 @@
       {
         "root": "-ed",
         "meaning": "形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "unroll"
-    ],
-    "phonetic": "/ʌnˈrəʊl/",
-    "english_synonyms": [
-      "open out",
-      "spread out"
-    ],
-    "english_explanations": [
-      "to open something that was rolled up"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "展开；摊开",
-        "english": "to open something that was rolled up",
-        "example": "He unrolled it gently and gave it two sweeps of the eyes."
-      }
-    ],
-    "roots": [
-      {
-        "root": "un-",
-        "meaning": "反向；解开"
-      },
-      {
-        "root": "roll",
-        "meaning": "卷"
       }
     ]
   },
@@ -3815,7 +2780,7 @@
         "pos": "adj.",
         "meaning": "困惑的；不知所措的",
         "english": "confused because you cannot understand something",
-        "example": "Anna repeated, bewildered. \"Right."
+        "example": "\"Cylinder?\" Anna repeated, bewildered."
       }
     ],
     "roots": [
@@ -3876,7 +2841,7 @@
       "His Highness"
     ],
     "english_synonyms": [
-      "formal way to refer to royalty"
+      "royal form of address"
     ],
     "english_explanations": [
       "a formal way of speaking about a royal person"
@@ -3914,7 +2879,8 @@
       "Fourth Prince"
     ],
     "english_synonyms": [
-      "royal title of the number-four son"
+      "the king's son",
+      "royal title"
     ],
     "english_explanations": [
       "the title of the king's son who is number four in birth order"
@@ -3952,7 +2918,7 @@
       "connecting rod"
     ],
     "english_synonyms": [
-      "rod linking the piston to the wheel"
+      "piston linkage"
     ],
     "english_explanations": [
       "a rod that joins the piston of an engine to the wheel, passing on its movement"
@@ -4045,49 +3011,10 @@
   },
   {
     "word": [
-      "back and forth"
-    ],
-    "english_synonyms": [
-      "to and fro"
-    ],
-    "english_explanations": [
-      "moving first in one direction and then in the opposite one"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "来回地；反复地",
-        "english": "moving first in one direction and then in the opposite one",
-        "example": "The two rods worked back and forth, spinning the wheel at speed, and as the fire rose the rotation quickly climbed to its peak."
-      }
-    ]
-  },
-  {
-    "word": [
-      "at speed"
-    ],
-    "english_synonyms": [
-      "very fast",
-      "rapidly"
-    ],
-    "english_explanations": [
-      "moving very quickly"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "高速地；飞快地",
-        "english": "moving very quickly",
-        "example": "The two rods worked back and forth, spinning the wheel at speed, and as the fire rose the rotation quickly climbed to its peak."
-      }
-    ]
-  },
-  {
-    "word": [
       "blow by blow"
     ],
     "english_synonyms": [
-      "one stroke at a time"
+      "stroke by stroke"
     ],
     "english_explanations": [
       "with one hit or strike after another"
@@ -4162,30 +3089,10 @@
   },
   {
     "word": [
-      "it just so happened"
-    ],
-    "english_synonyms": [
-      "by chance",
-      "as luck would have it"
-    ],
-    "english_explanations": [
-      "used to say that something took place by chance"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "碰巧；恰好",
-        "english": "used to say that something took place by chance",
-        "example": "\"Your head maid is not that foolish. She meant to burn it the moment she finished reading. It just so happened I was standing right behind her while she read.\""
-      }
-    ]
-  },
-  {
-    "word": [
       "as if nothing were the matter"
     ],
     "english_synonyms": [
-      "as though all were normal",
+      "feigning normality",
       "showing no concern"
     ],
     "english_explanations": [
@@ -4256,45 +3163,6 @@
         "meaning": "提前；预先",
         "english": "before something happens or is needed",
         "example": "All Roland had to do was design four plates of identical size in advance, have the smithy cast and grind them, fix the shape with right-angle braces, and have Anna weld them into a square cylinder of very high rigidity."
-      }
-    ]
-  },
-  {
-    "word": [
-      "a quarter of an hour"
-    ],
-    "english_synonyms": [
-      "fifteen minutes"
-    ],
-    "english_explanations": [
-      "a period of fifteen minutes"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "一刻钟",
-        "english": "a period of fifteen minutes",
-        "example": "A quarter of an hour or so later, the water boiled and churned with a rumble."
-      }
-    ]
-  },
-  {
-    "word": [
-      "play its part"
-    ],
-    "english_synonyms": [
-      "contribute",
-      "serve a role"
-    ],
-    "english_explanations": [
-      "to do the job that is needed in a situation"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "发挥作用",
-        "english": "to do the job that is needed in a situation",
-        "example": "\"A great deal. Haul ore, drain water, smelt iron, forge metal. Anywhere great strength is needed, it can play its part.\""
       }
     ]
   },

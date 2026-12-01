@@ -852,7 +852,7 @@
         "pos": "n.",
         "meaning": "猎物；受害者",
         "english": "an animal hunted and killed by another for food",
-        "example": "An unbroken line of obstacles herds the prey toward a chosen point and finally packs it into the defense zone we have prepared.\""
+        "example": "An ordinary trap hides itself to catch its prey; I intend the opposite."
       }
     ]
   },
@@ -894,7 +894,7 @@
         "pos": "n.",
         "meaning": "尺（中国市制长度单位）",
         "english": "a traditional unit of length, about one third of a meter",
-        "example": "\"Then that settles it. The stretch from the Redwater River to the foot of the North Slope runs nearly eighteen hundred chi (six hundred meters), but we can lure them into attacking a specific area.\""
+        "example": "But Your Highness, this would crowd every demonic beast into these six hundred chi."
       }
     ]
   },
@@ -1301,27 +1301,6 @@
   },
   {
     "word": [
-      "guide"
-    ],
-    "phonetic": "/ɡaɪd/",
-    "english_synonyms": [
-      "lead",
-      "steer"
-    ],
-    "english_explanations": [
-      "to show the way or direct the movement of"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "引导；带领",
-        "english": "to show the way or direct the movement of",
-        "example": "\"Guiding them is no problem. Wolf-kind shuns water, boar-kind fear light, and every other beast has habits of its own. But Your Highness, this would crowd every demonic beast into these six hundred chi. Is that not too dangerous?\""
-      }
-    ]
-  },
-  {
-    "word": [
       "spear"
     ],
     "phonetic": "/spɪə/",
@@ -1431,7 +1410,7 @@
         "pos": "n.",
         "meaning": "木炭",
         "english": "a black fuel made from burnt wood",
-        "example": "The snow powder of this era was an inferior product: six parts charcoal in ten, two parts sulfur and saltpeter, and the last two parts full of strange additions: mercury, butter, honey, and the like."
+        "example": "The materials were easy to come by, and once you knew the best ratio, sulfur, charcoal, saltpeter at 1 to 1.5 to 7.5, you could make it."
       }
     ],
     "roots": [
@@ -1503,7 +1482,7 @@
     ],
     "phonetic": "/ˌaʊtˈsaɪdə/",
     "english_synonyms": [
-      "person excluded from a group",
+      "non-member",
       "unknown quantity"
     ],
     "english_explanations": [
@@ -1705,7 +1684,7 @@
         "pos": "n.",
         "meaning": "硫磺",
         "english": "a pale yellow element that burns with a strong smell",
-        "example": "The snow powder of this era was an inferior product: six parts charcoal in ten, two parts sulfur and saltpeter, and the last two parts full of strange additions: mercury, butter, honey, and the like."
+        "example": "The materials were easy to come by, and once you knew the best ratio, sulfur, charcoal, saltpeter at 1 to 1.5 to 7.5, you could make it."
       }
     ]
   },
@@ -2032,7 +2011,7 @@
         "pos": "n.",
         "meaning": "窑；炉",
         "english": "a special oven for baking or hardening materials with heat",
-        "example": "Do well.\" * * * Behind the kiln house, Roland had put up a new single-story workroom for making snow powder — that is, gunpowder."
+        "example": "Behind the kiln house, Roland had put up a new single-story workroom for making snow powder — that is, gunpowder."
       }
     ]
   },
@@ -2316,7 +2295,7 @@
         "pos": "n.",
         "meaning": "工作间",
         "english": "a room set aside for practical work",
-        "example": "Do well.\" * * * Behind the kiln house, Roland had put up a new single-story workroom for making snow powder — that is, gunpowder."
+        "example": "Behind the kiln house, Roland had put up a new single-story workroom for making snow powder — that is, gunpowder."
       }
     ],
     "roots": [
@@ -2394,35 +2373,119 @@
   },
   {
     "word": [
-      "transmigrator"
+      "sigh"
     ],
-    "phonetic": "/trænzˈmaɪɡreɪtə/",
+    "phonetic": "/saɪ/",
     "english_synonyms": [
-      "one who crosses between worlds"
+      "exhale wearily",
+      "draw a long breath"
     ],
     "english_explanations": [
-      "a person said to pass from one world or life into another"
+      "to let out a long, deep breath showing sadness or tiredness"
     ],
     "chinese_translations": [
       {
-        "pos": "n.",
-        "meaning": "穿越（异世界）者",
-        "english": "a person said to pass from one world or life into another",
-        "example": "Gunpowder was the must-have kingdom-building artifact for any transmigrator."
+        "pos": "v.",
+        "meaning": "叹气；叹息",
+        "english": "to let out a long, deep breath showing sadness or tiredness",
+        "example": "Roland sighed inwardly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "inwardly"
+    ],
+    "phonetic": "/ˈɪnwədli/",
+    "english_synonyms": [
+      "internally",
+      "deep down"
+    ],
+    "english_explanations": [
+      "inside one's mind; not shown outwardly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "在心里；暗自",
+        "english": "inside one's mind; not shown outwardly",
+        "example": "Roland sighed inwardly."
       }
     ],
     "roots": [
       {
-        "root": "trans",
-        "meaning": "越过；转移"
+        "root": "in",
+        "meaning": "向内"
       },
       {
-        "root": "migr",
-        "meaning": "迁移"
+        "root": "ward",
+        "meaning": "朝向（方向）"
       },
       {
-        "root": "ator",
-        "meaning": "做…的人"
+        "root": "ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "leap"
+    ],
+    "phonetic": "/liːp/",
+    "english_synonyms": [
+      "spring",
+      "bound",
+      "jump"
+    ],
+    "english_explanations": [
+      "to jump high into the air, or (of a heart) to jolt with a sudden strong feeling"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "跳；跳跃；（心）猛地一跳",
+        "english": "to jump high into the air, or (of a heart) to jolt with a sudden strong feeling",
+        "example": "Fanna's heart leapt."
+      }
+    ]
+  },
+  {
+    "word": [
+      "evidently"
+    ],
+    "phonetic": "/ˈevɪdəntli/",
+    "english_synonyms": [
+      "obviously",
+      "plainly",
+      "apparently"
+    ],
+    "english_explanations": [
+      "judging by what is seen or known; clearly so"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "显然；明显地",
+        "english": "judging by what is seen or known; clearly so",
+        "example": "Evidently the truth."
+      }
+    ],
+    "roots": [
+      {
+        "root": "e",
+        "meaning": "出自（ex-的变体）"
+      },
+      {
+        "root": "vid",
+        "meaning": "看"
+      },
+      {
+        "root": "ent",
+        "meaning": "形容词后缀"
+      },
+      {
+        "root": "ly",
+        "meaning": "副词后缀"
       }
     ]
   },
@@ -2431,7 +2494,7 @@
       "Your Highness"
     ],
     "english_synonyms": [
-      "form of address to royalty"
+      "royal form of address"
     ],
     "english_explanations": [
       "a respectful way of speaking to a prince or princess"
@@ -2441,7 +2504,7 @@
         "pos": "phrase",
         "meaning": "殿下（对王室成员的尊称）",
         "english": "a respectful way of speaking to a prince or princess",
-        "example": "Fanna, Your Highness.\" \"I will propose to my Chief Knight that you be made deputy of the spear squad, Mr."
+        "example": "\"Fa... Fanna, Your Highness.\""
       }
     ]
   },
@@ -2460,7 +2523,7 @@
         "pos": "phrase",
         "meaning": "殿下（他称）",
         "english": "a respectful way of referring to a prince or king",
-        "example": "Gunpowder \"Up, all of you, His Highness the Fourth Prince is here.\""
+        "example": "\"Up, all of you, His Highness the Fourth Prince is here.\""
       }
     ]
   },
@@ -2469,8 +2532,7 @@
       "Chief Knight"
     ],
     "english_synonyms": [
-      "top military aide",
-      "head of the royal guard"
+      "royal guard commander"
     ],
     "english_explanations": [
       "a prince's leading officer who commands the royal guards"

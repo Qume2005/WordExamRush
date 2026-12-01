@@ -353,7 +353,7 @@
         "pos": "n.",
         "meaning": "粉末；药粉",
         "english": "a dry substance made of many tiny grains",
-        "example": "Alchemists regularly mixed a substance called snow powder, used for salutes at court celebrations."
+        "example": "Its manufacture was no harder than a matchlock's: priming powder behind, a lead ball down the front, a rate of fire approaching three rounds a minute, more than enough against mutated beasts with no intellect worth the name."
       }
     ]
   },
@@ -962,7 +962,7 @@
         "pos": "v.",
         "meaning": "探问；试探",
         "english": "to ask questions in order to find out hidden information",
-        "example": "So he asked, probing: \"Does the Witch Cooperation Association do anything besides seek the Holy Mountain?"
+        "example": "So he asked, probing: \"Does the Witch Cooperation Association do anything besides seek the Holy Mountain? Does it train killers as well?\""
       }
     ]
   },
@@ -1772,7 +1772,7 @@
         "pos": "v.",
         "meaning": "处理掉；清除",
         "english": "to get rid of something",
-        "example": "\"You've been rising later and later, so I saw the breakfast was going to sit there regardless and helped dispose of a little of it. Your Highness,\""
+        "example": "You've been rising later and later, so I saw the breakfast was going to sit there regardless and helped dispose of a little of it."
       }
     ],
     "roots": [
@@ -2690,7 +2690,7 @@
         "pos": "adv.",
         "meaning": "不顾一切地；不管怎样",
         "english": "without paying attention to what may happen; anyway",
-        "example": "\"You've been rising later and later, so I saw the breakfast was going to sit there regardless and helped dispose of a little of it. Your Highness,\""
+        "example": "You've been rising later and later, so I saw the breakfast was going to sit there regardless and helped dispose of a little of it."
       }
     ],
     "roots": [
@@ -2991,6 +2991,26 @@
         "meaning": "甚至连…都没有",
         "english": "not even the smallest bit of something",
         "example": "\"Leaving without so much as a word,\" he muttered."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sigh"
+    ],
+    "phonetic": "/saɪ/",
+    "english_synonyms": [
+      "breathe out deeply"
+    ],
+    "english_explanations": [
+      "to let out a long, deep breath, showing sadness, tiredness, or relief"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "叹气；叹息",
+        "english": "to let out a long, deep breath, showing sadness, tiredness, or relief",
+        "example": "He sighed inwardly."
       }
     ]
   }
