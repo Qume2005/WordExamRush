@@ -1,0 +1,2856 @@
+[
+  {
+    "word": [
+      "ache"
+    ],
+    "phonetic": "/eɪk/",
+    "english_synonyms": [
+      "throb",
+      "smart"
+    ],
+    "english_explanations": [
+      "to suffer a continuous, dull pain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "疼痛；隐痛",
+        "english": "to suffer a continuous, dull pain",
+        "example": "The molten steel rose bit by bit, and the stockpiled ingots dwindled fast, and watching them go made Roland's heart ache a little."
+      }
+    ]
+  },
+  {
+    "word": [
+      "adjust"
+    ],
+    "phonetic": "/əˈdʒʌst/",
+    "english_synonyms": [
+      "adapt",
+      "modify",
+      "tune"
+    ],
+    "english_explanations": [
+      "to change something slightly to make it better suited"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "调整；调节",
+        "english": "to change something slightly to make it better suited",
+        "example": "If the test firing proved unsatisfactory, he could adjust it later."
+      }
+    ]
+  },
+  {
+    "word": [
+      "antique"
+    ],
+    "phonetic": "/ænˈtiːk/",
+    "english_synonyms": [
+      "ancient",
+      "age-old"
+    ],
+    "english_explanations": [
+      "belonging to an earlier, long past period"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "古老的；古时的",
+        "english": "belonging to an earlier, long past period",
+        "example": "As for length, he knew cannons had their caliber-to-length ratios, but all he could call to mind were those of battleship and main battle tank guns; of antique muzzle-loaders he honestly had no idea."
+      }
+    ]
+  },
+  {
+    "word": [
+      "at a glance"
+    ],
+    "english_synonyms": [
+      "with one quick look"
+    ],
+    "english_explanations": [
+      "when something is seen or judged quickly and briefly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一看之下；一眼看去",
+        "english": "when something is seen or judged quickly and briefly",
+        "example": "In looks it differed greatly from an ordinary spiral drill; at a glance it was simply a blunt-tipped iron rod."
+      }
+    ]
+  },
+  {
+    "word": [
+      "barrel"
+    ],
+    "phonetic": "/ˈbærəl/",
+    "english_synonyms": [
+      "tube",
+      "pipe"
+    ],
+    "english_explanations": [
+      "the metal tube of a gun through which the shot leaves"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "炮管；枪管",
+        "english": "the metal tube of a gun through which the shot leaves",
+        "example": "A shorter barrel meant lighter weight and less material spent, so Roland waved his hand and settled on one and a half meters."
+      }
+    ]
+  },
+  {
+    "word": [
+      "battleship"
+    ],
+    "phonetic": "/ˈbætlʃɪp/",
+    "english_synonyms": [
+      "dreadnought",
+      "ironclad"
+    ],
+    "english_explanations": [
+      "the largest class of heavily armed warship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "战列舰",
+        "english": "the largest class of heavily armed warship",
+        "example": "As for length, he knew cannons had their caliber-to-length ratios, but all he could call to mind were those of battleship and main battle tank guns; of antique muzzle-loaders he honestly had no idea."
+      }
+    ],
+    "roots": [
+      {
+        "root": "battle",
+        "meaning": "战斗"
+      },
+      {
+        "root": "ship",
+        "meaning": "船"
+      }
+    ]
+  },
+  {
+    "word": [
+      "beforehand"
+    ],
+    "phonetic": "/bɪˈfɔːhænd/",
+    "english_synonyms": [
+      "in advance",
+      "ahead of time"
+    ],
+    "english_explanations": [
+      "earlier, before something happens"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "事先；预先",
+        "english": "earlier, before something happens",
+        "example": "To spare the witch's eyes, Roland had even set up a support beside the hole: she needed only fix her position beforehand and rest her arm on the padded support, and she did not have to watch the steel to know whether it was flowing in."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bit by bit"
+    ],
+    "english_synonyms": [
+      "gradually",
+      "little by little"
+    ],
+    "english_explanations": [
+      "a small amount at a time; step by step"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一点一点地；逐渐地",
+        "english": "a small amount at a time; step by step",
+        "example": "The molten steel rose bit by bit, and the stockpiled ingots dwindled fast, and watching them go made Roland's heart ache a little."
+      }
+    ]
+  },
+  {
+    "word": [
+      "blank"
+    ],
+    "phonetic": "/blæŋk/",
+    "english_synonyms": [
+      "rough form",
+      "unworked piece"
+    ],
+    "english_explanations": [
+      "a rough piece of metal shaped ready for later machining"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "坯件；毛坯",
+        "english": "a rough piece of metal shaped ready for later machining",
+        "example": "These holes were the molds Roland meant to cast his barrel blanks in."
+      }
+    ]
+  },
+  {
+    "word": [
+      "blast"
+    ],
+    "phonetic": "/blɑːst/",
+    "english_synonyms": [
+      "gust",
+      "current of air"
+    ],
+    "english_explanations": [
+      "a strong current of air driven into a fire or furnace"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "鼓风；一阵强风",
+        "english": "a strong current of air driven into a fire or furnace",
+        "example": "How long before he could raise a cluster of chimneys and blast furnaces on his own lands and smelt steel beyond anything he could use up?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "breech"
+    ],
+    "phonetic": "/briːtʃ/",
+    "english_synonyms": [
+      "rear end",
+      "back end"
+    ],
+    "english_explanations": [
+      "the rear part of a gun, where the charge is placed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "后膛；尾部",
+        "english": "the rear part of a gun, where the charge is placed",
+        "example": "The inner diameter was about twenty centimeters at the forward end, widening to twenty-six at the breech."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bronze"
+    ],
+    "phonetic": "/brɒnz/",
+    "english_synonyms": [
+      "copper-tin alloy"
+    ],
+    "english_explanations": [
+      "a hard brown metal made from copper mixed with tin"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "青铜",
+        "english": "a hard brown metal made from copper mixed with tin",
+        "example": "Compared with cast iron or bronze barrels, a cast steel barrel obviously had far greater strength."
+      }
+    ]
+  },
+  {
+    "word": [
+      "burst"
+    ],
+    "phonetic": "/bɜːst/",
+    "english_synonyms": [
+      "explode",
+      "rupture"
+    ],
+    "english_explanations": [
+      "to break open suddenly, especially from pressure inside"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "爆裂；炸裂",
+        "english": "to break open suddenly, especially from pressure inside",
+        "example": "Even if the dimensions were off, the gun would not easily burst."
+      }
+    ]
+  },
+  {
+    "word": [
+      "caliber"
+    ],
+    "phonetic": "/ˈkælɪbə/",
+    "english_synonyms": [
+      "bore width",
+      "gauge"
+    ],
+    "english_explanations": [
+      "the internal width of a gun's tube"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "口径",
+        "english": "the internal width of a gun's tube",
+        "example": "True to the creed that caliber is justice, he had naturally chosen the twelve-pounder, the gun with the bigger bore and the thicker barrel."
+      }
+    ]
+  },
+  {
+    "word": [
+      "call to mind"
+    ],
+    "english_synonyms": [
+      "recall",
+      "remember"
+    ],
+    "english_explanations": [
+      "to bring something back into one's memory"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "想起；记起",
+        "english": "to bring something back into one's memory",
+        "example": "As for length, he knew cannons had their caliber-to-length ratios, but all he could call to mind were those of battleship and main battle tank guns; of antique muzzle-loaders he honestly had no idea."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cannon"
+    ],
+    "phonetic": "/ˈkænən/",
+    "english_synonyms": [
+      "artillery piece",
+      "big gun"
+    ],
+    "english_explanations": [
+      "a large, heavy gun that fires solid metal shot"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "加农炮；火炮",
+        "english": "a large, heavy gun that fires solid metal shot",
+        "example": "When cannon were first invented, they had been built by winding iron strips around a wooden core, sealing the joints with iron filings, reinforcing all with iron hoops, and finally burning the core out of the bore, much like a cask for storage."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cannonball"
+    ],
+    "phonetic": "/ˈkænənbɔːl/",
+    "english_synonyms": [
+      "solid shot",
+      "round shot"
+    ],
+    "english_explanations": [
+      "a solid metal ball fired from a heavy gun"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "炮弹",
+        "english": "a solid metal ball fired from a heavy gun",
+        "example": "Every dimension of the holes had been worked out from the cannonball."
+      }
+    ]
+  },
+  {
+    "word": [
+      "carriage"
+    ],
+    "phonetic": "/ˈkærɪdʒ/",
+    "english_synonyms": [
+      "carrying frame",
+      "moving mount"
+    ],
+    "english_explanations": [
+      "the moving part of a machine that carries and positions a tool or load"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "滑架；刀架",
+        "english": "the moving part of a machine that carries and positions a tool or load",
+        "example": "The Chief Knight pushed the sliding carriage to control how deep the blank met the bar, and when the cutter's tip touched the barrel, the screech that burst out drowned the roar of the steam engine at once."
+      }
+    ],
+    "roots": [
+      {
+        "root": "carr",
+        "meaning": "车；运"
+      },
+      {
+        "root": "-iage",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "carry off"
+    ],
+    "english_synonyms": [
+      "take away",
+      "remove"
+    ],
+    "english_explanations": [
+      "to take something away from where it was"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "带走；运走",
+        "english": "to take something away from where it was",
+        "example": "The only difference was a notch knocked into the tip to carry off the metal shavings."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cask"
+    ],
+    "phonetic": "/kɑːsk/",
+    "english_synonyms": [
+      "keg",
+      "barrel-like container"
+    ],
+    "english_explanations": [
+      "a round wooden container for storing liquids or goods"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "木桶；圆桶",
+        "english": "a round wooden container for storing liquids or goods",
+        "example": "When cannon were first invented, they had been built by winding iron strips around a wooden core, sealing the joints with iron filings, reinforcing all with iron hoops, and finally burning the core out of the bore, much like a cask for storage."
+      }
+    ]
+  },
+  {
+    "word": [
+      "casting"
+    ],
+    "phonetic": "/ˈkɑːstɪŋ/",
+    "english_synonyms": [
+      "moulding",
+      "foundry work"
+    ],
+    "english_explanations": [
+      "the process of pouring liquid metal into a shaped container to set"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "铸造；浇铸",
+        "english": "the process of pouring liquid metal into a shaped container to set",
+        "example": "The powder chamber lay pointing down so the casting would get the better barrel wall: the higher up the mold, the more dross and bubbles the metal carried."
+      }
+    ],
+    "roots": [
+      {
+        "root": "cast",
+        "meaning": "浇铸；铸造"
+      },
+      {
+        "root": "-ing",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "Chief Knight"
+    ],
+    "english_synonyms": [
+      "senior commander",
+      "head officer"
+    ],
+    "english_explanations": [
+      "the highest-ranking officer of a noble's armed household, leading the warriors"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "首席骑士；骑士统领",
+        "english": "the highest-ranking officer of a noble's armed household, leading the warriors",
+        "example": "For the journey the Prince ordered Carter and two knights to stand guard over them the whole way, which struck the Chief Knight as rather pointless."
+      }
+    ]
+  },
+  {
+    "word": [
+      "chubby"
+    ],
+    "phonetic": "/ˈtʃʌbi/",
+    "english_synonyms": [
+      "plump",
+      "pudgy"
+    ],
+    "english_explanations": [
+      "round and slightly fat, in a pleasant way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "圆胖的；丰腴的",
+        "english": "round and slightly fat, in a pleasant way",
+        "example": "By then the pair of chubby solid steel rods had taken on a deep grey sheen, giving off a heavy metallic luster."
+      }
+    ]
+  },
+  {
+    "word": [
+      "circular"
+    ],
+    "phonetic": "/ˈsɜːkjələ/",
+    "english_synonyms": [
+      "round",
+      "ring-shaped"
+    ],
+    "english_explanations": [
+      "shaped like a circle; round"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "圆形的；环形的",
+        "english": "shaped like a circle; round",
+        "example": "Two deep holes had been dug into the yard's floor, each circular, narrower at the top and wider at the bottom."
+      }
+    ],
+    "roots": [
+      {
+        "root": "circ",
+        "meaning": "圆；环"
+      },
+      {
+        "root": "-ular",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "clay"
+    ],
+    "phonetic": "/kleɪ/",
+    "english_synonyms": [
+      "potter's earth",
+      "sticky earth"
+    ],
+    "english_explanations": [
+      "heavy sticky soil used for bricks, pottery and furnace linings"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "黏土；泥土",
+        "english": "heavy sticky soil used for bricks, pottery and furnace linings",
+        "example": "Anna had already baked their inner walls, sintering the surface clay into a single body, as though each hole had grown a shell."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cluster"
+    ],
+    "phonetic": "/ˈklʌstə/",
+    "english_synonyms": [
+      "bunch",
+      "clump",
+      "group"
+    ],
+    "english_explanations": [
+      "a number of similar things gathered closely together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一簇；一组",
+        "english": "a number of similar things gathered closely together",
+        "example": "How long before he could raise a cluster of chimneys and blast furnaces on his own lands and smelt steel beyond anything he could use up?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "collar"
+    ],
+    "phonetic": "/ˈkɒlə/",
+    "english_synonyms": [
+      "neckline",
+      "neckband"
+    ],
+    "english_explanations": [
+      "the part of a garment that fits around the neck"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "衣领；领口",
+        "english": "the part of a garment that fits around the neck",
+        "example": "From where he stood looking down at her, the slender length of collarbone showing at her collar came into his view."
+      }
+    ]
+  },
+  {
+    "word": [
+      "collarbone"
+    ],
+    "phonetic": "/ˈkɒləbəʊn/",
+    "english_synonyms": [
+      "clavicle",
+      "shoulder bone"
+    ],
+    "english_explanations": [
+      "the bone that links the shoulder and the breastbone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "锁骨",
+        "english": "the bone that links the shoulder and the breastbone",
+        "example": "From where he stood looking down at her, the slender length of collarbone showing at her collar came into his view."
+      }
+    ],
+    "roots": [
+      {
+        "root": "collar",
+        "meaning": "颈；领"
+      },
+      {
+        "root": "bone",
+        "meaning": "骨"
+      }
+    ]
+  },
+  {
+    "word": [
+      "compute"
+    ],
+    "phonetic": "/kəmˈpjuːt/",
+    "english_synonyms": [
+      "calculate",
+      "reckon"
+    ],
+    "english_explanations": [
+      "to work out a number or amount by calculation"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "计算",
+        "english": "to work out a number or amount by calculation",
+        "example": "He roughly remembered that the historic six-pounders and eight-pounders were named for the weight of their shot, so he had first cast a few twelve-pound iron balls, then computed the mold's inner diameter from the ball's diameter plus the barrel wall thickness."
+      }
+    ],
+    "roots": [
+      {
+        "root": "com",
+        "meaning": "共同；一起"
+      },
+      {
+        "root": "pute",
+        "meaning": "思考；计算"
+      }
+    ]
+  },
+  {
+    "word": [
+      "creed"
+    ],
+    "phonetic": "/kriːd/",
+    "english_synonyms": [
+      "doctrine",
+      "guiding principle"
+    ],
+    "english_explanations": [
+      "a set of beliefs or principles that guide conduct"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "信条；教义",
+        "english": "a set of beliefs or principles that guide conduct",
+        "example": "True to the creed that caliber is justice, he had naturally chosen the twelve-pounder, the gun with the bigger bore and the thicker barrel."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crude"
+    ],
+    "phonetic": "/kruːd/",
+    "english_synonyms": [
+      "rough",
+      "primitive",
+      "unrefined"
+    ],
+    "english_explanations": [
+      "simply made, without refinement or precision"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "简陋的；粗糙的",
+        "english": "simply made, without refinement or precision",
+        "example": "Measured with his crude iron ruler, the twelve-pound iron ball came to about twelve centimeters across."
+      }
+    ]
+  },
+  {
+    "word": [
+      "curl"
+    ],
+    "phonetic": "/kɜːl/",
+    "english_synonyms": [
+      "coil",
+      "twist",
+      "wind"
+    ],
+    "english_explanations": [
+      "to twist or bend into a rounded shape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "卷曲；缠绕",
+        "english": "to twist or bend into a rounded shape",
+        "example": "Lard, standing in as lubricant, was pressed into the bore; what came out was black foam and curling threads of metal."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cutter"
+    ],
+    "phonetic": "/ˈkʌtə/",
+    "english_synonyms": [
+      "cutting tool",
+      "blade"
+    ],
+    "english_explanations": [
+      "the sharp-edged part of a machine or tool that does the cutting"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刀具；切削刀",
+        "english": "the sharp-edged part of a machine or tool that does the cutting",
+        "example": "\"Advance the cutter!\" the Prince shouted."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dare"
+    ],
+    "phonetic": "/deə/",
+    "english_synonyms": [
+      "venture",
+      "presume"
+    ],
+    "english_explanations": [
+      "to have enough courage to do something risky"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "敢于；胆敢",
+        "english": "to have enough courage to do something risky",
+        "example": "That was also why Roland dared to set his own barrel dimensions."
+      }
+    ]
+  },
+  {
+    "word": [
+      "derive"
+    ],
+    "phonetic": "/dɪˈraɪv/",
+    "english_synonyms": [
+      "deduce",
+      "work out"
+    ],
+    "english_explanations": [
+      "to obtain something by reasoning or calculation from known facts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "推导出；推算出",
+        "english": "to obtain something by reasoning or calculation from known facts",
+        "example": "He fixed the barrel wall's thinnest section at four centimeters and, toward the rear powder chamber, thickened the wall to seven to keep the gun from bursting, and from that he derived the mold's inner diameter."
+      }
+    ],
+    "roots": [
+      {
+        "root": "de-",
+        "meaning": "从；向下"
+      },
+      {
+        "root": "rive",
+        "meaning": "河流→引出"
+      }
+    ]
+  },
+  {
+    "word": [
+      "diameter"
+    ],
+    "phonetic": "/daɪˈæmɪtə/",
+    "english_synonyms": [
+      "breadth",
+      "span"
+    ],
+    "english_explanations": [
+      "a straight-line measurement across the centre of a round object"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "直径",
+        "english": "a straight-line measurement across the centre of a round object",
+        "example": "The inner diameter was about twenty centimeters at the forward end, widening to twenty-six at the breech."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dia",
+        "meaning": "贯穿；穿过"
+      },
+      {
+        "root": "meter",
+        "meaning": "测量；计量"
+      }
+    ]
+  },
+  {
+    "word": [
+      "differ"
+    ],
+    "phonetic": "/ˈdɪfə/",
+    "english_synonyms": [
+      "vary",
+      "be unlike"
+    ],
+    "english_explanations": [
+      "to be not the same as something else"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "不同；相异",
+        "english": "to be not the same as something else",
+        "example": "In looks it differed greatly from an ordinary spiral drill; at a glance it was simply a blunt-tipped iron rod."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dimension"
+    ],
+    "phonetic": "/daɪˈmenʃn/",
+    "english_synonyms": [
+      "measurement",
+      "proportions"
+    ],
+    "english_explanations": [
+      "a measurement of length, width, height or depth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "尺寸；量度",
+        "english": "a measurement of length, width, height or depth",
+        "example": "Even if the dimensions were off, the gun would not easily burst."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drift"
+    ],
+    "phonetic": "/drɪft/",
+    "english_synonyms": [
+      "float",
+      "waft"
+    ],
+    "english_explanations": [
+      "to move slowly through air or water, carried along"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "飘；缓缓移动",
+        "english": "to move slowly through air or water, carried along",
+        "example": "From this close, he could even catch the faint sweet scent drifting from her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drill"
+    ],
+    "phonetic": "/drɪl/",
+    "english_synonyms": [
+      "bore",
+      "pierce"
+    ],
+    "english_explanations": [
+      "to make a round hole in something with a rotating tool"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "钻（孔）；钻孔",
+        "english": "to make a round hole in something with a rotating tool",
+        "example": "Unlike the precision bits of a modern boring machine, all Roland needed was an iron rod that could drill a hole."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dross"
+    ],
+    "phonetic": "/drɒs/",
+    "english_synonyms": [
+      "slag",
+      "scum"
+    ],
+    "english_explanations": [
+      "waste impurities that rise to the surface of liquid metal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "熔渣；浮渣",
+        "english": "waste impurities that rise to the surface of liquid metal",
+        "example": "The powder chamber lay pointing down so the casting would get the better barrel wall: the higher up the mold, the more dross and bubbles the metal carried."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drown"
+    ],
+    "phonetic": "/draʊn/",
+    "english_synonyms": [
+      "overwhelm",
+      "swamp"
+    ],
+    "english_explanations": [
+      "to become so loud that another sound cannot be heard"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "淹没（声音）；压过",
+        "english": "to become so loud that another sound cannot be heard",
+        "example": "The Chief Knight pushed the sliding carriage to control how deep the blank met the bar, and when the cutter's tip touched the barrel, the screech that burst out drowned the roar of the steam engine at once."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dwindle"
+    ],
+    "phonetic": "/ˈdwɪndl/",
+    "english_synonyms": [
+      "shrink",
+      "diminish"
+    ],
+    "english_explanations": [
+      "to become gradually smaller or less"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "减少；缩小",
+        "english": "to become gradually smaller or less",
+        "example": "The molten steel rose bit by bit, and the stockpiled ingots dwindled fast, and watching them go made Roland's heart ache a little."
+      }
+    ]
+  },
+  {
+    "word": [
+      "engrave"
+    ],
+    "phonetic": "/ɪnˈɡreɪv/",
+    "english_synonyms": [
+      "etch",
+      "carve"
+    ],
+    "english_explanations": [
+      "to cut lines or patterns into a hard surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "雕刻；刻上",
+        "english": "to cut lines or patterns into a hard surface",
+        "example": "With no measuring tools to be had, Roland had simply made his own standard: he cut a strip of iron about as wide as his ring finger's nail and set that as the base unit, one centimeter, then made iron strips in other sizes from it and engraved graduations along them."
+      }
+    ],
+    "roots": [
+      {
+        "root": "en-",
+        "meaning": "使；进入"
+      },
+      {
+        "root": "grave",
+        "meaning": "刻；雕"
+      }
+    ]
+  },
+  {
+    "word": [
+      "exaggeration"
+    ],
+    "phonetic": "/ɪɡˌzædʒəˈreɪʃn/",
+    "english_synonyms": [
+      "overstatement",
+      "hyperbole"
+    ],
+    "english_explanations": [
+      "a statement making something seem bigger or better than it is"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "夸张；夸大",
+        "english": "a statement making something seem bigger or better than it is",
+        "example": "These two barrel blanks had nearly emptied Roland's hoarded steel; calling them priceless would be no exaggeration."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "向外；超出"
+      },
+      {
+        "root": "agger",
+        "meaning": "堆"
+      },
+      {
+        "root": "-ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "faint"
+    ],
+    "phonetic": "/feɪnt/",
+    "english_synonyms": [
+      "dim",
+      "slight",
+      "weak"
+    ],
+    "english_explanations": [
+      "barely strong enough to be seen, heard or smelled"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "微弱的；淡淡的",
+        "english": "barely strong enough to be seen, heard or smelled",
+        "example": "From this close, he could even catch the faint sweet scent drifting from her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "filing"
+    ],
+    "phonetic": "/ˈfaɪlɪŋ/",
+    "english_synonyms": [
+      "metal particles",
+      "grit"
+    ],
+    "english_explanations": [
+      "tiny particles scraped off metal by a rough tool"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "金属屑；锉屑",
+        "english": "tiny particles scraped off metal by a rough tool",
+        "example": "When cannon were first invented, they had been built by winding iron strips around a wooden core, sealing the joints with iron filings, reinforcing all with iron hoops, and finally burning the core out of the bore, much like a cask for storage."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flame"
+    ],
+    "phonetic": "/fleɪm/",
+    "english_synonyms": [
+      "blaze",
+      "fire"
+    ],
+    "english_explanations": [
+      "hot burning gas that gives off light"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火焰",
+        "english": "hot burning gas that gives off light",
+        "example": "Green flame rose; the ingot quickly glowed red, then melted into a thin waterfall of liquid steel that poured down into the hole."
+      }
+    ]
+  },
+  {
+    "word": [
+      "foam"
+    ],
+    "phonetic": "/fəʊm/",
+    "english_synonyms": [
+      "froth",
+      "suds"
+    ],
+    "english_explanations": [
+      "a mass of small bubbles formed on a liquid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "泡沫",
+        "english": "a mass of small bubbles formed on a liquid",
+        "example": "Lard, standing in as lubricant, was pressed into the bore; what came out was black foam and curling threads of metal."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fringe"
+    ],
+    "phonetic": "/frɪndʒ/",
+    "english_synonyms": [
+      "forelock",
+      "bangs"
+    ],
+    "english_explanations": [
+      "hair cut short so it hangs over the forehead"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刘海；额前短发",
+        "english": "hair cut short so it hangs over the forehead",
+        "example": "Her hanging fringe caught a rim of red from the steel's glow, and her soft neck made him want to bite it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "furnace"
+    ],
+    "phonetic": "/ˈfɜːnɪs/",
+    "english_synonyms": [
+      "kiln",
+      "hearth"
+    ],
+    "english_explanations": [
+      "an enclosed chamber in which very hot fires are kept, as for melting metal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "熔炉；炉子",
+        "english": "an enclosed chamber in which very hot fires are kept, as for melting metal",
+        "example": "How long before he could raise a cluster of chimneys and blast furnaces on his own lands and smelt steel beyond anything he could use up?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "glance"
+    ],
+    "phonetic": "/ɡlɑːns/",
+    "english_synonyms": [
+      "glimpse",
+      "peek"
+    ],
+    "english_explanations": [
+      "a quick short look at something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一瞥；匆匆一看",
+        "english": "a quick short look at something",
+        "example": "In looks it differed greatly from an ordinary spiral drill; at a glance it was simply a blunt-tipped iron rod."
+      }
+    ]
+  },
+  {
+    "word": [
+      "glow"
+    ],
+    "phonetic": "/ɡləʊ/",
+    "english_synonyms": [
+      "radiance",
+      "glimmer"
+    ],
+    "english_explanations": [
+      "a soft, steady light given off by something hot or shining"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "光亮；红光",
+        "english": "a soft, steady light given off by something hot or shining",
+        "example": "Her hanging fringe caught a rim of red from the steel's glow, and her soft neck made him want to bite it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "graduation"
+    ],
+    "phonetic": "/ˌɡrædʒuˈeɪʃn/",
+    "english_synonyms": [
+      "scale marks",
+      "calibration marks"
+    ],
+    "english_explanations": [
+      "one of the marked lines on a measuring tool that show amounts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刻度；分度",
+        "english": "one of the marked lines on a measuring tool that show amounts",
+        "example": "With no measuring tools to be had, Roland had simply made his own standard: he cut a strip of iron about as wide as his ring finger's nail and set that as the base unit, one centimeter, then made iron strips in other sizes from it and engraved graduations along them."
+      }
+    ],
+    "roots": [
+      {
+        "root": "gradu",
+        "meaning": "级；步"
+      },
+      {
+        "root": "-ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grindstone"
+    ],
+    "phonetic": "/ˈɡraɪndstəʊn/",
+    "english_synonyms": [
+      "sharpening wheel",
+      "millstone"
+    ],
+    "english_explanations": [
+      "a revolving stone wheel used for grinding or sharpening"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "砂轮；磨石",
+        "english": "a revolving stone wheel used for grinding or sharpening",
+        "example": "Once the grindstones had done their work, the two were hustled straight to the castle's rear yard without a pause."
+      }
+    ],
+    "roots": [
+      {
+        "root": "grind",
+        "meaning": "磨；碾"
+      },
+      {
+        "root": "stone",
+        "meaning": "石"
+      }
+    ]
+  },
+  {
+    "word": [
+      "handkerchief"
+    ],
+    "phonetic": "/ˈhæŋkətʃɪf/",
+    "english_synonyms": [
+      "hanky",
+      "pocket cloth"
+    ],
+    "english_explanations": [
+      "a small square of cloth carried for wiping the face or nose"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "手帕",
+        "english": "a small square of cloth carried for wiping the face or nose",
+        "example": "Roland took out his handkerchief and gently wiped the sweat from the tip of her nose."
+      }
+    ],
+    "roots": [
+      {
+        "root": "hand",
+        "meaning": "手"
+      },
+      {
+        "root": "kerchief",
+        "meaning": "方巾；手帕"
+      }
+    ]
+  },
+  {
+    "word": [
+      "haul"
+    ],
+    "phonetic": "/hɔːl/",
+    "english_synonyms": [
+      "tow",
+      "drag",
+      "transport"
+    ],
+    "english_explanations": [
+      "to pull or carry something heavy over a distance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拖运；搬运",
+        "english": "to pull or carry something heavy over a distance",
+        "example": "When everything was ready, the miners dug the barrel blanks out of the pits, cleaned the dross off their surfaces, loaded them onto a cart, and hauled them to the smithy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hoard"
+    ],
+    "phonetic": "/hɔːd/",
+    "english_synonyms": [
+      "amass",
+      "store up"
+    ],
+    "english_explanations": [
+      "to collect and keep a hidden or saved supply of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "囤积；储藏",
+        "english": "to collect and keep a hidden or saved supply of something",
+        "example": "These two barrel blanks had nearly emptied Roland's hoarded steel; calling them priceless would be no exaggeration."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hoop"
+    ],
+    "phonetic": "/huːp/",
+    "english_synonyms": [
+      "band",
+      "ring"
+    ],
+    "english_explanations": [
+      "a circular band, especially of metal, fitted around something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "铁箍；箍圈",
+        "english": "a circular band, especially of metal, fitted around something",
+        "example": "When cannon were first invented, they had been built by winding iron strips around a wooden core, sealing the joints with iron filings, reinforcing all with iron hoops, and finally burning the core out of the bore, much like a cask for storage."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hurdle"
+    ],
+    "phonetic": "/ˈhɜːdl/",
+    "english_synonyms": [
+      "obstacle",
+      "barrier"
+    ],
+    "english_explanations": [
+      "a difficulty that must be overcome"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "难关；障碍",
+        "english": "a difficulty that must be overcome",
+        "example": "With the hardest hurdle, temperature, already solved, the stir-steel process could give steel of fairly good quality."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hustle"
+    ],
+    "phonetic": "/ˈhʌsl/",
+    "english_synonyms": [
+      "shove",
+      "bundle",
+      "hurry"
+    ],
+    "english_explanations": [
+      "to push or move someone or something quickly and roughly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "催赶；赶快",
+        "english": "to push or move someone or something quickly and roughly",
+        "example": "Once the grindstones had done their work, the two were hustled straight to the castle's rear yard without a pause."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ingot"
+    ],
+    "phonetic": "/ˈɪŋɡət/",
+    "english_synonyms": [
+      "metal bar",
+      "bullion"
+    ],
+    "english_explanations": [
+      "a block of pure metal cast into a handy shape for storage or melting"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "钢锭；金属锭",
+        "english": "a block of pure metal cast into a handy shape for storage or melting",
+        "example": "She nodded, took hold of a steel ingot, and held it above the mouth of the hole."
+      }
+    ]
+  },
+  {
+    "word": [
+      "invent"
+    ],
+    "phonetic": "/ɪnˈvent/",
+    "english_synonyms": [
+      "devise",
+      "originate"
+    ],
+    "english_explanations": [
+      "to create something new that did not exist before"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "发明；创造",
+        "english": "to create something new that did not exist before",
+        "example": "When cannon were first invented, they had been built by winding iron strips around a wooden core, sealing the joints with iron filings, reinforcing all with iron hoops, and finally burning the core out of the bore, much like a cask for storage."
+      }
+    ],
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "进入；向内"
+      },
+      {
+        "root": "vent",
+        "meaning": "来；来到"
+      }
+    ]
+  },
+  {
+    "word": [
+      "knight"
+    ],
+    "phonetic": "/naɪt/",
+    "english_synonyms": [
+      "cavalier",
+      "mounted warrior"
+    ],
+    "english_explanations": [
+      "a warrior of noble rank who serves a lord, originally on horseback"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士",
+        "english": "a warrior of noble rank who serves a lord, originally on horseback",
+        "example": "For the journey the Prince ordered Carter and two knights to stand guard over them the whole way, which struck the Chief Knight as rather pointless."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lard"
+    ],
+    "phonetic": "/lɑːd/",
+    "english_synonyms": [
+      "pig fat",
+      "grease"
+    ],
+    "english_explanations": [
+      "soft white fat from pigs, used in cooking or as lubrication"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "猪油",
+        "english": "soft white fat from pigs, used in cooking or as lubrication",
+        "example": "Lard, standing in as lubricant, was pressed into the bore; what came out was black foam and curling threads of metal."
+      }
+    ]
+  },
+  {
+    "word": [
+      "leak"
+    ],
+    "phonetic": "/liːk/",
+    "english_synonyms": [
+      "seep",
+      "escape"
+    ],
+    "english_explanations": [
+      "to let gas or liquid pass through a hole or crack"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "泄漏；渗漏",
+        "english": "to let gas or liquid pass through a hole or crack",
+        "example": "Roland of course knew such guns risked leaking gas and bursting, so he had gone straight to solid casting, with the bore drilled out by machine."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lever"
+    ],
+    "phonetic": "/ˈliːvə/",
+    "english_synonyms": [
+      "pry bar",
+      "handle"
+    ],
+    "english_explanations": [
+      "a rigid bar pivoting on a point so it can lift or move a load"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "杆；操纵杆",
+        "english": "a rigid bar pivoting on a point so it can lift or move a load",
+        "example": "Faced with this historic moment, Roland pulled down the steam engine's valve lever."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lubricant"
+    ],
+    "phonetic": "/ˈluːbrɪkənt/",
+    "english_synonyms": [
+      "oil",
+      "grease"
+    ],
+    "english_explanations": [
+      "an oily substance spread on moving parts to reduce friction"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "润滑剂",
+        "english": "an oily substance spread on moving parts to reduce friction",
+        "example": "Lard, standing in as lubricant, was pressed into the bore; what came out was black foam and curling threads of metal."
+      }
+    ],
+    "roots": [
+      {
+        "root": "lubric",
+        "meaning": "润滑"
+      },
+      {
+        "root": "-ant",
+        "meaning": "名词后缀：…剂"
+      }
+    ]
+  },
+  {
+    "word": [
+      "luster"
+    ],
+    "phonetic": "/ˈlʌstə/",
+    "english_synonyms": [
+      "shine",
+      "gloss",
+      "sheen"
+    ],
+    "english_explanations": [
+      "the gentle glossy shine of a smooth surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "光泽；光彩",
+        "english": "the gentle glossy shine of a smooth surface",
+        "example": "By then the pair of chubby solid steel rods had taken on a deep grey sheen, giving off a heavy metallic luster."
+      }
+    ]
+  },
+  {
+    "word": [
+      "metallic"
+    ],
+    "phonetic": "/məˈtælɪk/",
+    "english_synonyms": [
+      "silvery",
+      "metal-like"
+    ],
+    "english_explanations": [
+      "made of or resembling metal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "金属的；金属般的",
+        "english": "made of or resembling metal",
+        "example": "By then the pair of chubby solid steel rods had taken on a deep grey sheen, giving off a heavy metallic luster."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mold"
+    ],
+    "phonetic": "/məʊld/",
+    "english_synonyms": [
+      "hollow form",
+      "shaping form"
+    ],
+    "english_explanations": [
+      "a hollow container into which liquid is poured so it hardens into a shape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "模具；铸模",
+        "english": "a hollow container into which liquid is poured so it hardens into a shape",
+        "example": "These holes were the molds Roland meant to cast his barrel blanks in."
+      }
+    ]
+  },
+  {
+    "word": [
+      "molten"
+    ],
+    "phonetic": "/ˈməʊltən/",
+    "english_synonyms": [
+      "melted",
+      "liquefied"
+    ],
+    "english_explanations": [
+      "turned to fluid by great heat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "熔化的；熔融的",
+        "english": "turned to fluid by great heat",
+        "example": "The molten steel rose bit by bit, and the stockpiled ingots dwindled fast, and watching them go made Roland's heart ache a little."
+      }
+    ]
+  },
+  {
+    "word": [
+      "musket"
+    ],
+    "phonetic": "/ˈmʌskɪt/",
+    "english_synonyms": [
+      "old infantry gun"
+    ],
+    "english_explanations": [
+      "a soldier's long gun of earlier times, loaded from the front"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火枪；滑膛枪",
+        "english": "a soldier's long gun of earlier times, loaded from the front",
+        "example": "And before that, the steam boring machine had already proven its worth: output of cast-iron musket barrels had jumped from two a month to ten a day."
+      }
+    ]
+  },
+  {
+    "word": [
+      "muzzle-loader"
+    ],
+    "phonetic": "/ˌmʌzlˈləʊdə/",
+    "english_synonyms": [
+      "front-loading firearm",
+      "old-style gun"
+    ],
+    "english_explanations": [
+      "a gun loaded through the open front end of its tube"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "前装枪；前膛枪",
+        "english": "a gun loaded through the open front end of its tube",
+        "example": "As for length, he knew cannons had their caliber-to-length ratios, but all he could call to mind were those of battleship and main battle tank guns; of antique muzzle-loaders he honestly had no idea."
+      }
+    ]
+  },
+  {
+    "word": [
+      "notch"
+    ],
+    "phonetic": "/nɒtʃ/",
+    "english_synonyms": [
+      "groove",
+      "nick",
+      "indentation"
+    ],
+    "english_explanations": [
+      "a small cut or groove set into an edge or surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "槽口；缺口",
+        "english": "a small cut or groove set into an edge or surface",
+        "example": "The only difference was a notch knocked into the tip to carry off the metal shavings."
+      }
+    ]
+  },
+  {
+    "word": [
+      "obediently"
+    ],
+    "phonetic": "/əˈbiːdiəntli/",
+    "english_synonyms": [
+      "dutifully",
+      "meekly"
+    ],
+    "english_explanations": [
+      "in a way that does what one is told"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "顺从地；听话地",
+        "english": "in a way that does what one is told",
+        "example": "At first Anna had shown some resistance; now she stayed obediently still, eyes closed, letting Roland do as he pleased."
+      }
+    ],
+    "roots": [
+      {
+        "root": "obedient",
+        "meaning": "顺从的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "one after another"
+    ],
+    "english_synonyms": [
+      "in succession",
+      "in sequence"
+    ],
+    "english_explanations": [
+      "in a series, one following the next"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一个接一个；相继",
+        "english": "in a series, one following the next",
+        "example": "The witches watching pulled back out of the wooden shed one after another."
+      }
+    ]
+  },
+  {
+    "word": [
+      "output"
+    ],
+    "phonetic": "/ˈaʊtpʊt/",
+    "english_synonyms": [
+      "yield",
+      "turnout"
+    ],
+    "english_explanations": [
+      "the amount of goods or work produced in a period of time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "产量；输出",
+        "english": "the amount of goods or work produced in a period of time",
+        "example": "And before that, the steam boring machine had already proven its worth: output of cast-iron musket barrels had jumped from two a month to ten a day."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pad"
+    ],
+    "phonetic": "/pæd/",
+    "english_synonyms": [
+      "cushion",
+      "stuff"
+    ],
+    "english_explanations": [
+      "to fill or line with soft material"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "垫衬；加软垫",
+        "english": "to fill or line with soft material",
+        "example": "To spare the witch's eyes, Roland had even set up a support beside the hole: she needed only fix her position beforehand and rest her arm on the padded support, and she did not have to watch the steel to know whether it was flowing in."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pit"
+    ],
+    "phonetic": "/pɪt/",
+    "english_synonyms": [
+      "excavation",
+      "trench",
+      "shaft"
+    ],
+    "english_explanations": [
+      "a large hole dug in the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "坑；矿坑",
+        "english": "a large hole dug in the ground",
+        "example": "When everything was ready, the miners dug the barrel blanks out of the pits, cleaned the dross off their surfaces, loaded them onto a cart, and hauled them to the smithy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pointless"
+    ],
+    "phonetic": "/ˈpɔɪntləs/",
+    "english_synonyms": [
+      "senseless",
+      "futile"
+    ],
+    "english_explanations": [
+      "serving no useful purpose"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无意义的；徒劳的",
+        "english": "serving no useful purpose",
+        "example": "For the journey the Prince ordered Carter and two knights to stand guard over them the whole way, which struck the Chief Knight as rather pointless."
+      }
+    ],
+    "roots": [
+      {
+        "root": "point",
+        "meaning": "要点；目的"
+      },
+      {
+        "root": "-less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "polish"
+    ],
+    "phonetic": "/ˈpɒlɪʃ/",
+    "english_synonyms": [
+      "burnish",
+      "buff",
+      "shine"
+    ],
+    "english_explanations": [
+      "to rub a surface until it becomes smooth and glossy"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抛光；磨光",
+        "english": "to rub a surface until it becomes smooth and glossy",
+        "example": "At the Prince's direction the smiths trued and polished the blanks' outer surfaces."
+      }
+    ]
+  },
+  {
+    "word": [
+      "powder"
+    ],
+    "phonetic": "/ˈpaʊdə/",
+    "english_synonyms": [
+      "fine particles",
+      "explosive grains"
+    ],
+    "english_explanations": [
+      "fine dry particles, or an explosive grain mixture used to fire guns"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火药；粉末",
+        "english": "fine dry particles, or an explosive grain mixture used to fire guns",
+        "example": "He fixed the barrel wall's thinnest section at four centimeters and, toward the rear powder chamber, thickened the wall to seven to keep the gun from bursting, and from that he derived the mold's inner diameter."
+      }
+    ]
+  },
+  {
+    "word": [
+      "precision"
+    ],
+    "phonetic": "/prɪˈsɪʒn/",
+    "english_synonyms": [
+      "exactness",
+      "accuracy"
+    ],
+    "english_explanations": [
+      "the quality of being exact and accurate"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "精密；精确",
+        "english": "the quality of being exact and accurate",
+        "example": "Unlike the precision bits of a modern boring machine, all Roland needed was an iron rod that could drill a hole."
+      }
+    ],
+    "roots": [
+      {
+        "root": "pre-",
+        "meaning": "先；前"
+      },
+      {
+        "root": "cis",
+        "meaning": "切"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "priceless"
+    ],
+    "phonetic": "/ˈpraɪsləs/",
+    "english_synonyms": [
+      "invaluable",
+      "beyond value"
+    ],
+    "english_explanations": [
+      "so valuable that no amount of money could buy it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无价的；贵重的",
+        "english": "so valuable that no amount of money could buy it",
+        "example": "These two barrel blanks had nearly emptied Roland's hoarded steel; calling them priceless would be no exaggeration."
+      }
+    ],
+    "roots": [
+      {
+        "root": "price",
+        "meaning": "价值；价格"
+      },
+      {
+        "root": "-less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "quench"
+    ],
+    "phonetic": "/kwentʃ/",
+    "english_synonyms": [
+      "douse",
+      "chill"
+    ],
+    "english_explanations": [
+      "to cool hot metal rapidly by plunging it into liquid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "淬火；淬硬",
+        "english": "to cool hot metal rapidly by plunging it into liquid",
+        "example": "Last came quenching, to raise the boring bar's hardness."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ratio"
+    ],
+    "phonetic": "/ˈreɪʃiəʊ/",
+    "english_synonyms": [
+      "proportion",
+      "quotient"
+    ],
+    "english_explanations": [
+      "the relation between two amounts, showing how many times one contains the other"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "比；比率",
+        "english": "the relation between two amounts, showing how many times one contains the other",
+        "example": "As for length, he knew cannons had their caliber-to-length ratios, but all he could call to mind were those of battleship and main battle tank guns; of antique muzzle-loaders he honestly had no idea."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rein"
+    ],
+    "phonetic": "/reɪn/",
+    "english_synonyms": [
+      "restrain",
+      "check",
+      "curb"
+    ],
+    "english_explanations": [
+      "to hold back or control an impulse, as if drawing a horse's straps"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "勒缰；克制",
+        "english": "to hold back or control an impulse, as if drawing a horse's straps",
+        "example": "Roland put away the handkerchief, reining in his stirring urge along with it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "reinforce"
+    ],
+    "phonetic": "/ˌriːɪnˈfɔːs/",
+    "english_synonyms": [
+      "strengthen",
+      "buttress"
+    ],
+    "english_explanations": [
+      "to add material or support so a thing becomes stronger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "加固；加强",
+        "english": "to add material or support so a thing becomes stronger",
+        "example": "When cannon were first invented, they had been built by winding iron strips around a wooden core, sealing the joints with iron filings, reinforcing all with iron hoops, and finally burning the core out of the bore, much like a cask for storage."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "再；又"
+      },
+      {
+        "root": "in-",
+        "meaning": "使；加强"
+      },
+      {
+        "root": "force",
+        "meaning": "力量；加强"
+      }
+    ]
+  },
+  {
+    "word": [
+      "reward"
+    ],
+    "phonetic": "/rɪˈwɔːd/",
+    "english_synonyms": [
+      "prize",
+      "recompense"
+    ],
+    "english_explanations": [
+      "something given in return for effort, work or service"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "奖赏；报酬",
+        "english": "something given in return for effort, work or service",
+        "example": "\"We'll stop here for today. Well done. I'll have the kitchen add an extra pepper steak to your dinner as a reward.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "rim"
+    ],
+    "phonetic": "/rɪm/",
+    "english_synonyms": [
+      "edge",
+      "brim",
+      "brink"
+    ],
+    "english_explanations": [
+      "the outer edge of something round"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "边缘；边圈",
+        "english": "the outer edge of something round",
+        "example": "Her hanging fringe caught a rim of red from the steel's glow, and her soft neck made him want to bite it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "roar"
+    ],
+    "phonetic": "/rɔː/",
+    "english_synonyms": [
+      "bellow",
+      "rumble"
+    ],
+    "english_explanations": [
+      "a deep, loud, continuous noise"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "轰鸣；咆哮",
+        "english": "a deep, loud, continuous noise",
+        "example": "The Chief Knight pushed the sliding carriage to control how deep the blank met the bar, and when the cutter's tip touched the barrel, the screech that burst out drowned the roar of the steam engine at once."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rod"
+    ],
+    "phonetic": "/rɒd/",
+    "english_synonyms": [
+      "bar",
+      "shaft",
+      "stick"
+    ],
+    "english_explanations": [
+      "a straight, thin length of metal or wood"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "杆；棒",
+        "english": "a straight, thin length of metal or wood",
+        "example": "Unlike the precision bits of a modern boring machine, all Roland needed was an iron rod that could drill a hole."
+      }
+    ]
+  },
+  {
+    "word": [
+      "roughly"
+    ],
+    "phonetic": "/ˈrʌfli/",
+    "english_synonyms": [
+      "approximately",
+      "about"
+    ],
+    "english_explanations": [
+      "not exactly but close; approximately"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "大约；粗略地",
+        "english": "not exactly but close; approximately",
+        "example": "He roughly remembered that the historic six-pounders and eight-pounders were named for the weight of their shot, so he had first cast a few twelve-pound iron balls, then computed the mold's inner diameter from the ball's diameter plus the barrel wall thickness."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scent"
+    ],
+    "phonetic": "/sent/",
+    "english_synonyms": [
+      "aroma",
+      "fragrance"
+    ],
+    "english_explanations": [
+      "a pleasant smell given off by something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "香味；气味",
+        "english": "a pleasant smell given off by something",
+        "example": "From this close, he could even catch the faint sweet scent drifting from her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "screech"
+    ],
+    "phonetic": "/skriːtʃ/",
+    "english_synonyms": [
+      "shriek",
+      "squeal"
+    ],
+    "english_explanations": [
+      "a loud, harsh, piercing sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "尖锐刺耳声；尖叫声",
+        "english": "a loud, harsh, piercing sound",
+        "example": "The Chief Knight pushed the sliding carriage to control how deep the blank met the bar, and when the cutter's tip touched the barrel, the screech that burst out drowned the roar of the steam engine at once."
+      }
+    ]
+  },
+  {
+    "word": [
+      "seal"
+    ],
+    "phonetic": "/siːl/",
+    "english_synonyms": [
+      "close up",
+      "caulk"
+    ],
+    "english_explanations": [
+      "to close something tightly so nothing can pass in or out"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "密封；封闭",
+        "english": "to close something tightly so nothing can pass in or out",
+        "example": "When cannon were first invented, they had been built by winding iron strips around a wooden core, sealing the joints with iron filings, reinforcing all with iron hoops, and finally burning the core out of the bore, much like a cask for storage."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shaving"
+    ],
+    "phonetic": "/ˈʃeɪvɪŋ/",
+    "english_synonyms": [
+      "parings",
+      "metal chips"
+    ],
+    "english_explanations": [
+      "a thin piece cut or scraped off wood or metal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "切屑；碎屑",
+        "english": "a thin piece cut or scraped off wood or metal",
+        "example": "The only difference was a notch knocked into the tip to carry off the metal shavings."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shed"
+    ],
+    "phonetic": "/ʃed/",
+    "english_synonyms": [
+      "hut",
+      "outhouse"
+    ],
+    "english_explanations": [
+      "a small, simple building used for storing things or as a workshop"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "棚屋；工棚",
+        "english": "a small, simple building used for storing things or as a workshop",
+        "example": "Four days later, in the rear yard of the firing shed at the North Slope Mine."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sheen"
+    ],
+    "phonetic": "/ʃiːn/",
+    "english_synonyms": [
+      "shine",
+      "gloss",
+      "lustre"
+    ],
+    "english_explanations": [
+      "a soft, smooth shine on a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "光泽",
+        "english": "a soft, smooth shine on a surface",
+        "example": "By then the pair of chubby solid steel rods had taken on a deep grey sheen, giving off a heavy metallic luster."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shell"
+    ],
+    "phonetic": "/ʃel/",
+    "english_synonyms": [
+      "husk",
+      "crust"
+    ],
+    "english_explanations": [
+      "a hard outer covering of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "壳；外壳",
+        "english": "a hard outer covering of something",
+        "example": "Anna had already baked their inner walls, sintering the surface clay into a single body, as though each hole had grown a shell."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shuttle"
+    ],
+    "phonetic": "/ˈʃʌtl/",
+    "english_synonyms": [
+      "commute",
+      "move back and forth"
+    ],
+    "english_explanations": [
+      "to travel often between two places"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "穿梭往返",
+        "english": "to travel often between two places",
+        "example": "Over the days that followed, Roland shuttled between the castle and the North Slope mine."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sinter"
+    ],
+    "phonetic": "/ˈsɪntə/",
+    "english_synonyms": [
+      "fuse by heat",
+      "bake together"
+    ],
+    "english_explanations": [
+      "to heat a material just below melting so its particles fuse into one mass"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "烧结",
+        "english": "to heat a material just below melting so its particles fuse into one mass",
+        "example": "Anna had already baked their inner walls, sintering the surface clay into a single body, as though each hole had grown a shell."
+      }
+    ]
+  },
+  {
+    "word": [
+      "slender"
+    ],
+    "phonetic": "/ˈslendə/",
+    "english_synonyms": [
+      "slim",
+      "svelte",
+      "willowy"
+    ],
+    "english_explanations": [
+      "gracefully thin and delicate"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "修长的；纤细的",
+        "english": "gracefully thin and delicate",
+        "example": "From where he stood looking down at her, the slender length of collarbone showing at her collar came into his view."
+      }
+    ]
+  },
+  {
+    "word": [
+      "smelt"
+    ],
+    "phonetic": "/smelt/",
+    "english_synonyms": [
+      "extract metal",
+      "fuse ore"
+    ],
+    "english_explanations": [
+      "to heat ore in a furnace so the metal separates out"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "熔炼；冶炼",
+        "english": "to heat ore in a furnace so the metal separates out",
+        "example": "How long before he could raise a cluster of chimneys and blast furnaces on his own lands and smelt steel beyond anything he could use up?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "smithy"
+    ],
+    "phonetic": "/ˈsmɪði/",
+    "english_synonyms": [
+      "forge",
+      "workshop"
+    ],
+    "english_explanations": [
+      "a workshop where iron is heated and hammered into shape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "铁匠铺；锻造车间",
+        "english": "a workshop where iron is heated and hammered into shape",
+        "example": "When everything was ready, the miners dug the barrel blanks out of the pits, cleaned the dross off their surfaces, loaded them onto a cart, and hauled them to the smithy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sooty"
+    ],
+    "phonetic": "/ˈsʊti/",
+    "english_synonyms": [
+      "grimy",
+      "blackened"
+    ],
+    "english_explanations": [
+      "covered or stained with black coal dust"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "乌黑的；被烟熏黑的",
+        "english": "covered or stained with black coal dust",
+        "example": "To her, it seemed, these sooty machines were more beautiful than any view in the world."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spare"
+    ],
+    "phonetic": "/speə/",
+    "english_synonyms": [
+      "shield",
+      "protect",
+      "save"
+    ],
+    "english_explanations": [
+      "to keep someone or something from harm, trouble or unpleasantness"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使…免受；不使…受（损害）",
+        "english": "to keep someone or something from harm, trouble or unpleasantness",
+        "example": "To spare the witch's eyes, Roland had even set up a support beside the hole: she needed only fix her position beforehand and rest her arm on the padded support, and she did not have to watch the steel to know whether it was flowing in."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spiral"
+    ],
+    "phonetic": "/ˈspaɪrəl/",
+    "english_synonyms": [
+      "coiled",
+      "helical"
+    ],
+    "english_explanations": [
+      "winding around a centre point like a thread or spring"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "螺旋形的",
+        "english": "winding around a centre point like a thread or spring",
+        "example": "In looks it differed greatly from an ordinary spiral drill; at a glance it was simply a blunt-tipped iron rod."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stand guard"
+    ],
+    "english_synonyms": [
+      "keep watch",
+      "mount a watch"
+    ],
+    "english_explanations": [
+      "to watch over a place or thing so as to protect it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "站岗；守卫",
+        "english": "to watch over a place or thing so as to protect it",
+        "example": "For the journey the Prince ordered Carter and two knights to stand guard over them the whole way, which struck the Chief Knight as rather pointless."
+      }
+    ]
+  },
+  {
+    "word": [
+      "steady"
+    ],
+    "phonetic": "/ˈstedi/",
+    "english_synonyms": [
+      "constant",
+      "stable",
+      "even"
+    ],
+    "english_explanations": [
+      "not changing or shaking; regular and firm"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "稳定的；平稳的",
+        "english": "not changing or shaking; regular and firm",
+        "example": "The boring bar began to turn slowly, and before long it climbed to a steady speed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "steam engine"
+    ],
+    "english_synonyms": [
+      "vapour-driven power unit"
+    ],
+    "english_explanations": [
+      "a machine that turns boiling water vapour into mechanical power"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "蒸汽机",
+        "english": "a machine that turns boiling water vapour into mechanical power",
+        "example": "Faced with this historic moment, Roland pulled down the steam engine's valve lever."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stir"
+    ],
+    "phonetic": "/stɜː/",
+    "english_synonyms": [
+      "awaken",
+      "rouse"
+    ],
+    "english_explanations": [
+      "to begin to move or rise, as feelings do"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "萌动；搅动",
+        "english": "to begin to move or rise, as feelings do",
+        "example": "Roland put away the handkerchief, reining in his stirring urge along with it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stockpile"
+    ],
+    "phonetic": "/ˈstɒkpaɪl/",
+    "english_synonyms": [
+      "accumulate",
+      "store up"
+    ],
+    "english_explanations": [
+      "to build up a supply of something for future use"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "储备；囤积",
+        "english": "to build up a supply of something for future use",
+        "example": "These ingots had all been slowly stockpiled over time."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stretch"
+    ],
+    "phonetic": "/stretʃ/",
+    "english_synonyms": [
+      "span",
+      "period"
+    ],
+    "english_explanations": [
+      "a continuous length or period of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一段（时间）；一段",
+        "english": "a continuous length or period of something",
+        "example": "For a long stretch of history, steel output had been one of the measures of a great power's strength, and now he felt it in his bones."
+      }
+    ]
+  },
+  {
+    "word": [
+      "strip"
+    ],
+    "phonetic": "/strɪp/",
+    "english_synonyms": [
+      "sliver",
+      "band",
+      "ribbon"
+    ],
+    "english_explanations": [
+      "a long narrow flat piece of material"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "长条；窄条",
+        "english": "a long narrow flat piece of material",
+        "example": "With no measuring tools to be had, Roland had simply made his own standard: he cut a strip of iron about as wide as his ring finger's nail and set that as the base unit, one centimeter, then made iron strips in other sizes from it and engraved graduations along them."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stubbornly"
+    ],
+    "phonetic": "/ˈstʌbənli/",
+    "english_synonyms": [
+      "obstinately",
+      "unyieldingly"
+    ],
+    "english_explanations": [
+      "in a way that refuses to change course or give up"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "固执地；顽强地",
+        "english": "in a way that refuses to change course or give up",
+        "example": "Only Lightning stayed stubbornly where she was."
+      }
+    ],
+    "roots": [
+      {
+        "root": "stubborn",
+        "meaning": "固执的；顽强的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sufficient"
+    ],
+    "phonetic": "/səˈfɪʃnt/",
+    "english_synonyms": [
+      "enough",
+      "adequate"
+    ],
+    "english_explanations": [
+      "as much as is needed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "足够的；充足的",
+        "english": "as much as is needed",
+        "example": "Besides the barrels, he needed to make a sufficient number of boring bars."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thicken"
+    ],
+    "phonetic": "/ˈθɪkən/",
+    "english_synonyms": [
+      "make denser",
+      "become more solid"
+    ],
+    "english_explanations": [
+      "to make or become greater in depth or density"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "加厚；使变厚",
+        "english": "to make or become greater in depth or density",
+        "example": "He fixed the barrel wall's thinnest section at four centimeters and, toward the rear powder chamber, thickened the wall to seven to keep the gun from bursting, and from that he derived the mold's inner diameter."
+      }
+    ],
+    "roots": [
+      {
+        "root": "thick",
+        "meaning": "厚的"
+      },
+      {
+        "root": "-en",
+        "meaning": "动词后缀：使…"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unsatisfactory"
+    ],
+    "phonetic": "/ˌʌnsætɪsˈfæktəri/",
+    "english_synonyms": [
+      "inadequate",
+      "substandard"
+    ],
+    "english_explanations": [
+      "not good enough; failing to meet what is required"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不能令人满意的；不合要求的",
+        "english": "not good enough; failing to meet what is required",
+        "example": "If the test firing proved unsatisfactory, he could adjust it later."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不"
+      },
+      {
+        "root": "satisfactory",
+        "meaning": "令人满意的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "urge"
+    ],
+    "phonetic": "/ɜːdʒ/",
+    "english_synonyms": [
+      "impulse",
+      "compulsion",
+      "desire"
+    ],
+    "english_explanations": [
+      "a strong inner wish to do something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "冲动；强烈欲望",
+        "english": "a strong inner wish to do something",
+        "example": "Roland put away the handkerchief, reining in his stirring urge along with it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "valve"
+    ],
+    "phonetic": "/vælv/",
+    "english_synonyms": [
+      "tap",
+      "stopcock"
+    ],
+    "english_explanations": [
+      "a device that controls the flow of liquid, gas or vapour through a pipe"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "阀；阀门",
+        "english": "a device that controls the flow of liquid, gas or vapour through a pipe",
+        "example": "Faced with this historic moment, Roland pulled down the steam engine's valve lever."
+      }
+    ]
+  },
+  {
+    "word": [
+      "widen"
+    ],
+    "phonetic": "/ˈwaɪdn/",
+    "english_synonyms": [
+      "broaden",
+      "expand"
+    ],
+    "english_explanations": [
+      "to make or become wider or broader"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "变宽；加宽",
+        "english": "to make or become wider or broader",
+        "example": "The inner diameter was about twenty centimeters at the forward end, widening to twenty-six at the breech."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress",
+      "enchantress"
+    ],
+    "english_explanations": [
+      "a woman thought to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫；巫婆",
+        "english": "a woman thought to have magic powers",
+        "example": "To spare the witch's eyes, Roland had even set up a support beside the hole: she needed only fix her position beforehand and rest her arm on the padded support, and she did not have to watch the steel to know whether it was flowing in."
+      }
+    ]
+  }
+]

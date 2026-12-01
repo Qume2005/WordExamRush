@@ -328,48 +328,6 @@
   },
   {
     "word": [
-      "shield"
-    ],
-    "english_synonyms": [
-      "buckler",
-      "protective plate"
-    ],
-    "english_explanations": [
-      "a flat piece of metal or wood used to block blows in fighting"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "盾；盾牌",
-        "english": "a flat piece of metal or wood used to block blows in fighting",
-        "example": "Even a man gripping a heavy shield in both hands would be knocked off his feet, the tremendous impact shattering the shield-bearer's arm bones and crushing his chest flat; of ten men caught so, not one lived."
-      }
-    ],
-    "phonetic": "/ʃiːld/"
-  },
-  {
-    "word": [
-      "axe"
-    ],
-    "english_synonyms": [
-      "hatchet",
-      "chopping tool"
-    ],
-    "english_explanations": [
-      "a tool with a heavy blade on a handle, used for chopping"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "斧；斧头",
-        "english": "a tool with a heavy blade on a handle, used for chopping",
-        "example": "Yet as if nothing had happened he drew the axe at his waist and went for the other beasts."
-      }
-    ],
-    "phonetic": "/æks/"
-  },
-  {
-    "word": [
       "drawbridge"
     ],
     "english_synonyms": [
@@ -426,26 +384,6 @@
       {
         "root": "coming",
         "meaning": "来临（come 的-ing 形式）"
-      }
-    ]
-  },
-  {
-    "word": [
-      "spread out"
-    ],
-    "english_synonyms": [
-      "fan out",
-      "disperse"
-    ],
-    "english_explanations": [
-      "to move apart so as to cover a wider area"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "散开；展开",
-        "english": "to move apart so as to cover a wider area",
-        "example": "Once across the drawbridge they did not reform their ranks but spread out and marched straight at the oncoming beasts."
       }
     ]
   },
@@ -849,26 +787,6 @@
   },
   {
     "word": [
-      "feather"
-    ],
-    "english_synonyms": [
-      "plume"
-    ],
-    "english_explanations": [
-      "one of the soft light things that cover a bird's body"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "羽毛",
-        "english": "one of the soft light things that cover a bird's body",
-        "example": "A flying variant kind plunged down out of the sky, horrid as a messenger from hell, vast wings of grey feathers spanning twelve feet at full stretch."
-      }
-    ],
-    "phonetic": "/ˈfeðə/"
-  },
-  {
-    "word": [
       "span"
     ],
     "english_synonyms": [
@@ -1074,27 +992,6 @@
         "meaning": "形容词后缀"
       }
     ]
-  },
-  {
-    "word": [
-      "knock"
-    ],
-    "english_synonyms": [
-      "strike",
-      "hit hard"
-    ],
-    "english_explanations": [
-      "to hit something or somebody with force"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "击倒；撞击",
-        "english": "to hit something or somebody with force",
-        "example": "Even a man gripping a heavy shield in both hands would be knocked off his feet, the tremendous impact shattering the shield-bearer's arm bones and crushing his chest flat; of ten men caught so, not one lived."
-      }
-    ],
-    "phonetic": "/nɒk/"
   },
   {
     "word": [
@@ -1551,27 +1448,6 @@
   },
   {
     "word": [
-      "bend"
-    ],
-    "english_synonyms": [
-      "curve",
-      "bow"
-    ],
-    "english_explanations": [
-      "to become curved rather than straight"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "弯曲；折弯",
-        "english": "to become curved rather than straight",
-        "example": "His right leg bent, his left straight, his body drawn taut as a line pointing at the sky, and for a long moment the variant kind could not press him down."
-      }
-    ],
-    "phonetic": "/bend/"
-  },
-  {
-    "word": [
       "hurl"
     ],
     "english_synonyms": [
@@ -1961,27 +1837,6 @@
   },
   {
     "word": [
-      "freezing"
-    ],
-    "english_synonyms": [
-      "ice-cold",
-      "bitterly cold"
-    ],
-    "english_explanations": [
-      "extremely cold"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "冰冻的；严寒的",
-        "english": "extremely cold",
-        "example": "He gave her a look, eyes as cold as the freezing rain."
-      }
-    ],
-    "phonetic": "/ˈfriːzɪŋ/"
-  },
-  {
-    "word": [
       "render"
     ],
     "english_synonyms": [
@@ -2255,58 +2110,6 @@
   },
   {
     "word": [
-      "battlefield"
-    ],
-    "english_synonyms": [
-      "battleground",
-      "combat zone"
-    ],
-    "english_explanations": [
-      "the place where a battle is fought"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "战场",
-        "english": "the place where a battle is fought",
-        "example": "This was the highest point in the New Holy City, and with the far-seeing instruments of the sea merchants from the Fjords one could overlook the better part of the battlefield."
-      }
-    ],
-    "phonetic": "/ˈbætlfiːld/",
-    "roots": [
-      {
-        "root": "battle",
-        "meaning": "战斗"
-      },
-      {
-        "root": "field",
-        "meaning": "田野；场地"
-      }
-    ]
-  },
-  {
-    "word": [
-      "knight"
-    ],
-    "english_synonyms": [
-      "mounted warrior",
-      "cavalier"
-    ],
-    "english_explanations": [
-      "a soldier of high rank in the past, trained to fight on horseback"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "骑士",
-        "english": "a soldier of high rank in the past, trained to fight on horseback",
-        "example": "\"More than five thousand regular soldiers, well armed and well trained, and nearly a thousand knights. Even if they began replacing them today, four or five years would pass before the work was done. Mm...\""
-      }
-    ],
-    "phonetic": "/naɪt/"
-  },
-  {
-    "word": [
       "backbone"
     ],
     "english_synonyms": [
@@ -2388,41 +2191,6 @@
       },
       {
         "root": "-ness",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "destruction"
-    ],
-    "english_synonyms": [
-      "ruin",
-      "annihilation"
-    ],
-    "english_explanations": [
-      "the act of destroying something completely"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "毁灭；摧毁",
-        "english": "the act of destroying something completely",
-        "example": "\"We have no other choice. The wilderness beast has appeared, just as the Holy Book records; little time remains to us. If we cannot unite the whole continent and gather its strength into one, nothing awaits us but destruction.\""
-      }
-    ],
-    "phonetic": "/dɪˈstrʌkʃn/",
-    "roots": [
-      {
-        "root": "de",
-        "meaning": "除去；向下"
-      },
-      {
-        "root": "struct",
-        "meaning": "建造（拉丁 struere）"
-      },
-      {
-        "root": "-ion",
         "meaning": "名词后缀"
       }
     ]
@@ -2511,37 +2279,6 @@
       {
         "root": "wait",
         "meaning": "等待"
-      }
-    ]
-  },
-  {
-    "word": [
-      "greedy"
-    ],
-    "english_synonyms": [
-      "avaricious",
-      "grasping"
-    ],
-    "english_explanations": [
-      "wanting more money, food or power than you need"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "贪婪的",
-        "english": "wanting more money, food or power than you need",
-        "example": "\"Men are greedy, vicious, and out for profit, doing things more dreadful than the demonic beasts under the banner of righteousness. For all we know, the demons of hell are kinder than we are.\""
-      }
-    ],
-    "phonetic": "/ˈɡriːdi/",
-    "roots": [
-      {
-        "root": "greed",
-        "meaning": "贪婪"
-      },
-      {
-        "root": "-y",
-        "meaning": "形容词后缀"
       }
     ]
   },
@@ -2755,26 +2492,6 @@
       }
     ],
     "phonetic": "/reɪdʒ/"
-  },
-  {
-    "word": [
-      "beard"
-    ],
-    "english_synonyms": [
-      "facial hair"
-    ],
-    "english_explanations": [
-      "hair that grows on the chin and cheeks of a man"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "胡须；络腮胡",
-        "english": "hair that grows on the chin and cheeks of a man",
-        "example": "The old man's beard quivered with rage."
-      }
-    ],
-    "phonetic": "/bɪəd/"
   },
   {
     "word": [
@@ -3011,37 +2728,6 @@
   },
   {
     "word": [
-      "loyal"
-    ],
-    "english_synonyms": [
-      "faithful",
-      "devoted"
-    ],
-    "english_explanations": [
-      "always supporting and true to a person, group or belief"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "忠诚的",
-        "english": "always supporting and true to a person, group or belief",
-        "example": "God's Punishment Warriors were precious beyond measure: only a man utterly loyal to the Church, and possessed of a will strong enough to match, could undergo the transformation."
-      }
-    ],
-    "phonetic": "/ˈlɔɪəl/",
-    "roots": [
-      {
-        "root": "loy",
-        "meaning": "忠诚；守法（源自拉丁 legalis）"
-      },
-      {
-        "root": "-al",
-        "meaning": "形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "undergo"
     ],
     "english_synonyms": [
@@ -3165,37 +2851,6 @@
       {
         "root": "sess",
         "meaning": "坐；占据（拉丁 sedere）"
-      }
-    ]
-  },
-  {
-    "word": [
-      "precious"
-    ],
-    "english_synonyms": [
-      "valuable",
-      "prized"
-    ],
-    "english_explanations": [
-      "very valuable or much loved"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "宝贵的；珍贵的",
-        "english": "very valuable or much loved",
-        "example": "God's Punishment Warriors were precious beyond measure: only a man utterly loyal to the Church, and possessed of a will strong enough to match, could undergo the transformation."
-      }
-    ],
-    "phonetic": "/ˈpreʃəs/",
-    "roots": [
-      {
-        "root": "preci",
-        "meaning": "价值（拉丁 pretium，价格）"
-      },
-      {
-        "root": "-ous",
-        "meaning": "形容词后缀"
       }
     ]
   },
@@ -3538,32 +3193,11 @@
   },
   {
     "word": [
-      "angle"
-    ],
-    "english_synonyms": [
-      "slant",
-      "tilt"
-    ],
-    "english_explanations": [
-      "the space or position measured between two lines or surfaces that meet"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "角度",
-        "english": "the space or position measured between two lines or surfaces that meet",
-        "example": "His arm hung bent at an angle it should not have, plainly that reception had cost him something, the bone of it broken."
-      }
-    ],
-    "phonetic": "/ˈæŋɡl/"
-  },
-  {
-    "word": [
       "reception"
     ],
     "english_synonyms": [
-      "the act of catching something",
-      "taking an impact"
+      "catch",
+      "interception"
     ],
     "english_explanations": [
       "the act of catching or taking the full force of something"
@@ -3759,6 +3393,103 @@
       {
         "root": "-ly",
         "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "catapult"
+    ],
+    "english_synonyms": [
+      "siege weapon",
+      "stone-throwing engine"
+    ],
+    "english_explanations": [
+      "an old military machine that throws heavy stones at enemy walls or troops"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "投石机；弩炮",
+        "english": "an old military machine that throws heavy stones at enemy walls or troops",
+        "example": "\"Order the catapults to stop. The God's Punishment Army will be on the ramparts any minute.\""
+      }
+    ],
+    "phonetic": "/ˈkætəpʌlt/"
+  },
+  {
+    "word": [
+      "rampart"
+    ],
+    "english_synonyms": [
+      "city wall",
+      "bulwark"
+    ],
+    "english_explanations": [
+      "a wide wall built around a castle or city to defend it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "壁垒；城垣",
+        "english": "a wide wall of earth or stone built to protect a place from attack",
+        "example": "\"Order the catapults to stop. The God's Punishment Army will be on the ramparts any minute.\""
+      }
+    ],
+    "phonetic": "/ˈræmpɑːt/"
+  },
+  {
+    "word": [
+      "frivolously"
+    ],
+    "english_synonyms": [
+      "flippantly",
+      "thoughtlessly"
+    ],
+    "english_explanations": [
+      "in a lighthearted way that ignores what is serious or important"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "轻浮地；轻率地",
+        "english": "in a lighthearted way that ignores what is serious or important",
+        "example": "The woman smiled frivolously."
+      }
+    ],
+    "phonetic": "/frɪˈvɒləsli/",
+    "roots": [
+      {
+        "root": "frivol",
+        "meaning": "轻浮；愚蠢（拉丁 frivolus）"
+      },
+      {
+        "root": "-ous",
+        "meaning": "形容词后缀"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "took aim"
+    ],
+    "english_synonyms": [
+      "lined up a throw",
+      "readied a weapon"
+    ],
+    "english_explanations": [
+      "pointed a weapon at a target, ready to shoot or throw"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "瞄准；对准",
+        "english": "pointed a weapon at a target, ready to shoot or throw",
+        "example": "A second warrior took aim at the locked beast and hurled a short javelin; it flew too fast for Eleashia to see anything but a flash of silver, pierced the monster's skull dead true, and burst it to pieces."
       }
     ]
   }

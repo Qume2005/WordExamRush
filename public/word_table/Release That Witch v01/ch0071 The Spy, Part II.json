@@ -1,0 +1,3364 @@
+[
+  {
+    "word": [
+      "resident"
+    ],
+    "phonetic": "/rɪˈzɪdənt/",
+    "english_synonyms": [
+      "inhabitant",
+      "dweller",
+      "local"
+    ],
+    "english_explanations": [
+      "a person who lives in a particular place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "居民；住户",
+        "english": "a person who lives in a particular place",
+        "example": "During the first census taken after winter set in, Roland had given special instructions: explain clearly to every original resident who had lived here five years or more that although Longsong Stronghold's scheme to burn the grain had failed, they had not given up, and had already sent enemies to lurk among the townsfolk."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "回；再"
+      },
+      {
+        "root": "sid",
+        "meaning": "坐；居住"
+      },
+      {
+        "root": "-ent",
+        "meaning": "做…的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "log"
+    ],
+    "phonetic": "/lɒɡ/",
+    "english_synonyms": [
+      "tree trunk",
+      "unhewn timber"
+    ],
+    "english_explanations": [
+      "a thick cut section of tree trunk, used for building or as fuel"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "原木；圆木",
+        "english": "a thick cut section of tree trunk, used for building or as fuel",
+        "example": "Low log tables stood on either side of him, unused on ordinary days except to hold manuscripts."
+      }
+    ]
+  },
+  {
+    "word": [
+      "regret"
+    ],
+    "phonetic": "/rɪˈɡret/",
+    "english_synonyms": [
+      "remorse",
+      "sorrow",
+      "rue"
+    ],
+    "english_explanations": [
+      "a sad feeling over something that has happened or been done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "懊悔；遗憾",
+        "english": "a sad feeling over something that has happened or been done",
+        "example": "If only the prince's commands could be a little more normal, it would be perfect, Barov thought, clicking his tongue in mild regret."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "再；又"
+      },
+      {
+        "root": "gret",
+        "meaning": "哭喊"
+      }
+    ]
+  },
+  {
+    "word": [
+      "settle"
+    ],
+    "phonetic": "/ˈsetl/",
+    "english_synonyms": [
+      "resolve",
+      "sort out",
+      "iron out"
+    ],
+    "english_explanations": [
+      "to end or resolve a matter so it is no longer open"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "解决；了结",
+        "english": "to end or resolve a matter so it is no longer open",
+        "example": "Trade between Border Town and Willow Town was perfectly steady; even if the ore trade expanded after winter, a word to the other side to add ships would settle it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "expand"
+    ],
+    "phonetic": "/ɪkˈspænd/",
+    "english_synonyms": [
+      "extend",
+      "widen",
+      "swell"
+    ],
+    "english_explanations": [
+      "to become larger in size, scope or amount"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "扩大；扩张",
+        "english": "to become larger in size, scope or amount",
+        "example": "Trade between Border Town and Willow Town was perfectly steady; even if the ore trade expanded after winter, a word to the other side to add ships would settle it."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "向外"
+      },
+      {
+        "root": "pand",
+        "meaning": "展开"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fancy"
+    ],
+    "phonetic": "/ˈfænsi/",
+    "english_synonyms": [
+      "whim",
+      "notion",
+      "caprice"
+    ],
+    "english_explanations": [
+      "a whim, an idea or desire made up in the mind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "怪念头；奇想",
+        "english": "a whim, an idea or desire made up in the mind",
+        "example": "His Highness's strange fancies must be acting up again."
+      }
+    ]
+  },
+  {
+    "word": [
+      "reward"
+    ],
+    "phonetic": "/rɪˈwɔːd/",
+    "english_synonyms": [
+      "prize",
+      "recompense"
+    ],
+    "english_explanations": [
+      "something given in return for good work or a service"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "报酬；奖赏",
+        "english": "something given in return for good work or a service",
+        "example": "Once verified, the report would earn a reward of twenty-five silver wolves."
+      }
+    ]
+  },
+  {
+    "word": [
+      "steady"
+    ],
+    "phonetic": "/ˈstedi/",
+    "english_synonyms": [
+      "stable",
+      "constant",
+      "unwavering"
+    ],
+    "english_explanations": [
+      "firmly fixed; not changing or wavering"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "稳定的；持续的",
+        "english": "firmly fixed; not changing or wavering",
+        "example": "Inside, the steady scratch of a pen and the howl of cold wind outside the window formed two different worlds."
+      }
+    ]
+  },
+  {
+    "word": [
+      "praise"
+    ],
+    "phonetic": "/preɪz/",
+    "english_synonyms": [
+      "commend",
+      "applaud",
+      "compliment"
+    ],
+    "english_explanations": [
+      "words expressing approval and admiration"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "赞扬；称赞",
+        "english": "words expressing approval and admiration",
+        "example": "To this day the town still stood under the militia's guard, unbroken in the Western Region, and looked able to hold for a long while yet; that alone deserved lavish praise."
+      }
+    ]
+  },
+  {
+    "word": [
+      "seal"
+    ],
+    "phonetic": "/siːl/",
+    "english_synonyms": [
+      "official stamp",
+      "wax impression"
+    ],
+    "english_explanations": [
+      "a stamp or mark pressed onto a document to show it is official"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "印章；封印",
+        "english": "a stamp or mark pressed onto a document to show it is official",
+        "example": "He walked to his desk, slit the letter's seal with a letter knife, and drew out the paper."
+      }
+    ]
+  },
+  {
+    "word": [
+      "affair"
+    ],
+    "phonetic": "/əˈfeə/",
+    "english_synonyms": [
+      "matter",
+      "business",
+      "concern"
+    ],
+    "english_explanations": [
+      "an event or matter to be dealt with"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "事务；事态",
+        "english": "an event or matter to be dealt with",
+        "example": "He himself had swallowed the whole of administration and law — plainly an absurd state of affairs."
+      }
+    ],
+    "roots": [
+      {
+        "root": "af-",
+        "meaning": "朝；向"
+      },
+      {
+        "root": "fair",
+        "meaning": "做"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bow"
+    ],
+    "phonetic": "/baʊ/",
+    "english_synonyms": [
+      "stoop",
+      "bend forward"
+    ],
+    "english_explanations": [
+      "to bend the upper body forward to show respect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "鞠躬；欠身",
+        "english": "to bend the upper body forward to show respect",
+        "example": "Yaro bowed. \"Then I shall take my leave.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "awkward"
+    ],
+    "phonetic": "/ˈɔːkwəd/",
+    "english_synonyms": [
+      "embarrassing",
+      "uncomfortable"
+    ],
+    "english_explanations": [
+      "causing discomfort or embarrassment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "尴尬的；难堪的",
+        "english": "causing discomfort or embarrassment",
+        "example": "Barov still remembered how Roland had said one sentence at the time, smug as could be, and how awkward it had sounded."
+      }
+    ],
+    "roots": [
+      {
+        "root": "awk",
+        "meaning": "反手的；笨拙的"
+      },
+      {
+        "root": "-ward",
+        "meaning": "方向"
+      }
+    ]
+  },
+  {
+    "word": [
+      "crucial"
+    ],
+    "phonetic": "/ˈkruːʃl/",
+    "english_synonyms": [
+      "decisive",
+      "critical",
+      "pivotal"
+    ],
+    "english_explanations": [
+      "of the greatest importance; decisive"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "至关重要的；决定性的",
+        "english": "of the greatest importance; decisive",
+        "example": "That was the crucial point."
+      }
+    ],
+    "roots": [
+      {
+        "root": "cruc",
+        "meaning": "十字；关键"
+      },
+      {
+        "root": "-ial",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "powder"
+    ],
+    "phonetic": "/ˈpaʊdə/",
+    "english_synonyms": [
+      "dust",
+      "fine particles"
+    ],
+    "english_explanations": [
+      "fine dry particles of a substance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "粉末；粉",
+        "english": "fine dry particles of a substance",
+        "example": "We found a packet of wrapped cement powder on him, along with some coins and a letter."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spy"
+    ],
+    "phonetic": "/spaɪ/",
+    "english_synonyms": [
+      "secret agent",
+      "mole"
+    ],
+    "english_explanations": [
+      "a person who secretly gathers information about others"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "间谍；密探",
+        "english": "a person who secretly gathers information about others",
+        "example": "His Royal Highness held that once cement, the new snow powder, and the witches came to light one after another, the spies his own brother and sister had planted would be unable to hold still, and would show themselves out of hiding; this was the best moment to sweep out the rats."
+      }
+    ]
+  },
+  {
+    "word": [
+      "patch"
+    ],
+    "phonetic": "/pætʃ/",
+    "english_synonyms": [
+      "plot",
+      "piece of ground"
+    ],
+    "english_explanations": [
+      "a small area or piece of ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "小块土地；一小块",
+        "english": "a small area or piece of ground",
+        "example": "Refinement and elegance had nothing to do with this poor patch of ground; a roof that kept out wind and rain was already fine, and what he possessed now was a whole courtyard of roofs."
+      }
+    ]
+  },
+  {
+    "word": [
+      "census"
+    ],
+    "phonetic": "/ˈsensəs/",
+    "english_synonyms": [
+      "population survey",
+      "head count"
+    ],
+    "english_explanations": [
+      "an official count of a population"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "人口普查",
+        "english": "an official count of a population",
+        "example": "During the first census taken after winter set in, Roland had given special instructions: explain clearly to every original resident who had lived here five years or more that although Longsong Stronghold's scheme to burn the grain had failed, they had not given up, and had already sent enemies to lurk among the townsfolk."
+      }
+    ],
+    "roots": [
+      {
+        "root": "cens",
+        "meaning": "评估；登记"
+      },
+      {
+        "root": "-us",
+        "meaning": "拉丁名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "compound"
+    ],
+    "phonetic": "/ˈkɒmpaʊnd/",
+    "english_synonyms": [
+      "enclosure",
+      "walled complex"
+    ],
+    "english_explanations": [
+      "an enclosed area of land with buildings inside"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "大院；有围墙的场地",
+        "english": "an enclosed area of land with buildings inside",
+        "example": "He worked in a walled compound not far from the castle, the old City Hall raised by the previous lord."
+      }
+    ],
+    "roots": [
+      {
+        "root": "com-",
+        "meaning": "共同；一起"
+      },
+      {
+        "root": "pound",
+        "meaning": "放置"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grain"
+    ],
+    "phonetic": "/ɡreɪn/",
+    "english_synonyms": [
+      "kernel",
+      "corn"
+    ],
+    "english_explanations": [
+      "the seeds of food crops such as wheat or rice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "谷物；粮食",
+        "english": "the seeds of food crops such as wheat or rice",
+        "example": "During the first census taken after winter set in, Roland had given special instructions: explain clearly to every original resident who had lived here five years or more that although Longsong Stronghold's scheme to burn the grain had failed, they had not given up, and had already sent enemies to lurk among the townsfolk."
+      }
+    ]
+  },
+  {
+    "word": [
+      "contrary"
+    ],
+    "phonetic": "/ˈkɒntrəri/",
+    "english_synonyms": [
+      "opposite",
+      "converse"
+    ],
+    "english_explanations": [
+      "the opposite of what has been said"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "相反；相反的情况",
+        "english": "the opposite of what has been said",
+        "example": "On the contrary, here he could act with his full strength, and his body held energy that never ran out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scratch"
+    ],
+    "phonetic": "/skrætʃ/",
+    "english_synonyms": [
+      "scrape",
+      "rasping sound"
+    ],
+    "english_explanations": [
+      "a light mark or thin, rasping sound made by scraping"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "沙沙声；刮擦声",
+        "english": "a light mark or thin, rasping sound made by scraping",
+        "example": "Inside, the steady scratch of a pen and the howl of cold wind outside the window formed two different worlds."
+      }
+    ]
+  },
+  {
+    "word": [
+      "satisfaction"
+    ],
+    "phonetic": "/ˌsætɪsˈfækʃn/",
+    "english_synonyms": [
+      "contentment",
+      "gratification"
+    ],
+    "english_explanations": [
+      "the pleased feeling when a desire or need is met"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "满意；满足",
+        "english": "the pleased feeling when a desire or need is met",
+        "example": "The satisfaction of gathering all power into one man's hand was too rich; even his own teacher, the kingdom's finance minister, was only the keeper of Graycastle's purse, while he was the King's Hand."
+      }
+    ],
+    "roots": [
+      {
+        "root": "satis",
+        "meaning": "满足"
+      },
+      {
+        "root": "fact",
+        "meaning": "做"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ash"
+    ],
+    "phonetic": "/æʃ/",
+    "english_synonyms": [
+      "burnt remains",
+      "grey powder"
+    ],
+    "english_explanations": [
+      "the grey powder left after something burns"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "灰；灰烬",
+        "english": "the grey powder left after something burns",
+        "example": "He drew a long breath and held the letter over the candle flame; the paper was soon swallowed by the fire and crumbled to ash."
+      }
+    ]
+  },
+  {
+    "word": [
+      "statistical"
+    ],
+    "phonetic": "/stəˈtɪstɪkl/",
+    "english_synonyms": [
+      "numerical",
+      "data-related"
+    ],
+    "english_explanations": [
+      "relating to the collection and analysis of numbers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "统计的；统计学的",
+        "english": "relating to the collection and analysis of numbers",
+        "example": "The dozen-odd staff Barov had brought supervised trade and kept the statistical reports and accounts."
+      }
+    ],
+    "roots": [
+      {
+        "root": "statistic",
+        "meaning": "统计值"
+      },
+      {
+        "root": "-al",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "instruction"
+    ],
+    "phonetic": "/ɪnˈstrʌkʃn/",
+    "english_synonyms": [
+      "directive",
+      "order",
+      "direction"
+    ],
+    "english_explanations": [
+      "an order or direction explaining what must be done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "指示；命令",
+        "english": "an order or direction explaining what must be done",
+        "example": "During the first census taken after winter set in, Roland had given special instructions: explain clearly to every original resident who had lived here five years or more that although Longsong Stronghold's scheme to burn the grain had failed, they had not given up, and had already sent enemies to lurk among the townsfolk."
+      }
+    ],
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "加于；向内"
+      },
+      {
+        "root": "struct",
+        "meaning": "建立；堆叠"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stamp"
+    ],
+    "phonetic": "/stæmp/",
+    "english_synonyms": [
+      "imprint",
+      "impress"
+    ],
+    "english_explanations": [
+      "to press a mark or design onto something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "盖章；印上",
+        "english": "to press a mark or design onto something",
+        "example": "Take the document before him now, stamped with Roland's personal seal: it ordered men sent to Willow Town to recruit administrative staff, along with the purchase of a two-masted sailing ship."
+      }
+    ]
+  },
+  {
+    "word": [
+      "throne"
+    ],
+    "phonetic": "/θrəʊn/",
+    "english_synonyms": [
+      "royal seat",
+      "sovereign power"
+    ],
+    "english_explanations": [
+      "the special chair of a king or queen; royal power itself"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "王座；王位",
+        "english": "the special chair of a king or queen; royal power itself",
+        "example": "Though His Highness Roland had made such a promise, the road to the throne was still long."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress",
+      "enchantress"
+    ],
+    "english_explanations": [
+      "a woman believed to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫；巫师",
+        "english": "a woman believed to have magic powers",
+        "example": "His Royal Highness held that once cement, the new snow powder, and the witches came to light one after another, the spies his own brother and sister had planted would be unable to hold still, and would show themselves out of hiding; this was the best moment to sweep out the rats."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pine"
+    ],
+    "phonetic": "/paɪn/",
+    "english_synonyms": [
+      "evergreen tree",
+      "conifer"
+    ],
+    "english_explanations": [
+      "a tall evergreen tree with needle-like leaves"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "松树；松木",
+        "english": "a tall evergreen tree with needle-like leaves",
+        "example": "The room was thick with the smell of pine oil, like the sweet, damp breath of rotting wood, enough to make a man drowsy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ore"
+    ],
+    "phonetic": "/ɔː/",
+    "english_synonyms": [
+      "raw mineral rock",
+      "metal-bearing rock"
+    ],
+    "english_explanations": [
+      "rock from which metal can be extracted"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "矿石",
+        "english": "rock from which metal can be extracted",
+        "example": "Trade between Border Town and Willow Town was perfectly steady; even if the ore trade expanded after winter, a word to the other side to add ships would settle it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "suspicious"
+    ],
+    "phonetic": "/səˈspɪʃəs/",
+    "english_synonyms": [
+      "distrustful",
+      "wary",
+      "doubtful"
+    ],
+    "english_explanations": [
+      "feeling or showing distrust; seeming to hide something bad"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "可疑的；怀疑的",
+        "english": "feeling or showing distrust; seeming to hide something bad",
+        "example": "Anyone who spotted a suspicious figure was to report to City Hall at once."
+      }
+    ]
+  },
+  {
+    "word": [
+      "merchant"
+    ],
+    "phonetic": "/ˈmɜːtʃənt/",
+    "english_synonyms": [
+      "trader",
+      "dealer",
+      "tradesman"
+    ],
+    "english_explanations": [
+      "a person who buys and sells goods for trade"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "商人；商贩",
+        "english": "a person who buys and sells goods for trade",
+        "example": "Most of them disguised themselves as relatives of townspeople or merchants who had failed to leave in time, forever seeking a chance to harm everyone."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flame"
+    ],
+    "phonetic": "/fleɪm/",
+    "english_synonyms": [
+      "blaze",
+      "fire"
+    ],
+    "english_explanations": [
+      "burning gas that gives light from a fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火焰；火苗",
+        "english": "burning gas that gives light from a fire",
+        "example": "He drew a long breath and held the letter over the candle flame; the paper was soon swallowed by the fire and crumbled to ash."
+      }
+    ]
+  },
+  {
+    "word": [
+      "demon"
+    ],
+    "phonetic": "/ˈdiːmən/",
+    "english_synonyms": [
+      "devil",
+      "fiend",
+      "evil spirit"
+    ],
+    "english_explanations": [
+      "an evil spirit or cruel supernatural being"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恶魔；魔鬼",
+        "english": "an evil spirit or cruel supernatural being",
+        "example": "This fellow, known as the Marmot, stressed again and again in his letter that every sign showed the Fourth Prince, Roland Wimbledon, had been replaced by a demon."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hull"
+    ],
+    "phonetic": "/hʌl/",
+    "english_synonyms": [
+      "ship's body",
+      "vessel frame"
+    ],
+    "english_explanations": [
+      "the main body or frame of a ship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "船体；船壳",
+        "english": "the main body or frame of a ship",
+        "example": "Buying one outright made no sense at all, and the town's dock was fit only for mooring; there was no shipyard to maintain a hull and no sailors to look after one, so before long it would sit abandoned."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stack"
+    ],
+    "phonetic": "/stæk/",
+    "english_synonyms": [
+      "heap",
+      "pile",
+      "mound"
+    ],
+    "english_explanations": [
+      "a neat pile of things one on top of another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一叠；一堆",
+        "english": "a neat pile of things one on top of another",
+        "example": "A stack of documents still waited to be dealt with, and the expenditures His Highness proposed needed careful review besides."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ignorant"
+    ],
+    "phonetic": "/ˈɪɡnərənt/",
+    "english_synonyms": [
+      "unknowing",
+      "uninformed"
+    ],
+    "english_explanations": [
+      "lacking knowledge or awareness of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无知的；愚昧的",
+        "english": "lacking knowledge or awareness of something",
+        "example": "Set ignorant, dull-witted commoners to watch for rats that might appear?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "ignor",
+        "meaning": "不知道"
+      },
+      {
+        "root": "-ant",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "possess"
+    ],
+    "phonetic": "/pəˈzes/",
+    "english_synonyms": [
+      "own",
+      "hold"
+    ],
+    "english_explanations": [
+      "to own or have something as property"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拥有；持有",
+        "english": "to own or have something as property",
+        "example": "Refinement and elegance had nothing to do with this poor patch of ground; a roof that kept out wind and rain was already fine, and what he possessed now was a whole courtyard of roofs."
+      }
+    ],
+    "roots": [
+      {
+        "root": "pos-",
+        "meaning": "能够"
+      },
+      {
+        "root": "sess",
+        "meaning": "坐"
+      }
+    ]
+  },
+  {
+    "word": [
+      "abandon"
+    ],
+    "phonetic": "/əˈbændən/",
+    "english_synonyms": [
+      "desert",
+      "forsake"
+    ],
+    "english_explanations": [
+      "to leave something completely and give it up"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抛弃；遗弃",
+        "english": "to leave something completely and give it up",
+        "example": "Buying one outright made no sense at all, and the town's dock was fit only for mooring; there was no shipyard to maintain a hull and no sailors to look after one, so before long it would sit abandoned."
+      }
+    ]
+  },
+  {
+    "word": [
+      "arrange"
+    ],
+    "phonetic": "/əˈreɪndʒ/",
+    "english_synonyms": [
+      "organize",
+      "set out",
+      "order"
+    ],
+    "english_explanations": [
+      "to put things in a planned order or position"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "排列；布置",
+        "english": "to put things in a planned order or position",
+        "example": "Besides the glow of the fireplace, a mahogany candle stand sat at Barov's desk, its top branching into four arms, the middle one tallest, the other three arranged around it in a triangle."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ar-",
+        "meaning": "朝；向"
+      },
+      {
+        "root": "range",
+        "meaning": "排列"
+      }
+    ]
+  },
+  {
+    "word": [
+      "propose"
+    ],
+    "phonetic": "/prəˈpəʊz/",
+    "english_synonyms": [
+      "suggest",
+      "put forward",
+      "offer"
+    ],
+    "english_explanations": [
+      "to put forward a plan or idea for consideration"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "提出；提议",
+        "english": "to put forward a plan or idea for consideration",
+        "example": "A stack of documents still waited to be dealt with, and the expenditures His Highness proposed needed careful review besides."
+      }
+    ],
+    "roots": [
+      {
+        "root": "pro-",
+        "meaning": "向前"
+      },
+      {
+        "root": "pose",
+        "meaning": "放"
+      }
+    ]
+  },
+  {
+    "word": [
+      "whatsoever"
+    ],
+    "phonetic": "/ˌwɒtsəʊˈevə/",
+    "english_synonyms": [
+      "at all",
+      "in the least"
+    ],
+    "english_explanations": [
+      "used after a negative word for emphasis: not any at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "根本；丝毫（用于加强否定）",
+        "english": "used after a negative word for emphasis: not any at all",
+        "example": "Barov now worked five watches a day on average, yet he felt no fatigue whatsoever."
+      }
+    ],
+    "roots": [
+      {
+        "root": "what",
+        "meaning": "什么"
+      },
+      {
+        "root": "so",
+        "meaning": "如此"
+      },
+      {
+        "root": "ever",
+        "meaning": "永远（加强语气）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "dock"
+    ],
+    "phonetic": "/dɒk/",
+    "english_synonyms": [
+      "wharf",
+      "quay",
+      "pier"
+    ],
+    "english_explanations": [
+      "a place where ships are loaded or tied up in a port"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "码头；船坞",
+        "english": "a place where ships are loaded or tied up in a port",
+        "example": "Buying one outright made no sense at all, and the town's dock was fit only for mooring; there was no shipyard to maintain a hull and no sailors to look after one, so before long it would sit abandoned."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sneak"
+    ],
+    "phonetic": "/sniːk/",
+    "english_synonyms": [
+      "creep",
+      "slink"
+    ],
+    "english_explanations": [
+      "to move quietly and secretly, so as not to be seen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "潜行；偷偷摸摸",
+        "english": "to move quietly and secretly, so as not to be seen",
+        "example": "They had neither the manpower nor the time to guard against such sneaking vermin."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grasp"
+    ],
+    "phonetic": "/ɡrɑːsp/",
+    "english_synonyms": [
+      "mastery",
+      "command",
+      "grip"
+    ],
+    "english_explanations": [
+      "a firm hold or a thorough understanding of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "掌握；理解",
+        "english": "a firm hold or a thorough understanding of something",
+        "example": "And setting aside the strange contrivances he kept tinkering with, even his grasp of men's hearts was nothing like the Fourth Prince Graycastle had known — it was more like a demon that saw through everything."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sweep"
+    ],
+    "phonetic": "/swiːp/",
+    "english_synonyms": [
+      "clear away",
+      "clean out"
+    ],
+    "english_explanations": [
+      "to remove or clear something completely, as if with a broom"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "清除；扫除",
+        "english": "to remove or clear something completely, as if with a broom",
+        "example": "His Royal Highness held that once cement, the new snow powder, and the witches came to light one after another, the spies his own brother and sister had planted would be unable to hold still, and would show themselves out of hiding; this was the best moment to sweep out the rats."
+      }
+    ]
+  },
+  {
+    "word": [
+      "absurd"
+    ],
+    "phonetic": "/əbˈsɜːd/",
+    "english_synonyms": [
+      "ridiculous",
+      "preposterous",
+      "nonsensical"
+    ],
+    "english_explanations": [
+      "completely unreasonable; against plain common sense"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "荒谬的；荒唐的",
+        "english": "completely unreasonable; against plain common sense",
+        "example": "He himself had swallowed the whole of administration and law — plainly an absurd state of affairs."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ab-",
+        "meaning": "离开；偏离"
+      },
+      {
+        "root": "surd",
+        "meaning": "聋的；不合理"
+      }
+    ]
+  },
+  {
+    "word": [
+      "purse"
+    ],
+    "phonetic": "/pɜːs/",
+    "english_synonyms": [
+      "wallet",
+      "money bag"
+    ],
+    "english_explanations": [
+      "a small bag for carrying money"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "钱袋；钱包",
+        "english": "a small bag for carrying money",
+        "example": "The satisfaction of gathering all power into one man's hand was too rich; even his own teacher, the kingdom's finance minister, was only the keeper of Graycastle's purse, while he was the King's Hand."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cement"
+    ],
+    "phonetic": "/sɪˈment/",
+    "english_synonyms": [
+      "building binder",
+      "bonding material"
+    ],
+    "english_explanations": [
+      "a grey powder that hardens and binds bricks or stones together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "水泥",
+        "english": "a grey powder that hardens and binds bricks or stones together",
+        "example": "We found a packet of wrapped cement powder on him, along with some coins and a letter."
+      }
+    ]
+  },
+  {
+    "word": [
+      "arise"
+    ],
+    "phonetic": "/əˈraɪz/",
+    "english_synonyms": [
+      "occur",
+      "emerge",
+      "spring up"
+    ],
+    "english_explanations": [
+      "to come into being; to begin to happen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "出现；发生",
+        "english": "to come into being; to begin to happen",
+        "example": "When the need arose he would summon apprentices to bend over them and sort his records or draft documents on his behalf."
+      }
+    ],
+    "roots": [
+      {
+        "root": "a-",
+        "meaning": "加强"
+      },
+      {
+        "root": "rise",
+        "meaning": "升起"
+      }
+    ]
+  },
+  {
+    "word": [
+      "mentor"
+    ],
+    "phonetic": "/ˈmentɔː/",
+    "english_synonyms": [
+      "adviser",
+      "guide",
+      "tutor"
+    ],
+    "english_explanations": [
+      "an experienced person who guides and trains someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "导师；恩师",
+        "english": "an experienced person who guides and trains someone",
+        "example": "No more cringing at the mentor's heels; every apprentice took orders from him, and nobody dared slack or trip him up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "manuscript"
+    ],
+    "phonetic": "/ˈmænjuskrɪpt/",
+    "english_synonyms": [
+      "handwritten copy",
+      "draft text"
+    ],
+    "english_explanations": [
+      "a handwritten book or document"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "手稿；文稿",
+        "english": "a handwritten book or document",
+        "example": "Low log tables stood on either side of him, unused on ordinary days except to hold manuscripts."
+      }
+    ],
+    "roots": [
+      {
+        "root": "manu",
+        "meaning": "手"
+      },
+      {
+        "root": "script",
+        "meaning": "写"
+      }
+    ]
+  },
+  {
+    "word": [
+      "glow"
+    ],
+    "phonetic": "/ɡləʊ/",
+    "english_synonyms": [
+      "radiance",
+      "gleam",
+      "shimmer"
+    ],
+    "english_explanations": [
+      "a soft, steady light"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "光亮；光辉",
+        "english": "a soft, steady light",
+        "example": "Besides the glow of the fireplace, a mahogany candle stand sat at Barov's desk, its top branching into four arms, the middle one tallest, the other three arranged around it in a triangle."
+      }
+    ]
+  },
+  {
+    "word": [
+      "recruit"
+    ],
+    "phonetic": "/rɪˈkruːt/",
+    "english_synonyms": [
+      "enlist",
+      "enroll",
+      "take on"
+    ],
+    "english_explanations": [
+      "to enroll someone as a worker or member of an organization"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "招募；征聘",
+        "english": "to enroll someone as a worker or member of an organization",
+        "example": "Take the document before him now, stamped with Roland's personal seal: it ordered men sent to Willow Town to recruit administrative staff, along with the purchase of a two-masted sailing ship."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "再；重新"
+      },
+      {
+        "root": "cruit",
+        "meaning": "生长；成长"
+      }
+    ]
+  },
+  {
+    "word": [
+      "candle"
+    ],
+    "phonetic": "/ˈkændl/",
+    "english_synonyms": [
+      "taper",
+      "wax light"
+    ],
+    "english_explanations": [
+      "a stick of wax with a wick that gives light when burning"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "蜡烛",
+        "english": "a stick of wax with a wick that gives light when burning",
+        "example": "A candle burned on each arm, their quiet points of light gathered like a glittering mountain peak."
+      }
+    ],
+    "roots": [
+      {
+        "root": "cand",
+        "meaning": "发白光；照耀"
+      },
+      {
+        "root": "-le",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "militia"
+    ],
+    "phonetic": "/mɪˈlɪʃə/",
+    "english_synonyms": [
+      "citizen army",
+      "civilian force"
+    ],
+    "english_explanations": [
+      "an army of ordinary citizens, not professional soldiers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "民兵；民兵组织",
+        "english": "an army of ordinary citizens, not professional soldiers",
+        "example": "To this day the town still stood under the militia's guard, unbroken in the Western Region, and looked able to hold for a long while yet; that alone deserved lavish praise."
+      }
+    ],
+    "roots": [
+      {
+        "root": "milit",
+        "meaning": "士兵；作战"
+      },
+      {
+        "root": "-ia",
+        "meaning": "集体名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "verify"
+    ],
+    "phonetic": "/ˈverɪfaɪ/",
+    "english_synonyms": [
+      "confirm",
+      "check",
+      "substantiate"
+    ],
+    "english_explanations": [
+      "to check that something is true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "核实；查证",
+        "english": "to check that something is true",
+        "example": "Once verified, the report would earn a reward of twenty-five silver wolves."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ver",
+        "meaning": "真实"
+      },
+      {
+        "root": "-ify",
+        "meaning": "使成为"
+      }
+    ]
+  },
+  {
+    "word": [
+      "swallow"
+    ],
+    "phonetic": "/ˈswɒləʊ/",
+    "english_synonyms": [
+      "engulf",
+      "devour"
+    ],
+    "english_explanations": [
+      "to make food or drink pass down the throat; to engulf completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吞没；吞下",
+        "english": "to make food or drink pass down the throat; to engulf completely",
+        "example": "He himself had swallowed the whole of administration and law — plainly an absurd state of affairs."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scroll"
+    ],
+    "phonetic": "/skrəʊl/",
+    "english_synonyms": [
+      "parchment roll",
+      "rolled document"
+    ],
+    "english_explanations": [
+      "a roll of paper or parchment used for writing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "卷轴；卷宗",
+        "english": "a roll of paper or parchment used for writing",
+        "example": "At a wooden desk piled with books and old scrolls, Barov was writing at speed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fatigue"
+    ],
+    "phonetic": "/fəˈtiːɡ/",
+    "english_synonyms": [
+      "tiredness",
+      "weariness",
+      "exhaustion"
+    ],
+    "english_explanations": [
+      "extreme tiredness from effort or work"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "疲劳；疲惫",
+        "english": "extreme tiredness from effort or work",
+        "example": "Barov now worked five watches a day on average, yet he felt no fatigue whatsoever."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fulfill"
+    ],
+    "phonetic": "/fʊlˈfɪl/",
+    "english_synonyms": [
+      "carry out",
+      "accomplish"
+    ],
+    "english_explanations": [
+      "to do or complete what is required or promised"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "履行；实现",
+        "english": "to do or complete what is required or promised",
+        "example": "So long as His Highness the Prince's commands were fulfilled, the actual business of governing lay entirely in his own hands."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ful",
+        "meaning": "满"
+      },
+      {
+        "root": "fill",
+        "meaning": "填满"
+      }
+    ]
+  },
+  {
+    "word": [
+      "envelope"
+    ],
+    "phonetic": "/ˈenvələʊp/",
+    "english_synonyms": [
+      "paper wrapper",
+      "mailing cover"
+    ],
+    "english_explanations": [
+      "a paper cover in which a letter is sealed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "信封",
+        "english": "a paper cover in which a letter is sealed",
+        "example": "Yaro stepped forward and handed Barov an oxhide envelope."
+      }
+    ],
+    "roots": [
+      {
+        "root": "en-",
+        "meaning": "进入；包上"
+      },
+      {
+        "root": "velope",
+        "meaning": "包裹"
+      }
+    ]
+  },
+  {
+    "word": [
+      "outright"
+    ],
+    "phonetic": "/ˈaʊtraɪt/",
+    "english_synonyms": [
+      "completely",
+      "once and for all"
+    ],
+    "english_explanations": [
+      "completely and at once, without stages or conditions"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "直接地；一次性地",
+        "english": "completely and at once, without stages or conditions",
+        "example": "Buying one outright made no sense at all, and the town's dock was fit only for mooring; there was no shipyard to maintain a hull and no sailors to look after one, so before long it would sit abandoned."
+      }
+    ]
+  },
+  {
+    "word": [
+      "packet"
+    ],
+    "phonetic": "/ˈpækɪt/",
+    "english_synonyms": [
+      "small package",
+      "small pack"
+    ],
+    "english_explanations": [
+      "a small paper or cardboard container for things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "小包；一小包",
+        "english": "a small paper or cardboard container for things",
+        "example": "We found a packet of wrapped cement powder on him, along with some coins and a letter."
+      }
+    ],
+    "roots": [
+      {
+        "root": "pack",
+        "meaning": "包；捆"
+      },
+      {
+        "root": "-et",
+        "meaning": "小"
+      }
+    ]
+  },
+  {
+    "word": [
+      "expenditure"
+    ],
+    "phonetic": "/ɪkˈspendɪtʃə/",
+    "english_synonyms": [
+      "outlay",
+      "spending",
+      "cost"
+    ],
+    "english_explanations": [
+      "the total amount of money spent"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "支出；花费",
+        "english": "the total amount of money spent",
+        "example": "A stack of documents still waited to be dealt with, and the expenditures His Highness proposed needed careful review besides."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "出"
+      },
+      {
+        "root": "pend",
+        "meaning": "支付"
+      },
+      {
+        "root": "-iture",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "disguise"
+    ],
+    "phonetic": "/dɪsˈɡaɪz/",
+    "english_synonyms": [
+      "conceal",
+      "mask",
+      "camouflage"
+    ],
+    "english_explanations": [
+      "to change one's appearance so as to hide who one is"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "伪装；假扮",
+        "english": "to change one's appearance so as to hide who one is",
+        "example": "Most of them disguised themselves as relatives of townspeople or merchants who had failed to leave in time, forever seeking a chance to harm everyone."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis-",
+        "meaning": "改变；去除"
+      },
+      {
+        "root": "guise",
+        "meaning": "外观；装束"
+      }
+    ]
+  },
+  {
+    "word": [
+      "slack"
+    ],
+    "phonetic": "/slæk/",
+    "english_synonyms": [
+      "shirk",
+      "loaf"
+    ],
+    "english_explanations": [
+      "to work less hard than one should; to be lazy at work"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "偷懒；懈怠",
+        "english": "to work less hard than one should; to be lazy at work",
+        "example": "No more cringing at the mentor's heels; every apprentice took orders from him, and nobody dared slack or trip him up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "apprentice"
+    ],
+    "phonetic": "/əˈrentɪs/",
+    "english_synonyms": [
+      "trainee",
+      "novice",
+      "learner"
+    ],
+    "english_explanations": [
+      "a person learning a trade from a skilled employer"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "学徒；徒弟",
+        "english": "a person learning a trade from a skilled employer",
+        "example": "When the need arose he would summon apprentices to bend over them and sort his records or draft documents on his behalf."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rot"
+    ],
+    "phonetic": "/rɒt/",
+    "english_synonyms": [
+      "decay",
+      "decompose",
+      "putrefy"
+    ],
+    "english_explanations": [
+      "to decay slowly and break down"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "腐烂；腐朽",
+        "english": "to decay slowly and break down",
+        "example": "The room was thick with the smell of pine oil, like the sweet, damp breath of rotting wood, enough to make a man drowsy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "govern"
+    ],
+    "phonetic": "/ˈɡʌvən/",
+    "english_synonyms": [
+      "rule",
+      "administer",
+      "run"
+    ],
+    "english_explanations": [
+      "to rule and direct the affairs of a town or state"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "治理；管理",
+        "english": "to rule and direct the affairs of a town or state",
+        "example": "So long as His Highness the Prince's commands were fulfilled, the actual business of governing lay entirely in his own hands."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pronounce"
+    ],
+    "phonetic": "/prəˈnaʊns/",
+    "english_synonyms": [
+      "declare",
+      "proclaim",
+      "announce"
+    ],
+    "english_explanations": [
+      "to state something officially and publicly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "宣布；宣判",
+        "english": "to state something officially and publicly",
+        "example": "Once the questioning is done, compile everything into a dossier, pronounce him guilty, and hang him,\" Barov said lightly."
+      }
+    ],
+    "roots": [
+      {
+        "root": "pro-",
+        "meaning": "公开；在面前"
+      },
+      {
+        "root": "nounce",
+        "meaning": "说出"
+      }
+    ]
+  },
+  {
+    "word": [
+      "courtyard"
+    ],
+    "phonetic": "/ˈkɔːtjɑːd/",
+    "english_synonyms": [
+      "yard",
+      "quadrangle"
+    ],
+    "english_explanations": [
+      "an open space surrounded by buildings or walls"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "庭院；院子",
+        "english": "an open space surrounded by buildings or walls",
+        "example": "Refinement and elegance had nothing to do with this poor patch of ground; a roof that kept out wind and rain was already fine, and what he possessed now was a whole courtyard of roofs."
+      }
+    ],
+    "roots": [
+      {
+        "root": "court",
+        "meaning": "庭院；宫廷"
+      },
+      {
+        "root": "yard",
+        "meaning": "院子"
+      }
+    ]
+  },
+  {
+    "word": [
+      "damp"
+    ],
+    "phonetic": "/dæmp/",
+    "english_synonyms": [
+      "moist",
+      "humid",
+      "clammy"
+    ],
+    "english_explanations": [
+      "slightly wet, often in an unpleasant way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "潮湿的；湿气重的",
+        "english": "slightly wet, often in an unpleasant way",
+        "example": "The room was thick with the smell of pine oil, like the sweet, damp breath of rotting wood, enough to make a man drowsy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "contender"
+    ],
+    "phonetic": "/kənˈtendə/",
+    "english_synonyms": [
+      "rival",
+      "competitor",
+      "challenger"
+    ],
+    "english_explanations": [
+      "a person who competes for a position or prize"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "竞争者；争夺者",
+        "english": "a person who competes for a position or prize",
+        "example": "At some point without noticing it, Barov had come to count the Fourth Prince among the contenders for the crown again."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con-",
+        "meaning": "共同"
+      },
+      {
+        "root": "tend",
+        "meaning": "伸展；趋向"
+      },
+      {
+        "root": "-er",
+        "meaning": "做…的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "glitter"
+    ],
+    "phonetic": "/ˈɡlɪtə/",
+    "english_synonyms": [
+      "sparkle",
+      "gleam",
+      "glint"
+    ],
+    "english_explanations": [
+      "to shine with many small bright flashes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "闪耀；闪烁",
+        "english": "to shine with many small bright flashes",
+        "example": "A candle burned on each arm, their quiet points of light gathered like a glittering mountain peak."
+      }
+    ]
+  },
+  {
+    "word": [
+      "summon"
+    ],
+    "phonetic": "/ˈsʌmən/",
+    "english_synonyms": [
+      "call",
+      "send for",
+      "convene"
+    ],
+    "english_explanations": [
+      "to order someone to come to a place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "召唤；召见",
+        "english": "to order someone to come to a place",
+        "example": "When the need arose he would summon apprentices to bend over them and sort his records or draft documents on his behalf."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fireplace"
+    ],
+    "phonetic": "/ˈfaɪəpleɪs/",
+    "english_synonyms": [
+      "hearth",
+      "fireside"
+    ],
+    "english_explanations": [
+      "the opening built into a wall where a fire can burn"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "壁炉",
+        "english": "the opening built into a wall where a fire can burn",
+        "example": "Besides the glow of the fireplace, a mahogany candle stand sat at Barov's desk, its top branching into four arms, the middle one tallest, the other three arranged around it in a triangle."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fire",
+        "meaning": "火"
+      },
+      {
+        "root": "place",
+        "meaning": "地方"
+      }
+    ]
+  },
+  {
+    "word": [
+      "cringe"
+    ],
+    "phonetic": "/krɪndʒ/",
+    "english_synonyms": [
+      "cower",
+      "grovel",
+      "flinch"
+    ],
+    "english_explanations": [
+      "to draw back in fear, or behave in a servile way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "卑躬屈膝；畏缩",
+        "english": "to draw back in fear, or behave in a servile way",
+        "example": "No more cringing at the mentor's heels; every apprentice took orders from him, and nobody dared slack or trip him up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "syntax"
+    ],
+    "phonetic": "/ˈsɪntæks/",
+    "english_synonyms": [
+      "sentence structure",
+      "word order"
+    ],
+    "english_explanations": [
+      "the way words are arranged to form sentences"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "句法；句子结构",
+        "english": "the way words are arranged to form sentences",
+        "example": "What strange wording and syntax, the assistant minister thought, shaking his head as he spread the letter open."
+      }
+    ],
+    "roots": [
+      {
+        "root": "syn-",
+        "meaning": "共同；一起"
+      },
+      {
+        "root": "tax",
+        "meaning": "排列；秩序"
+      }
+    ]
+  },
+  {
+    "word": [
+      "slit"
+    ],
+    "phonetic": "/slɪt/",
+    "english_synonyms": [
+      "cut open",
+      "slash"
+    ],
+    "english_explanations": [
+      "to make a long, narrow cut in something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "划开；割开",
+        "english": "to make a long, narrow cut in something",
+        "example": "He walked to his desk, slit the letter's seal with a letter knife, and drew out the paper."
+      }
+    ]
+  },
+  {
+    "word": [
+      "manpower"
+    ],
+    "phonetic": "/ˈmænpaʊə/",
+    "english_synonyms": [
+      "workforce",
+      "personnel",
+      "labor force"
+    ],
+    "english_explanations": [
+      "the total supply of people available to work"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "人力；劳动力",
+        "english": "the total supply of people available to work",
+        "example": "They had neither the manpower nor the time to guard against such sneaking vermin."
+      }
+    ],
+    "roots": [
+      {
+        "root": "man",
+        "meaning": "人"
+      },
+      {
+        "root": "power",
+        "meaning": "力量"
+      }
+    ]
+  },
+  {
+    "word": [
+      "elegance"
+    ],
+    "phonetic": "/ˈelɪɡəns/",
+    "english_synonyms": [
+      "grace",
+      "polish",
+      "style"
+    ],
+    "english_explanations": [
+      "graceful, tasteful beauty in appearance or manner"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "优雅；精美",
+        "english": "graceful, tasteful beauty in appearance or manner",
+        "example": "Refinement and elegance had nothing to do with this poor patch of ground; a roof that kept out wind and rain was already fine, and what he possessed now was a whole courtyard of roofs."
+      }
+    ],
+    "roots": [
+      {
+        "root": "e-",
+        "meaning": "出"
+      },
+      {
+        "root": "leg",
+        "meaning": "挑选"
+      },
+      {
+        "root": "-ance",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "lavish"
+    ],
+    "phonetic": "/ˈlævɪʃ/",
+    "english_synonyms": [
+      "generous",
+      "extravagant",
+      "profuse"
+    ],
+    "english_explanations": [
+      "very generous, or done on a large scale"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "慷慨的；大量的",
+        "english": "very generous, or done on a large scale",
+        "example": "To this day the town still stood under the militia's guard, unbroken in the Western Region, and looked able to hold for a long while yet; that alone deserved lavish praise."
+      }
+    ]
+  },
+  {
+    "word": [
+      "compile"
+    ],
+    "phonetic": "/kəmˈpaɪl/",
+    "english_synonyms": [
+      "assemble",
+      "put together",
+      "collate"
+    ],
+    "english_explanations": [
+      "to collect information or material and arrange it in one work"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "汇编；整理",
+        "english": "to collect information or material and arrange it in one work",
+        "example": "Once the questioning is done, compile everything into a dossier, pronounce him guilty, and hang him,\" Barov said lightly."
+      }
+    ],
+    "roots": [
+      {
+        "root": "com-",
+        "meaning": "共同"
+      },
+      {
+        "root": "pile",
+        "meaning": "堆"
+      }
+    ]
+  },
+  {
+    "word": [
+      "moor"
+    ],
+    "phonetic": "/mɔː/",
+    "english_synonyms": [
+      "berth",
+      "tie up",
+      "anchor"
+    ],
+    "english_explanations": [
+      "to fix a ship in place with ropes at a dock"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "停泊；系泊",
+        "english": "to fix a ship in place with ropes at a dock",
+        "example": "Buying one outright made no sense at all, and the town's dock was fit only for mooring; there was no shipyard to maintain a hull and no sailors to look after one, so before long it would sit abandoned."
+      }
+    ]
+  },
+  {
+    "word": [
+      "supervise"
+    ],
+    "phonetic": "/ˌsuːpəˈvaɪz/",
+    "english_synonyms": [
+      "oversee",
+      "superintend",
+      "watch over"
+    ],
+    "english_explanations": [
+      "to watch over work being done and direct it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "监督；主管",
+        "english": "to watch over work being done and direct it",
+        "example": "The dozen-odd staff Barov had brought supervised trade and kept the statistical reports and accounts."
+      }
+    ],
+    "roots": [
+      {
+        "root": "super-",
+        "meaning": "在上"
+      },
+      {
+        "root": "vise",
+        "meaning": "看"
+      }
+    ]
+  },
+  {
+    "word": [
+      "smug"
+    ],
+    "phonetic": "/smʌɡ/",
+    "english_synonyms": [
+      "self-satisfied",
+      "complacent"
+    ],
+    "english_explanations": [
+      "too pleased with oneself; showing vain satisfaction"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "自鸣得意的；沾沾自喜的",
+        "english": "too pleased with oneself; showing vain satisfaction",
+        "example": "Barov still remembered how Roland had said one sentence at the time, smug as could be, and how awkward it had sounded."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mahogany"
+    ],
+    "phonetic": "/məˈhɒɡəni/",
+    "english_synonyms": [
+      "dark reddish hardwood",
+      "tropical hardwood"
+    ],
+    "english_explanations": [
+      "a valuable reddish-brown wood used for fine furniture"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "红木；桃花心木",
+        "english": "a valuable reddish-brown wood used for fine furniture",
+        "example": "Besides the glow of the fireplace, a mahogany candle stand sat at Barov's desk, its top branching into four arms, the middle one tallest, the other three arranged around it in a triangle."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dossier"
+    ],
+    "phonetic": "/ˈdɒsieɪ/",
+    "english_synonyms": [
+      "file",
+      "case file"
+    ],
+    "english_explanations": [
+      "a collection of documents about one person or subject"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "档案；卷宗",
+        "english": "a collection of documents about one person or subject",
+        "example": "Once the questioning is done, compile everything into a dossier, pronounce him guilty, and hang him,\" Barov said lightly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crumble"
+    ],
+    "phonetic": "/ˈkrʌmbl/",
+    "english_synonyms": [
+      "break up",
+      "disintegrate",
+      "fall apart"
+    ],
+    "english_explanations": [
+      "to break into small pieces gradually"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "碎裂；崩解",
+        "english": "to break into small pieces gradually",
+        "example": "He drew a long breath and held the letter over the candle flame; the paper was soon swallowed by the fire and crumbled to ash."
+      }
+    ],
+    "roots": [
+      {
+        "root": "crumb",
+        "meaning": "碎屑"
+      },
+      {
+        "root": "-le",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tinker"
+    ],
+    "phonetic": "/ˈtɪŋkə/",
+    "english_synonyms": [
+      "fiddle with",
+      "fuss with"
+    ],
+    "english_explanations": [
+      "to make small experimental changes to something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摆弄；瞎摆弄",
+        "english": "to make small experimental changes to something",
+        "example": "And setting aside the strange contrivances he kept tinkering with, even his grasp of men's hearts was nothing like the Fourth Prince Graycastle had known — it was more like a demon that saw through everything."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shipyard"
+    ],
+    "phonetic": "/ˈʃɪpjɑːd/",
+    "english_synonyms": [
+      "dockyard",
+      "boatyard"
+    ],
+    "english_explanations": [
+      "a place where ships are built or repaired"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "船坞；造船厂",
+        "english": "a place where ships are built or repaired",
+        "example": "Buying one outright made no sense at all, and the town's dock was fit only for mooring; there was no shipyard to maintain a hull and no sailors to look after one, so before long it would sit abandoned."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ship",
+        "meaning": "船"
+      },
+      {
+        "root": "yard",
+        "meaning": "场地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "dandy"
+    ],
+    "phonetic": "/ˈdændi/",
+    "english_synonyms": [
+      "fop",
+      "playboy"
+    ],
+    "english_explanations": [
+      "a man who cares too much about fine clothes and appearance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "花花公子；纨绔子弟",
+        "english": "a man who cares too much about fine clothes and appearance",
+        "example": "Not long ago he would never have believed this ill-tempered, good-for-nothing dandy could be crowned king."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ploy"
+    ],
+    "phonetic": "/plɔɪ/",
+    "english_synonyms": [
+      "tactic",
+      "maneuver",
+      "ruse"
+    ],
+    "english_explanations": [
+      "a clever plan or tactic used to gain an advantage"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "策略；手段",
+        "english": "a clever plan or tactic used to gain an advantage",
+        "example": "The ploy had proved startlingly effective."
+      }
+    ]
+  },
+  {
+    "word": [
+      "refinement"
+    ],
+    "phonetic": "/rɪˈfaɪnmənt/",
+    "english_synonyms": [
+      "cultivation",
+      "polish",
+      "sophistication"
+    ],
+    "english_explanations": [
+      "fine manners or tasteful quality; being cultured"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "精致；文雅",
+        "english": "fine manners or tasteful quality; being cultured",
+        "example": "Refinement and elegance had nothing to do with this poor patch of ground; a roof that kept out wind and rain was already fine, and what he possessed now was a whole courtyard of roofs."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "再"
+      },
+      {
+        "root": "fine",
+        "meaning": "精细；美好"
+      },
+      {
+        "root": "-ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "howl"
+    ],
+    "phonetic": "/haʊl/",
+    "english_synonyms": [
+      "wail",
+      "shriek"
+    ],
+    "english_explanations": [
+      "to make a long, loud, wailing cry"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "呼啸声；嗥叫",
+        "english": "to make a long, loud, wailing cry",
+        "example": "Inside, the steady scratch of a pen and the howl of cold wind outside the window formed two different worlds."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pang"
+    ],
+    "phonetic": "/pæŋ/",
+    "english_synonyms": [
+      "twinge",
+      "stab",
+      "jolt"
+    ],
+    "english_explanations": [
+      "a sudden sharp feeling of emotion or pain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一阵（强烈情感）；剧痛",
+        "english": "a sudden sharp feeling of emotion or pain",
+        "example": "And thinking of how His Highness turned men's hearts to use, the assistant minister felt a strange pang of agreement."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lurk"
+    ],
+    "phonetic": "/lɜːk/",
+    "english_synonyms": [
+      "skulk",
+      "prowl",
+      "hide out"
+    ],
+    "english_explanations": [
+      "to wait hidden, remaining unseen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "潜伏；埋伏",
+        "english": "to wait hidden, remaining unseen",
+        "example": "During the first census taken after winter set in, Roland had given special instructions: explain clearly to every original resident who had lived here five years or more that although Longsong Stronghold's scheme to burn the grain had failed, they had not given up, and had already sent enemies to lurk among the townsfolk."
+      }
+    ]
+  },
+  {
+    "word": [
+      "vermin"
+    ],
+    "phonetic": "/ˈvɜːmɪn/",
+    "english_synonyms": [
+      "pests",
+      "parasites"
+    ],
+    "english_explanations": [
+      "small harmful animals, or people regarded as such"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "害虫；害兽（喻坏人）",
+        "english": "small harmful animals, or people regarded as such",
+        "example": "They had neither the manpower nor the time to guard against such sneaking vermin."
+      }
+    ]
+  },
+  {
+    "word": [
+      "townspeople"
+    ],
+    "phonetic": "/ˈtaʊnzpiːpl/",
+    "english_synonyms": [
+      "townsfolk",
+      "citizens"
+    ],
+    "english_explanations": [
+      "the people who live in a town"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "城镇居民；市民",
+        "english": "the people who live in a town",
+        "example": "Most of them disguised themselves as relatives of townspeople or merchants who had failed to leave in time, forever seeking a chance to harm everyone."
+      }
+    ]
+  },
+  {
+    "word": [
+      "commoner"
+    ],
+    "phonetic": "/ˈkɒmənə/",
+    "english_synonyms": [
+      "plebeian",
+      "ordinary citizen"
+    ],
+    "english_explanations": [
+      "a person without noble rank or title"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "平民；庶民",
+        "english": "a person without noble rank or title",
+        "example": "Set ignorant, dull-witted commoners to watch for rats that might appear?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "common",
+        "meaning": "普通的"
+      },
+      {
+        "root": "-er",
+        "meaning": "…的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unbroken"
+    ],
+    "phonetic": "/ˌʌnˈbrəʊkən/",
+    "english_synonyms": [
+      "intact",
+      "undefeated",
+      "continuous"
+    ],
+    "english_explanations": [
+      "not broken, interrupted or defeated; still whole"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "未被攻破的；完好无损的；不间断的",
+        "english": "not broken, interrupted or defeated; still whole",
+        "example": "To this day the town still stood under the militia's guard, unbroken in the Western Region, and looked able to hold for a long while yet; that alone deserved lavish praise."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不；未"
+      },
+      {
+        "root": "broken",
+        "meaning": "break（打破）的过去分词"
+      }
+    ]
+  },
+  {
+    "word": [
+      "drowsy"
+    ],
+    "phonetic": "/ˈdraʊzi/",
+    "english_synonyms": [
+      "sleepy",
+      "dozy",
+      "lethargic"
+    ],
+    "english_explanations": [
+      "sleepy and unable to think clearly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "昏昏欲睡的；使人犯困的",
+        "english": "sleepy and unable to think clearly",
+        "example": "The room was thick with the smell of pine oil, like the sweet, damp breath of rotting wood, enough to make a man drowsy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "helmsman"
+    ],
+    "phonetic": "/ˈhelmzmən/",
+    "english_synonyms": [
+      "steersman",
+      "coxswain"
+    ],
+    "english_explanations": [
+      "the person who steers a ship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "舵手",
+        "english": "the person who steers a ship",
+        "example": "After the second item a note had been added especially: given the price, a captain, helmsman, and sailors need not be included."
+      }
+    ]
+  },
+  {
+    "word": [
+      "contrivance"
+    ],
+    "phonetic": "/kənˈtraɪvəns/",
+    "english_synonyms": [
+      "device",
+      "gadget",
+      "contraption"
+    ],
+    "english_explanations": [
+      "a cleverly invented device or mechanism"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "发明物；精巧装置",
+        "english": "a cleverly invented device or mechanism",
+        "example": "And setting aside the strange contrivances he kept tinkering with, even his grasp of men's hearts was nothing like the Fourth Prince Graycastle had known — it was more like a demon that saw through everything."
+      }
+    ],
+    "roots": [
+      {
+        "root": "contriv",
+        "meaning": "发明；设计"
+      },
+      {
+        "root": "-ance",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "oxhide"
+    ],
+    "phonetic": "/ˈɒkshaɪd/",
+    "english_synonyms": [
+      "cowhide",
+      "ox leather"
+    ],
+    "english_explanations": [
+      "the tough skin of an ox, used as leather"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "牛皮",
+        "english": "the tough skin of an ox, used as leather",
+        "example": "Yaro stepped forward and handed Barov an oxhide envelope."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ox",
+        "meaning": "牛"
+      },
+      {
+        "root": "hide",
+        "meaning": "兽皮"
+      }
+    ]
+  },
+  {
+    "word": [
+      "crown"
+    ],
+    "phonetic": "/kraʊn/",
+    "english_synonyms": [
+      "coronet",
+      "diadem"
+    ],
+    "english_explanations": [
+      "the circle worn by a king or queen; royal power itself"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "王冠；王位",
+        "english": "the circle worn by a king or queen; royal power itself",
+        "example": "At some point without noticing it, Barov had come to count the Fourth Prince among the contenders for the crown again."
+      }
+    ]
+  },
+  {
+    "word": [
+      "vast"
+    ],
+    "phonetic": "/vɑːst/",
+    "english_synonyms": [
+      "huge",
+      "immense",
+      "boundless"
+    ],
+    "english_explanations": [
+      "extremely large in area, size or extent"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "巨大的；辽阔的",
+        "english": "extremely large in area, size or extent",
+        "example": "\"Let the enemy sink into the vast ocean of people's war.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "scheme"
+    ],
+    "phonetic": "/skiːm/",
+    "english_synonyms": [
+      "plot",
+      "plan",
+      "conspiracy"
+    ],
+    "english_explanations": [
+      "a secret or dishonest plan"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "阴谋；诡计",
+        "english": "a secret or dishonest plan",
+        "example": "During the first census taken after winter set in, Roland had given special instructions: explain clearly to every original resident who had lived here five years or more that although Longsong Stronghold's scheme to burn the grain had failed, they had not given up, and had already sent enemies to lurk among the townsfolk."
+      }
+    ]
+  },
+  {
+    "word": [
+      "administrative"
+    ],
+    "phonetic": "/ədˈmɪnɪstrətɪv/",
+    "english_synonyms": [
+      "managerial",
+      "organizational"
+    ],
+    "english_explanations": [
+      "relating to running and organizing a business or government"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "行政的；管理的",
+        "english": "relating to running and organizing a business or government",
+        "example": "Take the document before him now, stamped with Roland's personal seal: it ordered men sent to Willow Town to recruit administrative staff, along with the purchase of a two-masted sailing ship."
+      }
+    ]
+  },
+  {
+    "word": [
+      "His Highness"
+    ],
+    "phonetic": "/hɪz ˈhaɪnəs/",
+    "english_synonyms": [
+      "royal title",
+      "form of royal address"
+    ],
+    "english_explanations": [
+      "a title used when speaking to or about a prince"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "殿下（对王子等的尊称）",
+        "english": "a title used when speaking to or about a prince",
+        "example": "So long as His Highness the Prince's commands were fulfilled, the actual business of governing lay entirely in his own hands."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Fourth Prince"
+    ],
+    "phonetic": "/ˌfɔːθ ˈprɪns/",
+    "english_synonyms": [
+      "royal birth-order title"
+    ],
+    "english_explanations": [
+      "a royal son ranking number four among his brothers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "第四王子",
+        "english": "a royal son ranking number four among his brothers",
+        "example": "At some point without noticing it, Barov had come to count the Fourth Prince among the contenders for the crown again."
+      }
+    ]
+  },
+  {
+    "word": [
+      "assistant minister"
+    ],
+    "phonetic": "/əˌsɪstənt ˈmɪnɪstə/",
+    "english_synonyms": [
+      "undersecretary",
+      "deputy official"
+    ],
+    "english_explanations": [
+      "a government official ranking just below the head of a department"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "助理大臣；大臣助理",
+        "english": "a government official ranking just below the head of a department",
+        "example": "What strange wording and syntax, the assistant minister thought, shaking his head as he spread the letter open."
+      }
+    ]
+  },
+  {
+    "word": [
+      "finance minister"
+    ],
+    "phonetic": "/ˈfaɪnæns ˌmɪnɪstə/",
+    "english_synonyms": [
+      "treasury head",
+      "chancellor of the exchequer"
+    ],
+    "english_explanations": [
+      "the official in charge of a kingdom's money and budget"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "财政大臣",
+        "english": "the official in charge of a kingdom's money and budget",
+        "example": "The satisfaction of gathering all power into one man's hand was too rich; even his own teacher, the kingdom's finance minister, was only the keeper of Graycastle's purse, while he was the King's Hand."
+      }
+    ]
+  },
+  {
+    "word": [
+      "a long breath"
+    ],
+    "phonetic": "/ə ˈlɒŋ breθ/",
+    "english_synonyms": [
+      "deep intake of air",
+      "deep draught of air"
+    ],
+    "english_explanations": [
+      "a single deep draw of air, to steady oneself"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "深吸一口气",
+        "english": "a single deep draw of air, to steady oneself",
+        "example": "He drew a long breath and held the letter over the candle flame; the paper was soon swallowed by the fire and crumbled to ash."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ore trade"
+    ],
+    "phonetic": "/ˈɔː treɪd/",
+    "english_synonyms": [
+      "mineral commerce",
+      "raw-mineral business"
+    ],
+    "english_explanations": [
+      "the business of buying, selling and shipping raw metal rock"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "矿石贸易",
+        "english": "the business of buying, selling and shipping raw metal rock",
+        "example": "Trade between Border Town and Willow Town was perfectly steady; even if the ore trade expanded after winter, a word to the other side to add ships would settle it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sailing ship"
+    ],
+    "phonetic": "/ˈseɪlɪŋ ʃɪp/",
+    "english_synonyms": [
+      "wind-powered vessel",
+      "cloth-sailed boat"
+    ],
+    "english_explanations": [
+      "a large boat propelled mainly by cloth sails"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "帆船",
+        "english": "a large boat propelled mainly by cloth sails",
+        "example": "Take the document before him now, stamped with Roland's personal seal: it ordered men sent to Willow Town to recruit administrative staff, along with the purchase of a two-masted sailing ship."
+      }
+    ]
+  },
+  {
+    "word": [
+      "setting aside"
+    ],
+    "phonetic": "/ˈsetɪŋ əˌsaɪd/",
+    "english_synonyms": [
+      "apart from",
+      "excluding from consideration"
+    ],
+    "english_explanations": [
+      "not considering; putting a matter to one side in thought"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "撇开…不谈；且不说",
+        "english": "not considering; putting a matter to one side in thought",
+        "example": "And setting aside the strange contrivances he kept tinkering with, even his grasp of men's hearts was nothing like the Fourth Prince Graycastle had known — it was more like a demon that saw through everything."
+      }
+    ]
+  },
+  {
+    "word": [
+      "none too willingly"
+    ],
+    "phonetic": "/ˌnʌn tuː ˈwɪlɪŋli/",
+    "english_synonyms": [
+      "reluctantly",
+      "unenthusiastically"
+    ],
+    "english_explanations": [
+      "not at all eagerly; with obvious reluctance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "很不情愿地",
+        "english": "not at all eagerly; with obvious reluctance",
+        "example": "Barov stopped mid-stroke, none too willingly, and called out, \"Come in.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "good-for-nothing"
+    ],
+    "phonetic": "/ˌɡʊdfəˈnʌθɪŋ/",
+    "english_synonyms": [
+      "worthless",
+      "useless"
+    ],
+    "english_explanations": [
+      "lazy and useless; having no good qualities"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "一无是处的；没出息的",
+        "english": "lazy and useless; having no good qualities",
+        "example": "Not long ago he would never have believed this ill-tempered, good-for-nothing dandy could be crowned king."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ill-tempered"
+    ],
+    "phonetic": "/ˌɪlˈtempəd/",
+    "english_synonyms": [
+      "irritable",
+      "grumpy",
+      "peevish"
+    ],
+    "english_explanations": [
+      "easily made angry; always in a bad mood"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "脾气坏的；易怒的",
+        "english": "easily made angry; always in a bad mood",
+        "example": "Not long ago he would never have believed this ill-tempered, good-for-nothing dandy could be crowned king."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dull-witted"
+    ],
+    "phonetic": "/ˌdʌlˈwɪtɪd/",
+    "english_synonyms": [
+      "stupid",
+      "simple-minded",
+      "dim"
+    ],
+    "english_explanations": [
+      "slow to understand; stupid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "迟钝的；头脑简单的",
+        "english": "slow to understand; stupid",
+        "example": "Set ignorant, dull-witted commoners to watch for rats that might appear?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "before long"
+    ],
+    "phonetic": "/bɪˌfɔː ˈlɒŋ/",
+    "english_synonyms": [
+      "soon",
+      "shortly",
+      "presently"
+    ],
+    "english_explanations": [
+      "after a short time; soon"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不久之后",
+        "english": "after a short time; soon",
+        "example": "There had been a few false reports at first, but before long the first rat was caught."
+      }
+    ]
+  },
+  {
+    "word": [
+      "came to light"
+    ],
+    "phonetic": "/ˌkʌm tə ˈlaɪt/",
+    "english_synonyms": [
+      "be revealed",
+      "become known",
+      "surface"
+    ],
+    "english_explanations": [
+      "to become known or be revealed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "显露；为人所知",
+        "english": "to become known or be revealed",
+        "example": "His Royal Highness held that once cement, the new snow powder, and the witches came to light one after another, the spies his own brother and sister had planted would be unable to hold still, and would show themselves out of hiding; this was the best moment to sweep out the rats."
+      }
+    ]
+  },
+  {
+    "word": [
+      "between the lines"
+    ],
+    "phonetic": "/bɪˌtwiːn ðə ˈlaɪnz/",
+    "english_synonyms": [
+      "in the subtext",
+      "implicitly"
+    ],
+    "english_explanations": [
+      "in the unstated meaning hidden in what is written"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "字里行间；言外之意",
+        "english": "in the unstated meaning hidden in what is written",
+        "example": "Barov could read the man's fear right between the lines."
+      }
+    ]
+  },
+  {
+    "word": [
+      "save for"
+    ],
+    "phonetic": "/ˈseɪv fɔː/",
+    "english_synonyms": [
+      "except for",
+      "apart from"
+    ],
+    "english_explanations": [
+      "except for; not counting"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "除…之外",
+        "english": "except for; not counting",
+        "example": "The candles on the stand had been replaced three times already, and save for rising to change them, Barov had not once let his racing pen stop."
+      }
+    ]
+  },
+  {
+    "word": [
+      "so long as"
+    ],
+    "phonetic": "/ˌsəʊ ˈlɒŋ æz/",
+    "english_synonyms": [
+      "provided that",
+      "on condition that"
+    ],
+    "english_explanations": [
+      "on the condition that; provided that"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "conj.",
+        "meaning": "只要",
+        "english": "on the condition that; provided that",
+        "example": "So long as His Highness the Prince's commands were fulfilled, the actual business of governing lay entirely in his own hands."
+      }
+    ]
+  },
+  {
+    "word": [
+      "on his behalf"
+    ],
+    "phonetic": "/ˌɒn hɪz bɪˈhɑːf/",
+    "english_synonyms": [
+      "in his stead",
+      "for his sake"
+    ],
+    "english_explanations": [
+      "in place of someone, or for someone's benefit"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "代表他；为了他",
+        "english": "in place of someone, or for someone's benefit",
+        "example": "When the need arose he would summon apprentices to bend over them and sort his records or draft documents on his behalf."
+      }
+    ]
+  },
+  {
+    "word": [
+      "set in"
+    ],
+    "phonetic": "/ˌset ˈɪn/",
+    "english_synonyms": [
+      "begin",
+      "get under way"
+    ],
+    "english_explanations": [
+      "to begin and continue — used of weather or a season"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "（季节、天气）来临；开始",
+        "english": "to begin and continue — used of weather or a season",
+        "example": "During the first census taken after winter set in, Roland had given special instructions: explain clearly to every original resident who had lived here five years or more that although Longsong Stronghold's scheme to burn the grain had failed, they had not given up, and had already sent enemies to lurk among the townsfolk."
+      }
+    ]
+  },
+  {
+    "word": [
+      "saw through"
+    ],
+    "phonetic": "/ˌsɔː ˈθruː/",
+    "english_synonyms": [
+      "was not deceived by",
+      "recognized despite appearances"
+    ],
+    "english_explanations": [
+      "understood the true nature hidden behind appearances"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "看穿；识破",
+        "english": "understood the true nature hidden behind appearances",
+        "example": "And setting aside the strange contrivances he kept tinkering with, even his grasp of men's hearts was nothing like the Fourth Prince Graycastle had known — it was more like a demon that saw through everything."
+      }
+    ]
+  },
+  {
+    "word": [
+      "take my leave"
+    ],
+    "phonetic": "/ˌteɪk maɪ ˈliːv/",
+    "english_synonyms": [
+      "bid farewell",
+      "withdraw politely"
+    ],
+    "english_explanations": [
+      "to say goodbye and go (formal)"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "告辞；告退",
+        "english": "to say goodbye and go (formal)",
+        "example": "\"Then I shall take my leave.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "guard against"
+    ],
+    "phonetic": "/ˌɡɑːd əˈɡenst/",
+    "english_synonyms": [
+      "take precautions",
+      "watch out for"
+    ],
+    "english_explanations": [
+      "to take care to prevent or avoid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "防范；提防",
+        "english": "to take care to prevent or avoid",
+        "example": "They had neither the manpower nor the time to guard against such sneaking vermin."
+      }
+    ]
+  },
+  {
+    "word": [
+      "trip him up"
+    ],
+    "phonetic": "/ˌtrɪp hɪm ˈʌp/",
+    "english_synonyms": [
+      "make him blunder",
+      "make him stumble"
+    ],
+    "english_explanations": [
+      "to cause someone to make a mistake, or knock them off balance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "使他栽跟头；让他出错",
+        "english": "to cause someone to make a mistake, or knock them off balance",
+        "example": "No more cringing at the mentor's heels; every apprentice took orders from him, and nobody dared slack or trip him up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "clicking his tongue"
+    ],
+    "phonetic": "/ˌklɪkɪŋ hɪz ˈtʌŋ/",
+    "english_synonyms": [
+      "tutted",
+      "smacked his lips"
+    ],
+    "english_explanations": [
+      "made a brief smacking sound to express regret or disapproval"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "咂舌（表示懊恼或不满）",
+        "english": "made a brief smacking sound to express regret or disapproval",
+        "example": "If only the prince's commands could be a little more normal, it would be perfect, Barov thought, clicking his tongue in mild regret."
+      }
+    ]
+  }
+]

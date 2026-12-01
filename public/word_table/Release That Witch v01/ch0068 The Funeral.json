@@ -349,27 +349,6 @@
   },
   {
     "word": [
-      "calling"
-    ],
-    "phonetic": "/ˈkɔːlɪŋ/",
-    "english_synonyms": [
-      "vocation",
-      "mission"
-    ],
-    "english_explanations": [
-      "a strong feeling that one is meant to do a particular kind of work"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "天职；志业；使命感",
-        "english": "a strong feeling that one is meant to do a particular kind of work",
-        "example": "He knew exactly how strongly this kind of thing would strike a man who, like himself, had made battle and protection his calling."
-      }
-    ]
-  },
-  {
-    "word": [
       "cease"
     ],
     "phonetic": "/siːs/",
@@ -417,8 +396,8 @@
     ],
     "phonetic": "/tʃiːf naɪt/",
     "english_synonyms": [
-      "commander of the cavalry",
-      "senior officer of the guard"
+      "cavalry commander",
+      "guard commander"
     ],
     "english_explanations": [
       "the officer who commands all the other mounted soldiers of a house or town"
@@ -659,27 +638,6 @@
   },
   {
     "word": [
-      "demonic beast"
-    ],
-    "phonetic": "/dɪˌmɒnɪk ˈbiːst/",
-    "english_synonyms": [
-      "monster",
-      "fiendish creature"
-    ],
-    "english_explanations": [
-      "a monstrous animal possessed by evil power"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "魔兽；魔物",
-        "english": "a monstrous animal possessed by evil power",
-        "example": "The story was that while pursuing a mixed-breed demonic beast he had been knocked to the ground, and the beast had bitten away half his head."
-      }
-    ]
-  },
-  {
-    "word": [
       "drift"
     ],
     "phonetic": "/drɪft/",
@@ -866,7 +824,7 @@
     "phonetic": "/ɡriːv/",
     "english_synonyms": [
       "mourn",
-      "sorrow"
+      "weep"
     ],
     "english_explanations": [
       "to feel deep sadness, especially for someone who has died"
@@ -929,7 +887,7 @@
     "phonetic": "/ɡreɪn/",
     "english_synonyms": [
       "cereal",
-      "crop"
+      "seed"
     ],
     "english_explanations": [
       "seeds of food crops such as wheat and rice"
@@ -1546,17 +1504,17 @@
     ],
     "phonetic": "/ˈpenʃn/",
     "english_synonyms": [
-      "retirement pay",
-      "stipend"
+      "stipend",
+      "allowance"
     ],
     "english_explanations": [
-      "regular money paid by a state or employer to someone who cannot work or has retired"
+      "money paid regularly by the state, for example to old people or to a dead soldier's family"
     ],
     "chinese_translations": [
       {
         "pos": "n.",
         "meaning": "抚恤金；养老金",
-        "english": "regular money paid by a state or employer to someone who cannot work or has retired",
+        "english": "money paid regularly by the state, for example to old people or to a dead soldier's family",
         "example": "Ah... right, a pension."
       }
     ],
@@ -1588,7 +1546,7 @@
         "pos": "n.",
         "meaning": "一小块（地）",
         "english": "a small piece or area of land",
-        "example": "The Funeral A funeral was being held on a patch of wasteland at the southwestern edge of Border Town."
+        "example": "A funeral was being held on a patch of wasteland at the southwestern edge of Border Town."
       }
     ]
   },
@@ -1704,37 +1662,6 @@
   },
   {
     "word": [
-      "quarter"
-    ],
-    "phonetic": "/ˈkwɔːtə/",
-    "english_synonyms": [
-      "district",
-      "neighborhood"
-    ],
-    "english_explanations": [
-      "a district or part of a town where a particular group lives"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "街区；城区；四分之一",
-        "english": "a district or part of a town where a particular group lives",
-        "example": "He counted as one of the old faces of the old quarter, nameless; everyone called him Aji."
-      }
-    ],
-    "roots": [
-      {
-        "root": "quart",
-        "meaning": "四分之一"
-      },
-      {
-        "root": "-er",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "rectangular"
     ],
     "phonetic": "/rekˈtæŋɡjələ/",
@@ -1797,7 +1724,7 @@
     "phonetic": "/ˌrefjuˈdʒiː/",
     "english_synonyms": [
       "displaced person",
-      "escapee"
+      "fugitive"
     ],
     "english_explanations": [
       "a person forced to leave home because of war, danger or disaster"
@@ -1869,37 +1796,6 @@
   },
   {
     "word": [
-      "reserve"
-    ],
-    "phonetic": "/ˈrezɜːv/",
-    "english_synonyms": [
-      "backup",
-      "stockpile"
-    ],
-    "english_explanations": [
-      "a group of people or things kept back for use when they are needed"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "预备役；后备",
-        "english": "a group of people or things kept back for use when they are needed",
-        "example": "Every militiaman, regular or reserve, stepped forward in turn to cast a spade of earth into the grave."
-      }
-    ],
-    "roots": [
-      {
-        "root": "re-",
-        "meaning": "回；再"
-      },
-      {
-        "root": "serve",
-        "meaning": "保存；保留"
-      }
-    ]
-  },
-  {
-    "word": [
       "residence"
     ],
     "phonetic": "/ˈrezɪdəns/",
@@ -1936,23 +1832,33 @@
   },
   {
     "word": [
-      "ring"
+      "ringed"
     ],
-    "phonetic": "/rɪŋ/",
+    "phonetic": "/rɪŋd/",
     "english_synonyms": [
-      "encircle",
-      "surround",
-      "enclose"
+      "encircled",
+      "surrounded",
+      "enclosed"
     ],
     "english_explanations": [
-      "to form a circle around someone or something"
+      "surrounded by things that form a ring or circle"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "环绕；围住",
-        "english": "to form a circle around someone or something",
+        "pos": "adj.",
+        "meaning": "被环绕的；环状的",
+        "english": "surrounded by things that form a ring or circle",
         "example": "At some point, this plot that no one had ever cared about had been ringed by a low wall of rough stone, its top blanketed in thick snow, so that from a distance it looked edged in silver."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ring",
+        "meaning": "环；圈"
+      },
+      {
+        "root": "-ed",
+        "meaning": "……的（形容词后缀）"
       }
     ]
   },
@@ -1983,17 +1889,17 @@
     ],
     "phonetic": "/ˈruːmə/",
     "english_synonyms": [
-      "hearsay",
-      "gossip"
+      "gossip",
+      "whisper"
     ],
     "english_explanations": [
-      "talk passed from person to person without proof of the truth"
+      "to report or spread talk that may not be true"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
         "meaning": "谣传；据传",
-        "english": "talk passed from person to person without proof of the truth",
+        "english": "to report or spread talk that may not be true",
         "example": "Lightning was circling the unfinished steam boring machine; the moment she saw Roland she began clamoring to help assemble that machine rumored to move all on its own."
       }
     ]
@@ -2205,9 +2111,9 @@
     ],
     "phonetic": "/stɜː/",
     "english_synonyms": [
-      "agitate",
       "rouse",
-      "whip"
+      "awaken",
+      "excite"
     ],
     "english_explanations": [
       "(of a feeling) to begin to wake and be felt, or to move a feeling in someone"
@@ -2375,7 +2281,7 @@
         "pos": "n.",
         "meaning": "荒地；荒原",
         "english": "an area of land that is empty, unused or barren",
-        "example": "The Funeral A funeral was being held on a patch of wasteland at the southwestern edge of Border Town."
+        "example": "\"Wasteland\" was no longer the word for it."
       }
     ]
   },
@@ -2511,7 +2417,7 @@
     "phonetic": "/hɪz ˈhaɪnəs/",
     "english_synonyms": [
       "royal title",
-      "formal title of a prince"
+      "princely form of address"
     ],
     "english_explanations": [
       "the formal title used when speaking about a prince"

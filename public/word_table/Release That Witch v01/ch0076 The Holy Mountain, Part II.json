@@ -1,0 +1,2142 @@
+[
+  {
+    "word": [
+      "abode"
+    ],
+    "phonetic": "/əˈbəʊd/",
+    "english_synonyms": [
+      "dwelling",
+      "residence"
+    ],
+    "english_explanations": [
+      "the place where someone lives; a home, in literary use"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "居所；住所",
+        "english": "the place where someone lives; a home, in literary use",
+        "example": "After a two-hour watch, the Abode of the Holy Mountain still hung within the clouds, neither larger nor smaller, as if... as if they had never moved at all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "barrier"
+    ],
+    "phonetic": "/ˈbæriə/",
+    "english_synonyms": [
+      "obstacle",
+      "hindrance"
+    ],
+    "english_explanations": [
+      "something that blocks movement or keeps things apart"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "屏障；障碍",
+        "english": "something that blocks movement or keeps things apart",
+        "example": "She looked back: towering ranges rolled on behind them like a barrier that could not be climbed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "phonetic": "/biːst/",
+    "english_synonyms": [
+      "brute",
+      "monster"
+    ],
+    "english_explanations": [
+      "a large wild animal, especially a frightening or dangerous one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；凶兽",
+        "english": "a large wild animal, especially a frightening or dangerous one",
+        "example": "On the road the witches met two packs of demonic beasts, and the second brought two misshapen hybrids."
+      }
+    ]
+  },
+  {
+    "word": [
+      "blink"
+    ],
+    "phonetic": "/blɪŋk/",
+    "english_synonyms": [
+      "wink",
+      "flash"
+    ],
+    "english_explanations": [
+      "the act of shutting and opening the eyes once, very quickly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "眨眼；一瞬",
+        "english": "the act of shutting and opening the eyes once, very quickly",
+        "example": "In the space of a blink, the black shape had gone through Chi Tong's chest, carried her off her feet, and nailed her, body and all, straight to the tree trunk behind her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "blurry"
+    ],
+    "phonetic": "/ˈblɜːri/",
+    "english_synonyms": [
+      "indistinct",
+      "hazy"
+    ],
+    "english_explanations": [
+      "difficult to see clearly; out of focus"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "模糊的；看不清的",
+        "english": "difficult to see clearly; out of focus",
+        "example": "The city still hung ahead of them, its outline blurrier than before, as though about to disappear."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bolt"
+    ],
+    "phonetic": "/bəʊlt/",
+    "english_synonyms": [
+      "arrow",
+      "projectile"
+    ],
+    "english_explanations": [
+      "a short, heavy arrow shot from a crossbow"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弩箭；短箭",
+        "english": "a short, heavy arrow shot from a crossbow",
+        "example": "Unlike a crossbow bolt, it was simply too fast."
+      }
+    ]
+  },
+  {
+    "word": [
+      "claw"
+    ],
+    "phonetic": "/klɔː/",
+    "english_synonyms": [
+      "talons"
+    ],
+    "english_explanations": [
+      "a sharp curved nail on an animal's foot"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "爪；利爪",
+        "english": "a sharp curved nail on an animal's foot",
+        "example": "Leaf's weed-binding did not hold for long; before one sister could react, claws split her throat open, and blood splashed across the ground."
+      }
+    ]
+  },
+  {
+    "word": [
+      "column"
+    ],
+    "phonetic": "/ˈkɒləm/",
+    "english_synonyms": [
+      "procession",
+      "file"
+    ],
+    "english_explanations": [
+      "a line of people moving one behind another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "纵队；行列",
+        "english": "a line of people moving one behind another",
+        "example": "She stared hard at the left side of the column, her face gone ugly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "continent"
+    ],
+    "phonetic": "/ˈkɒntɪnənt/",
+    "english_synonyms": [
+      "landmass",
+      "mainland"
+    ],
+    "english_explanations": [
+      "one of the very large land areas of the earth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "大陆；洲",
+        "english": "one of the very large land areas of the earth",
+        "example": "It made Leaf wonder whether it was the Impassable Mountain Range itself that kept the demonic beasts from striking straight into the heart of the continent, and forced them to circle round by the far north."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crossbow"
+    ],
+    "phonetic": "/ˈkrɒsbəʊ/",
+    "english_synonyms": [
+      "mounted bow weapon"
+    ],
+    "english_explanations": [
+      "a bow fixed on a stock that shoots short arrows by a trigger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弩；弩弓",
+        "english": "a bow fixed on a stock that shoots short arrows by a trigger",
+        "example": "Unlike a crossbow bolt, it was simply too fast."
+      }
+    ],
+    "roots": [
+      {
+        "root": "cross",
+        "meaning": "交叉；横置"
+      },
+      {
+        "root": "bow",
+        "meaning": "弓"
+      }
+    ]
+  },
+  {
+    "word": [
+      "darken"
+    ],
+    "phonetic": "/ˈdɑːkən/",
+    "english_synonyms": [
+      "blacken",
+      "grow dim"
+    ],
+    "english_explanations": [
+      "to become darker or make something darker"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "变暗；转黑",
+        "english": "to become darker or make something darker",
+        "example": "Only after they had dealt with the monsters did the group notice the sky slowly darkening: dusk had clearly come."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dark",
+        "meaning": "黑暗"
+      },
+      {
+        "root": "-en",
+        "meaning": "使…"
+      }
+    ]
+  },
+  {
+    "word": [
+      "daylight"
+    ],
+    "phonetic": "/ˈdeɪlaɪt/",
+    "english_synonyms": [
+      "sunlight",
+      "daytime"
+    ],
+    "english_explanations": [
+      "the light of day; the time when it is light outside"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "日光；天光",
+        "english": "the light of day; the time when it is light outside",
+        "example": "The spires were imposing, yet the whole of them was grey-black, dim even in daylight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "deceive"
+    ],
+    "phonetic": "/dɪˈsiːv/",
+    "english_synonyms": [
+      "mislead",
+      "trick",
+      "dupe"
+    ],
+    "english_explanations": [
+      "to make someone believe something that is not true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "欺骗；蒙骗",
+        "english": "to make someone believe something that is not true",
+        "example": "\"We've been deceived...\" she said under her breath, and then she was shouting: \"We've been deceived! That is not the Holy Mountain at all! What we saw is a mirage!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "desolate"
+    ],
+    "phonetic": "/ˈdesələt/",
+    "english_synonyms": [
+      "bleak",
+      "barren"
+    ],
+    "english_explanations": [
+      "empty, bare and lonely, with few signs of life"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "荒凉的；荒寂的",
+        "english": "empty, bare and lonely, with few signs of life",
+        "example": "If her own power were a little stronger, the girl need not have died in this desolate place, without so much as a tombstone left to mark her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dim"
+    ],
+    "phonetic": "/dɪm/",
+    "english_synonyms": [
+      "faint",
+      "shadowy"
+    ],
+    "english_explanations": [
+      "not bright; hard to see in"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "昏暗的；暗淡的",
+        "english": "not bright; hard to see in",
+        "example": "The spires were imposing, yet the whole of them was grey-black, dim even in daylight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dodge"
+    ],
+    "phonetic": "/dɒdʒ/",
+    "english_synonyms": [
+      "evade",
+      "sidestep"
+    ],
+    "english_explanations": [
+      "to move quickly to avoid being hit"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "躲闪；避开",
+        "english": "to move quickly to avoid being hit",
+        "example": "She saw the streak of it coming and still could not dodge."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drift"
+    ],
+    "phonetic": "/drɪft/",
+    "english_synonyms": [
+      "float along",
+      "stray"
+    ],
+    "english_explanations": [
+      "to move without purpose or direction, as on currents of life"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "漂泊；随波逐流",
+        "english": "to move without purpose or direction, as on currents of life",
+        "example": "Either way, if they really could find the Holy Mountain, she would never have to drift and wander again, and that would be enough..."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dreadful"
+    ],
+    "phonetic": "/ˈdredfl/",
+    "english_synonyms": [
+      "terrible",
+      "frightful"
+    ],
+    "english_explanations": [
+      "very bad or frightening"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "可怕的；令人恐惧的",
+        "english": "very bad or frightening",
+        "example": "For a moment the silence around them was dreadful."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dusk"
+    ],
+    "phonetic": "/dʌsk/",
+    "english_synonyms": [
+      "twilight",
+      "nightfall"
+    ],
+    "english_explanations": [
+      "the time of day when daylight is fading"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "黄昏；傍晚",
+        "english": "the time of day when daylight is fading",
+        "example": "Only after they had dealt with the monsters did the group notice the sky slowly darkening: dusk had clearly come."
+      }
+    ]
+  },
+  {
+    "word": [
+      "embrace"
+    ],
+    "phonetic": "/ɪmˈbreɪs/",
+    "english_synonyms": [
+      "hug",
+      "clasp"
+    ],
+    "english_explanations": [
+      "to hold someone in your arms to show affection"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拥抱；相拥",
+        "english": "to hold someone in your arms to show affection",
+        "example": "Quite a few witches stood rooted where they were, stunned by the wonder before their eyes; others came back to themselves and embraced the sisters beside them, weeping."
+      }
+    ]
+  },
+  {
+    "word": [
+      "eternity"
+    ],
+    "phonetic": "/ɪˈtɜːnəti/",
+    "english_synonyms": [
+      "timelessness",
+      "endless life"
+    ],
+    "english_explanations": [
+      "life or existence without end"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "永恒；永生",
+        "english": "life or existence without end",
+        "example": "\"One more push, and we shall win eternity!\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "etern",
+        "meaning": "永远；永恒"
+      },
+      {
+        "root": "-ity",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "explorer"
+    ],
+    "phonetic": "/ɪkˈsplɔːrə/",
+    "english_synonyms": [
+      "adventurer",
+      "pathfinder"
+    ],
+    "english_explanations": [
+      "a person who travels to unknown places to find out about them"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "探险家",
+        "english": "a person who travels to unknown places to find out about them",
+        "example": "Leaf's mind leapt to Lightning's explorer tales, the strange visions seen at sea."
+      }
+    ],
+    "roots": [
+      {
+        "root": "explor",
+        "meaning": "探险（explore 词干）"
+      },
+      {
+        "root": "-er",
+        "meaning": "做…的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "footprint"
+    ],
+    "phonetic": "/ˈfʊtprɪnt/",
+    "english_synonyms": [
+      "footmark",
+      "track"
+    ],
+    "english_explanations": [
+      "a mark left by a foot on a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "脚印；足迹",
+        "english": "a mark left by a foot on a surface",
+        "example": "This was the forbidden land of legend, ground no human could tread, Leaf thought, and here they were, pressing their footprints into this land where no one lived."
+      }
+    ],
+    "roots": [
+      {
+        "root": "foot",
+        "meaning": "脚"
+      },
+      {
+        "root": "print",
+        "meaning": "印痕"
+      }
+    ]
+  },
+  {
+    "word": [
+      "forbidden"
+    ],
+    "phonetic": "/fəˈbɪdn/",
+    "english_synonyms": [
+      "prohibited",
+      "banned"
+    ],
+    "english_explanations": [
+      "not allowed; ordered not to be entered or done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "被禁止的；禁入的",
+        "english": "not allowed; ordered not to be entered or done",
+        "example": "This was the forbidden land of legend, ground no human could tread, Leaf thought, and here they were, pressing their footprints into this land where no one lived."
+      }
+    ]
+  },
+  {
+    "word": [
+      "frightening"
+    ],
+    "phonetic": "/ˈfraɪtnɪŋ/",
+    "english_synonyms": [
+      "terrifying",
+      "alarming"
+    ],
+    "english_explanations": [
+      "making someone afraid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "可怕的；吓人的",
+        "english": "making someone afraid",
+        "example": "Hakala whipped her head round, her twisted look frightening to see."
+      }
+    ]
+  },
+  {
+    "word": [
+      "frown"
+    ],
+    "phonetic": "/fraʊn/",
+    "english_synonyms": [
+      "scowl",
+      "knit one's brows"
+    ],
+    "english_explanations": [
+      "to bring the eyebrows together in anger or worry"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "皱眉；蹙额",
+        "english": "to bring the eyebrows together in anger or worry",
+        "example": "Chi Tong frowned. \"Is that really the Holy Mountain?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "goosebumps"
+    ],
+    "phonetic": "/ˈɡuːsbʌmps/",
+    "english_synonyms": [
+      "goose flesh",
+      "chill bumps"
+    ],
+    "english_explanations": [
+      "small raised bumps on the skin from cold or fear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "鸡皮疙瘩",
+        "english": "small raised bumps on the skin from cold or fear",
+        "example": "Goosebumps rose all over Leaf."
+      }
+    ],
+    "roots": [
+      {
+        "root": "goose",
+        "meaning": "鹅"
+      },
+      {
+        "root": "bumps",
+        "meaning": "疙瘩；隆起"
+      }
+    ]
+  },
+  {
+    "word": [
+      "hybrid"
+    ],
+    "phonetic": "/ˈhaɪbrɪd/",
+    "english_synonyms": [
+      "crossbreed",
+      "mixture"
+    ],
+    "english_explanations": [
+      "something made by combining two different kinds"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "杂交种；混血种",
+        "english": "something made by combining two different kinds",
+        "example": "On the road the witches met two packs of demonic beasts, and the second brought two misshapen hybrids."
+      }
+    ]
+  },
+  {
+    "word": [
+      "imposing"
+    ],
+    "phonetic": "/ɪmˈpəʊzɪŋ/",
+    "english_synonyms": [
+      "grand",
+      "majestic"
+    ],
+    "english_explanations": [
+      "impressive in size or appearance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "气势雄伟的；壮观的",
+        "english": "impressive in size or appearance",
+        "example": "The spires were imposing, yet the whole of them was grey-black, dim even in daylight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "liable"
+    ],
+    "phonetic": "/ˈlaɪəbl/",
+    "english_synonyms": [
+      "apt",
+      "likely"
+    ],
+    "english_explanations": [
+      "likely to do or suffer something, especially something unwanted"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "随时会…的；易于…的",
+        "english": "likely to do or suffer something, especially something unwanted",
+        "example": "But this place was nothing like the Impassable Mountain Range: flat nearly as far as the eye could see, with demonic beasts liable to appear at any moment."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lifeless"
+    ],
+    "phonetic": "/ˈlaɪfləs/",
+    "english_synonyms": [
+      "dead",
+      "inanimate"
+    ],
+    "english_explanations": [
+      "no longer alive; without any sign of life"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "毫无生气的；已死的",
+        "english": "no longer alive; without any sign of life",
+        "example": "\"Then what about Shirley?\" someone asked, pointing at the witch lying lifeless on the ground."
+      }
+    ],
+    "roots": [
+      {
+        "root": "life",
+        "meaning": "生命"
+      },
+      {
+        "root": "-less",
+        "meaning": "无；不"
+      }
+    ]
+  },
+  {
+    "word": [
+      "magnificent"
+    ],
+    "phonetic": "/mæɡˈnɪfɪsnt/",
+    "english_synonyms": [
+      "splendid",
+      "glorious"
+    ],
+    "english_explanations": [
+      "extremely beautiful, grand or impressive"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "壮丽的；宏伟的",
+        "english": "extremely beautiful, grand or impressive",
+        "example": "The city in the sky looked nothing like its description in the old books: shining gold, magnificent and grand."
+      }
+    ]
+  },
+  {
+    "word": [
+      "misshapen"
+    ],
+    "phonetic": "/ˌmɪsˈʃeɪpən/",
+    "english_synonyms": [
+      "deformed",
+      "distorted"
+    ],
+    "english_explanations": [
+      "having an unnatural or ugly shape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "畸形的；走形的",
+        "english": "having an unnatural or ugly shape",
+        "example": "On the road the witches met two packs of demonic beasts, and the second brought two misshapen hybrids."
+      }
+    ],
+    "roots": [
+      {
+        "root": "mis-",
+        "meaning": "坏；不正常"
+      },
+      {
+        "root": "shapen",
+        "meaning": "成形（shape 的旧分词）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "mist"
+    ],
+    "phonetic": "/mɪst/",
+    "english_synonyms": [
+      "haze",
+      "fog"
+    ],
+    "english_explanations": [
+      "a thin fog of fine water droplets in the air"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "雾；雾气",
+        "english": "a thin fog of fine water droplets in the air",
+        "example": "And then there was the red mist hanging over the city, thick as blood too heavy to flow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nail"
+    ],
+    "phonetic": "/neɪl/",
+    "english_synonyms": [
+      "pin",
+      "fasten"
+    ],
+    "english_explanations": [
+      "to fix something firmly in place, as with a pointed metal pin"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "钉住；钉牢",
+        "english": "to fix something firmly in place, as with a pointed metal pin",
+        "example": "In the space of a blink, the black shape had gone through Chi Tong's chest, carried her off her feet, and nailed her, body and all, straight to the tree trunk behind her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "leap"
+    ],
+    "phonetic": "/liːp/",
+    "english_synonyms": [
+      "jump",
+      "spring"
+    ],
+    "english_explanations": [
+      "to jump high or far; to pass quickly from one thought to another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "跳跃；骤然联想到",
+        "english": "to jump high or far; to pass quickly from one thought to another",
+        "example": "Leaf's mind leapt to Lightning's explorer tales, the strange visions seen at sea."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mentor"
+    ],
+    "phonetic": "/ˈmentɔː/",
+    "english_synonyms": [
+      "tutor",
+      "guide",
+      "coach"
+    ],
+    "english_explanations": [
+      "an experienced person who advises and leads others"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "导师；良师",
+        "english": "an experienced person who advises and leads others",
+        "example": "The Holy Mountain is right before our eyes!\" the Mentor cried, raising both hands high."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mirage"
+    ],
+    "phonetic": "/ˈmɪrɑːʒ/",
+    "english_synonyms": [
+      "illusion",
+      "phantom image"
+    ],
+    "english_explanations": [
+      "a strange sight caused by light bending, making distant things seem near"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "海市蜃楼；幻景",
+        "english": "a strange sight caused by light bending, making distant things seem near",
+        "example": "\"A mirage?\" Hakala whipped her head round, her twisted look frightening to see."
+      }
+    ]
+  },
+  {
+    "word": [
+      "object"
+    ],
+    "phonetic": "/əbˈdʒekt/",
+    "english_synonyms": [
+      "protest",
+      "oppose"
+    ],
+    "english_explanations": [
+      "to say that you disagree with a plan or action"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "反对；提出异议",
+        "english": "to say that you disagree with a plan or action",
+        "example": "Leaf moved to object, took a step, then drew it back."
+      }
+    ]
+  },
+  {
+    "word": [
+      "outline"
+    ],
+    "phonetic": "/ˈaʊtlaɪn/",
+    "english_synonyms": [
+      "silhouette",
+      "contour",
+      "profile"
+    ],
+    "english_explanations": [
+      "the line or shape that marks the edge of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "轮廓；外形",
+        "english": "the line or shape that marks the edge of something",
+        "example": "The city still hung ahead of them, its outline blurrier than before, as though about to disappear."
+      }
+    ],
+    "roots": [
+      {
+        "root": "out",
+        "meaning": "外"
+      },
+      {
+        "root": "line",
+        "meaning": "线"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pace"
+    ],
+    "phonetic": "/peɪs/",
+    "english_synonyms": [
+      "speed",
+      "rate"
+    ],
+    "english_explanations": [
+      "the speed of walking or of progress"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "步伐；速度",
+        "english": "the speed of walking or of progress",
+        "example": "The band quickened their pace."
+      }
+    ]
+  },
+  {
+    "word": [
+      "persuasion"
+    ],
+    "phonetic": "/pəˈsweɪʒn/",
+    "english_synonyms": [
+      "urging",
+      "coaxing"
+    ],
+    "english_explanations": [
+      "the act of talking someone into believing or doing something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "劝说；说服",
+        "english": "the act of talking someone into believing or doing something",
+        "example": "Since persuasion failed, the band could only press on."
+      }
+    ],
+    "roots": [
+      {
+        "root": "per-",
+        "meaning": "彻底"
+      },
+      {
+        "root": "suas",
+        "meaning": "劝（拉丁 suadere）"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "phantom"
+    ],
+    "phonetic": "/ˈfæntəm/",
+    "english_synonyms": [
+      "apparition",
+      "ghostly image"
+    ],
+    "english_explanations": [
+      "something seen that seems unreal, like a ghost"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "幻影；幽灵",
+        "english": "something seen that seems unreal, like a ghost",
+        "example": "A phantom floating in the sky."
+      }
+    ]
+  },
+  {
+    "word": [
+      "quicken"
+    ],
+    "phonetic": "/ˈkwɪkən/",
+    "english_synonyms": [
+      "accelerate",
+      "hasten"
+    ],
+    "english_explanations": [
+      "to become faster, or to make something faster"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "加快；加速",
+        "english": "to become faster, or to make something faster",
+        "example": "The band quickened their pace."
+      }
+    ],
+    "roots": [
+      {
+        "root": "quick",
+        "meaning": "快"
+      },
+      {
+        "root": "-en",
+        "meaning": "使…"
+      }
+    ]
+  },
+  {
+    "word": [
+      "react"
+    ],
+    "phonetic": "/riˈækt/",
+    "english_synonyms": [
+      "respond",
+      "respond in turn"
+    ],
+    "english_explanations": [
+      "to behave in answer to something that happens"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "作出反应；反应过来",
+        "english": "to behave in answer to something that happens",
+        "example": "Leaf's weed-binding did not hold for long; before one sister could react, claws split her throat open, and blood splashed across the ground."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "回；对"
+      },
+      {
+        "root": "act",
+        "meaning": "行动"
+      }
+    ]
+  },
+  {
+    "word": [
+      "reject"
+    ],
+    "phonetic": "/rɪˈdʒekt/",
+    "english_synonyms": [
+      "refuse",
+      "turn down",
+      "dismiss"
+    ],
+    "english_explanations": [
+      "to say no to a proposal or person"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拒绝；驳回",
+        "english": "to say no to a proposal or person",
+        "example": "Hakala rejected the suggestion without a moment's thought."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "回；退回"
+      },
+      {
+        "root": "ject",
+        "meaning": "投掷"
+      }
+    ]
+  },
+  {
+    "word": [
+      "shiver"
+    ],
+    "phonetic": "/ˈʃɪvə/",
+    "english_synonyms": [
+      "tremble",
+      "quiver"
+    ],
+    "english_explanations": [
+      "a slight shaking of the body from cold or fear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "颤栗；寒战",
+        "english": "a slight shaking of the body from cold or fear",
+        "example": "A shiver ran through her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spire"
+    ],
+    "phonetic": "/ˈspaɪə/",
+    "english_synonyms": [
+      "pinnacle",
+      "steeple"
+    ],
+    "english_explanations": [
+      "a tall, pointed structure rising above a building"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "尖塔；塔尖",
+        "english": "a tall, pointed structure rising above a building",
+        "example": "The spires were imposing, yet the whole of them was grey-black, dim even in daylight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "splash"
+    ],
+    "phonetic": "/splæʃ/",
+    "english_synonyms": [
+      "spatter",
+      "slosh"
+    ],
+    "english_explanations": [
+      "to fly about in drops, or to scatter liquid about"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "飞溅；溅落",
+        "english": "to fly about in drops, or to scatter liquid about",
+        "example": "Leaf's weed-binding did not hold for long; before one sister could react, claws split her throat open, and blood splashed across the ground."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spear"
+    ],
+    "phonetic": "/spɪə/",
+    "english_synonyms": [
+      "javelin",
+      "pike"
+    ],
+    "english_explanations": [
+      "a weapon with a long shaft and a pointed head, thrown or thrust"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "长矛；标枪",
+        "english": "a weapon with a long shaft and a pointed head, thrown or thrust",
+        "example": "It was a spear."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spill"
+    ],
+    "phonetic": "/spɪl/",
+    "english_synonyms": [
+      "overflow",
+      "pour out"
+    ],
+    "english_explanations": [
+      "to flow or let flow over the edge, uncontained"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "溢出；流露",
+        "english": "to flow or let flow over the edge, uncontained",
+        "example": "Hakala screamed, letting her joy spill out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stance"
+    ],
+    "phonetic": "/stæns/",
+    "english_synonyms": [
+      "posture",
+      "stand"
+    ],
+    "english_explanations": [
+      "the way someone stands, especially ready to act"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "站姿；架势",
+        "english": "the way someone stands, especially ready to act",
+        "example": "Chasing Wind took up a fighting stance."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stir"
+    ],
+    "phonetic": "/stɜː/",
+    "english_synonyms": [
+      "awaken",
+      "be moved"
+    ],
+    "english_explanations": [
+      "to be excited into feeling or action"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "被激起；心动",
+        "english": "to be excited into feeling or action",
+        "example": "Honestly, when Nightingale told the camp what she had seen in Border Town, Leaf's heart had stirred."
+      }
+    ]
+  },
+  {
+    "word": [
+      "streak"
+    ],
+    "phonetic": "/striːk/",
+    "english_synonyms": [
+      "flash",
+      "bolt of light"
+    ],
+    "english_explanations": [
+      "something moving so fast it looks like a line of light"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一道光影；疾驰的影子",
+        "english": "something moving so fast it looks like a line of light",
+        "example": "She saw the streak of it coming and still could not dodge."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stun"
+    ],
+    "phonetic": "/stʌn/",
+    "english_synonyms": [
+      "shock",
+      "daze"
+    ],
+    "english_explanations": [
+      "to shock someone so greatly that they cannot think or act"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使震惊；使目瞪口呆",
+        "english": "to shock someone so greatly that they cannot think or act",
+        "example": "Quite a few witches stood rooted where they were, stunned by the wonder before their eyes; others came back to themselves and embraced the sisters beside them, weeping."
+      }
+    ]
+  },
+  {
+    "word": [
+      "suggestion"
+    ],
+    "phonetic": "/səˈdʒestʃən/",
+    "english_synonyms": [
+      "proposal",
+      "piece of advice"
+    ],
+    "english_explanations": [
+      "an idea or plan put forward for others to consider"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "建议；提议",
+        "english": "an idea or plan put forward for others to consider",
+        "example": "Hakala rejected the suggestion without a moment's thought."
+      }
+    ],
+    "roots": [
+      {
+        "root": "suggest",
+        "meaning": "提议"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tale"
+    ],
+    "phonetic": "/teɪl/",
+    "english_synonyms": [
+      "story",
+      "account"
+    ],
+    "english_explanations": [
+      "a story, especially one that may not be true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "故事；见闻",
+        "english": "a story, especially one that may not be true",
+        "example": "Leaf's mind leapt to Lightning's explorer tales, the strange visions seen at sea."
+      }
+    ]
+  },
+  {
+    "word": [
+      "threshold"
+    ],
+    "phonetic": "/ˈθreʃhəʊld/",
+    "english_synonyms": [
+      "doorway sill",
+      "point of entering"
+    ],
+    "english_explanations": [
+      "the strip at a doorway; the point where something begins"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "门槛；（心中的一）道坎",
+        "english": "the strip at a doorway; the point where something begins",
+        "example": "But to the very last she never crossed that threshold in her heart, beaten by the shadow her own past had left."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tombstone"
+    ],
+    "phonetic": "/ˈtuːmstəʊn/",
+    "english_synonyms": [
+      "gravestone",
+      "headstone"
+    ],
+    "english_explanations": [
+      "a stone placed on a grave showing who lies there"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "墓碑",
+        "english": "a stone placed on a grave showing who lies there",
+        "example": "If her own power were a little stronger, the girl need not have died in this desolate place, without so much as a tombstone left to mark her."
+      }
+    ],
+    "roots": [
+      {
+        "root": "tomb",
+        "meaning": "坟墓"
+      },
+      {
+        "root": "stone",
+        "meaning": "石头"
+      }
+    ]
+  },
+  {
+    "word": [
+      "trace"
+    ],
+    "phonetic": "/treɪs/",
+    "english_synonyms": [
+      "sign",
+      "vestige"
+    ],
+    "english_explanations": [
+      "a very small sign that someone or something was present"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "痕迹；踪迹",
+        "english": "a very small sign that someone or something was present",
+        "example": "The sky had turned grey-black, its clouds hidden in the night, and the city had vanished without a trace, as if it had never existed at all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tread"
+    ],
+    "phonetic": "/tred/",
+    "english_synonyms": [
+      "step on",
+      "walk upon"
+    ],
+    "english_explanations": [
+      "to put your foot down on; to walk on"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "踏足；踩踏",
+        "english": "to put your foot down on; to walk on",
+        "example": "This was the forbidden land of legend, ground no human could tread, Leaf thought, and here they were, pressing their footprints into this land where no one lived."
+      }
+    ]
+  },
+  {
+    "word": [
+      "trial"
+    ],
+    "phonetic": "/ˈtraɪəl/",
+    "english_synonyms": [
+      "test",
+      "ordeal"
+    ],
+    "english_explanations": [
+      "something that tests ability or endurance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "考验；磨难",
+        "english": "something that tests ability or endurance",
+        "example": "\"This is a trial from the gods. Sisters, without an iron will, no one ever reaches the Holy Mountain! We cannot stop. We must keep walking, until the gates of the Holy Mountain appear before our eyes!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "trunk"
+    ],
+    "phonetic": "/trʌŋk/",
+    "english_synonyms": [
+      "bole",
+      "stem"
+    ],
+    "english_explanations": [
+      "the thick main stem of a tree"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "树干",
+        "english": "the thick main stem of a tree",
+        "example": "In the space of a blink, the black shape had gone through Chi Tong's chest, carried her off her feet, and nailed her, body and all, straight to the tree trunk behind her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "twisted"
+    ],
+    "phonetic": "/ˈtwɪstɪd/",
+    "english_synonyms": [
+      "contorted",
+      "warped"
+    ],
+    "english_explanations": [
+      "bent or turned out of a natural shape; unnatural and ugly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "扭曲的；狰狞的",
+        "english": "bent or turned out of a natural shape; unnatural and ugly",
+        "example": "Hakala whipped her head round, her twisted look frightening to see."
+      }
+    ]
+  },
+  {
+    "word": [
+      "uneasy"
+    ],
+    "phonetic": "/ʌnˈiːzi/",
+    "english_synonyms": [
+      "anxious",
+      "troubled"
+    ],
+    "english_explanations": [
+      "worried that something bad may happen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不安的；担忧的",
+        "english": "worried that something bad may happen",
+        "example": "Chi Tong had the sharpest sight in the Witch Cooperation Association, and her words left Leaf quietly uneasy."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不"
+      },
+      {
+        "root": "easy",
+        "meaning": "安心"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unexpectedly"
+    ],
+    "phonetic": "/ˌʌnɪkˈspektɪdli/",
+    "english_synonyms": [
+      "surprisingly",
+      "out of the blue"
+    ],
+    "english_explanations": [
+      "in a way no one foresaw"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "出人意料地；意想不到地",
+        "english": "in a way no one foresaw",
+        "example": "Past the foot of the mountains the snow thinned unexpectedly, and the air warmed a little."
+      }
+    ]
+  },
+  {
+    "word": [
+      "vanish"
+    ],
+    "phonetic": "/ˈvænɪʃ/",
+    "english_synonyms": [
+      "disappear",
+      "evaporate"
+    ],
+    "english_explanations": [
+      "to go out of sight suddenly and completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "消失；突然不见",
+        "english": "to go out of sight suddenly and completely",
+        "example": "The sky had turned grey-black, its clouds hidden in the night, and the city had vanished without a trace, as if it had never existed at all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wander"
+    ],
+    "phonetic": "/ˈwɒndə/",
+    "english_synonyms": [
+      "roam",
+      "ramble"
+    ],
+    "english_explanations": [
+      "to walk about with no fixed course or home"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "漂泊；漫游",
+        "english": "to walk about with no fixed course or home",
+        "example": "Either way, if they really could find the Holy Mountain, she would never have to drift and wander again, and that would be enough..."
+      }
+    ]
+  },
+  {
+    "word": [
+      "waver"
+    ],
+    "phonetic": "/ˈweɪvə/",
+    "english_synonyms": [
+      "hesitate",
+      "falter"
+    ],
+    "english_explanations": [
+      "to hold back between two choices; to become unsteady"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "犹豫不决；动摇",
+        "english": "to hold back between two choices; to become unsteady",
+        "example": "While the group still wavered between going on and falling back, Stone Maiden suddenly cried out: \"Look at the sky!"
+      }
+    ]
+  },
+  {
+    "word": [
+      "weep"
+    ],
+    "phonetic": "/wiːp/",
+    "english_synonyms": [
+      "cry",
+      "sob"
+    ],
+    "english_explanations": [
+      "to shed tears, often quietly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "哭泣；流泪",
+        "english": "to shed tears, often quietly",
+        "example": "Quite a few witches stood rooted where they were, stunned by the wonder before their eyes; others came back to themselves and embraced the sisters beside them, weeping."
+      }
+    ]
+  },
+  {
+    "word": [
+      "whip"
+    ],
+    "phonetic": "/wɪp/",
+    "english_synonyms": [
+      "swing sharply",
+      "flick"
+    ],
+    "english_explanations": [
+      "to move or remove something very suddenly and fast"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛地一甩；急速回头",
+        "english": "to move or remove something very suddenly and fast",
+        "example": "Hakala whipped her head round, her twisted look frightening to see."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress",
+      "enchantress"
+    ],
+    "english_explanations": [
+      "a woman believed to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫",
+        "english": "a woman believed to have magic powers",
+        "example": "\"Then what about Shirley?\" someone asked, pointing at the witch lying lifeless on the ground."
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic beasts"
+    ],
+    "phonetic": "/dɪˈmɒnɪk biːsts/",
+    "english_synonyms": [
+      "evil monsters",
+      "fiendish creatures"
+    ],
+    "english_explanations": [
+      "evil magic animals that attack humans in the wild"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "魔兽；魔物",
+        "english": "evil magic animals that attack humans in the wild",
+        "example": "On the road the witches met two packs of demonic beasts, and the second brought two misshapen hybrids."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crossbow bolt"
+    ],
+    "phonetic": "/ˈkrɒsbəʊ bəʊlt/",
+    "english_synonyms": [
+      "short arrow",
+      "quarrel"
+    ],
+    "english_explanations": [
+      "a short, heavy arrow fired from a mounted trigger-bow"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "弩箭",
+        "english": "a short, heavy arrow fired from a mounted trigger-bow",
+        "example": "Unlike a crossbow bolt, it was simply too fast."
+      }
+    ]
+  },
+  {
+    "word": [
+      "came back to themselves"
+    ],
+    "phonetic": "/keɪm bæk tə ðəmˈselvz/",
+    "english_synonyms": [
+      "recovered one's senses",
+      "snapped out of shock"
+    ],
+    "english_explanations": [
+      "recovered awareness after being stunned"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "回过神来",
+        "english": "recovered awareness after being stunned",
+        "example": "Quite a few witches stood rooted where they were, stunned by the wonder before their eyes; others came back to themselves and embraced the sisters beside them, weeping."
+      }
+    ]
+  },
+  {
+    "word": [
+      "under her breath"
+    ],
+    "phonetic": "/ˈʌndə hɜː breθ/",
+    "english_synonyms": [
+      "in a whisper",
+      "very quietly"
+    ],
+    "english_explanations": [
+      "in a voice so low that others can barely hear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "低声地；压着嗓子",
+        "english": "in a voice so low that others can barely hear",
+        "example": "\"We've been deceived...\" she said under her breath, and then she was shouting: \"We've been deceived! That is not the Holy Mountain at all! What we saw is a mirage!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "chase off"
+    ],
+    "phonetic": "/ˌtʃeɪs ˈɒf/",
+    "english_synonyms": [
+      "drive away",
+      "dispel"
+    ],
+    "english_explanations": [
+      "to force something unwanted to leave"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "赶走；驱散",
+        "english": "to force something unwanted to leave",
+        "example": "Leaf shook her head to chase off what was already behind her, caught up with the column, and hurried across the yellow-and-white plain."
+      }
+    ]
+  },
+  {
+    "word": [
+      "took up"
+    ],
+    "phonetic": "/tʊk ʌp/",
+    "english_synonyms": [
+      "assumed",
+      "adopted"
+    ],
+    "english_explanations": [
+      "settled into a position or posture"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "摆出；取（某种姿态）",
+        "english": "settled into a position or posture",
+        "example": "Chasing Wind took up a fighting stance."
+      }
+    ]
+  },
+  {
+    "word": [
+      "the moment"
+    ],
+    "phonetic": "/ðə ˈməʊmənt/",
+    "english_synonyms": [
+      "as soon as",
+      "the instant when"
+    ],
+    "english_explanations": [
+      "immediately when something happens"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一…就…；就在此刻",
+        "english": "immediately when something happens",
+        "example": "She urged Stone Maiden to carry her forward the moment the words were out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "set our hearts at rest"
+    ],
+    "phonetic": "/set ˈaʊə hɑːts ət rest/",
+    "english_synonyms": [
+      "be at ease",
+      "stop worrying"
+    ],
+    "english_explanations": [
+      "stop worrying; feel settled about something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "彻底安心；放下心来",
+        "english": "stop worrying; feel settled about something",
+        "example": "Once we find the Holy Mountain, we can truly set our hearts at rest."
+      }
+    ]
+  },
+  {
+    "word": [
+      "without a trace"
+    ],
+    "phonetic": "/wɪˈðaʊt ə treɪs/",
+    "english_synonyms": [
+      "leaving no sign",
+      "with no mark left"
+    ],
+    "english_explanations": [
+      "so completely gone that nothing shows it was there"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "无影无踪；不留痕迹",
+        "english": "so completely gone that nothing shows it was there",
+        "example": "The sky had turned grey-black, its clouds hidden in the night, and the city had vanished without a trace, as if it had never existed at all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in the space of a blink"
+    ],
+    "phonetic": "/ɪn ðə speɪs əv ə ˈblɪŋk/",
+    "english_synonyms": [
+      "in an instant",
+      "before one can react"
+    ],
+    "english_explanations": [
+      "in the shortest instant imaginable"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一眨眼的工夫",
+        "english": "in the shortest instant imaginable",
+        "example": "In the space of a blink, the black shape had gone through Chi Tong's chest, carried her off her feet, and nailed her, body and all, straight to the tree trunk behind her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fall back"
+    ],
+    "phonetic": "/ˌfɔːl ˈbæk/",
+    "english_synonyms": [
+      "retreat",
+      "withdraw"
+    ],
+    "english_explanations": [
+      "retreat to a safer position"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "撤退；退回",
+        "english": "retreat to a safer position",
+        "example": "\"Mentor, let's fall back to the foot of the mountains! Chi Tong can lead the way and Red Pepper light it. We might make it back before midnight.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "press on"
+    ],
+    "phonetic": "/ˌpres ˈɒn/",
+    "english_synonyms": [
+      "push on",
+      "carry on"
+    ],
+    "english_explanations": [
+      "continue moving forward with determination"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "奋力前进；坚持前行",
+        "english": "continue moving forward with determination",
+        "example": "Since persuasion failed, the band could only press on."
+      }
+    ]
+  },
+  {
+    "word": [
+      "as far as the eye could see"
+    ],
+    "phonetic": "/əz fɑːr əz ði aɪ kəd siː/",
+    "english_synonyms": [
+      "to the horizon",
+      "endless to view"
+    ],
+    "english_explanations": [
+      "extending to the farthest point one is able to view"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一望无际；极目所及",
+        "english": "extending to the farthest point one is able to view",
+        "example": "But this place was nothing like the Impassable Mountain Range: flat nearly as far as the eye could see, with demonic beasts liable to appear at any moment."
+      }
+    ]
+  },
+  {
+    "word": [
+      "without so much as"
+    ],
+    "phonetic": "/wɪˈðaʊt səʊ mʌtʃ əz/",
+    "english_synonyms": [
+      "not even",
+      "never so little as"
+    ],
+    "english_explanations": [
+      "not even the smallest example of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "甚至连…都没有",
+        "english": "not even the smallest example of something",
+        "example": "If her own power were a little stronger, the girl need not have died in this desolate place, without so much as a tombstone left to mark her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "holding its distance"
+    ],
+    "phonetic": "/ˈhəʊldɪŋ ɪts ˈdɪstəns/",
+    "english_synonyms": [
+      "kept apart",
+      "stayed evenly spaced"
+    ],
+    "english_explanations": [
+      "stayed the same gap apart, neither nearer nor farther"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "保持着距离",
+        "english": "stayed the same gap apart, neither nearer nor farther",
+        "example": "However much they quickened their pace, the city seemed to fall back at the same speed, holding its distance."
+      }
+    ]
+  },
+  {
+    "word": [
+      "if only"
+    ],
+    "phonetic": "/ɪf ˈəʊnli/",
+    "english_synonyms": [
+      "I wish"
+    ],
+    "english_explanations": [
+      "expressing a strong wish that things were different"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "要是…就好了；但愿",
+        "english": "expressing a strong wish that things were different",
+        "example": "If only Lightning had not already left with Nightingale; then she could have flown in close and looked."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stopped short"
+    ],
+    "phonetic": "/ˌstɒpt ˈʃɔːt/",
+    "english_synonyms": [
+      "halted abruptly",
+      "broke off"
+    ],
+    "english_explanations": [
+      "came to a sudden halt, especially while speaking"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "突然停住；话说半截戛然而止",
+        "english": "came to a sudden halt, especially while speaking",
+        "example": "Leaf stopped short. \"I don't know.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "closed in"
+    ],
+    "phonetic": "/ˌkləʊzd ˈɪn/",
+    "english_synonyms": [
+      "drew near",
+      "advanced"
+    ],
+    "english_explanations": [
+      "moved steadily nearer"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "逼近；围拢过来",
+        "english": "moved steadily nearer",
+        "example": "Even as she spoke, a black shape closed in from the distance and shot straight at Chi Tong, faster than any eye could follow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "throat"
+    ],
+    "phonetic": "/θrəʊt/",
+    "english_synonyms": [
+      "windpipe",
+      "gullet"
+    ],
+    "english_explanations": [
+      "the front part of the neck through which food passes to the stomach and air passes to the lungs"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "咽喉；喉咙",
+        "english": "the front part of the neck through which food passes to the stomach and air passes to the lungs",
+        "example": "Leaf's weed-binding did not hold for long; before one sister could react, claws split her throat open, and blood splashed across the ground."
+      }
+    ]
+  },
+  {
+    "word": [
+      "voyage"
+    ],
+    "phonetic": "/ˈvɔɪɪdʒ/",
+    "english_synonyms": [
+      "sea journey",
+      "long trip"
+    ],
+    "english_explanations": [
+      "a long journey made by sea, or one into space"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "航海；航行",
+        "english": "a long journey made by sea, or one into space",
+        "example": "At sea it happens often on long voyages, but over land it is far rarer."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bury"
+    ],
+    "phonetic": "/ˈberi/",
+    "english_synonyms": [
+      "entomb",
+      "lay to rest"
+    ],
+    "english_explanations": [
+      "to put a dead body into the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "埋葬；安葬",
+        "english": "to put a dead body into the ground",
+        "example": "\"We have no time to bury her,\" the Mentor said, shaking her head."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sorrow"
+    ],
+    "phonetic": "/ˈsɒrəʊ/",
+    "english_synonyms": [
+      "grief",
+      "sadness",
+      "mourning"
+    ],
+    "english_explanations": [
+      "a feeling of great sadness, especially when someone dies or something is lost"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "悲伤；悲哀",
+        "english": "a feeling of great sadness, especially when someone dies or something is lost",
+        "example": "Leaf closed her eyes in sorrow."
+      }
+    ]
+  }
+]
