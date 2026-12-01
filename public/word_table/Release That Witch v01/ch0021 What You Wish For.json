@@ -213,8 +213,8 @@
     ],
     "phonetic": "/ˈvesl/",
     "english_synonyms": [
-      "tube",
-      "container"
+      "vein",
+      "artery"
     ],
     "english_explanations": [
       "a tube that carries blood around the body; a container"
@@ -297,7 +297,8 @@
     ],
     "phonetic": "/fleʃ/",
     "english_synonyms": [
-      "soft tissue of the body"
+      "body tissue",
+      "muscle and skin"
     ],
     "english_explanations": [
       "the soft substance of the body between skin and bone"
@@ -373,8 +374,8 @@
     ],
     "phonetic": "/steɪk/",
     "english_synonyms": [
-      "post",
-      "wager"
+      "wager",
+      "risk"
     ],
     "english_explanations": [
       "a pointed post; money risked on a result; what can be won or lost"
@@ -394,7 +395,8 @@
     ],
     "phonetic": "/ˈɔːɡən/",
     "english_synonyms": [
-      "body part"
+      "viscera",
+      "internal body part"
     ],
     "english_explanations": [
       "a part of the body with a special job, such as the heart"
@@ -533,7 +535,7 @@
         "pos": "adj.",
         "meaning": "偶尔的；间或发生的",
         "english": "happening from time to time, not often",
-        "example": "What You Wish For When Nightingale finished, silence returned to the room, broken only by the occasional crackle of the candle."
+        "example": "When Nightingale finished, silence returned to the room, broken only by the occasional crackle of the candle."
       }
     ]
   },
@@ -575,7 +577,7 @@
         "pos": "adj.",
         "meaning": "永恒的；永久的",
         "english": "continuing forever without ending",
-        "example": "Roland stayed silent for a long while after listening, then asked in a low voice, \"The ancient records say a witch wins eternal peace only on the Holy Mountain, free of the torment of the Devour."
+        "example": "The ancient records say a witch wins eternal peace only on the Holy Mountain, free of the torment of the Devour."
       }
     ]
   },
@@ -596,7 +598,7 @@
         "pos": "v.",
         "meaning": "僵住；愣住",
         "english": "to stop moving because of fear, or to turn into ice",
-        "example": "Roland froze. \"What did you s—\" \"I said I'm not going,\" Anna cut in swiftly."
+        "example": "Roland froze. \"What did you s—"
       }
     ]
   },
@@ -814,7 +816,7 @@
         "pos": "n.",
         "meaning": "蜡烛",
         "english": "a stick of wax that gives light when it burns",
-        "example": "What You Wish For When Nightingale finished, silence returned to the room, broken only by the occasional crackle of the candle."
+        "example": "When Nightingale finished, silence returned to the room, broken only by the occasional crackle of the candle."
       }
     ]
   },
@@ -979,7 +981,7 @@
         "pos": "v.",
         "meaning": "涌动；奔涌",
         "english": "to move or increase suddenly and strongly",
-        "example": "\"I can feel the magic power surging inside you. It is close to maturity. The Months of Demons two months from now will be your coming-of-age day. Every day earlier you reach the camp is one more measure of safety.\""
+        "example": "\"I can feel the magic power surging inside you."
       }
     ]
   },
@@ -1277,7 +1279,7 @@
         "pos": "v.",
         "meaning": "肿胀；膨胀",
         "english": "to grow bigger than normal",
-        "example": "In her own experience, it felt as though something were trying to force its way out of the body; every blood vessel and tendon swelled with aching, until at last blood seeped through the skin and the eyeballs bulged from their sockets..."
+        "example": "Their bodies lost the strength to hold together and swelled into a bloated ball of flesh."
       }
     ]
   },
@@ -1401,7 +1403,7 @@
         "pos": "adv.",
         "meaning": "迅速地",
         "english": "very fast",
-        "example": "\"What did you s—\" \"I said I'm not going,\" Anna cut in swiftly."
+        "example": "\"I said I'm not going,\" Anna cut in swiftly."
       }
     ],
     "roots": [
@@ -1515,7 +1517,7 @@
         "pos": "v.",
         "meaning": "变弱；削弱",
         "english": "to become or make less strong",
-        "example": "\"No one knows. The Holy Mountain has appeared only in legend. But brought to the Witch Cooperation Association's camp, she would have a much better chance of surviving. If a witch no longer had to hide herself and could live freely, the power of the Devour would weaken greatly from what it was before.\""
+        "example": "If a witch no longer had to hide herself and could live freely, the power of the Devour would weaken greatly from what it was before."
       }
     ],
     "roots": [
@@ -1811,37 +1813,6 @@
   },
   {
     "word": [
-      "devour"
-    ],
-    "phonetic": "/dɪˈvaʊə/",
-    "english_synonyms": [
-      "ordeal",
-      "affliction"
-    ],
-    "english_explanations": [
-      "in this story, the deadly ordeal a witch suffers as her magic power matures"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "吞噬（书中指魔力成年时的致命反噬）",
-        "english": "in this story, the deadly ordeal a witch suffers as her magic power matures",
-        "example": "Roland stayed silent for a long while after listening, then asked in a low voice, \"The ancient records say a witch wins eternal peace only on the Holy Mountain, free of the torment of the Devour."
-      }
-    ],
-    "roots": [
-      {
-        "root": "de-",
-        "meaning": "彻底；向下"
-      },
-      {
-        "root": "vour",
-        "meaning": "吞食"
-      }
-    ]
-  },
-  {
-    "word": [
       "fondness"
     ],
     "phonetic": "/ˈfɒndnəs/",
@@ -1918,7 +1889,7 @@
         "pos": "n.",
         "meaning": "雏鸟；新手",
         "english": "a young bird that has just got feathers; an inexperienced person",
-        "example": "\"I think a fledgling that has never lived through its coming of age cannot understand how dangerous it is. I have struggled at the edge of death several times, and I have watched companions fade with my own eyes. When that day comes, I can at least be of some help to her. And if...\""
+        "example": "\"I think a fledgling that has never lived through its coming of age cannot understand how dangerous it is."
       }
     ],
     "roots": [
@@ -2120,7 +2091,7 @@
     "phonetic": "/ˈkrækl/",
     "english_synonyms": [
       "sizzle",
-      "crackling"
+      "popping"
     ],
     "english_explanations": [
       "a series of short sharp sounds, like something burning"
@@ -2130,7 +2101,7 @@
         "pos": "n.",
         "meaning": "噼啪声；轻微爆裂声",
         "english": "a series of short sharp sounds, like something burning",
-        "example": "What You Wish For When Nightingale finished, silence returned to the room, broken only by the occasional crackle of the candle."
+        "example": "When Nightingale finished, silence returned to the room, broken only by the occasional crackle of the candle."
       }
     ],
     "roots": [
@@ -2262,7 +2233,7 @@
         "pos": "v.",
         "meaning": "使震惊",
         "english": "to surprise someone very greatly",
-        "example": "Roland was astonished. Was she planning to spy on him all winter?"
+        "example": "Roland was astonished."
       }
     ],
     "roots": [
@@ -2336,7 +2307,7 @@
         "pos": "v.",
         "meaning": "误判；看错",
         "english": "to form a wrong opinion about someone or something",
-        "example": "\"Thank you for your understanding. I knew I did not misjudge you.\""
+        "example": "I knew I did not misjudge you."
       }
     ],
     "roots": [
@@ -2433,37 +2404,6 @@
   },
   {
     "word": [
-      "contract"
-    ],
-    "phonetic": "/ˈkɒntrækt/",
-    "english_synonyms": [
-      "agreement",
-      "deal"
-    ],
-    "english_explanations": [
-      "a written agreement between people or groups"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "合同；契约",
-        "english": "a written agreement between people or groups",
-        "example": "You and I signed an employment contract, but where your life might be at stake, I must respect your own wishes."
-      }
-    ],
-    "roots": [
-      {
-        "root": "con-",
-        "meaning": "共同"
-      },
-      {
-        "root": "tract",
-        "meaning": "拉；束"
-      }
-    ]
-  },
-  {
-    "word": [
       "intelligence"
     ],
     "phonetic": "/ɪnˈtelɪdʒəns/",
@@ -2499,31 +2439,11 @@
   },
   {
     "word": [
-      "proof"
-    ],
-    "phonetic": "/pruːf/",
-    "english_synonyms": [
-      "evidence",
-      "confirmation"
-    ],
-    "english_explanations": [
-      "facts or signs that show something is true"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "证据；证明",
-        "english": "facts or signs that show something is true",
-        "example": "This was the proof cited when a witch was called the Devil incarnate."
-      }
-    ]
-  },
-  {
-    "word": [
       "Your Highness"
     ],
     "english_synonyms": [
-      "formal address to a prince or princess"
+      "royal honorific",
+      "address term for royalty"
     ],
     "english_explanations": [
       "used when speaking politely to a prince or princess"

@@ -16,7 +16,7 @@
         "pos": "v.",
         "meaning": "发出噼啪声；发爆裂声",
         "english": "to make a series of short, sharp, light sounds",
-        "example": "The Road Ahead Fire crackled in the hearth, driving back the cold that seeped in through the gaps around the doors and windows."
+        "example": "Fire crackled in the hearth, driving back the cold that seeped in through the gaps around the doors and windows."
       }
     ],
     "roots": [
@@ -48,7 +48,7 @@
         "pos": "v.",
         "meaning": "渗入；渗漏；渗透",
         "english": "to flow or pass slowly through small openings",
-        "example": "The Road Ahead Fire crackled in the hearth, driving back the cold that seeped in through the gaps around the doors and windows."
+        "example": "Fire crackled in the hearth, driving back the cold that seeped in through the gaps around the doors and windows."
       }
     ]
   },
@@ -69,7 +69,7 @@
         "pos": "n.",
         "meaning": "壁炉地面；炉边",
         "english": "the floor of a fireplace and the area in front of it",
-        "example": "The Road Ahead Fire crackled in the hearth, driving back the cold that seeped in through the gaps around the doors and windows."
+        "example": "Fire crackled in the hearth, driving back the cold that seeped in through the gaps around the doors and windows."
       }
     ]
   },
@@ -254,36 +254,6 @@
   },
   {
     "word": [
-      "signature"
-    ],
-    "phonetic": "/ˈsɪɡnətʃə/",
-    "english_synonyms": [
-      "autograph"
-    ],
-    "english_explanations": [
-      "a person's name written in their own characteristic way, often to approve a document"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "签名；署名；签字",
-        "english": "a person's name written in their own characteristic way, often to approve a document",
-        "example": "Facing him stood a long dark-red wooden table, strewn with scrolls of parchment and books, most of them administrative decrees awaiting his signature."
-      }
-    ],
-    "roots": [
-      {
-        "root": "sign",
-        "meaning": "记号；签名"
-      },
-      {
-        "root": "ature",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "await"
     ],
     "phonetic": "/əˈweɪt/",
@@ -441,69 +411,6 @@
   },
   {
     "word": [
-      "tear"
-    ],
-    "phonetic": "/teə/",
-    "english_synonyms": [
-      "rip",
-      "pull apart"
-    ],
-    "english_explanations": [
-      "to damage something by pulling it apart or off forcefully"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "撕；扯；拆掉",
-        "english": "to damage something by pulling it apart or off forcefully",
-        "example": "The shed built for Anna's training had been torn down, and the brick pool turned into a long table, laid with tea things in the afternoon."
-      }
-    ]
-  },
-  {
-    "word": [
-      "shed"
-    ],
-    "phonetic": "/ʃed/",
-    "english_synonyms": [
-      "hut",
-      "shack",
-      "outbuilding"
-    ],
-    "english_explanations": [
-      "a small, simple building used for storing things or keeping animals"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "棚；小屋；货棚",
-        "english": "a small, simple building used for storing things or keeping animals",
-        "example": "The shed built for Anna's training had been torn down, and the brick pool turned into a long table, laid with tea things in the afternoon."
-      }
-    ]
-  },
-  {
-    "word": [
-      "brick"
-    ],
-    "phonetic": "/brɪk/",
-    "english_synonyms": [
-      "baked-clay block"
-    ],
-    "english_explanations": [
-      "a hard rectangular block of baked clay used for building walls"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "砖；砖块",
-        "english": "a hard rectangular block of baked clay used for building walls",
-        "example": "The shed built for Anna's training had been torn down, and the brick pool turned into a long table, laid with tea things in the afternoon."
-      }
-    ]
-  },
-  {
-    "word": [
       "bask"
     ],
     "phonetic": "/bɑːsk/",
@@ -656,27 +563,6 @@
         "meaning": "钱包；（个人的）资金；财源",
         "english": "a small container for money; a person's own supply of money",
         "example": "\"Your Highness, the recent hiring of craftsmen and laborers has cost a great deal, and every coin has come out of your own purse. Kept up like this, I fear we will not last until next spring.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "stack"
-    ],
-    "phonetic": "/stæk/",
-    "english_synonyms": [
-      "pile",
-      "heap"
-    ],
-    "english_explanations": [
-      "a neat pile of things one on top of another"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "一摞；一堆；叠",
-        "english": "a neat pile of things one on top of another",
-        "example": "Barov held a stack of parchment and reported on the town's recent finances."
       }
     ]
   },
@@ -1124,37 +1010,6 @@
   },
   {
     "word": [
-      "newborn"
-    ],
-    "phonetic": "/ˈnjuːbɔːn/",
-    "english_synonyms": [
-      "newly born",
-      "just-born"
-    ],
-    "english_explanations": [
-      "recently born into the world"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "新生的；初生的",
-        "english": "recently born into the world",
-        "example": "Set beside the nearly two-hundred-year-old Longsong Stronghold, it was a newborn babe."
-      }
-    ],
-    "roots": [
-      {
-        "root": "new",
-        "meaning": "新的"
-      },
-      {
-        "root": "born",
-        "meaning": "出生的"
-      }
-    ]
-  },
-  {
-    "word": [
       "beast"
     ],
     "phonetic": "/biːst/",
@@ -1352,7 +1207,7 @@
     ],
     "english_synonyms": [
       "in one way",
-      "in a manner of speaking"
+      "in a way"
     ],
     "english_explanations": [
       "in one way of looking at it, though not entirely"
@@ -1421,41 +1276,6 @@
   },
   {
     "word": [
-      "resident"
-    ],
-    "phonetic": "/rɪˈzɪdənt/",
-    "english_synonyms": [
-      "inhabitant",
-      "local"
-    ],
-    "english_explanations": [
-      "a person who lives in a particular place"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "居民；住户",
-        "english": "a person who lives in a particular place",
-        "example": "More than half of Border Town's two thousand-odd residents lived in the mine's service."
-      }
-    ],
-    "roots": [
-      {
-        "root": "re",
-        "meaning": "回；停留"
-      },
-      {
-        "root": "sid",
-        "meaning": "坐；定居"
-      },
-      {
-        "root": "ent",
-        "meaning": "做……的人"
-      }
-    ]
-  },
-  {
-    "word": [
       "drifter"
     ],
     "phonetic": "/ˈdrɪftə/",
@@ -1471,26 +1291,6 @@
         "pos": "n.",
         "meaning": "流浪者；漂泊者；流动人员",
         "english": "a person who moves from place to place with no fixed home",
-        "example": "To guard against theft and false reporting, the duke had rejected the nobles' proposal to send their own crews to dig, and instead hired local residents, drifters from the surroundings, even criminals, to serve as miners, with the ore divided among the houses in proportion to what each had put in."
-      }
-    ]
-  },
-  {
-    "word": [
-      "miner"
-    ],
-    "phonetic": "/ˈmaɪnə/",
-    "english_synonyms": [
-      "mine worker"
-    ],
-    "english_explanations": [
-      "a person who works underground digging out coal or metal"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "矿工；采矿者",
-        "english": "a person who works underground digging out coal or metal",
         "example": "To guard against theft and false reporting, the duke had rejected the nobles' proposal to send their own crews to dig, and instead hired local residents, drifters from the surroundings, even criminals, to serve as miners, with the ore divided among the houses in proportion to what each had put in."
       }
     ]
@@ -1523,49 +1323,6 @@
       {
         "root": "portion",
         "meaning": "部分；一份"
-      }
-    ]
-  },
-  {
-    "word": [
-      "grain"
-    ],
-    "phonetic": "/ɡreɪn/",
-    "english_synonyms": [
-      "cereal",
-      "corn"
-    ],
-    "english_explanations": [
-      "seeds of food crops such as wheat, or the crop itself"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "谷物；粮食；谷粒",
-        "english": "seeds of food crops such as wheat, or the crop itself",
-        "example": "The fortress provided only the workers' grain for the year and a small commission, fixed sums that never varied with the mine's yield."
-      }
-    ]
-  },
-  {
-    "word": [
-      "vary"
-    ],
-    "phonetic": "/ˈveəri/",
-    "english_synonyms": [
-      "differ",
-      "fluctuate",
-      "change"
-    ],
-    "english_explanations": [
-      "to change according to circumstances, or to be different in different cases"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "变化；有差异；随……而变",
-        "english": "to change according to circumstances, or to be different in different cases",
-        "example": "The fortress provided only the workers' grain for the year and a small commission, fixed sums that never varied with the mine's yield."
       }
     ]
   },
@@ -1668,26 +1425,6 @@
   },
   {
     "word": [
-      "coin"
-    ],
-    "phonetic": "/kɔɪn/",
-    "english_synonyms": [
-      "piece of metal money"
-    ],
-    "english_explanations": [
-      "a small, flat, round piece of metal used as money"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "硬币；钱币；金属货币",
-        "english": "a small, flat, round piece of metal used as money",
-        "example": "But for Roland, so long as he could plant his feet firmly in Border Town, it was worth spending every last coin he owned."
-      }
-    ]
-  },
-  {
-    "word": [
       "so long as"
     ],
     "english_synonyms": [
@@ -1703,25 +1440,6 @@
         "meaning": "只要；在……条件下",
         "english": "only if; on the condition that something is true",
         "example": "But for Roland, so long as he could plant his feet firmly in Border Town, it was worth spending every last coin he owned."
-      }
-    ]
-  },
-  {
-    "word": [
-      "ore trade"
-    ],
-    "english_synonyms": [
-      "mineral commerce"
-    ],
-    "english_explanations": [
-      "the business of buying and selling mined rock containing metal"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "矿石贸易；矿石生意",
-        "english": "the business of buying and selling mined rock containing metal",
-        "example": "The ore trade would not be settled in grain again anyway."
       }
     ]
   },
@@ -1931,37 +1649,6 @@
   },
   {
     "word": [
-      "boatload"
-    ],
-    "phonetic": "/ˈbəʊtləʊd/",
-    "english_synonyms": [
-      "shipload",
-      "cargo"
-    ],
-    "english_explanations": [
-      "as much as a boat can carry; a very large amount"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "一船货物；船载量",
-        "english": "as much as a boat can carry; a very large amount",
-        "example": "But hauling a boatload of ore away only to bring back half a boatload of grain would not be allowed to happen again."
-      }
-    ],
-    "roots": [
-      {
-        "root": "boat",
-        "meaning": "船"
-      },
-      {
-        "root": "load",
-        "meaning": "装载量"
-      }
-    ]
-  },
-  {
-    "word": [
       "a drop in the bucket"
     ],
     "english_synonyms": [
@@ -2029,26 +1716,6 @@
       {
         "root": "coup",
         "meaning": "一击；所获"
-      }
-    ]
-  },
-  {
-    "word": [
-      "in full"
-    ],
-    "english_synonyms": [
-      "completely",
-      "in total"
-    ],
-    "english_explanations": [
-      "with nothing missing, unpaid, or left out"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "全额地；完整地；全部地",
-        "english": "with nothing missing, unpaid, or left out",
-        "example": "Roland knew perfectly well that even though those men had recouped their investment in full more than ten years ago, they would never let go willingly."
       }
     ]
   },
@@ -2235,25 +1902,6 @@
   },
   {
     "word": [
-      "for instance"
-    ],
-    "english_synonyms": [
-      "for example"
-    ],
-    "english_explanations": [
-      "used before giving an example that explains a general statement"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "例如；譬如",
-        "english": "used before giving an example that explains a general statement",
-        "example": "He was willing to offer the earlier investors concessions and compensation, half-price purchases, for instance."
-      }
-    ]
-  },
-  {
-    "word": [
       "pore"
     ],
     "phonetic": "/pɔː/",
@@ -2352,7 +2000,8 @@
     ],
     "phonetic": "/ˌaʊtˈsaɪdə/",
     "english_synonyms": [
-      "person not belonging to a group"
+      "stranger",
+      "non-member"
     ],
     "english_explanations": [
       "someone who does not belong to a particular group or place"
@@ -2368,31 +2017,10 @@
   },
   {
     "word": [
-      "slip"
-    ],
-    "phonetic": "/slɪp/",
-    "english_synonyms": [
-      "sneak",
-      "slide"
-    ],
-    "english_explanations": [
-      "to move somewhere quickly and quietly, without being noticed"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "溜过；悄悄经过；滑落",
-        "english": "to move somewhere quickly and quietly, without being noticed",
-        "example": "Outsiders might not have noticed it yet, but he attended the prince every day, and such a change could not slip past him."
-      }
-    ]
-  },
-  {
-    "word": [
       "Fourth Prince"
     ],
     "english_synonyms": [
-      "a son of the king ranked number 4"
+      "king's son ranked 4"
     ],
     "english_explanations": [
       "the title of the king's son ranked number 4 among the royal brothers"
@@ -2527,7 +2155,7 @@
       "His Majesty"
     ],
     "english_synonyms": [
-      "respectful title for a king"
+      "title of a king"
     ],
     "english_explanations": [
       "a respectful way of speaking to or about a king"
@@ -2567,7 +2195,7 @@
       "Minister of Finance"
     ],
     "english_synonyms": [
-      "chief money official of the state"
+      "chief financial official"
     ],
     "english_explanations": [
       "the official in charge of a government's money and spending"
@@ -2703,7 +2331,7 @@
     ],
     "phonetic": "/pəˈzeʃn/",
     "english_synonyms": [
-      "control by an evil spirit"
+      "control by a demon"
     ],
     "english_explanations": [
       "the state of being controlled by an evil spirit"
@@ -2858,61 +2486,6 @@
       {
         "root": "pose",
         "meaning": "放置；摆出"
-      }
-    ]
-  },
-  {
-    "word": [
-      "in other words"
-    ],
-    "english_synonyms": [
-      "that is to say",
-      "put differently"
-    ],
-    "english_explanations": [
-      "used to say the same thing in a clearer or different way"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "换句话说；换言之",
-        "english": "used to say the same thing in a clearer or different way",
-        "example": "In other words, if he was not the Fourth Prince but some demon king who feared not even divine power, what use would there be in exposing him?"
-      }
-    ]
-  },
-  {
-    "word": [
-      "punishment"
-    ],
-    "phonetic": "/ˈpʌnɪʃmənt/",
-    "english_synonyms": [
-      "penalty",
-      "sanction"
-    ],
-    "english_explanations": [
-      "a penalty given to someone for doing wrong"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "惩罚；刑罚；责罚",
-        "english": "a penalty given to someone for doing wrong",
-        "example": "Any demonic power dissolved before a God's Punishment Lock, yet Roland had gripped one, barehanded."
-      }
-    ],
-    "roots": [
-      {
-        "root": "pun",
-        "meaning": "惩罚；责罚"
-      },
-      {
-        "root": "ish",
-        "meaning": "动词后缀"
-      },
-      {
-        "root": "ment",
-        "meaning": "名词后缀"
       }
     ]
   },
@@ -3319,38 +2892,6 @@
   },
   {
     "word": [
-      "succeed"
-    ],
-    "phonetic": "/səkˈsiːd/",
-    "english_synonyms": [
-      "triumph",
-      "prevail",
-      "achieve one's aim"
-    ],
-    "english_explanations": [
-      "to manage to do what you attempted; to reach a goal"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "成功；达到目的",
-        "english": "to manage to do what you attempted; to reach a goal",
-        "example": "What kind of mad scheme had Roland conceived, so mad that a town planted beyond the border line would flourish better than Golden Grain City, and so convincing that Barov himself wholly believed it would succeed?"
-      }
-    ],
-    "roots": [
-      {
-        "root": "suc",
-        "meaning": "在下面；接着（sub- 的变体）"
-      },
-      {
-        "root": "ceed",
-        "meaning": "行走；进行"
-      }
-    ]
-  },
-  {
-    "word": [
       "madman"
     ],
     "phonetic": "/ˈmædmən/",
@@ -3412,26 +2953,6 @@
       {
         "root": "ion",
         "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "at great expense"
-    ],
-    "english_synonyms": [
-      "at high cost",
-      "costing a lot"
-    ],
-    "english_explanations": [
-      "paying a very large amount of money"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "花费巨大地；不惜重金地",
-        "english": "paying a very large amount of money",
-        "example": "But the wall Roland was raising at great expense said otherwise."
       }
     ]
   },
@@ -3567,37 +3088,6 @@
       {
         "root": "ist",
         "meaning": "从事……的人"
-      }
-    ]
-  },
-  {
-    "word": [
-      "workshop"
-    ],
-    "phonetic": "/ˈwɜːkʃɒp/",
-    "english_synonyms": [
-      "factory",
-      "studio"
-    ],
-    "english_explanations": [
-      "a room or building where people make or repair things by hand"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "车间；工场；作坊",
-        "english": "a room or building where people make or repair things by hand",
-        "example": "There were alchemists in Barov's own family, and he had never heard of an alchemy workshop turning out any such thing."
-      }
-    ],
-    "roots": [
-      {
-        "root": "work",
-        "meaning": "工作；劳作"
-      },
-      {
-        "root": "shop",
-        "meaning": "工场；店铺"
       }
     ]
   },
@@ -3873,7 +3363,7 @@
       "His Highness"
     ],
     "english_synonyms": [
-      "respectful title for a royal"
+      "title of a prince"
     ],
     "english_explanations": [
       "a respectful way of speaking to or about a prince"
@@ -3884,6 +3374,26 @@
         "meaning": "殿下（对王室成员的尊称）",
         "english": "a respectful way of speaking to or about a prince",
         "example": "Even with every administrative post standing empty, he and the dozen-odd civil officials His Highness had brought could fill them."
+      }
+    ]
+  },
+  {
+    "word": [
+      "the crown"
+    ],
+    "english_synonyms": [
+      "the monarchy",
+      "royal power"
+    ],
+    "english_explanations": [
+      "the royal power or position of the king and his family, spoken of as one thing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "王位；王权；王室",
+        "english": "the royal power or position of the king and his family, spoken of as one thing",
+        "example": "The crown might fall to any of the royal siblings, but never to the Fourth Prince himself."
       }
     ]
   }

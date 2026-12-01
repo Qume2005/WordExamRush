@@ -314,7 +314,7 @@
     "phonetic": "/biːst/",
     "english_synonyms": [
       "brute",
-      "creature"
+      "wild animal"
     ],
     "english_explanations": [
       "a wild animal, especially a large or dangerous one"
@@ -1064,8 +1064,8 @@
     ],
     "phonetic": "/swiːp/",
     "english_synonyms": [
-      "glide",
-      "brush"
+      "move across",
+      "range over"
     ],
     "english_explanations": [
       "to move quickly or smoothly across an area"
@@ -1254,7 +1254,7 @@
     "phonetic": "/məˈnɒpəli/",
     "english_synonyms": [
       "exclusive control",
-      "total ownership of a trade"
+      "market dominance"
     ],
     "english_explanations": [
       "complete control of one trade or service, so others cannot take part"
@@ -1584,16 +1584,6 @@
         "meaning": "繁荣；蓬勃发展",
         "english": "to grow and develop in a strong, successful way",
         "example": "Whether Border Town flourishes or decays is of no importance."
-      }
-    ],
-    "roots": [
-      {
-        "root": "flour",
-        "meaning": "花"
-      },
-      {
-        "root": "-ish",
-        "meaning": "动词后缀"
       }
     ]
   },
@@ -2031,7 +2021,7 @@
     "phonetic": "/ʌnˈmætʃt/",
     "english_synonyms": [
       "peerless",
-      "unrivaled",
+      "unrivalled",
       "incomparable"
     ],
     "english_explanations": [
@@ -2104,63 +2094,12 @@
   },
   {
     "word": [
-      "subject"
-    ],
-    "phonetic": "/ˈsʌbdʒɪkt/",
-    "english_synonyms": [
-      "the people ruled by a king"
-    ],
-    "english_explanations": [
-      "a person who lives under the rule of a king or queen"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "臣民；国民",
-        "english": "a person who lives under the rule of a king or queen",
-        "example": "Of course I will not abandon my subjects."
-      }
-    ],
-    "roots": [
-      {
-        "root": "sub-",
-        "meaning": "在下面"
-      },
-      {
-        "root": "ject",
-        "meaning": "投掷"
-      }
-    ]
-  },
-  {
-    "word": [
-      "plant"
-    ],
-    "phonetic": "/plɑːnt/",
-    "english_synonyms": [
-      "stooge",
-      "shill"
-    ],
-    "english_explanations": [
-      "a person secretly placed in a crowd to lead its reaction"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "托儿；安插的暗桩",
-        "english": "a person secretly placed in a crowd to lead its reaction",
-        "example": "So priming a few plants in advance had been the right call."
-      }
-    ]
-  },
-  {
-    "word": [
       "duke"
     ],
     "phonetic": "/djuːk/",
     "english_synonyms": [
       "nobleman",
-      "lord"
+      "aristocrat"
     ],
     "english_explanations": [
       "a nobleman of the highest rank below a king"
@@ -2545,7 +2484,7 @@
       "His Highness"
     ],
     "english_synonyms": [
-      "formal way to refer to royalty"
+      "royal form of address"
     ],
     "english_explanations": [
       "a formal way of speaking about a royal person"
@@ -2564,7 +2503,8 @@
       "Fourth Prince"
     ],
     "english_synonyms": [
-      "royal title of the number-four son"
+      "the king's son",
+      "royal title"
     ],
     "english_explanations": [
       "the title of the king's son who is number four in birth order"
@@ -2682,8 +2622,8 @@
       "strike out"
     ],
     "english_synonyms": [
-      "set out on one's own",
-      "become independent"
+      "become independent",
+      "set out alone"
     ],
     "english_explanations": [
       "to begin an independent new activity or life"
@@ -2781,7 +2721,8 @@
       "fight to the death"
     ],
     "english_synonyms": [
-      "struggle on until one dies"
+      "battle to the end",
+      "never surrender"
     ],
     "english_explanations": [
       "to keep struggling until you die rather than give up"

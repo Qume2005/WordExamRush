@@ -68,7 +68,7 @@
     "phonetic": "/ɪmˈpreʃn/",
     "english_synonyms": [
       "effect",
-      "notion"
+      "impact"
     ],
     "english_explanations": [
       "the idea or feeling that something leaves in your mind"
@@ -78,7 +78,7 @@
         "pos": "n.",
         "meaning": "印象；感受",
         "english": "the idea or feeling that something leaves in your mind",
-        "example": "\"The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power. But I never much listened to them anyway. Killing a prince over one witch might be going too far, yet leaving you a deep impression is well within my ability.\""
+        "example": "Killing a prince over one witch might be going too far, yet leaving you a deep impression is well within my ability."
       }
     ],
     "roots": [
@@ -113,7 +113,7 @@
         "pos": "v.",
         "meaning": "敲；（喻）找上门",
         "english": "to hit a door with your hand to announce that you are there",
-        "example": "\"Your Highness, even if you do not fear witches, your people do. And the moment we stand in plain sight, the Church's lackeys will come knocking before long.\""
+        "example": "And the moment we stand in plain sight, the Church's lackeys will come knocking before long."
       }
     ]
   },
@@ -218,7 +218,7 @@
         "pos": "n.",
         "meaning": "事务；事情",
         "english": "events and activities, especially in public or political life",
-        "example": "\"The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power. But I never much listened to them anyway. Killing a prince over one witch might be going too far, yet leaving you a deep impression is well within my ability.\""
+        "example": "The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power."
       }
     ]
   },
@@ -239,7 +239,7 @@
         "pos": "n.",
         "meaning": "野兽；凶兽",
         "english": "a wild and dangerous animal",
-        "example": "\"In two months the whole country outside will belong to the demonic beasts. In the mountains you may dodge men, but you cannot dodge the beasts. Better yet: the Holy Mountain can be searched for at any time. Why not all of you come and winter in Border Town, and go looking for it once winter ends?\""
+        "example": "In the mountains you may dodge men, but you cannot dodge the beasts."
       }
     ]
   },
@@ -301,7 +301,7 @@
         "pos": "n.",
         "meaning": "庇护所；栖身之处",
         "english": "a place that protects you from bad weather or danger",
-        "example": "Warm shelter? And the Months of Demons are nearly here; the whole northwest will become dangerous ground."
+        "example": "Is there clean water to drink? Enough food? Warm shelter?"
       }
     ]
   },
@@ -322,7 +322,7 @@
         "pos": "v.",
         "meaning": "聚集；集合",
         "english": "to bring together into one place or group",
-        "example": "\"Only by going to the Holy Mountain can a witch find true peace. The Association was founded to gather witches in one place and search for the Holy Mountain together.\""
+        "example": "The Association was founded to gather witches in one place and search for the Holy Mountain together."
       }
     ]
   },
@@ -498,7 +498,7 @@
         "pos": "n.",
         "meaning": "女巫",
         "english": "a woman believed to have magic powers",
-        "example": "\"Quite right. The Association is somewhere in the Impassable Mountain Range now. For witches, it is absolutely safe.\""
+        "example": "For witches, it is absolutely safe."
       }
     ]
   },
@@ -540,7 +540,7 @@
         "pos": "v.",
         "meaning": "使惊恐；吓唬",
         "english": "to make someone feel afraid",
-        "example": "\"Come sit over here. I am not frightening to look at. I won't scare you.\""
+        "example": "I won't scare you."
       }
     ]
   },
@@ -561,7 +561,7 @@
         "pos": "n.",
         "meaning": "恶魔；魔物",
         "english": "an evil spirit",
-        "example": "\"Coming of age is the first ordeal every witch must cross. The earlier one becomes a witch, the harder it is to survive. Your Highness, do you know why we are seen as the incarnation of demons?\""
+        "example": "Your Highness, do you know why we are seen as the incarnation of demons?"
       }
     ]
   },
@@ -800,7 +800,7 @@
         "pos": "v.",
         "meaning": "不喜欢；厌恶",
         "english": "to consider something unpleasant and not want it",
-        "example": "\"The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power. But I never much listened to them anyway. Killing a prince over one witch might be going too far, yet leaving you a deep impression is well within my ability.\""
+        "example": "The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power."
       }
     ],
     "roots": [
@@ -962,7 +962,7 @@
         "pos": "v.",
         "meaning": "点头",
         "english": "to move your head down and up, for example to show agreement",
-        "example": "She nodded. \"I reached this town a week ago; I simply never showed myself to you."
+        "example": "\"I know. Besides her, there is a little girl called Nanawa.\" She nodded."
       }
     ]
   },
@@ -983,7 +983,7 @@
         "pos": "n.",
         "meaning": "迫害；残害",
         "english": "cruel and unfair treatment of a group of people",
-        "example": "\"The Association's members are their own kind. No scorn, no persecution... and no more need to hide what they are.\""
+        "example": "No scorn, no persecution... and no more need to hide what they are."
       }
     ],
     "roots": [
@@ -1053,7 +1053,7 @@
         "pos": "adj.",
         "meaning": "轻率的；鲁莽的",
         "english": "acting or done too quickly, without careful thought",
-        "example": "Nightingale \"Please don't do anything rash, Your Highness."
+        "example": "\"Please don't do anything rash, Your Highness."
       }
     ]
   },
@@ -1343,7 +1343,7 @@
         "pos": "n.",
         "meaning": "磨难；严酷考验",
         "english": "a painful or frightening experience",
-        "example": "\"Coming of age is the first ordeal every witch must cross. The earlier one becomes a witch, the harder it is to survive. Your Highness, do you know why we are seen as the incarnation of demons?\""
+        "example": "Coming of age is the first ordeal every witch must cross."
       }
     ]
   },
@@ -1364,7 +1364,7 @@
         "pos": "n.",
         "meaning": "化身；体现",
         "english": "a person or thing that shows a quality in human form",
-        "example": "\"Coming of age is the first ordeal every witch must cross. The earlier one becomes a witch, the harder it is to survive. Your Highness, do you know why we are seen as the incarnation of demons?\""
+        "example": "Your Highness, do you know why we are seen as the incarnation of demons?"
       }
     ],
     "roots": [
@@ -1420,7 +1420,7 @@
         "pos": "adj.",
         "meaning": "世俗的；尘世的",
         "english": "relating to ordinary life rather than spiritual matters",
-        "example": "\"The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power. But I never much listened to them anyway. Killing a prince over one witch might be going too far, yet leaving you a deep impression is well within my ability.\""
+        "example": "The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power."
       }
     ],
     "roots": [
@@ -1451,7 +1451,7 @@
         "pos": "n.",
         "meaning": "恶意；怨恨",
         "english": "the wish to harm someone or see them suffer",
-        "example": "\"I reached this town a week ago; I simply never showed myself to you. I have seen everything you have done. I don't quite understand why you carry none of the malice toward witches that ordinary people do, but whatever the reason: on behalf of the Witch Cooperation Association, I thank you.\""
+        "example": "I don't quite understand why you carry none of the malice toward witches that ordinary people do, but whatever the reason: on behalf of the Witch Cooperation Association, I thank you."
       }
     ],
     "roots": [
@@ -1482,7 +1482,7 @@
         "pos": "adj.",
         "meaning": "恶魔般的；魔性的",
         "english": "having the nature of an evil spirit",
-        "example": "\"In two months the whole country outside will belong to the demonic beasts. In the mountains you may dodge men, but you cannot dodge the beasts. Better yet: the Holy Mountain can be searched for at any time. Why not all of you come and winter in Border Town, and go looking for it once winter ends?\""
+        "example": "In two months the whole country outside will belong to the demonic beasts."
       }
     ],
     "roots": [
@@ -1595,7 +1595,7 @@
         "pos": "n.",
         "meaning": "蔑视；轻蔑",
         "english": "a strong feeling that someone or something deserves no respect",
-        "example": "\"The Association's members are their own kind. No scorn, no persecution... and no more need to hide what they are.\""
+        "example": "No scorn, no persecution... and no more need to hide what they are."
       }
     ]
   },
@@ -1615,7 +1615,7 @@
         "pos": "n.",
         "meaning": "烛光",
         "english": "the soft light made by burning candles",
-        "example": "The moment the hood fell, Nightingale's golden curls spilled down like a waterfall, pools of gold blooming slowly in the candlelight."
+        "example": "In the dim candlelight he made her out at last: she sat on the edge of his bed, her whole body swallowed by a robe, a hood drawn over her head, her true face unreadable."
       }
     ],
     "roots": [
@@ -1677,7 +1677,7 @@
         "pos": "n.",
         "meaning": "走狗；仆从",
         "english": "a servant who follows orders too eagerly",
-        "example": "\"Your Highness, even if you do not fear witches, your people do. And the moment we stand in plain sight, the Church's lackeys will come knocking before long.\""
+        "example": "And the moment we stand in plain sight, the Church's lackeys will come knocking before long."
       }
     ]
   },
@@ -1698,7 +1698,7 @@
         "pos": "v.",
         "meaning": "干涉；插手",
         "english": "to get involved in something that is not your business",
-        "example": "\"The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power. But I never much listened to them anyway. Killing a prince over one witch might be going too far, yet leaving you a deep impression is well within my ability.\""
+        "example": "The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power."
       }
     ]
   },
@@ -1719,7 +1719,7 @@
         "pos": "n.",
         "meaning": "死水；闭塞落后之地",
         "english": "a quiet place far away from important activity or progress",
-        "example": "\"You've come to this backwater for the witch of the North Slope mine? I don't know where your news came from, but you're far too late. If I had truly meant to hang her, she would be dead already.\""
+        "example": "\"You've come to this backwater for the witch of the North Slope mine?"
       }
     ],
     "roots": [
@@ -1772,26 +1772,6 @@
         "meaning": "闪烁；闪现微光",
         "english": "to give small bright flashes of light",
         "example": "Roland noticed the pattern on her robe glinting strangely in the firelight."
-      }
-    ]
-  },
-  {
-    "word": [
-      "winter"
-    ],
-    "phonetic": "/ˈwɪntə/",
-    "english_synonyms": [
-      "pass the cold season"
-    ],
-    "english_explanations": [
-      "to spend the coldest season of the year somewhere"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "过冬",
-        "english": "to spend the coldest season of the year somewhere",
-        "example": "Wintering wild in the mountains like savages, and that is safe?"
       }
     ]
   },
@@ -1979,48 +1959,6 @@
   },
   {
     "word": [
-      "threat"
-    ],
-    "phonetic": "/θret/",
-    "english_synonyms": [
-      "menace",
-      "intimidation"
-    ],
-    "english_explanations": [
-      "a statement that harm will be done if demands are not met"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "威胁；恐吓",
-        "english": "a statement that harm will be done if demands are not met",
-        "example": "A naked threat. If anything, it set Roland more at ease."
-      }
-    ]
-  },
-  {
-    "word": [
-      "proof"
-    ],
-    "phonetic": "/pruːf/",
-    "english_synonyms": [
-      "evidence",
-      "confirmation"
-    ],
-    "english_explanations": [
-      "facts or signs that show something is true"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "证据；证明",
-        "english": "facts or signs that show something is true",
-        "example": "The dim light made close study impossible, but the pleasing play of shadow across her face was proof enough of her beauty."
-      }
-    ]
-  },
-  {
-    "word": [
       "overbearing"
     ],
     "phonetic": "/ˌəʊvəˈbeərɪŋ/",
@@ -2090,7 +2028,8 @@
       "Your Highness"
     ],
     "english_synonyms": [
-      "formal address to a prince or princess"
+      "royal honorific",
+      "address term for royalty"
     ],
     "english_explanations": [
       "used when speaking politely to a prince or princess"
@@ -2220,7 +2159,7 @@
         "pos": "phrase",
         "meaning": "代表；以…的名义",
         "english": "as the representative of someone",
-        "example": "\"I reached this town a week ago; I simply never showed myself to you. I have seen everything you have done. I don't quite understand why you carry none of the malice toward witches that ordinary people do, but whatever the reason: on behalf of the Witch Cooperation Association, I thank you.\""
+        "example": "I don't quite understand why you carry none of the malice toward witches that ordinary people do, but whatever the reason: on behalf of the Witch Cooperation Association, I thank you."
       }
     ]
   },
@@ -2240,7 +2179,7 @@
         "pos": "phrase",
         "meaning": "在明处；众目睽睽之下",
         "english": "fully visible and not hidden",
-        "example": "\"Your Highness, even if you do not fear witches, your people do. And the moment we stand in plain sight, the Church's lackeys will come knocking before long.\""
+        "example": "And the moment we stand in plain sight, the Church's lackeys will come knocking before long."
       }
     ]
   },
@@ -2260,7 +2199,7 @@
         "pos": "phrase",
         "meaning": "不久；很快",
         "english": "after a brief time",
-        "example": "\"Your Highness, even if you do not fear witches, your people do. And the moment we stand in plain sight, the Church's lackeys will come knocking before long.\""
+        "example": "And the moment we stand in plain sight, the Church's lackeys will come knocking before long."
       }
     ]
   },
@@ -2279,7 +2218,7 @@
         "pos": "phrase",
         "meaning": "成年；成年礼",
         "english": "the point at which a person becomes an adult",
-        "example": "\"There is one more reason I want to take them away. Anna is close to her coming of age.\""
+        "example": "Anna is close to her coming of age."
       }
     ]
   },

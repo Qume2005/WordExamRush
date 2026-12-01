@@ -257,6 +257,36 @@
   },
   {
     "word": [
+      "rainwater"
+    ],
+    "phonetic": "/ˈreɪnwɔːtə/",
+    "english_synonyms": [
+      "rain"
+    ],
+    "english_explanations": [
+      "rain that has collected on streets and in gutters"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "雨水",
+        "english": "rain that has collected on streets and in gutters",
+        "example": "With no proper drainage anywhere, rainwater ran every which way down the jagged flagstones, so that from afar the streets looked like a web of small rippling streams."
+      }
+    ],
+    "roots": [
+      {
+        "root": "rain",
+        "meaning": "雨"
+      },
+      {
+        "root": "water",
+        "meaning": "水"
+      }
+    ]
+  },
+  {
+    "word": [
       "mist"
     ],
     "phonetic": "/mɪst/",
@@ -894,6 +924,37 @@
   },
   {
     "word": [
+      "foolishness"
+    ],
+    "phonetic": "/ˈfuːlɪʃnəs/",
+    "english_synonyms": [
+      "silliness",
+      "absurdity"
+    ],
+    "english_explanations": [
+      "behaviour that shows a lack of good sense"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "愚蠢；蠢行",
+        "english": "silly behaviour or a silly act",
+        "example": "Nanawa was happy enough to be spared another round of nursing the experimental animals, and Carter ambled in to sit in with the look of a man with time to kill, content to humor this foolishness."
+      }
+    ],
+    "roots": [
+      {
+        "root": "foolish",
+        "meaning": "愚蠢的"
+      },
+      {
+        "root": "-ness",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
       "glaze"
     ],
     "phonetic": "/ɡleɪz/",
@@ -1174,7 +1235,7 @@
         "pos": "v.",
         "meaning": "溺死；淹死",
         "english": "to die from being under water and unable to breathe",
-        "example": "Drowning, for instance.\" Nanawa nodded along vigorously."
+        "example": "Drowning, for instance.\""
       }
     ]
   },
@@ -1395,6 +1456,37 @@
       {
         "root": "-ing",
         "meaning": "……的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "brighten"
+    ],
+    "phonetic": "/ˈbraɪtn/",
+    "english_synonyms": [
+      "light up",
+      "cheer up"
+    ],
+    "english_explanations": [
+      "to become happier and full of life; to become lighter and more colourful"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "（脸色、眼睛）焕发光彩；变亮",
+        "english": "to become happier and full of life",
+        "example": "At the news that there was new knowledge to be learned, Anna brightened at once, her eyes seeming to catch light."
+      }
+    ],
+    "roots": [
+      {
+        "root": "bright",
+        "meaning": "明亮的"
+      },
+      {
+        "root": "-en",
+        "meaning": "使……"
       }
     ]
   },
@@ -2374,6 +2466,25 @@
   },
   {
     "word": [
+      "cold sweat"
+    ],
+    "english_synonyms": [
+      "an icy dampness of fear"
+    ],
+    "english_explanations": [
+      "moisture on the skin caused by fear or nervousness rather than heat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "冷汗（因恐惧或紧张而出的汗）",
+        "english": "moisture on the skin caused by fear rather than heat",
+        "example": "Cold sweat broke out over Roland in an instant."
+      }
+    ]
+  },
+  {
+    "word": [
       "honorific"
     ],
     "phonetic": "/ˌɒnəˈrɪfɪk/",
@@ -2407,7 +2518,7 @@
       "Your Highness"
     ],
     "english_synonyms": [
-      "a respectful way of addressing a prince"
+      "Your Majesty"
     ],
     "english_explanations": [
       "a respectful title for speaking to a prince or other royal"
@@ -2857,6 +2968,37 @@
       {
         "root": "odor",
         "meaning": "气味"
+      },
+      {
+        "root": "-less",
+        "meaning": "无……的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "colorless"
+    ],
+    "phonetic": "/ˈkʌlələs/",
+    "english_synonyms": [
+      "uncoloured",
+      "pale"
+    ],
+    "english_explanations": [
+      "having no colour at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无色的",
+        "english": "having no colour at all",
+        "example": "It is as colorless and odorless as the first, but its nature is the opposite in every way.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "color",
+        "meaning": "颜色"
       },
       {
         "root": "-less",

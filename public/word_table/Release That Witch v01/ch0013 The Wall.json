@@ -672,7 +672,7 @@
         "pos": "n.",
         "meaning": "节奏；节律",
         "english": "a regular repeated pattern of events or movements",
-        "example": "The Wall Cement production soon settled into its rhythm; to give Anna ample rest, the kiln room ran only once every two or three days."
+        "example": "Cement production soon settled into its rhythm; to give Anna ample rest, the kiln room ran only once every two or three days."
       }
     ]
   },
@@ -1257,7 +1257,7 @@
         "pos": "adj.",
         "meaning": "非法的；不法的",
         "english": "against the law; not allowed by law",
-        "example": "\"I need her help. Instead of that nonsense about demonic evil power, I trust that a witch's power is neither good nor evil in itself, and can be controlled. So whether it is Anna, Nana, or any witch at all, as long as she does nothing unlawful, I will not hold her guilty.\""
+        "example": "So whether it is Anna, Nana, or any witch at all, as long as she does nothing unlawful, I will not hold her guilty."
       }
     ],
     "roots": [
@@ -1288,7 +1288,7 @@
         "pos": "adj.",
         "meaning": "充足的；充裕的",
         "english": "more than enough; quite a lot",
-        "example": "The Wall Cement production soon settled into its rhythm; to give Anna ample rest, the kiln room ran only once every two or three days."
+        "example": "Cement production soon settled into its rhythm; to give Anna ample rest, the kiln room ran only once every two or three days."
       }
     ]
   },
@@ -1692,7 +1692,7 @@
         "pos": "n.",
         "meaning": "窑",
         "english": "a special oven for baking or hardening materials with heat",
-        "example": "The Wall Cement production soon settled into its rhythm; to give Anna ample rest, the kiln room ran only once every two or three days."
+        "example": "Cement production soon settled into its rhythm; to give Anna ample rest, the kiln room ran only once every two or three days."
       }
     ]
   },
@@ -2468,6 +2468,56 @@
         "meaning": "破土动工",
         "english": "begun digging or building work on a site",
         "example": "The foundation of the wall, to run from North Slope Mountain down to the Redwater River, had already broken ground."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shovelful"
+    ],
+    "phonetic": "/ˈʃʌvlfʊl/",
+    "english_synonyms": [
+      "spadeful"
+    ],
+    "english_explanations": [
+      "the amount that a shovel can hold at one time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一铲之量；少量",
+        "english": "the amount that a shovel can hold at one time",
+        "example": "By the custom of his old world, as overall head of the project Roland dug the first shovelful of earth with his own hands before a crowd of stunned onlookers."
+      }
+    ],
+    "roots": [
+      {
+        "root": "shovel",
+        "meaning": "铲；铁锹"
+      },
+      {
+        "root": "ful",
+        "meaning": "满…之量"
+      }
+    ]
+  },
+  {
+    "word": [
+      "raw materials"
+    ],
+    "english_synonyms": [
+      "unprocessed inputs",
+      "basic substances"
+    ],
+    "english_explanations": [
+      "substances in their natural state, before being made into something else"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "原材料；原料",
+        "english": "substances in their natural state, before being made into something else",
+        "example": "While it stood idle, raw materials were stockpiled as far as possible, and for that Roland issued a fresh recruiting call, doubling the number of stone-breakers."
       }
     ]
   }

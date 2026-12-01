@@ -42,7 +42,7 @@
     "roots": [
       {
         "root": "re",
-        "meaning": "回；坐（拉丁词根 sed 的变体）"
+        "meaning": "回；再；向后"
       },
       {
         "root": "sid",
@@ -70,7 +70,7 @@
         "pos": "n.",
         "meaning": "一打；十二个",
         "english": "a group of twelve of one thing",
-        "example": "Anna was clearly ill at ease with the girl's easy familiarity; Nana would chatter a dozen sentences before Anna answered one."
+        "example": "Nana would chatter a dozen sentences before Anna answered one."
       }
     ]
   },
@@ -549,27 +549,6 @@
   },
   {
     "word": [
-      "dig"
-    ],
-    "phonetic": "/dɪɡ/",
-    "english_synonyms": [
-      "excavate",
-      "delve"
-    ],
-    "english_explanations": [
-      "to break up and move soil, or make a hole"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "挖；掘",
-        "english": "to break up and move soil, or make a hole",
-        "example": "Dig the trench and raise the wall at the same time, with two hundred more men..."
-      }
-    ]
-  },
-  {
-    "word": [
       "precisely"
     ],
     "phonetic": "/prɪˈsaɪsli/",
@@ -689,7 +668,7 @@
         "pos": "n.",
         "meaning": "满意；满足",
         "english": "the pleased feeling when a wish is fulfilled",
-        "example": "Roland watched the man's face with satisfaction and asked again, \"Well?"
+        "example": "Roland watched the man's face with satisfaction and asked again, \"Well? Do you think three months is enough?\""
       }
     ],
     "roots": [
@@ -774,7 +753,7 @@
         "pos": "v.",
         "meaning": "使粘合；捆缚",
         "english": "to tie or stick things firmly together",
-        "example": "When Karl heard that this alchemical binder, called cement, could turn from liquid to solid between day and night and bind with immense force, disbelief and shock showed plainly on his face."
+        "example": "Beyond binding stone, what mattered more was that it could be molded into any shape at will."
       }
     ]
   },
@@ -1492,7 +1471,7 @@
         "pos": "n.",
         "meaning": "深沟；壕沟",
         "english": "a long narrow cut dug into the ground",
-        "example": "\"Digging the trench alone will eat enormous labor. Your Highness, give me a hundred and fifty men, and I believe I can have the trench finished before the Months of Demons arrive.\""
+        "example": "\"Digging the trench alone will eat enormous labor."
       }
     ]
   },
@@ -2350,36 +2329,6 @@
   },
   {
     "word": [
-      "witchhood"
-    ],
-    "phonetic": "/ˈwɪtʃhʊd/",
-    "english_synonyms": [
-      "state of being a witch"
-    ],
-    "english_explanations": [
-      "the state or condition of being a witch"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "女巫身份；巫者状态",
-        "english": "the state or condition of being a witch",
-        "example": "Most people called it falling into witchhood; Roland preferred awakening."
-      }
-    ],
-    "roots": [
-      {
-        "root": "witch",
-        "meaning": "女巫"
-      },
-      {
-        "root": "hood",
-        "meaning": "名词后缀，表身份、状态"
-      }
-    ]
-  },
-  {
-    "word": [
       "bearing"
     ],
     "phonetic": "/ˈbeərɪŋ/",
@@ -2501,7 +2450,7 @@
         "pos": "phrase",
         "meaning": "殿下（对王室成员的尊称）",
         "english": "a respectful form of address for a prince or princess",
-        "example": "The Ability \"Your Highness, how tall and how wide do you mean to build this wall?\""
+        "example": "\"Your Highness, how tall and how wide do you mean to build this wall?\""
       }
     ]
   },
@@ -2709,7 +2658,7 @@
       "Fourth Prince"
     ],
     "english_synonyms": [
-      "royal son ranking number four"
+      "a royal son ranked number four"
     ],
     "english_explanations": [
       "the ruler's son who ranks number four among his brothers"

@@ -17,7 +17,7 @@
         "pos": "adj.",
         "meaning": "破旧的；寒酸的；不体面的",
         "english": "looking old and in poor condition",
-        "example": "The Envoy, Part I \"This place is still as shabby as ever.\""
+        "example": "\"This place is still as shabby as ever.\""
       }
     ]
   },
@@ -213,27 +213,6 @@
   },
   {
     "word": [
-      "coat"
-    ],
-    "phonetic": "/kəʊt/",
-    "english_synonyms": [
-      "jacket",
-      "outer garment"
-    ],
-    "english_explanations": [
-      "a piece of clothing with sleeves worn over other clothes; the fur or hair covering an animal"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "外套；上衣；（动物的）皮毛",
-        "english": "a piece of clothing with sleeves worn over other clothes; the fur or hair covering an animal",
-        "example": "The assistant draped a wool coat over the ambassador's shoulders."
-      }
-    ]
-  },
-  {
-    "word": [
       "rotate"
     ],
     "phonetic": "/rəʊˈteɪt/",
@@ -250,7 +229,7 @@
         "pos": "v.",
         "meaning": "轮换；轮流；旋转",
         "english": "to turn around a center point, or to take turns in a regular order",
-        "example": "\"The duke rotates a different set of men out every quarter; my last posting here was in summer. And besides stone, the place has all manner of first-rate furs, as well as...\""
+        "example": "The duke rotates a different set of men out every quarter; my last posting here was in summer."
       }
     ],
     "roots": [
@@ -261,27 +240,6 @@
       {
         "root": "ate",
         "meaning": "动词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "blank"
-    ],
-    "phonetic": "/blæŋk/",
-    "english_synonyms": [
-      "empty",
-      "expressionless"
-    ],
-    "english_explanations": [
-      "showing nothing; with no writing, marks, or expression"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "空白的；茫然的；发怔的",
-        "english": "showing nothing; with no writing, marks, or expression",
-        "example": "The assistant's face went blank."
       }
     ]
   },
@@ -539,27 +497,6 @@
   },
   {
     "word": [
-      "narrow"
-    ],
-    "phonetic": "/ˈnærəʊ/",
-    "english_synonyms": [
-      "confined",
-      "tight"
-    ],
-    "english_explanations": [
-      "small in width, or limited in range"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "狭窄的；狭长的；狭隘的",
-        "english": "small in width, or limited in range",
-        "example": "Between Border Town and Longsong Stronghold lay a great stretch of uncultivated ground, the Impassable Mountain Range on one side and the Redwater River on the other, like a long narrow corridor."
-      }
-    ]
-  },
-  {
-    "word": [
       "corridor"
     ],
     "phonetic": "/ˈkɒrɪdɔː/",
@@ -770,13 +707,14 @@
       "take down"
     ],
     "english_explanations": [
+      "to take in something completely, such as land or a territory",
       "to make food or drink go down the throat into the stomach"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
-        "meaning": "吞下；咽下；吞并",
-        "english": "to make food or drink go down the throat into the stomach",
+        "meaning": "吞并；吞下；咽下",
+        "english": "to take in something completely, such as land or a territory",
         "example": "He did not quite follow what disease-coming-in-by-the-mouth meant, but from the sentence before he took it to mean that filth clinging to food, once swallowed, was apt to make a man ill."
       }
     ]
@@ -907,27 +845,6 @@
       {
         "root": "back",
         "meaning": "向后；阻碍"
-      }
-    ]
-  },
-  {
-    "word": [
-      "heap"
-    ],
-    "phonetic": "/hiːp/",
-    "english_synonyms": [
-      "pile",
-      "mound"
-    ],
-    "english_explanations": [
-      "a messy pile of things, or a large amount"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "一堆；大量；许多",
-        "english": "a messy pile of things, or a large amount",
-        "example": "The only drawback was three to five years of husbanding, and a heap of money up front."
       }
     ]
   },
@@ -1181,7 +1098,7 @@
       "Fourth Prince"
     ],
     "english_synonyms": [
-      "a son of the king ranked number 4"
+      "king's son ranked 4"
     ],
     "english_explanations": [
       "the title of the king's son ranked number 4 among the royal brothers"
@@ -1192,27 +1109,6 @@
         "meaning": "四王子（国王的第四个儿子）",
         "english": "the title of the king's son ranked number 4 among the royal brothers",
         "example": "Everyone knew the king had no love for the Fourth Prince, but the man was still the king's blood, and that much was beyond dispute."
-      }
-    ]
-  },
-  {
-    "word": [
-      "grain"
-    ],
-    "phonetic": "/ɡreɪn/",
-    "english_synonyms": [
-      "cereal",
-      "corn"
-    ],
-    "english_explanations": [
-      "seeds of food crops such as wheat, or the crop itself"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "谷物；粮食；谷粒",
-        "english": "seeds of food crops such as wheat, or the crop itself",
-        "example": "Trade ore and jewels for grain and bread?"
       }
     ]
   },
@@ -1315,13 +1211,13 @@
       "shield"
     ],
     "english_explanations": [
-      "to protect someone or something from bad weather or danger"
+      "to protect someone or something from bad weather or danger; to take refuge from danger"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
         "meaning": "遮蔽；庇护；躲避（于）",
-        "english": "to protect someone or something from bad weather or danger",
+        "english": "to protect someone or something from bad weather or danger; to take refuge from danger",
         "example": "He could sell the ore at market price to Willow Town, to Fallen Dragon Ridge, to Redwater City, then lead his people to shelter behind those walls."
       }
     ]
@@ -1387,26 +1283,6 @@
       {
         "root": "fiance",
         "meaning": "信任；忠顺"
-      }
-    ]
-  },
-  {
-    "word": [
-      "rib"
-    ],
-    "phonetic": "/rɪb/",
-    "english_synonyms": [
-      "chest bone"
-    ],
-    "english_explanations": [
-      "one of the curved bones that surround and protect the chest"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "肋骨；肋",
-        "english": "one of the curved bones that surround and protect the chest",
-        "example": "The stable kept nothing but old nags, coats of mixed color and ribs like knife blades; even at a walk the animals trembled from head to tail."
       }
     ]
   },
@@ -1478,8 +1354,8 @@
       "head to tail"
     ],
     "english_synonyms": [
-      "from one end to the other",
-      "all over the body"
+      "all over the body",
+      "along the whole body"
     ],
     "english_explanations": [
       "from one end of the body to the other; over the whole body"
@@ -1671,55 +1547,6 @@
   },
   {
     "word": [
-      "nod"
-    ],
-    "phonetic": "/nɒd/",
-    "english_synonyms": [
-      "bob one's head"
-    ],
-    "english_explanations": [
-      "to move the head down and up quickly, as a sign of agreement or greeting"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "点头；点头示意",
-        "english": "to move the head down and up quickly, as a sign of agreement or greeting",
-        "example": "Pero nodded without expression, and his heart sank."
-      }
-    ]
-  },
-  {
-    "word": [
-      "sink"
-    ],
-    "phonetic": "/sɪŋk/",
-    "english_synonyms": [
-      "drop",
-      "fall",
-      "decline"
-    ],
-    "english_explanations": [
-      "to go down below a surface, or to drop because of disappointment",
-      "to fall to a lower level or amount"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "（心）猛然下沉",
-        "english": "to go down below a surface, or to drop because of disappointment",
-        "example": "Pero nodded without expression, and his heart sank."
-      },
-      {
-        "pos": "v.",
-        "meaning": "下降；跌落；低至",
-        "english": "to fall to a lower level or amount",
-        "example": "The distance from Willow Town drove transport costs up, and Willow Town had more than one source of ore besides; the price they offered could sink to half the market rate."
-      }
-    ]
-  },
-  {
-    "word": [
       "shrink"
     ],
     "phonetic": "/ʃrɪŋk/",
@@ -1862,7 +1689,7 @@
         "pos": "phrase",
         "meaning": "更不用说；更别提",
         "english": "used to say that something is even less likely or less important",
-        "example": "\"An iron fork is a luxury for most people, never mind a silver one. And grab at your food with bare hands, and the filth goes down your throat along with it. Disease comes in by the mouth. You know the saying?\""
+        "example": "An iron fork is a luxury for most people, never mind a silver one."
       }
     ]
   },
@@ -1883,7 +1710,7 @@
         "pos": "n.",
         "meaning": "奢侈品；奢华；豪华",
         "english": "something expensive and enjoyable that is not necessary",
-        "example": "\"An iron fork is a luxury for most people, never mind a silver one. And grab at your food with bare hands, and the filth goes down your throat along with it. Disease comes in by the mouth. You know the saying?\""
+        "example": "An iron fork is a luxury for most people, never mind a silver one."
       }
     ]
   },
@@ -1973,37 +1800,6 @@
   },
   {
     "word": [
-      "react"
-    ],
-    "phonetic": "/riˈækt/",
-    "english_synonyms": [
-      "respond",
-      "reply"
-    ],
-    "english_explanations": [
-      "to behave in a particular way because of something that happened"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "反应；回应；采取行动",
-        "english": "to behave in a particular way because of something that happened",
-        "example": "Yet the houses were slow to react, sitting sure that things stood as they always had... or else judging the mine's trifling output unworthy of their attention."
-      }
-    ],
-    "roots": [
-      {
-        "root": "re",
-        "meaning": "回；对"
-      },
-      {
-        "root": "act",
-        "meaning": "行动"
-      }
-    ]
-  },
-  {
-    "word": [
       "trifling"
     ],
     "phonetic": "/ˈtraɪflɪŋ/",
@@ -2052,28 +1848,6 @@
       {
         "root": "worthy",
         "meaning": "值得的；有价值的"
-      }
-    ]
-  },
-  {
-    "word": [
-      "refuse"
-    ],
-    "phonetic": "/rɪˈfjuːz/",
-    "english_synonyms": [
-      "decline",
-      "turn down",
-      "reject"
-    ],
-    "english_explanations": [
-      "to say that you will not do or accept something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "拒绝；回绝；不肯",
-        "english": "to say that you will not do or accept something",
-        "example": "The other five had not stirred, and his father had refused him with perfect confidence."
       }
     ]
   },
@@ -2213,69 +1987,6 @@
       {
         "root": "ment",
         "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "intend"
-    ],
-    "phonetic": "/ɪnˈtend/",
-    "english_synonyms": [
-      "plan",
-      "mean",
-      "aim"
-    ],
-    "english_explanations": [
-      "to plan or mean to do something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "打算；想要；意欲",
-        "english": "to plan or mean to do something",
-        "example": "The empty yard at the dock made it plain: the prince did not intend to let these stones be traded for poor wheat again."
-      }
-    ],
-    "roots": [
-      {
-        "root": "in",
-        "meaning": "朝向"
-      },
-      {
-        "root": "tend",
-        "meaning": "伸展；趋向"
-      }
-    ]
-  },
-  {
-    "word": [
-      "buyer"
-    ],
-    "phonetic": "/ˈbaɪə/",
-    "english_synonyms": [
-      "purchaser",
-      "customer"
-    ],
-    "english_explanations": [
-      "a person who buys something, especially goods in trade"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "买主；买家；采购人",
-        "english": "a person who buys something, especially goods in trade",
-        "example": "He was already talking to other buyers."
-      }
-    ],
-    "roots": [
-      {
-        "root": "buy",
-        "meaning": "买"
-      },
-      {
-        "root": "er",
-        "meaning": "做……的人"
       }
     ]
   },
@@ -2530,59 +2241,6 @@
       {
         "root": "ial",
         "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "hurry"
-    ],
-    "phonetic": "/ˈhʌri/",
-    "english_synonyms": [
-      "rush",
-      "dash"
-    ],
-    "english_explanations": [
-      "to move or act faster than usual"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "赶紧；匆忙（去做）",
-        "english": "to move or act faster than usual",
-        "example": "The guards saw the ambassador's credentials and hurried inside to announce the visitors to the lord."
-      }
-    ]
-  },
-  {
-    "word": [
-      "announce"
-    ],
-    "phonetic": "/əˈnaʊns/",
-    "english_synonyms": [
-      "declare",
-      "proclaim",
-      "report"
-    ],
-    "english_explanations": [
-      "to make something known publicly or officially"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "宣布；通报；告知（到来）",
-        "english": "to make something known publicly or officially",
-        "example": "The guards saw the ambassador's credentials and hurried inside to announce the visitors to the lord."
-      }
-    ],
-    "roots": [
-      {
-        "root": "an",
-        "meaning": "朝向（ad- 的变体）"
-      },
-      {
-        "root": "nounce",
-        "meaning": "报告；讲述"
       }
     ]
   },
@@ -2973,26 +2631,6 @@
   },
   {
     "word": [
-      "throat"
-    ],
-    "phonetic": "/θrəʊt/",
-    "english_synonyms": [
-      "front of the neck"
-    ],
-    "english_explanations": [
-      "the passage from the mouth down inside the neck, used for swallowing"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "咽喉；喉咙；颈前部",
-        "english": "the passage from the mouth down inside the neck, used for swallowing",
-        "example": "At the sight of the steaming dishes he felt saliva stirring at the back of his throat."
-      }
-    ]
-  },
-  {
-    "word": [
       "flawless"
     ],
     "phonetic": "/ˈflɔːləs/",
@@ -3079,7 +2717,7 @@
       "His Highness"
     ],
     "english_synonyms": [
-      "respectful title for a royal"
+      "title of a prince"
     ],
     "english_explanations": [
       "a respectful way of speaking to or about a prince"
@@ -3115,26 +2753,6 @@
   },
   {
     "word": [
-      "fork"
-    ],
-    "phonetic": "/fɔːk/",
-    "english_synonyms": [
-      "eating utensil with prongs"
-    ],
-    "english_explanations": [
-      "a small tool with points used for lifting food to the mouth"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "叉；餐叉；耙叉",
-        "english": "a small tool with points used for lifting food to the mouth",
-        "example": "His Highness ate far less prettily, above all in his use of knife and fork."
-      }
-    ]
-  },
-  {
-    "word": [
       "apart from"
     ],
     "english_synonyms": [
@@ -3150,41 +2768,6 @@
         "meaning": "除……之外",
         "english": "used to say that something is not included in a statement",
         "example": "Pero noticed that apart from cutting meat with the table knife, the Fourth Prince managed every other motion with a pair of little wooden sticks."
-      }
-    ]
-  },
-  {
-    "word": [
-      "convenient"
-    ],
-    "phonetic": "/kənˈviːniənt/",
-    "english_synonyms": [
-      "handy",
-      "suitable"
-    ],
-    "english_explanations": [
-      "useful and easy for a particular purpose"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "方便的；便利的",
-        "english": "useful and easy for a particular purpose",
-        "example": "And it looked as if... the sticks were a great deal more convenient than a fork."
-      }
-    ],
-    "roots": [
-      {
-        "root": "con",
-        "meaning": "共同；适合"
-      },
-      {
-        "root": "ven",
-        "meaning": "来；来到"
-      },
-      {
-        "root": "ient",
-        "meaning": "形容词后缀"
       }
     ]
   },
@@ -3206,7 +2789,7 @@
         "pos": "adv.",
         "meaning": "突然地；唐突地；生硬地",
         "english": "suddenly and without warning, often in a rough way",
-        "example": "Roland asked abruptly, as the meal wound down."
+        "example": "\"What do you think?\" Roland asked abruptly, as the meal wound down."
       }
     ]
   },
@@ -3229,28 +2812,6 @@
         "meaning": "来回摇动；晃动；摆动",
         "english": "to move something up and down or from side to side",
         "example": "\"These,\" the prince said, waggling the sticks in his hand."
-      }
-    ]
-  },
-  {
-    "word": [
-      "bare"
-    ],
-    "phonetic": "/beə/",
-    "english_synonyms": [
-      "uncovered",
-      "naked",
-      "exposed"
-    ],
-    "english_explanations": [
-      "not covered by anything; without the usual covering"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "赤裸的；光（手）的；无遮盖的",
-        "english": "not covered by anything; without the usual covering",
-        "example": "And grab at your food with bare hands, and the filth goes down your throat along with it."
       }
     ]
   },
@@ -3354,7 +2915,7 @@
         "pos": "n.",
         "meaning": "橡树；橡木；栎树",
         "english": "a large tree with strong hard wood, or the wood itself",
-        "example": "\"A pair of oak sticks, as many as you like in the Misty Forest. Clean, and easy to come by. I mean to spread these through the town.\""
+        "example": "A pair of oak sticks, as many as you like in the Misty Forest."
       }
     ]
   },
@@ -3522,6 +3083,27 @@
         "meaning": "孤苦伶仃的；荒凉的；凄凉的",
         "english": "lonely, sad, and left without help",
         "example": "All Graycastle could not manage it, let alone this forlorn stretch of border."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sigh"
+    ],
+    "phonetic": "/saɪ/",
+    "english_synonyms": [
+      "breathe out heavily",
+      "exhale deeply"
+    ],
+    "english_explanations": [
+      "to let out a long, deep breath, showing resignation, sadness, or relief"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "叹气；叹息",
+        "english": "to let out a long, deep breath, showing resignation, sadness, or relief",
+        "example": "Pero sighed softly."
       }
     ]
   }

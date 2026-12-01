@@ -1022,7 +1022,7 @@
         "pos": "v.",
         "meaning": "磨碎；碾碎",
         "english": "to break something into small grains or powder by rubbing",
-        "example": "Crush limestone to a powder, mix it with clay and iron powder, calcine it into clinker by the dry or the wet method, then grind it fine together with gypsum and it is ready for use."
+        "example": "In theory, the fired clinker should then be ground with gypsum, to govern its hardening time."
       }
     ]
   },
@@ -1570,7 +1570,7 @@
     "phonetic": "/ˈræɡɪd/",
     "english_synonyms": [
       "jagged",
-      "tattered"
+      "irregular"
     ],
     "english_explanations": [
       "with a rough, irregular edge or surface"
@@ -1992,7 +1992,7 @@
         "pos": "v.",
         "meaning": "使难以置信；令人无法形容",
         "english": "to be too great or strange for words to describe",
-        "example": "\"It beggars belief. Yesterday it flowed like melted candle wax; after one night it is hard as rock. With this stuff, a wall can be built as fast as we please. Given enough stone, we could ring the entire border of the kingdom with one inside five years!\""
+        "example": "It beggars belief."
       }
     ]
   },
@@ -2013,7 +2013,7 @@
         "pos": "n.",
         "meaning": "窑",
         "english": "a special oven for baking or hardening materials with heat",
-        "example": "The Firing Roland stood in the yard behind the kiln room, waiting for the first batch of cement to come out."
+        "example": "Roland stood in the yard behind the kiln room, waiting for the first batch of cement to come out."
       }
     ]
   },
@@ -2146,7 +2146,7 @@
         "pos": "n.",
         "meaning": "石膏",
         "english": "a soft white mineral added to cement to control setting",
-        "example": "Crush limestone to a powder, mix it with clay and iron powder, calcine it into clinker by the dry or the wet method, then grind it fine together with gypsum and it is ready for use."
+        "example": "In theory, the fired clinker should then be ground with gypsum, to govern its hardening time."
       }
     ]
   },
@@ -2168,27 +2168,6 @@
         "meaning": "不以为然的；无动于衷的",
         "english": "not feeling admiration or interest",
         "example": "Roland said, unimpressed. \"No wall, however tall, can stop an enemy from within."
-      }
-    ]
-  },
-  {
-    "word": [
-      "ring"
-    ],
-    "phonetic": "/rɪŋ/",
-    "english_synonyms": [
-      "encircle",
-      "surround"
-    ],
-    "english_explanations": [
-      "to form a circle around something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "环绕；圈起",
-        "english": "to form a circle around something",
-        "example": "\"It beggars belief. Yesterday it flowed like melted candle wax; after one night it is hard as rock. With this stuff, a wall can be built as fast as we please. Given enough stone, we could ring the entire border of the kingdom with one inside five years!\""
       }
     ]
   },
@@ -2813,7 +2792,7 @@
         "pos": "v.",
         "meaning": "煅烧",
         "english": "to heat a substance until it changes chemically, without melting",
-        "example": "Crush limestone to a powder, mix it with clay and iron powder, calcine it into clinker by the dry or the wet method, then grind it fine together with gypsum and it is ready for use."
+        "example": "All he knew was that the temperature sat close to the melting point of iron, and that calcining was one of the hard barriers in the whole process."
       }
     ],
     "roots": [
@@ -2831,7 +2810,7 @@
     "word": [
       "transmigrator"
     ],
-    "phonetic": "/ˈtrænzˌmaɪɡreɪtə/",
+    "phonetic": "/trænzˈmaɪɡreɪtə/",
     "english_synonyms": [
       "world-crosser"
     ],
@@ -3096,6 +3075,97 @@
         "meaning": "盲目信仰；盲信",
         "english": "belief accepted completely without proof or thinking",
         "example": "To ordinary people such studies were too lofty to be questioned, and the loftiness bred blind faith."
+      }
+    ]
+  },
+  {
+    "word": [
+      "loftiness"
+    ],
+    "phonetic": "/ˈlɒftinəs/",
+    "english_synonyms": [
+      "grandeur",
+      "nobility"
+    ],
+    "english_explanations": [
+      "the quality of being very noble, grand, or above ordinary understanding"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "崇高；高深",
+        "english": "the quality of being very noble, grand, or above ordinary understanding",
+        "example": "To ordinary people such studies were too lofty to be questioned, and the loftiness bred blind faith."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shovelful"
+    ],
+    "phonetic": "/ˈʃʌvlfʊl/",
+    "english_synonyms": [
+      "spadeful"
+    ],
+    "english_explanations": [
+      "the amount that a shovel can hold at one time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一铲之量；少量",
+        "english": "the amount that a shovel can hold at one time",
+        "example": "Thankfully a shovelful of ash took little time."
+      }
+    ],
+    "roots": [
+      {
+        "root": "shovel",
+        "meaning": "铲；铁锹"
+      },
+      {
+        "root": "ful",
+        "meaning": "满…之量"
+      }
+    ]
+  },
+  {
+    "word": [
+      "in an instant"
+    ],
+    "english_synonyms": [
+      "in a flash",
+      "at once"
+    ],
+    "english_explanations": [
+      "almost immediately; in a very short time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "立刻；转眼间",
+        "english": "almost immediately; in a very short time",
+        "example": "The searing air closed over him in an instant; breathing turned difficult, and the skin of his hands smarted as if baked."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in the slightest"
+    ],
+    "english_synonyms": [
+      "at all",
+      "in any way"
+    ],
+    "english_explanations": [
+      "in any degree, however small; used to stress a negative"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一点也（不）；丝毫（不）",
+        "english": "in any degree, however small; used to stress a negative",
+        "example": "Whether the Chief Knight believed it did not matter in the slightest."
       }
     ]
   }

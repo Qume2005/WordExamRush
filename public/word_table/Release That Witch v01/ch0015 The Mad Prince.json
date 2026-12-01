@@ -130,16 +130,17 @@
     ],
     "phonetic": "/tʌŋ/",
     "english_synonyms": [
-      "power of speech"
+      "eloquence",
+      "persuasive speech"
     ],
     "english_explanations": [
-      "the organ inside the mouth used for speech and taste"
+      "the ability to speak in a fluent, persuasive way"
     ],
     "chinese_translations": [
       {
         "pos": "n.",
-        "meaning": "舌头；口才",
-        "english": "the organ inside the mouth used for speech and taste",
+        "meaning": "口才；辩才",
+        "english": "the ability to speak in a fluent, persuasive way",
         "example": "Since gods did not exist, since they were nothing but emblems invented by silver tongues, why yield the other side a share of this world?"
       }
     ]
@@ -1142,7 +1143,7 @@
     ],
     "phonetic": "/ˌmɒnəʊθiˈɪstɪk/",
     "english_synonyms": [
-      "believing in a single deity"
+      "believing in one god"
     ],
     "english_explanations": [
       "believing in only one god"
@@ -1301,27 +1302,6 @@
       {
         "root": "ing",
         "meaning": "形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "faith"
-    ],
-    "phonetic": "/feɪθ/",
-    "english_synonyms": [
-      "belief",
-      "trust"
-    ],
-    "english_explanations": [
-      "strong belief in a religion or a person"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "信仰；信任",
-        "english": "strong belief in a religion or a person",
-        "example": "Yet once the first path was chosen, the authority of a faith in one god took a crushing blow, because the witches' appearance had nothing to do with the Church."
       }
     ]
   },
@@ -1553,27 +1533,6 @@
   },
   {
     "word": [
-      "pale"
-    ],
-    "phonetic": "/peɪl/",
-    "english_synonyms": [
-      "wan",
-      "pallid"
-    ],
-    "english_explanations": [
-      "having less color than usual, as of a face"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "苍白的；灰白的",
-        "english": "having less color than usual, as of a face",
-        "example": "She thought this treatment of a chicken beyond the pale, and glared at him, lips stuck out, clear to the end of the trials."
-      }
-    ]
-  },
-  {
-    "word": [
       "glare"
     ],
     "phonetic": "/ɡleə/",
@@ -1756,7 +1715,7 @@
         "pos": "adj.",
         "meaning": "困惑的；不解的",
         "english": "confused because something is hard to understand",
-        "example": "Anna asked, puzzled, \"Why did you not keep her here?"
+        "example": "Anna asked, puzzled, \"Why did you not keep her here? She is like me, is she not? A witch?\""
       }
     ]
   },
@@ -2227,26 +2186,6 @@
   },
   {
     "word": [
-      "joint"
-    ],
-    "phonetic": "/dʒɔɪnt/",
-    "english_synonyms": [
-      "connection"
-    ],
-    "english_explanations": [
-      "the place where two bones meet"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "关节；接合处",
-        "english": "the place where two bones meet",
-        "example": "But set the severed claw back in place and apply her power, and the joint became whole again, as good as new."
-      }
-    ]
-  },
-  {
-    "word": [
       "severed"
     ],
     "phonetic": "/ˈsevəd/",
@@ -2621,37 +2560,6 @@
   },
   {
     "word": [
-      "estate"
-    ],
-    "phonetic": "/ɪˈsteɪt/",
-    "english_synonyms": [
-      "property",
-      "landholding"
-    ],
-    "english_explanations": [
-      "a large piece of land with buildings owned by one person"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "庄园；地产",
-        "english": "a large piece of land with buildings owned by one person",
-        "example": "Their estates lay in Longsong Stronghold; they would never stay to help him hold Border Town."
-      }
-    ],
-    "roots": [
-      {
-        "root": "e",
-        "meaning": "出自（拉丁 ex 的变体）"
-      },
-      {
-        "root": "state",
-        "meaning": "状态；地位"
-      }
-    ]
-  },
-  {
-    "word": [
       "think it through"
     ],
     "english_synonyms": [
@@ -2910,7 +2818,7 @@
       "Fourth Prince"
     ],
     "english_synonyms": [
-      "royal son ranking number four"
+      "a royal son ranked number four"
     ],
     "english_explanations": [
       "the ruler's son who ranks number four among his brothers"
@@ -2921,6 +2829,58 @@
         "meaning": "四王子（头衔）",
         "english": "the ruler's son who ranks number four among his brothers",
         "example": "After all, the impression the Fourth Prince left did not include courage in battle."
+      }
+    ]
+  },
+  {
+    "word": [
+      "healing"
+    ],
+    "phonetic": "/ˈhiːlɪŋ/",
+    "english_synonyms": [
+      "recovery",
+      "recuperation"
+    ],
+    "english_explanations": [
+      "the process or power of curing injuries or illness"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "治愈；治疗（能力）",
+        "english": "the process or power of curing injuries or illness",
+        "example": "Last of all, she could not reverse life and death; once the chicken died, her healing did nothing."
+      }
+    ],
+    "roots": [
+      {
+        "root": "heal",
+        "meaning": "治愈；使复原"
+      },
+      {
+        "root": "ing",
+        "meaning": "名词后缀，表行为、结果"
+      }
+    ]
+  },
+  {
+    "word": [
+      "kin"
+    ],
+    "phonetic": "/kɪn/",
+    "english_synonyms": [
+      "relatives",
+      "family members"
+    ],
+    "english_explanations": [
+      "a person's relatives and family"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "亲属；家人",
+        "english": "a person's relatives and family",
+        "example": "But where kin were gone, friends could remain."
       }
     ]
   }
