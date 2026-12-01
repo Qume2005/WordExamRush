@@ -1,0 +1,3008 @@
+[
+  {
+    "word": [
+      "maiden voyage"
+    ],
+    "english_synonyms": [
+      "inaugural sailing"
+    ],
+    "english_explanations": [
+      "the first journey of a ship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "首航；处女航",
+        "english": "the first journey of a ship",
+        "example": "The Townboat's Maiden Voyage As the only professional aboard with seagoing experience, Lightning took the navigator's post as a matter of course."
+      }
+    ]
+  },
+  {
+    "word": [
+      "navigator"
+    ],
+    "phonetic": "/ˈnævɪɡeɪtə/",
+    "english_synonyms": [
+      "course plotter"
+    ],
+    "english_explanations": [
+      "the person on a ship who plans and checks its course"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "领航员",
+        "english": "the person on a ship who plans and checks its course",
+        "example": "As the only professional aboard with seagoing experience, Lightning took the navigator's post as a matter of course."
+      }
+    ],
+    "roots": [
+      {
+        "root": "navigat",
+        "meaning": "航行（nav 船）"
+      },
+      {
+        "root": "-or",
+        "meaning": "…者"
+      }
+    ]
+  },
+  {
+    "word": [
+      "seagoing"
+    ],
+    "phonetic": "/ˈsiːɡəʊɪŋ/",
+    "english_synonyms": [
+      "ocean-going",
+      "fit for open water"
+    ],
+    "english_explanations": [
+      "made for sailing on the open sea"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "适航远洋的",
+        "english": "made for sailing on the open sea",
+        "example": "As the only professional aboard with seagoing experience, Lightning took the navigator's post as a matter of course."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sea",
+        "meaning": "海"
+      },
+      {
+        "root": "going",
+        "meaning": "行驶"
+      }
+    ]
+  },
+  {
+    "word": [
+      "aboard"
+    ],
+    "phonetic": "/əˈbɔːd/",
+    "english_synonyms": [
+      "on ship",
+      "onto the vessel"
+    ],
+    "english_explanations": [
+      "on or into a ship, train or aircraft"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "在船（车、机）上；上船",
+        "english": "on or into a ship, train or aircraft",
+        "example": "Aboard a standard two-master, they would not even have the sails spread by now."
+      }
+    ],
+    "roots": [
+      {
+        "root": "a-",
+        "meaning": "在；于"
+      },
+      {
+        "root": "board",
+        "meaning": "船板；木板"
+      }
+    ]
+  },
+  {
+    "word": [
+      "as a matter of course"
+    ],
+    "english_synonyms": [
+      "naturally",
+      "as routine"
+    ],
+    "english_explanations": [
+      "as the normal thing, needing no special decision"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "理所当然地；作为常规",
+        "english": "as the normal thing, needing no special decision",
+        "example": "As the only professional aboard with seagoing experience, Lightning took the navigator's post as a matter of course."
+      }
+    ]
+  },
+  {
+    "word": [
+      "curiosity"
+    ],
+    "phonetic": "/ˌkjʊəriˈɒsəti/",
+    "english_synonyms": [
+      "interest",
+      "eagerness to know"
+    ],
+    "english_explanations": [
+      "a strong wish to know or learn about something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "好奇心",
+        "english": "a strong wish to know or learn about something",
+        "example": "In truth she was also full of curiosity about the odd-shaped barge of strange materials."
+      }
+    ]
+  },
+  {
+    "word": [
+      "barge"
+    ],
+    "phonetic": "/bɑːdʒ/",
+    "english_synonyms": [
+      "flat-bottomed boat",
+      "freight boat"
+    ],
+    "english_explanations": [
+      "a large flat boat used for carrying goods on rivers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "驳船",
+        "english": "a large flat boat used for carrying goods on rivers",
+        "example": "In truth she was also full of curiosity about the odd-shaped barge of strange materials."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crude"
+    ],
+    "phonetic": "/kruːd/",
+    "english_synonyms": [
+      "rough",
+      "unrefined",
+      "unsophisticated"
+    ],
+    "english_explanations": [
+      "made simply and without finishing touches"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "简陋的；粗糙的",
+        "english": "made simply and without finishing touches",
+        "example": "Crude as it looked, it had every part a ship ought to have; whether it could actually move, she could not say."
+      }
+    ]
+  },
+  {
+    "word": [
+      "refuse"
+    ],
+    "phonetic": "/rɪˈfjuːz/",
+    "english_synonyms": [
+      "decline",
+      "turn down",
+      "reject"
+    ],
+    "english_explanations": [
+      "to say no to a request or offer"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拒绝",
+        "english": "to say no to a request or offer",
+        "example": "At sea, after all, she had mostly been a bystander; her father always refused her requests to take the helm or raise a sail herself."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bystander"
+    ],
+    "phonetic": "/ˈbaɪstændə/",
+    "english_synonyms": [
+      "onlooker",
+      "observer"
+    ],
+    "english_explanations": [
+      "a person who is present but not taking part"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "旁观者",
+        "english": "a person who is present but not taking part",
+        "example": "At sea, after all, she had mostly been a bystander; her father always refused her requests to take the helm or raise a sail herself."
+      }
+    ],
+    "roots": [
+      {
+        "root": "by",
+        "meaning": "在旁"
+      },
+      {
+        "root": "stand",
+        "meaning": "站"
+      },
+      {
+        "root": "-er",
+        "meaning": "…者"
+      }
+    ]
+  },
+  {
+    "word": [
+      "helm"
+    ],
+    "phonetic": "/helm/",
+    "english_synonyms": [
+      "steering wheel",
+      "tiller"
+    ],
+    "english_explanations": [
+      "the wheel used to steer a ship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "舵轮；舵柄",
+        "english": "the wheel used to steer a ship",
+        "example": "She noticed a stop fitted below the helm to keep the wheel from turning too far, and wondered."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bow"
+    ],
+    "phonetic": "/baʊ/",
+    "english_synonyms": [
+      "prow"
+    ],
+    "english_explanations": [
+      "the front part of a ship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "船头",
+        "english": "the front part of a ship",
+        "example": "Following the tradition for a new ship's first sailing, Lightning smashed a jug of ale against the bow, then ordered the sails raised."
+      }
+    ]
+  },
+  {
+    "word": [
+      "smash"
+    ],
+    "phonetic": "/smæʃ/",
+    "english_synonyms": [
+      "shatter",
+      "break",
+      "crash"
+    ],
+    "english_explanations": [
+      "to break something noisily into pieces, or hit it hard against something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛掷；砸碎",
+        "english": "to break something noisily into pieces, or hit it hard against something",
+        "example": "Following the tradition for a new ship's first sailing, Lightning smashed a jug of ale against the bow, then ordered the sails raised."
+      }
+    ]
+  },
+  {
+    "word": [
+      "jug"
+    ],
+    "phonetic": "/dʒʌɡ/",
+    "english_synonyms": [
+      "handled container",
+      "flask"
+    ],
+    "english_explanations": [
+      "a deep container with a handle, for liquids"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "壶；罐",
+        "english": "a deep container with a handle, for liquids",
+        "example": "Following the tradition for a new ship's first sailing, Lightning smashed a jug of ale against the bow, then ordered the sails raised."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ale"
+    ],
+    "phonetic": "/eɪl/",
+    "english_synonyms": [
+      "beer",
+      "brew"
+    ],
+    "english_explanations": [
+      "a type of beer made from malt"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "麦芽酒",
+        "english": "a type of beer made from malt",
+        "example": "Following the tradition for a new ship's first sailing, Lightning smashed a jug of ale against the bow, then ordered the sails raised."
+      }
+    ]
+  },
+  {
+    "word": [
+      "knight"
+    ],
+    "phonetic": "/naɪt/",
+    "english_synonyms": [
+      "mounted warrior",
+      "armoured nobleman"
+    ],
+    "english_explanations": [
+      "a heavily armed noble soldier who fought on horseback in the Middle Ages"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士",
+        "english": "a heavily armed noble soldier who fought on horseback in the Middle Ages",
+        "example": "Carter, as the one in command, was hardly going to let a little girl edge him out of the commander's place, so every order she gave, the knight would repeat after her, word for word."
+      }
+    ]
+  },
+  {
+    "word": [
+      "word for word"
+    ],
+    "english_synonyms": [
+      "exactly",
+      "letter by letter"
+    ],
+    "english_explanations": [
+      "repeated with nothing changed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一字不差地；逐字地",
+        "english": "repeated with nothing changed",
+        "example": "Carter, as the one in command, was hardly going to let a little girl edge him out of the commander's place, so every order she gave, the knight would repeat after her, word for word."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sew"
+    ],
+    "phonetic": "/səʊ/",
+    "english_synonyms": [
+      "stitch"
+    ],
+    "english_explanations": [
+      "to join or make things with a needle and thread"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "缝制；缝",
+        "english": "to join or make things with a needle and thread",
+        "example": "The Townboat's sails were sewn from animal hides, cattle and sheep skin making up most of them, mixed with a few of Border Town's own specialties such as wolf and bear pelt."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cattle"
+    ],
+    "phonetic": "/ˈkætl/",
+    "english_synonyms": [
+      "livestock",
+      "herd of cows"
+    ],
+    "english_explanations": [
+      "cows and bulls kept on farms as a group"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "牛（总称）",
+        "english": "cows and bulls kept on farms as a group",
+        "example": "The Townboat's sails were sewn from animal hides, cattle and sheep skin making up most of them, mixed with a few of Border Town's own specialties such as wolf and bear pelt."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pelt"
+    ],
+    "phonetic": "/pelt/",
+    "english_synonyms": [
+      "animal skin with fur",
+      "hide"
+    ],
+    "english_explanations": [
+      "the skin and fur of an animal, taken off whole"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "毛皮；生皮",
+        "english": "the skin and fur of an animal, taken off whole",
+        "example": "The Townboat's sails were sewn from animal hides, cattle and sheep skin making up most of them, mixed with a few of Border Town's own specialties such as wolf and bear pelt."
+      }
+    ]
+  },
+  {
+    "word": [
+      "specialty"
+    ],
+    "phonetic": "/ˈspeʃəlti/",
+    "english_synonyms": [
+      "special product",
+      "signature item"
+    ],
+    "english_explanations": [
+      "a product or skill special to a place or person"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "特产；专长",
+        "english": "a product or skill special to a place or person",
+        "example": "The Townboat's sails were sewn from animal hides, cattle and sheep skin making up most of them, mixed with a few of Border Town's own specialties such as wolf and bear pelt."
+      }
+    ],
+    "roots": [
+      {
+        "root": "special",
+        "meaning": "特别的"
+      },
+      {
+        "root": "ty",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "shade"
+    ],
+    "phonetic": "/ʃeɪd/",
+    "english_synonyms": [
+      "tone",
+      "tint"
+    ],
+    "english_explanations": [
+      "a particular degree of lightness or darkness of a colour"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "色度；深浅",
+        "english": "a particular degree of lightness or darkness of a colour",
+        "example": "The shades were uneven, browns, whites, and grays patched together, like a ragged cloth covered in mends."
+      }
+    ]
+  },
+  {
+    "word": [
+      "uneven"
+    ],
+    "phonetic": "/ʌnˈiːvn/",
+    "english_synonyms": [
+      "irregular",
+      "inconsistent"
+    ],
+    "english_explanations": [
+      "not level, regular or the same throughout"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不均匀的；参差的",
+        "english": "not level, regular or the same throughout",
+        "example": "The shades were uneven, browns, whites, and grays patched together, like a ragged cloth covered in mends."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不；非"
+      },
+      {
+        "root": "even",
+        "meaning": "均匀的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "patch"
+    ],
+    "phonetic": "/pætʃ/",
+    "english_synonyms": [
+      "piece together",
+      "repair"
+    ],
+    "english_explanations": [
+      "to join small pieces together, or cover a hole with extra material"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拼接；缝补",
+        "english": "to join small pieces together, or cover a hole with extra material",
+        "example": "The shades were uneven, browns, whites, and grays patched together, like a ragged cloth covered in mends."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ragged"
+    ],
+    "phonetic": "/ˈræɡɪd/",
+    "english_synonyms": [
+      "tattered",
+      "shabby",
+      "jagged"
+    ],
+    "english_explanations": [
+      "old and torn, or rough and uneven"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "破烂的；粗糙不齐的",
+        "english": "old and torn, or rough and uneven",
+        "example": "The shades were uneven, browns, whites, and grays patched together, like a ragged cloth covered in mends."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cloth"
+    ],
+    "phonetic": "/klɒθ/",
+    "english_synonyms": [
+      "fabric",
+      "material"
+    ],
+    "english_explanations": [
+      "woven material used for making garments and covering things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "布；布料",
+        "english": "woven material used for making garments and covering things",
+        "example": "The shades were uneven, browns, whites, and grays patched together, like a ragged cloth covered in mends."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mend"
+    ],
+    "phonetic": "/mend/",
+    "english_synonyms": [
+      "repair",
+      "patch"
+    ],
+    "english_explanations": [
+      "a place where a hole or tear has been repaired"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "修补处；补丁",
+        "english": "a place where a hole or tear has been repaired",
+        "example": "The shades were uneven, browns, whites, and grays patched together, like a ragged cloth covered in mends."
+      }
+    ]
+  },
+  {
+    "word": [
+      "trapezoidal"
+    ],
+    "phonetic": "/ˌtræpɪˈzɔɪdəl/",
+    "english_synonyms": [
+      "slant-sided",
+      "tapering"
+    ],
+    "english_explanations": [
+      "shaped like a flat figure with two parallel sides and two slanting ones"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "梯形的",
+        "english": "shaped like a flat figure with two parallel sides and two slanting ones",
+        "example": "Each sail was trapezoidal, divided across the middle by four wooden spars serving as beams; the rigging ran through iron rings at the mastheads and hung down onto the deck."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spar"
+    ],
+    "phonetic": "/spɑː/",
+    "english_synonyms": [
+      "pole",
+      "yard"
+    ],
+    "english_explanations": [
+      "a strong round pole or beam on a ship, such as a mast"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "（船上的）圆杆；横桁",
+        "english": "a strong round pole or beam on a ship, such as a mast",
+        "example": "Each sail was trapezoidal, divided across the middle by four wooden spars serving as beams; the rigging ran through iron rings at the mastheads and hung down onto the deck."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beam"
+    ],
+    "phonetic": "/biːm/",
+    "english_synonyms": [
+      "crossbar",
+      "supporting timber"
+    ],
+    "english_explanations": [
+      "a long, strong piece of wood or metal used as a support"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "横梁；撑杆",
+        "english": "a long, strong piece of wood or metal used as a support",
+        "example": "Each sail was trapezoidal, divided across the middle by four wooden spars serving as beams; the rigging ran through iron rings at the mastheads and hung down onto the deck."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rigging"
+    ],
+    "phonetic": "/ˈrɪɡɪŋ/",
+    "english_synonyms": [
+      "ship's rope system",
+      "tackle"
+    ],
+    "english_explanations": [
+      "the ropes and chains that hold up and work a ship's masts and sails"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "索具；帆缆",
+        "english": "the ropes and chains that hold up and work a ship's masts and sails",
+        "example": "Each sail was trapezoidal, divided across the middle by four wooden spars serving as beams; the rigging ran through iron rings at the mastheads and hung down onto the deck."
+      }
+    ]
+  },
+  {
+    "word": [
+      "masthead"
+    ],
+    "phonetic": "/ˈmɑːsthed/",
+    "english_synonyms": [
+      "top of a mast"
+    ],
+    "english_explanations": [
+      "the highest point of a ship's mast"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "桅顶",
+        "english": "the highest point of a ship's mast",
+        "example": "Each sail was trapezoidal, divided across the middle by four wooden spars serving as beams; the rigging ran through iron rings at the mastheads and hung down onto the deck."
+      }
+    ],
+    "roots": [
+      {
+        "root": "mast",
+        "meaning": "桅杆"
+      },
+      {
+        "root": "head",
+        "meaning": "顶端"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sail"
+    ],
+    "phonetic": "/seɪl/",
+    "english_synonyms": [
+      "canvas"
+    ],
+    "english_explanations": [
+      "a large sheet of strong cloth that catches the wind to drive a ship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "帆；船帆",
+        "english": "a large sheet of strong cloth that catches the wind to drive a ship",
+        "example": "To keep the handling as simple as possible, both of the Townboat's masts carried a single sail, the two parallel to each other and square to the centerline."
+      }
+    ]
+  },
+  {
+    "word": [
+      "parallel"
+    ],
+    "phonetic": "/ˈpærəlel/",
+    "english_synonyms": [
+      "side by side",
+      "level with each other"
+    ],
+    "english_explanations": [
+      "running the same direction and always the same distance apart"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "平行的",
+        "english": "running the same direction and always the same distance apart",
+        "example": "To keep the handling as simple as possible, both of the Townboat's masts carried a single sail, the two parallel to each other and square to the centerline."
+      }
+    ],
+    "roots": [
+      {
+        "root": "para",
+        "meaning": "在旁；相对"
+      },
+      {
+        "root": "llel",
+        "meaning": "彼此"
+      }
+    ]
+  },
+  {
+    "word": [
+      "centerline"
+    ],
+    "phonetic": "/ˈsentəlaɪn/",
+    "english_synonyms": [
+      "middle line",
+      "central axis"
+    ],
+    "english_explanations": [
+      "the middle line running along the length of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "中线；中心线",
+        "english": "the middle line running along the length of something",
+        "example": "To keep the handling as simple as possible, both of the Townboat's masts carried a single sail, the two parallel to each other and square to the centerline."
+      }
+    ],
+    "roots": [
+      {
+        "root": "center",
+        "meaning": "中心"
+      },
+      {
+        "root": "line",
+        "meaning": "线"
+      }
+    ]
+  },
+  {
+    "word": [
+      "rig"
+    ],
+    "phonetic": "/rɪɡ/",
+    "english_synonyms": [
+      "fit out",
+      "equip"
+    ],
+    "english_explanations": [
+      "to fit a ship with sails, ropes and equipment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "装配；给（船）装帆索",
+        "english": "to fit a ship with sails, ropes and equipment",
+        "example": "Rigged this way, an ordinary two-masted sailing ship would leave one sail catching almost no wind, all but useless."
+      }
+    ]
+  },
+  {
+    "word": [
+      "useless"
+    ],
+    "phonetic": "/ˈjuːsləs/",
+    "english_synonyms": [
+      "worthless",
+      "no good",
+      "ineffective"
+    ],
+    "english_explanations": [
+      "not able to do the job it is meant for"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无用的",
+        "english": "not able to do the job it is meant for",
+        "example": "Rigged this way, an ordinary two-masted sailing ship would leave one sail catching almost no wind, all but useless."
+      }
+    ],
+    "roots": [
+      {
+        "root": "use",
+        "meaning": "用处"
+      },
+      {
+        "root": "-less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "evenly"
+    ],
+    "phonetic": "/ˈiːvnli/",
+    "english_synonyms": [
+      "uniformly",
+      "equally"
+    ],
+    "english_explanations": [
+      "in an equal or regular way, with no part greater"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "均匀地；均等地",
+        "english": "in an equal or regular way, with no part greater",
+        "example": "With Wendy's control of the wind, though, the design spread the driving force evenly on either side of the centerline, which made steering easier for the helmsman."
+      }
+    ],
+    "roots": [
+      {
+        "root": "even",
+        "meaning": "均匀的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "steer"
+    ],
+    "phonetic": "/stɪə/",
+    "english_synonyms": [
+      "guide",
+      "direct",
+      "pilot"
+    ],
+    "english_explanations": [
+      "to control the direction of a ship, car or aircraft"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "驾驶；掌舵",
+        "english": "to control the direction of a ship, car or aircraft",
+        "example": "With Wendy's control of the wind, though, the design spread the driving force evenly on either side of the centerline, which made steering easier for the helmsman."
+      }
+    ]
+  },
+  {
+    "word": [
+      "helmsman"
+    ],
+    "phonetic": "/ˈhelmzmən/",
+    "english_synonyms": [
+      "steersman"
+    ],
+    "english_explanations": [
+      "the person who steers a ship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "舵手",
+        "english": "the person who steers a ship",
+        "example": "With Wendy's control of the wind, though, the design spread the driving force evenly on either side of the centerline, which made steering easier for the helmsman."
+      }
+    ],
+    "roots": [
+      {
+        "root": "helm",
+        "meaning": "舵"
+      },
+      {
+        "root": "s",
+        "meaning": "连接成分"
+      },
+      {
+        "root": "man",
+        "meaning": "人；…手"
+      }
+    ]
+  },
+  {
+    "word": [
+      "cast off"
+    ],
+    "english_synonyms": [
+      "untie",
+      "let go"
+    ],
+    "english_explanations": [
+      "to untie the ropes holding a ship in place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "解缆；解开（系船的绳索）",
+        "english": "to untie the ropes holding a ship in place",
+        "example": "Once the sails were up, Lightning directed the workers on shore to cast off the mooring ropes."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mooring"
+    ],
+    "phonetic": "/ˈmɔːrɪŋ/",
+    "english_synonyms": [
+      "berthing rope",
+      "ship's tie rope"
+    ],
+    "english_explanations": [
+      "the ropes used to fasten a ship to a fixed place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "系泊（缆绳）",
+        "english": "the ropes used to fasten a ship to a fixed place",
+        "example": "Once the sails were up, Lightning directed the workers on shore to cast off the mooring ropes."
+      }
+    ],
+    "roots": [
+      {
+        "root": "moor",
+        "meaning": "系泊"
+      },
+      {
+        "root": "-ing",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "snowflake"
+    ],
+    "phonetic": "/ˈsnəʊfleɪk/",
+    "english_synonyms": [
+      "bit of snow"
+    ],
+    "english_explanations": [
+      "one of the small, soft white pieces of falling snow"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "雪花",
+        "english": "one of the small, soft white pieces of falling snow",
+        "example": "The weather was still fair, snowflakes drifting down now and then, and under a light breeze and the current the ship moved slowly off the bank."
+      }
+    ],
+    "roots": [
+      {
+        "root": "snow",
+        "meaning": "雪"
+      },
+      {
+        "root": "flake",
+        "meaning": "小薄片"
+      }
+    ]
+  },
+  {
+    "word": [
+      "drift"
+    ],
+    "phonetic": "/drɪft/",
+    "english_synonyms": [
+      "float",
+      "be carried along"
+    ],
+    "english_explanations": [
+      "to move slowly, carried by wind or water"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "飘落；漂移",
+        "english": "to move slowly, carried by wind or water",
+        "example": "The weather was still fair, snowflakes drifting down now and then, and under a light breeze and the current the ship moved slowly off the bank."
+      }
+    ]
+  },
+  {
+    "word": [
+      "breeze"
+    ],
+    "phonetic": "/briːz/",
+    "english_synonyms": [
+      "light wind",
+      "gentle wind"
+    ],
+    "english_explanations": [
+      "a light, gentle wind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "微风",
+        "english": "a light, gentle wind",
+        "example": "The weather was still fair, snowflakes drifting down now and then, and under a light breeze and the current the ship moved slowly off the bank."
+      }
+    ]
+  },
+  {
+    "word": [
+      "alight"
+    ],
+    "phonetic": "/əˈlaɪt/",
+    "english_synonyms": [
+      "land",
+      "dismount",
+      "get down"
+    ],
+    "english_explanations": [
+      "to come down and rest after flying, or step off a vehicle"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "降落；（从车、马上）下来",
+        "english": "to come down and rest after flying, or step off a vehicle",
+        "example": "The girl alighted beside Brian and shouted, \"Hard to starboard!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "echo"
+    ],
+    "phonetic": "/ˈekəʊ/",
+    "english_synonyms": [
+      "repeat",
+      "repeat back"
+    ],
+    "english_explanations": [
+      "to repeat what someone else has just said"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "重复；附和",
+        "english": "to repeat what someone else has just said",
+        "example": "Carter echoed her: \"Hard to starboard!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "starboard"
+    ],
+    "phonetic": "/ˈstɑːbəd/",
+    "english_synonyms": [
+      "opposite of port"
+    ],
+    "english_explanations": [
+      "the right-hand side of a ship when facing forward"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "（船的）右舷",
+        "english": "the right-hand side of a ship when facing forward",
+        "example": "\"Uh... what does hard to starboard mean?\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "star",
+        "meaning": "操舵（steer 词干）"
+      },
+      {
+        "root": "board",
+        "meaning": "船板"
+      }
+    ]
+  },
+  {
+    "word": [
+      "scratch"
+    ],
+    "phonetic": "/skrætʃ/",
+    "english_synonyms": [
+      "rub",
+      "scrape"
+    ],
+    "english_explanations": [
+      "to rub your skin or a surface with your nails or something sharp"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "搔；挠",
+        "english": "to rub your skin or a surface with your nails or something sharp",
+        "example": "Brian scratched his head."
+      }
+    ]
+  },
+  {
+    "word": [
+      "forehead"
+    ],
+    "phonetic": "/ˈfɒrɪd/",
+    "english_synonyms": [
+      "brow"
+    ],
+    "english_explanations": [
+      "the part of the face above the eyes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "前额",
+        "english": "the part of the face above the eyes",
+        "example": "\"No, left, all the way over,\" Lightning said, pressing a hand to her forehead."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fore-",
+        "meaning": "前；在前"
+      },
+      {
+        "root": "head",
+        "meaning": "头"
+      }
+    ]
+  },
+  {
+    "word": [
+      "genuine"
+    ],
+    "phonetic": "/ˈdʒenjuɪn/",
+    "english_synonyms": [
+      "real",
+      "authentic",
+      "true"
+    ],
+    "english_explanations": [
+      "really being what it seems to be"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "真正的；名副其实的",
+        "english": "really being what it seems to be",
+        "example": "That fewer than ten of them could get the stone ship off the bank at all only proved the Townboat's design had genuine ingenuity in it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ingenuity"
+    ],
+    "phonetic": "/ˌɪndʒəˈnjuːəti/",
+    "english_synonyms": [
+      "cleverness",
+      "inventiveness"
+    ],
+    "english_explanations": [
+      "skill at inventing or designing clever things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "精巧；巧思",
+        "english": "skill at inventing or designing clever things",
+        "example": "That fewer than ten of them could get the stone ship off the bank at all only proved the Townboat's design had genuine ingenuity in it."
+      }
+    ],
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "向内；产生"
+      },
+      {
+        "root": "gen",
+        "meaning": "生育；产生"
+      },
+      {
+        "root": "-uity",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "heave"
+    ],
+    "phonetic": "/hiːv/",
+    "english_synonyms": [
+      "haul",
+      "pull hard",
+      "thrust"
+    ],
+    "english_explanations": [
+      "to pull or lift something heavy with great effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "用力拖；猛推",
+        "english": "to pull or lift something heavy with great effort",
+        "example": "She took hold of the handles of a wheel taller than herself, feet off the deck, and heaved it around."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crosswise"
+    ],
+    "phonetic": "/ˈkrɒswaɪz/",
+    "english_synonyms": [
+      "from side to side",
+      "at right angles"
+    ],
+    "english_explanations": [
+      "lying from side to side rather than lengthways"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "横向的；横放的",
+        "english": "lying from side to side rather than lengthways",
+        "example": "For an ordinary woman the great crosswise wheel was punishingly heavy; with no mechanical assistance, turning it meant working against the drag of the water to swing the entire iron rudder beneath the hull."
+      }
+    ],
+    "roots": [
+      {
+        "root": "cross",
+        "meaning": "十字；交叉"
+      },
+      {
+        "root": "-wise",
+        "meaning": "以…方式"
+      }
+    ]
+  },
+  {
+    "word": [
+      "punishingly"
+    ],
+    "phonetic": "/ˈpʌnɪʃɪŋli/",
+    "english_synonyms": [
+      "crushingly",
+      "relentlessly"
+    ],
+    "english_explanations": [
+      "in a way that is very hard to bear or tiring"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "严酷地；重得难受地",
+        "english": "in a way that is very hard to bear or tiring",
+        "example": "For an ordinary woman the great crosswise wheel was punishingly heavy; with no mechanical assistance, turning it meant working against the drag of the water to swing the entire iron rudder beneath the hull."
+      }
+    ],
+    "roots": [
+      {
+        "root": "punish",
+        "meaning": "折磨；重创"
+      },
+      {
+        "root": "-ing",
+        "meaning": "…的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "mechanical"
+    ],
+    "phonetic": "/məˈkænɪkl/",
+    "english_synonyms": [
+      "machine-powered",
+      "machine-based"
+    ],
+    "english_explanations": [
+      "worked by machines or moving parts, not by human muscle"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "机械的；机械力的",
+        "english": "worked by machines or moving parts, not by human muscle",
+        "example": "For an ordinary woman the great crosswise wheel was punishingly heavy; with no mechanical assistance, turning it meant working against the drag of the water to swing the entire iron rudder beneath the hull."
+      }
+    ],
+    "roots": [
+      {
+        "root": "mechan",
+        "meaning": "机械；机器"
+      },
+      {
+        "root": "ical",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "drag"
+    ],
+    "phonetic": "/dræɡ/",
+    "english_synonyms": [
+      "pulling force",
+      "resistance"
+    ],
+    "english_explanations": [
+      "the force that pulls against something moving through water or air"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "拖拽力；阻力",
+        "english": "the force that pulls against something moving through water or air",
+        "example": "For an ordinary woman the great crosswise wheel was punishingly heavy; with no mechanical assistance, turning it meant working against the drag of the water to swing the entire iron rudder beneath the hull."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rudder"
+    ],
+    "phonetic": "/ˈrʌdə/",
+    "english_synonyms": [
+      "steering blade",
+      "steering fin"
+    ],
+    "english_explanations": [
+      "a flat piece, moved from side to side, that steers a ship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "舵",
+        "english": "a flat piece, moved from side to side, that steers a ship",
+        "example": "For an ordinary woman the great crosswise wheel was punishingly heavy; with no mechanical assistance, turning it meant working against the drag of the water to swing the entire iron rudder beneath the hull."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beneath"
+    ],
+    "phonetic": "/bɪˈniːθ/",
+    "english_synonyms": [
+      "under",
+      "below"
+    ],
+    "english_explanations": [
+      "in or to a lower position than something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "在…下方",
+        "english": "in or to a lower position than something",
+        "example": "For an ordinary woman the great crosswise wheel was punishingly heavy; with no mechanical assistance, turning it meant working against the drag of the water to swing the entire iron rudder beneath the hull."
+      }
+    ],
+    "roots": [
+      {
+        "root": "be-",
+        "meaning": "在；于"
+      },
+      {
+        "root": "neath",
+        "meaning": "下面"
+      }
+    ]
+  },
+  {
+    "word": [
+      "swing"
+    ],
+    "phonetic": "/swɪŋ/",
+    "english_synonyms": [
+      "turn",
+      "sweep round"
+    ],
+    "english_explanations": [
+      "to move or turn with a curving motion"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摆动；（使）转向",
+        "english": "to move or turn with a curving motion",
+        "example": "The wind was not perfectly even, but the sails still bellied out; the steady push set the masts creaking, and the bow began to swing right."
+      }
+    ]
+  },
+  {
+    "word": [
+      "belly"
+    ],
+    "phonetic": "/ˈbeli/",
+    "english_synonyms": [
+      "bulge out",
+      "billow"
+    ],
+    "english_explanations": [
+      "to fill with wind and bulge outward, like a sail"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "（帆）被吹得鼓起",
+        "english": "to fill with wind and bulge outward, like a sail",
+        "example": "The wind was not perfectly even, but the sails still bellied out; the steady push set the masts creaking, and the bow began to swing right."
+      }
+    ]
+  },
+  {
+    "word": [
+      "steady"
+    ],
+    "phonetic": "/ˈstedi/",
+    "english_synonyms": [
+      "firm",
+      "constant",
+      "even"
+    ],
+    "english_explanations": [
+      "not shaking; regular and unchanging"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "稳定的；持续的",
+        "english": "not shaking; regular and unchanging",
+        "example": "The wind was not perfectly even, but the sails still bellied out; the steady push set the masts creaking, and the bow began to swing right."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mast"
+    ],
+    "phonetic": "/mɑːst/",
+    "english_synonyms": [
+      "spar",
+      "upright ship pole"
+    ],
+    "english_explanations": [
+      "a tall upright pole on a ship that carries the sails"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "桅杆",
+        "english": "a tall upright pole on a ship that carries the sails",
+        "example": "The wind was not perfectly even, but the sails still bellied out; the steady push set the masts creaking, and the bow began to swing right."
+      }
+    ]
+  },
+  {
+    "word": [
+      "creak"
+    ],
+    "phonetic": "/kriːk/",
+    "english_synonyms": [
+      "squeak",
+      "groan"
+    ],
+    "english_explanations": [
+      "to make a rough, sharp sound like wood rubbing under strain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吱嘎作响",
+        "english": "to make a rough, sharp sound like wood rubbing under strain",
+        "example": "The wind was not perfectly even, but the sails still bellied out; the steady push set the masts creaking, and the bow began to swing right."
+      }
+    ]
+  },
+  {
+    "word": [
+      "float"
+    ],
+    "phonetic": "/fləʊt/",
+    "english_synonyms": [
+      "stay on the surface",
+      "hover"
+    ],
+    "english_explanations": [
+      "to rest on the surface of a liquid without sinking"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "漂浮",
+        "english": "to rest on the surface of a liquid without sinking",
+        "example": "\"His Highness turned stone into a ship, and made it float on the water,\" Tigu said with a laugh, stroking the stubble on his chin."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stroke"
+    ],
+    "phonetic": "/strəʊk/",
+    "english_synonyms": [
+      "caress",
+      "brush gently"
+    ],
+    "english_explanations": [
+      "to pass a hand gently and slowly over a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抚摸",
+        "english": "to pass a hand gently and slowly over a surface",
+        "example": "\"His Highness turned stone into a ship, and made it float on the water,\" Tigu said with a laugh, stroking the stubble on his chin."
+      },
+      {
+        "pos": "n.",
+        "meaning": "一划；一下",
+        "english": "a single strong movement of a hand or tool",
+        "example": "To get the feel into him quickly, the girl first had him swing the rudder in broad strokes, learn how far the bow swung for each turn of the wheel, and only then fine-tune."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stubble"
+    ],
+    "phonetic": "/ˈstʌbl/",
+    "english_synonyms": [
+      "short beard growth",
+      "bristles"
+    ],
+    "english_explanations": [
+      "very short hairs left on the skin after shaving"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "胡茬",
+        "english": "very short hairs left on the skin after shaving",
+        "example": "\"His Highness turned stone into a ship, and made it float on the water,\" Tigu said with a laugh, stroking the stubble on his chin."
+      }
+    ]
+  },
+  {
+    "word": [
+      "vanish"
+    ],
+    "phonetic": "/ˈvænɪʃ/",
+    "english_synonyms": [
+      "disappear",
+      "fade away"
+    ],
+    "english_explanations": [
+      "to disappear suddenly and completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "消失",
+        "english": "to disappear suddenly and completely",
+        "example": "Wendy could create wind from nothing, but she could not make the north wind that already blew simply vanish."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fine-tune"
+    ],
+    "phonetic": "/ˌfaɪnˈtjuːn/",
+    "english_synonyms": [
+      "adjust slightly",
+      "make small changes"
+    ],
+    "english_explanations": [
+      "to make very small changes to improve how something works"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "微调",
+        "english": "to make very small changes to improve how something works",
+        "example": "To get the feel into him quickly, the girl first had him swing the rudder in broad strokes, learn how far the bow swung for each turn of the wheel, and only then fine-tune."
+      }
+    ]
+  },
+  {
+    "word": [
+      "freezing"
+    ],
+    "phonetic": "/ˈfriːzɪŋ/",
+    "english_synonyms": [
+      "biting cold",
+      "icy"
+    ],
+    "english_explanations": [
+      "cold enough to make water turn to ice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "冰冻的；极冷的",
+        "english": "cold enough to make water turn to ice",
+        "example": "Even wrapped up tight from head to foot, she could not keep out the freezing wind entirely."
+      }
+    ],
+    "roots": [
+      {
+        "root": "freez",
+        "meaning": "冻结（freeze 词干）"
+      },
+      {
+        "root": "-ing",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "wrap"
+    ],
+    "phonetic": "/ræp/",
+    "english_synonyms": [
+      "envelop",
+      "enclose"
+    ],
+    "english_explanations": [
+      "to cover something completely by folding cloth or paper round it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "包；裹",
+        "english": "to cover something completely by folding cloth or paper round it",
+        "example": "Even wrapped up tight from head to foot, she could not keep out the freezing wind entirely."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gather"
+    ],
+    "phonetic": "/ˈɡæðə/",
+    "english_synonyms": [
+      "collect",
+      "accumulate",
+      "assemble"
+    ],
+    "english_explanations": [
+      "to come or bring together in one place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "聚集；汇集",
+        "english": "to come or bring together in one place",
+        "example": "A thin layer of snow had gathered on her cotton cap, her hands and feet were numb to the edge of losing all feeling, and she stood atop the canopy swaying, near collapse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cotton"
+    ],
+    "phonetic": "/ˈkɒtn/",
+    "english_synonyms": [
+      "soft fibre cloth",
+      "spun plant fibre"
+    ],
+    "english_explanations": [
+      "a soft white fibre used to make cloth and thread"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "棉；棉布",
+        "english": "a soft white fibre used to make cloth and thread",
+        "example": "A thin layer of snow had gathered on her cotton cap, her hands and feet were numb to the edge of losing all feeling, and she stood atop the canopy swaying, near collapse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "numb"
+    ],
+    "phonetic": "/nʌm/",
+    "english_synonyms": [
+      "without feeling",
+      "deadened"
+    ],
+    "english_explanations": [
+      "unable to feel anything, as from cold"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "麻木的",
+        "english": "unable to feel anything, as from cold",
+        "example": "A thin layer of snow had gathered on her cotton cap, her hands and feet were numb to the edge of losing all feeling, and she stood atop the canopy swaying, near collapse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "atop"
+    ],
+    "phonetic": "/əˈtɒp/",
+    "english_synonyms": [
+      "on top of",
+      "at the top of"
+    ],
+    "english_explanations": [
+      "on the highest part of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "在…顶上",
+        "english": "on the highest part of something",
+        "example": "A thin layer of snow had gathered on her cotton cap, her hands and feet were numb to the edge of losing all feeling, and she stood atop the canopy swaying, near collapse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "canopy"
+    ],
+    "phonetic": "/ˈkænəpi/",
+    "english_synonyms": [
+      "covering",
+      "awning"
+    ],
+    "english_explanations": [
+      "a covering hung or fixed above something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "顶篷；天篷",
+        "english": "a covering hung or fixed above something",
+        "example": "A thin layer of snow had gathered on her cotton cap, her hands and feet were numb to the edge of losing all feeling, and she stood atop the canopy swaying, near collapse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sway"
+    ],
+    "phonetic": "/sweɪ/",
+    "english_synonyms": [
+      "swing",
+      "rock",
+      "tilt"
+    ],
+    "english_explanations": [
+      "to move slowly from side to side"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摇摆；晃动",
+        "english": "to move slowly from side to side",
+        "example": "A thin layer of snow had gathered on her cotton cap, her hands and feet were numb to the edge of losing all feeling, and she stood atop the canopy swaying, near collapse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "collapse"
+    ],
+    "phonetic": "/kəˈlæps/",
+    "english_synonyms": [
+      "breakdown",
+      "giving way"
+    ],
+    "english_explanations": [
+      "a sudden fall or failure from being too weak or damaged"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "昏倒；体力不支",
+        "english": "a sudden fall or failure from being too weak or damaged",
+        "example": "A thin layer of snow had gathered on her cotton cap, her hands and feet were numb to the edge of losing all feeling, and she stood atop the canopy swaying, near collapse."
+      }
+    ],
+    "roots": [
+      {
+        "root": "col-",
+        "meaning": "共同；完全"
+      },
+      {
+        "root": "lapse",
+        "meaning": "滑落"
+      }
+    ]
+  },
+  {
+    "word": [
+      "patrol"
+    ],
+    "phonetic": "/pəˈtrəʊl/",
+    "english_synonyms": [
+      "watch round",
+      "sentry duty"
+    ],
+    "english_explanations": [
+      "the act of moving round an area to check that all is well"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "巡逻；巡查",
+        "english": "the act of moving round an area to check that all is well",
+        "example": "Had Lightning not spotted something wrong during her patrol overhead, Wendy might have held on until she fainted."
+      }
+    ]
+  },
+  {
+    "word": [
+      "overhead"
+    ],
+    "phonetic": "/ˌəʊvəˈhed/",
+    "english_synonyms": [
+      "up above",
+      "aloft"
+    ],
+    "english_explanations": [
+      "in the sky or above one's head"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "在头顶上方",
+        "english": "in the sky or above one's head",
+        "example": "Had Lightning not spotted something wrong during her patrol overhead, Wendy might have held on until she fainted."
+      }
+    ],
+    "roots": [
+      {
+        "root": "over",
+        "meaning": "上方"
+      },
+      {
+        "root": "head",
+        "meaning": "头"
+      }
+    ]
+  },
+  {
+    "word": [
+      "faint"
+    ],
+    "phonetic": "/feɪnt/",
+    "english_synonyms": [
+      "pass out",
+      "black out"
+    ],
+    "english_explanations": [
+      "to lose consciousness for a short time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "昏倒",
+        "english": "to lose consciousness for a short time",
+        "example": "Had Lightning not spotted something wrong during her patrol overhead, Wendy might have held on until she fainted."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grave"
+    ],
+    "phonetic": "/ɡreɪv/",
+    "english_synonyms": [
+      "serious",
+      "solemn",
+      "earnest"
+    ],
+    "english_explanations": [
+      "very serious and quiet in manner"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "认真的；一丝不苟的",
+        "english": "very serious and quiet in manner",
+        "example": "Now, thinking of Anna practicing with that grave diligence, Wendy felt ashamed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "diligence"
+    ],
+    "phonetic": "/ˈdɪlɪdʒəns/",
+    "english_synonyms": [
+      "careful effort",
+      "industry"
+    ],
+    "english_explanations": [
+      "careful and steady effort in work"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "勤奋；用心",
+        "english": "careful and steady effort in work",
+        "example": "Now, thinking of Anna practicing with that grave diligence, Wendy felt ashamed."
+      }
+    ],
+    "roots": [
+      {
+        "root": "di",
+        "meaning": "分开；表强调"
+      },
+      {
+        "root": "lig",
+        "meaning": "选取；喜爱"
+      },
+      {
+        "root": "-ence",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ashamed"
+    ],
+    "phonetic": "/əˈʃeɪmd/",
+    "english_synonyms": [
+      "embarrassed",
+      "guilty",
+      "humiliated"
+    ],
+    "english_explanations": [
+      "feeling sorry and embarrassed about something you did or failed to do"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "羞愧的",
+        "english": "feeling sorry and embarrassed about something you did or failed to do",
+        "example": "Now, thinking of Anna practicing with that grave diligence, Wendy felt ashamed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "phrase"
+    ],
+    "phonetic": "/freɪz/",
+    "english_synonyms": [
+      "saying",
+      "expression"
+    ],
+    "english_explanations": [
+      "a short saying or way of expressing something in words"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "说法；措辞",
+        "english": "a short saying or way of expressing something in words",
+        "example": "So it had not been an empty phrase."
+      }
+    ]
+  },
+  {
+    "word": [
+      "a deep breath"
+    ],
+    "english_synonyms": [
+      "slow full inhalation",
+      "lungful of air"
+    ],
+    "english_explanations": [
+      "a long inhalation that fills the lungs fully"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "深吸一口气；深呼吸",
+        "english": "a long inhalation that fills the lungs fully",
+        "example": "She drew a deep breath and gathered all her attention into her sense of the wind."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rapid"
+    ],
+    "phonetic": "/ˈræpɪd/",
+    "english_synonyms": [
+      "swift",
+      "fast-moving",
+      "quick"
+    ],
+    "english_explanations": [
+      "moving or happening very fast"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "湍急的；迅速的",
+        "english": "moving or happening very fast",
+        "example": "Whether calling a rapid current to wrap around a stone and strike an enemy, or summoning a gale to sweep an enemy away, she had always released a great burst of magic in one go."
+      }
+    ]
+  },
+  {
+    "word": [
+      "summon"
+    ],
+    "phonetic": "/ˈsʌmən/",
+    "english_synonyms": [
+      "call up",
+      "conjure"
+    ],
+    "english_explanations": [
+      "to call up or bring forth, as if by magic or order"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "召唤；唤起",
+        "english": "to call up or bring forth, as if by magic or order",
+        "example": "Whether calling a rapid current to wrap around a stone and strike an enemy, or summoning a gale to sweep an enemy away, she had always released a great burst of magic in one go."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gale"
+    ],
+    "phonetic": "/ɡeɪl/",
+    "english_synonyms": [
+      "strong wind",
+      "storm"
+    ],
+    "english_explanations": [
+      "a very strong wind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "强风；大风",
+        "english": "a very strong wind",
+        "example": "Whether calling a rapid current to wrap around a stone and strike an enemy, or summoning a gale to sweep an enemy away, she had always released a great burst of magic in one go."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sweep"
+    ],
+    "phonetic": "/swiːp/",
+    "english_synonyms": [
+      "carry off",
+      "push along"
+    ],
+    "english_explanations": [
+      "to move something along with strong force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "席卷；扫荡",
+        "english": "to move something along with strong force",
+        "example": "Whether calling a rapid current to wrap around a stone and strike an enemy, or summoning a gale to sweep an enemy away, she had always released a great burst of magic in one go."
+      }
+    ]
+  },
+  {
+    "word": [
+      "burst"
+    ],
+    "phonetic": "/bɜːst/",
+    "english_synonyms": [
+      "flurry",
+      "explosion",
+      "surge"
+    ],
+    "english_explanations": [
+      "a sudden strong release of energy or feeling"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一阵爆发",
+        "english": "a sudden strong release of energy or feeling",
+        "example": "Whether calling a rapid current to wrap around a stone and strike an enemy, or summoning a gale to sweep an enemy away, she had always released a great burst of magic in one go."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in one go"
+    ],
+    "english_synonyms": [
+      "at a single attempt",
+      "all at once"
+    ],
+    "english_explanations": [
+      "in a single action, without stopping"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一口气；一下子",
+        "english": "in a single action, without stopping",
+        "example": "Whether calling a rapid current to wrap around a stone and strike an enemy, or summoning a gale to sweep an enemy away, she had always released a great burst of magic in one go."
+      }
+    ]
+  },
+  {
+    "word": [
+      "truth be told"
+    ],
+    "english_synonyms": [
+      "honestly speaking",
+      "to be honest"
+    ],
+    "english_explanations": [
+      "used when admitting something openly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "说实话",
+        "english": "used when admitting something openly",
+        "example": "Truth be told, Wendy had not expected so simple-seeming a request to be this hard to carry out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "awaken"
+    ],
+    "phonetic": "/əˈweɪkən/",
+    "english_synonyms": [
+      "wake",
+      "wake up"
+    ],
+    "english_explanations": [
+      "to wake up, or to begin to have a power or feeling"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "醒来；觉醒",
+        "english": "to wake up, or to begin to have a power or feeling",
+        "example": "Though she had awakened as a witch fifteen years ago, she had never tried to truly understand and master her own power."
+      }
+    ]
+  },
+  {
+    "word": [
+      "carry out"
+    ],
+    "english_synonyms": [
+      "perform",
+      "put into practice"
+    ],
+    "english_explanations": [
+      "to do or complete a task or plan"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "实施；执行",
+        "english": "to do or complete a task or plan",
+        "example": "Truth be told, Wendy had not expected so simple-seeming a request to be this hard to carry out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grip"
+    ],
+    "phonetic": "/ɡrɪp/",
+    "english_synonyms": [
+      "clutch",
+      "grasp",
+      "hold firmly"
+    ],
+    "english_explanations": [
+      "to take and hold something very tightly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "紧抓；紧握",
+        "english": "to take and hold something very tightly",
+        "example": "Lightning flew to her side at once, gripped her tight, and shouted for Brian to bring the ship to shore."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shore"
+    ],
+    "phonetic": "/ʃɔː/",
+    "english_synonyms": [
+      "coast",
+      "bank",
+      "waterfront"
+    ],
+    "english_explanations": [
+      "the land along the edge of the sea or a river"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "岸；滨",
+        "english": "the land along the edge of the sea or a river",
+        "example": "Lightning flew to her side at once, gripped her tight, and shouted for Brian to bring the ship to shore."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shelter"
+    ],
+    "phonetic": "/ˈʃeltə/",
+    "english_synonyms": [
+      "refuge",
+      "cover",
+      "shield"
+    ],
+    "english_explanations": [
+      "protection from wind, rain or danger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "庇护；遮蔽",
+        "english": "protection from wind, rain or danger",
+        "example": "On deck only one sail caught her wind, but at least it was shelter from the freezing air, so her body heat would not drain so fast."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drain"
+    ],
+    "phonetic": "/dreɪn/",
+    "english_synonyms": [
+      "flow away",
+      "run off"
+    ],
+    "english_explanations": [
+      "to flow away gradually, leaving less behind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "流失；消耗",
+        "english": "to flow away gradually, leaving less behind",
+        "example": "On deck only one sail caught her wind, but at least it was shelter from the freezing air, so her body heat would not drain so fast."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dare"
+    ],
+    "phonetic": "/deə/",
+    "english_synonyms": [
+      "be bold enough",
+      "venture"
+    ],
+    "english_explanations": [
+      "to have enough courage to do something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "敢；敢于",
+        "english": "to have enough courage to do something",
+        "example": "And docking, work that called for fine control, Lightning did not dare hand to so new a helmsman — though she herself was little better."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scuffle"
+    ],
+    "phonetic": "/ˈskʌfl/",
+    "english_synonyms": [
+      "shuffling",
+      "confused struggling"
+    ],
+    "english_explanations": [
+      "to move about in a confused, hurried struggle"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "手忙脚乱地折腾；混战",
+        "english": "to move about in a confused, hurried struggle",
+        "example": "After all the scuffling about, the Townboat finally reached the bank, and every heart jumped at the moment she bumped it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bump"
+    ],
+    "phonetic": "/bʌmp/",
+    "english_synonyms": [
+      "knock",
+      "hit",
+      "jar"
+    ],
+    "english_explanations": [
+      "to hit something with a short, heavy knock"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "碰撞；撞上",
+        "english": "to hit something with a short, heavy knock",
+        "example": "After all the scuffling about, the Townboat finally reached the bank, and every heart jumped at the moment she bumped it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sailor"
+    ],
+    "phonetic": "/ˈseɪlə/",
+    "english_synonyms": [
+      "seafarer",
+      "seaman"
+    ],
+    "english_explanations": [
+      "a person who works on a ship as their job"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "水手；船员",
+        "english": "a person who works on a ship as their job",
+        "example": "Even sailors who spent their lives at sea did not necessarily know how every part of a hull fit together."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hull"
+    ],
+    "phonetic": "/hʌl/",
+    "english_synonyms": [
+      "ship's body",
+      "shell of a boat"
+    ],
+    "english_explanations": [
+      "the main body or frame of a ship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "船体；船身",
+        "english": "the main body or frame of a ship",
+        "example": "The hull gave out a dull thud on impact, but seemed none the worse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dull"
+    ],
+    "phonetic": "/dʌl/",
+    "english_synonyms": [
+      "muffled",
+      "flat"
+    ],
+    "english_explanations": [
+      "low and heavy, not sharp or bright"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "沉闷的；不响亮的",
+        "english": "low and heavy, not sharp or bright",
+        "example": "The hull gave out a dull thud on impact, but seemed none the worse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thud"
+    ],
+    "phonetic": "/θʌd/",
+    "english_synonyms": [
+      "heavy knock",
+      "dull crash"
+    ],
+    "english_explanations": [
+      "a low, heavy sound like something solid hitting a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "闷响；砰的一声",
+        "english": "a low, heavy sound like something solid hitting a surface",
+        "example": "The hull gave out a dull thud on impact, but seemed none the worse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "none the worse"
+    ],
+    "english_synonyms": [
+      "unharmed",
+      "undamaged"
+    ],
+    "english_explanations": [
+      "not harmed or damaged in any way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "毫发无损；并不更糟",
+        "english": "not harmed or damaged in any way",
+        "example": "The hull gave out a dull thud on impact, but seemed none the worse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "furl"
+    ],
+    "phonetic": "/fɜːl/",
+    "english_synonyms": [
+      "roll up",
+      "take in"
+    ],
+    "english_explanations": [
+      "to roll or fold a sail up against its mast"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "卷收（帆）",
+        "english": "to roll or fold a sail up against its mast",
+        "example": "The party soon furled the sails and went ashore over a gangplank."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ashore"
+    ],
+    "phonetic": "/əˈʃɔː/",
+    "english_synonyms": [
+      "on land",
+      "onto land"
+    ],
+    "english_explanations": [
+      "to or on the shore, from a ship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "上岸；在岸上",
+        "english": "to or on the shore, from a ship",
+        "example": "The party soon furled the sails and went ashore over a gangplank."
+      }
+    ],
+    "roots": [
+      {
+        "root": "a-",
+        "meaning": "在；于"
+      },
+      {
+        "root": "shore",
+        "meaning": "岸"
+      }
+    ]
+  },
+  {
+    "word": [
+      "gangplank"
+    ],
+    "phonetic": "/ˈɡæŋplæŋk/",
+    "english_synonyms": [
+      "boarding plank",
+      "ship-to-shore bridge"
+    ],
+    "english_explanations": [
+      "a wide board or small bridge for walking between a ship and the land"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "跳板",
+        "english": "a wide board or small bridge for walking between a ship and the land",
+        "example": "The party soon furled the sails and went ashore over a gangplank."
+      }
+    ],
+    "roots": [
+      {
+        "root": "gang",
+        "meaning": "走道；跳板道"
+      },
+      {
+        "root": "plank",
+        "meaning": "厚木板"
+      }
+    ]
+  },
+  {
+    "word": [
+      "mercy"
+    ],
+    "phonetic": "/ˈmɜːsi/",
+    "english_synonyms": [
+      "blessing",
+      "compassion"
+    ],
+    "english_explanations": [
+      "a piece of good luck that eases suffering; kindness shown to someone in one's power"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "不幸中的幸事；仁慈",
+        "english": "a piece of good luck that eases suffering; kindness shown to someone in one's power",
+        "example": "One mercy in the misfortune: on the trial run they had not steered a straight line to the end, but practiced turning back and forth where the river widened, so the Townboat had not strayed far from its starting point."
+      }
+    ],
+    "roots": [
+      {
+        "root": "merc",
+        "meaning": "怜悯；报酬（词根）"
+      },
+      {
+        "root": "y",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "misfortune"
+    ],
+    "phonetic": "/ˌmɪsˈfɔːtʃən/",
+    "english_synonyms": [
+      "bad luck",
+      "adversity"
+    ],
+    "english_explanations": [
+      "bad luck, or an unlucky event"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "不幸；灾祸",
+        "english": "bad luck, or an unlucky event",
+        "example": "One mercy in the misfortune: on the trial run they had not steered a straight line to the end, but practiced turning back and forth where the river widened, so the Townboat had not strayed far from its starting point."
+      }
+    ],
+    "roots": [
+      {
+        "root": "mis-",
+        "meaning": "坏；不"
+      },
+      {
+        "root": "fortune",
+        "meaning": "运气"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stray"
+    ],
+    "phonetic": "/streɪ/",
+    "english_synonyms": [
+      "wander off",
+      "drift away"
+    ],
+    "english_explanations": [
+      "to move away from the place or path where you should be"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "偏离；走远",
+        "english": "to move away from the place or path where you should be",
+        "example": "One mercy in the misfortune: on the trial run they had not steered a straight line to the end, but practiced turning back and forth where the river widened, so the Townboat had not strayed far from its starting point."
+      }
+    ]
+  },
+  {
+    "word": [
+      "back and forth"
+    ],
+    "english_synonyms": [
+      "to and fro"
+    ],
+    "english_explanations": [
+      "moving first one way, then the opposite way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "来回地；反复",
+        "english": "moving first one way, then the opposite way",
+        "example": "One mercy in the misfortune: on the trial run they had not steered a straight line to the end, but practiced turning back and forth where the river widened, so the Townboat had not strayed far from its starting point."
+      }
+    ]
+  },
+  {
+    "word": [
+      "widen"
+    ],
+    "phonetic": "/ˈwaɪdn/",
+    "english_synonyms": [
+      "become wider",
+      "broaden"
+    ],
+    "english_explanations": [
+      "to become or make something wider"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "变宽；拓宽",
+        "english": "to become or make something wider",
+        "example": "One mercy in the misfortune: on the trial run they had not steered a straight line to the end, but practiced turning back and forth where the river widened, so the Townboat had not strayed far from its starting point."
+      }
+    ],
+    "roots": [
+      {
+        "root": "wide",
+        "meaning": "宽的"
+      },
+      {
+        "root": "n",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sigh"
+    ],
+    "phonetic": "/saɪ/",
+    "english_synonyms": [
+      "breathe out wearily"
+    ],
+    "english_explanations": [
+      "to let out a long, deep breath showing sadness or tiredness"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "叹气",
+        "english": "to let out a long, deep breath showing sadness or tiredness",
+        "example": "Carter looked at the stone ship and sighed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress",
+      "enchantress"
+    ],
+    "english_explanations": [
+      "a woman claimed to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫",
+        "english": "a woman claimed to have magic powers",
+        "example": "Without a witch to help, there was no way they were sailing her back to the dock."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scold"
+    ],
+    "phonetic": "/skəʊld/",
+    "english_synonyms": [
+      "tell off",
+      "rebuke",
+      "berate"
+    ],
+    "english_explanations": [
+      "to speak angrily to someone for doing wrong"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "责骂；训斥",
+        "english": "to speak angrily to someone for doing wrong",
+        "example": "Wendy stood on the canopy roof, not knowing whether to laugh or scold."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stance"
+    ],
+    "phonetic": "/stæns/",
+    "english_synonyms": [
+      "posture",
+      "position"
+    ],
+    "english_explanations": [
+      "the way a person stands, especially for an activity"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "站姿；姿势",
+        "english": "the way a person stands, especially for an activity",
+        "example": "She opened her arms, settled into her practice stance, let the wind blow evenly from beneath her feet and above her head, and made the force on the two sails as equal as she could."
+      }
+    ]
+  },
+  {
+    "word": [
+      "His Highness"
+    ],
+    "english_synonyms": [
+      "formal address to a prince"
+    ],
+    "english_explanations": [
+      "a formal way of speaking to or about a prince"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（对王子的尊称）",
+        "english": "a formal way of speaking to or about a prince",
+        "example": "So that was why His Highness had asked whether she feared heights."
+      }
+    ]
+  },
+  {
+    "word": [
+      "subtle"
+    ],
+    "phonetic": "/ˈsʌtl/",
+    "english_synonyms": [
+      "slight",
+      "delicate",
+      "faint"
+    ],
+    "english_explanations": [
+      "not obvious; so small or delicate that it is hard to notice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "细微的；微妙的",
+        "english": "not obvious; so small or delicate that it is hard to notice",
+        "example": "She thought of her usual chores, drying strips of meat and drying out robes, and a subtle feeling of mismatch came over her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mismatch"
+    ],
+    "phonetic": "/ˈmɪsmætʃ/",
+    "english_synonyms": [
+      "lack of fit",
+      "incongruity"
+    ],
+    "english_explanations": [
+      "a failure to match or suit each other"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "不匹配；错位",
+        "english": "a failure to match or suit each other",
+        "example": "She thought of her usual chores, drying strips of meat and drying out robes, and a subtle feeling of mismatch came over her."
+      }
+    ],
+    "roots": [
+      {
+        "root": "mis-",
+        "meaning": "错；不"
+      },
+      {
+        "root": "match",
+        "meaning": "相配"
+      }
+    ]
+  },
+  {
+    "word": [
+      "came over"
+    ],
+    "english_synonyms": [
+      "suddenly affected her",
+      "washed through her"
+    ],
+    "english_explanations": [
+      "of a feeling: to begin to affect someone suddenly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "（感觉）突然袭上心头",
+        "english": "of a feeling: to begin to affect someone suddenly",
+        "example": "She thought of her usual chores, drying strips of meat and drying out robes, and a subtle feeling of mismatch came over her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "chore"
+    ],
+    "phonetic": "/tʃɔː/",
+    "english_synonyms": [
+      "household task",
+      "routine job"
+    ],
+    "english_explanations": [
+      "a small routine job that must be done around a home or camp"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "家务杂事；琐事",
+        "english": "a small routine job that must be done around a home or camp",
+        "example": "She thought of her usual chores, drying strips of meat and drying out robes, and a subtle feeling of mismatch came over her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "robe"
+    ],
+    "phonetic": "/rəʊb/",
+    "english_synonyms": [
+      "long garment",
+      "gown"
+    ],
+    "english_explanations": [
+      "a long, loose piece of clothing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "长袍",
+        "english": "a long, loose piece of clothing",
+        "example": "She thought of her usual chores, drying strips of meat and drying out robes, and a subtle feeling of mismatch came over her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "strip"
+    ],
+    "phonetic": "/strɪp/",
+    "english_synonyms": [
+      "long narrow piece",
+      "sliver"
+    ],
+    "english_explanations": [
+      "a long narrow piece of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "条；长条",
+        "english": "a long narrow piece of something",
+        "example": "She thought of her usual chores, drying strips of meat and drying out robes, and a subtle feeling of mismatch came over her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dock"
+    ],
+    "phonetic": "/dɒk/",
+    "english_synonyms": [
+      "wharf",
+      "pier"
+    ],
+    "english_explanations": [
+      "a place where ships tie up to load, unload or be repaired"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "码头",
+        "english": "a place where ships tie up to load, unload or be repaired",
+        "example": "Without a witch to help, there was no way they were sailing her back to the dock."
+      },
+      {
+        "pos": "v.",
+        "meaning": "（使）靠岸；入坞",
+        "english": "to bring a ship into a place where it can be tied",
+        "example": "And docking, work that called for fine control, Lightning did not dare hand to so new a helmsman — though she herself was little better."
+      }
+    ]
+  }
+]
