@@ -1,0 +1,2958 @@
+[
+  {
+    "word": [
+      "refuse"
+    ],
+    "phonetic": "/rɪˈfjuːz/",
+    "english_synonyms": [
+      "decline",
+      "reject"
+    ],
+    "english_explanations": [
+      "to say no to an offer, request, or action"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拒绝",
+        "english": "to say no to an offer, request, or action",
+        "example": "\"Even nonsense has its limits. If the time comes and you still refuse to leave, then you must forgive my rudeness.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "exception"
+    ],
+    "phonetic": "/ɪkˈsepʃn/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a case that does not follow the general rule"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "例外",
+        "english": "a case that does not follow the general rule",
+        "example": "Your Highness, every city wall in history was built this way; there has never been an exception."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "向外"
+      },
+      {
+        "root": "cept",
+        "meaning": "拿取"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "reward"
+    ],
+    "phonetic": "/rɪˈwɔːd/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "something given in return for good work or a service",
+      "to give someone something in return for good work"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "奖赏；酬劳",
+        "english": "something given in return for good work or a service",
+        "example": "\"Many thanks for Your Highness's reward,\" the three said as one."
+      },
+      {
+        "pos": "v.",
+        "meaning": "酬谢；奖赏",
+        "english": "to give someone something in return for good work",
+        "example": "\"That will be all for today. Carter, reward each of them ten silver wolves, and take them down.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "shake"
+    ],
+    "phonetic": "/ʃeɪk/",
+    "english_synonyms": [
+      "jolt",
+      "tremble"
+    ],
+    "english_explanations": [
+      "to move quickly from side to side or up and down"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摇动；摇晃",
+        "english": "to move quickly from side to side or up and down",
+        "example": "That is the simplest earth wall,\" Carter said, shaking his head again and again."
+      }
+    ]
+  },
+  {
+    "word": [
+      "intention"
+    ],
+    "phonetic": "/ɪnˈtenʃn/",
+    "english_synonyms": [
+      "plan",
+      "aim"
+    ],
+    "english_explanations": [
+      "a plan or aim in your mind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "意图；打算",
+        "english": "a plan or aim in your mind",
+        "example": "\"Understood. And you need not rush to conclusions. If there is no reliable wall when the time comes, I will withdraw to Longsong Stronghold with you. I have no intention of losing my life in this godforsaken place.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "向内"
+      },
+      {
+        "root": "tent",
+        "meaning": "伸展；意图"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "knee"
+    ],
+    "phonetic": "/niː/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the joint in the middle of the leg where it bends"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "膝盖",
+        "english": "the joint in the middle of the leg where it bends",
+        "example": "The knight dropped to one knee."
+      }
+    ]
+  },
+  {
+    "word": [
+      "seal"
+    ],
+    "phonetic": "/siːl/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "to close something completely so nothing can get in or out"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "封住；封藏",
+        "english": "to close something completely so nothing can get in or out",
+        "example": "She gazed at her fingertip, utterly absorbed, the leaping fire mirrored in her lake-clear eyes like a spirit sealed in a sapphire."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "phonetic": "/biːst/",
+    "english_synonyms": [
+      "creature",
+      "brute"
+    ],
+    "english_explanations": [
+      "a wild animal, especially a large or frightening one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；凶兽",
+        "english": "a wild animal, especially a large or frightening one",
+        "example": "\"Not as magnificent as the walls of Graycastle's royal city, but enough to hold the beasts back, I should think.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "reliable"
+    ],
+    "phonetic": "/rɪˈlaɪəbl/",
+    "english_synonyms": [
+      "dependable",
+      "trustworthy"
+    ],
+    "english_explanations": [
+      "able to be trusted to work well"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "可靠的",
+        "english": "able to be trusted to work well",
+        "example": "If there is no reliable wall when the time comes, I will withdraw to Longsong Stronghold with you."
+      }
+    ]
+  },
+  {
+    "word": [
+      "recover"
+    ],
+    "phonetic": "/rɪˈkʌvə/",
+    "english_synonyms": [
+      "recuperate",
+      "get well"
+    ],
+    "english_explanations": [
+      "to return to your usual state of health or mood"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "恢复；复原",
+        "english": "to return to your usual state of health or mood",
+        "example": "\"I will protect you to the death!\" * * * In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "重新"
+      },
+      {
+        "root": "cover",
+        "meaning": "覆盖"
+      }
+    ]
+  },
+  {
+    "word": [
+      "knight"
+    ],
+    "phonetic": "/naɪt/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a soldier of noble rank serving a king or lord"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士",
+        "english": "a soldier of noble rank serving a king or lord",
+        "example": "The knight laughed in exasperation."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spare"
+    ],
+    "phonetic": "/speə/",
+    "english_synonyms": [
+      "save",
+      "conserve"
+    ],
+    "english_explanations": [
+      "to avoid using something, so as to keep or reserve it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "节省；省去",
+        "english": "to avoid using something, so as to keep or reserve it",
+        "example": "A rubble wall, though, uses cement as the binder: stone of whatever odd shape can be piled on, and cement fills the gaps between stone and stone, sparing the cement and accepting any stone."
+      }
+    ]
+  },
+  {
+    "word": [
+      "brick"
+    ],
+    "phonetic": "/brɪk/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a hard block of baked clay used for building"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "砖",
+        "english": "a hard block of baked clay used for building",
+        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "powder"
+    ],
+    "phonetic": "/ˈpaʊdə/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a dry substance made of many tiny grains"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "粉；粉末",
+        "english": "a dry substance made of many tiny grains",
+        "example": "Concrete was out of the question: not beyond his technique, but the cement it consumed would be far too great; he could not count on calcining that much cement powder in three months."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wound"
+    ],
+    "phonetic": "/wuːnd/",
+    "english_synonyms": [
+      "injury"
+    ],
+    "english_explanations": [
+      "an injury to the body, especially a cut or hole"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "创伤；伤员",
+        "english": "an injury to the body, especially a cut or hole",
+        "example": "Without solid walls to stand behind, local guardsmen alone would break once their dead and wounded passed one in ten.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "tunnel"
+    ],
+    "phonetic": "/ˈtʌnl/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a passage dug beneath the surface, as through a hill"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "隧道；坑道",
+        "english": "a passage dug beneath the surface, as through a hill",
+        "example": "And years of mining had left the North Slope mine surrounded by heaps of broken rock dug out of the tunnels."
+      }
+    ]
+  },
+  {
+    "word": [
+      "palm"
+    ],
+    "phonetic": "/pɑːm/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the inner surface of the hand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "手掌",
+        "english": "the inner surface of the hand",
+        "example": "A small tuft of flame had appeared quietly in her palm, its tip bobbing up and down though there was no wind, as if nodding to her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shed"
+    ],
+    "phonetic": "/ʃed/",
+    "english_synonyms": [
+      "hut"
+    ],
+    "english_explanations": [
+      "a small simple building for storing things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "棚屋；小屋",
+        "english": "a small simple building for storing things",
+        "example": "In these days, save for meals and sleep, she practiced in the shed over and over, and her drive put Roland to shame — he had never worked so hard even for the college entrance exams."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bitter"
+    ],
+    "phonetic": "/ˈbɪtə/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "having a sharp, unpleasant taste; full of pain or regret"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "苦的；辛酸的",
+        "english": "having a sharp, unpleasant taste; full of pain or regret",
+        "example": "As for why he had come from the southwestern border to this remote corner, there was probably a string of bitter stories behind it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nonsense"
+    ],
+    "phonetic": "/ˈnɒnsns/",
+    "english_synonyms": [
+      "rubbish",
+      "drivel"
+    ],
+    "english_explanations": [
+      "ideas or statements that make no sense"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "胡说；无稽之谈",
+        "english": "ideas or statements that make no sense",
+        "example": "\"Even nonsense has its limits. If the time comes and you still refuse to leave, then you must forgive my rudeness.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "non-",
+        "meaning": "无"
+      },
+      {
+        "root": "sense",
+        "meaning": "感觉；意义"
+      }
+    ]
+  },
+  {
+    "word": [
+      "gravity"
+    ],
+    "phonetic": "/ˈɡrævəti/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the natural force that draws things toward the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "重力；引力",
+        "english": "the natural force that draws things toward the ground",
+        "example": "To save cement to the utmost and use what materials lay at hand, the rubble gravity wall was the most fitting choice."
+      }
+    ],
+    "roots": [
+      {
+        "root": "grav",
+        "meaning": "重"
+      },
+      {
+        "root": "-ity",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ram"
+    ],
+    "phonetic": "/ræm/",
+    "english_synonyms": [
+      "pound",
+      "pack"
+    ],
+    "english_explanations": [
+      "to force or press something into place by heavy blows"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "夯实；用力压实",
+        "english": "to force or press something into place by heavy blows",
+        "example": "A wall takes a great host of workers, rammed up from the foundations with mixed earth, tamped down once every foot or two of fill, or the height itself risks collapse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "overnight"
+    ],
+    "phonetic": "/ˌəʊvəˈnaɪt/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "during or as if during a single night"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "一夜之间",
+        "english": "during or as if during a single night",
+        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "over",
+        "meaning": "在上；越过"
+      },
+      {
+        "root": "night",
+        "meaning": "夜"
+      }
+    ]
+  },
+  {
+    "word": [
+      "collapse"
+    ],
+    "phonetic": "/kəˈlæps/",
+    "english_synonyms": [
+      "fall down",
+      "give way"
+    ],
+    "english_explanations": [
+      "to fall down suddenly, as a building does"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "倒塌；崩溃",
+        "english": "to fall down suddenly, as a building does",
+        "example": "A wall takes a great host of workers, rammed up from the foundations with mixed earth, tamped down once every foot or two of fill, or the height itself risks collapse."
+      }
+    ],
+    "roots": [
+      {
+        "root": "col-",
+        "meaning": "共同"
+      },
+      {
+        "root": "lapse",
+        "meaning": "滑落"
+      }
+    ]
+  },
+  {
+    "word": [
+      "marvel"
+    ],
+    "phonetic": "/ˈmɑːvl/",
+    "english_synonyms": [
+      "wonder",
+      "be amazed"
+    ],
+    "english_explanations": [
+      "to feel great surprise or admiration at something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惊叹；感到惊讶",
+        "english": "to feel great surprise or admiration at something",
+        "example": "An incredible sight, Roland marveled in his heart."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mason"
+    ],
+    "phonetic": "/ˈmeɪsn/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a worker who builds with stone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "石匠；泥瓦匠",
+        "english": "a worker who builds with stone",
+        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "sweat"
+    ],
+    "phonetic": "/swet/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the salty liquid that comes out through the skin"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "汗水；汗",
+        "english": "the salty liquid that comes out through the skin",
+        "example": "Beads of sweat stood on the girl's small nose, and her cheeks, white tinged with red, glowed with such vitality that simply watching her lifted one's spirits."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress"
+    ],
+    "english_explanations": [
+      "a woman thought to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫；巫师",
+        "english": "a woman thought to have magic powers",
+        "example": "\"That... witches are evil, yes, but Anna... Miss Anna does not appear to be. As your knight, I must speak honestly of what I see.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "genuinely"
+    ],
+    "phonetic": "/ˈdʒenjuɪnli/",
+    "english_synonyms": [
+      "truly",
+      "really"
+    ],
+    "english_explanations": [
+      "in a way that is real and not pretended"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "真正地；确实",
+        "english": "in a way that is real and not pretended",
+        "example": "Not a conjurer's trick, not a chemistry stunt, but genuinely supernatural power."
+      }
+    ]
+  },
+  {
+    "word": [
+      "myth"
+    ],
+    "phonetic": "/mɪθ/",
+    "english_synonyms": [
+      "legend"
+    ],
+    "english_explanations": [
+      "an old story about gods or heroes that may not be true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "神话",
+        "english": "an old story about gods or heroes that may not be true",
+        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "flame"
+    ],
+    "phonetic": "/fleɪm/",
+    "english_synonyms": [
+      "blaze"
+    ],
+    "english_explanations": [
+      "the hot, glowing part of a fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火焰；火苗",
+        "english": "the hot, glowing part of a fire",
+        "example": "Brighter than the flame was Anna's face."
+      }
+    ]
+  },
+  {
+    "word": [
+      "observe"
+    ],
+    "phonetic": "/əbˈzɜːv/",
+    "english_synonyms": [
+      "watch",
+      "notice"
+    ],
+    "english_explanations": [
+      "to watch carefully"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "观察；注意到",
+        "english": "to watch carefully",
+        "example": "You observe closely.\" Roland had the hunter rise."
+      }
+    ]
+  },
+  {
+    "word": [
+      "withdraw"
+    ],
+    "phonetic": "/wɪðˈdrɔː/",
+    "english_synonyms": [
+      "retreat",
+      "retire"
+    ],
+    "english_explanations": [
+      "to move back or leave a place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "撤离；退回",
+        "english": "to move back or leave a place",
+        "example": "If there is no reliable wall when the time comes, I will withdraw to Longsong Stronghold with you."
+      }
+    ],
+    "roots": [
+      {
+        "root": "with-",
+        "meaning": "向后"
+      },
+      {
+        "root": "draw",
+        "meaning": "拉"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stack"
+    ],
+    "phonetic": "/stæk/",
+    "english_synonyms": [
+      "pile up"
+    ],
+    "english_explanations": [
+      "to make things into a neat pile"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "堆放；码放",
+        "english": "to make things into a neat pile",
+        "example": "Stone like that, all irregular edges and angles, cannot be stacked as it is; masons must work it into a bricklike block before use."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bolt"
+    ],
+    "phonetic": "/bəʊlt/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a short, heavy arrow shot from a crossbow"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弩箭；矢",
+        "english": "a short, heavy arrow shot from a crossbow",
+        "example": "Crossbow bolts cannot pierce it beyond fifty paces; one must hold fire until forty paces, thirty, and only the Stronghold's elite soldiers can manage that."
+      }
+    ]
+  },
+  {
+    "word": [
+      "magnificent"
+    ],
+    "phonetic": "/mæɡˈnɪfɪsnt/",
+    "english_synonyms": [
+      "splendid",
+      "grand"
+    ],
+    "english_explanations": [
+      "grand and beautiful in appearance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "壮丽的；宏伟的",
+        "english": "grand and beautiful in appearance",
+        "example": "\"Not as magnificent as the walls of Graycastle's royal city, but enough to hold the beasts back, I should think.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "magn",
+        "meaning": "大"
+      },
+      {
+        "root": "-ific",
+        "meaning": "使…的"
+      },
+      {
+        "root": "-ent",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "utterly"
+    ],
+    "phonetic": "/ˈʌtəli/",
+    "english_synonyms": [
+      "completely",
+      "totally"
+    ],
+    "english_explanations": [
+      "completely; to the greatest degree"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "完全地；十足地",
+        "english": "completely; to the greatest degree",
+        "example": "She gazed at her fingertip, utterly absorbed, the leaping fire mirrored in her lake-clear eyes like a spirit sealed in a sapphire."
+      }
+    ],
+    "roots": [
+      {
+        "root": "utter",
+        "meaning": "完全的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demon"
+    ],
+    "phonetic": "/ˈdiːmən/",
+    "english_synonyms": [
+      "devil",
+      "fiend"
+    ],
+    "english_explanations": [
+      "an evil spirit or cruel supernatural being"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恶魔",
+        "english": "an evil spirit or cruel supernatural being",
+        "example": "\"Not many, Your Highness. Each Months of Demons brings only two or three such beasts, or else Longsong Stronghold itself would be in serious trouble.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "considerably"
+    ],
+    "phonetic": "/kənˈsɪdərəbli/",
+    "english_synonyms": [
+      "substantially",
+      "greatly"
+    ],
+    "english_explanations": [
+      "by a large amount; to an important degree"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "相当地；可观地",
+        "english": "by a large amount; to an important degree",
+        "example": "\"I will protect you to the death!\" * * * In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
+      }
+    ]
+  },
+  {
+    "word": [
+      "clan"
+    ],
+    "phonetic": "/klæn/",
+    "english_synonyms": [
+      "tribe",
+      "family"
+    ],
+    "english_explanations": [
+      "a group of families claiming a common ancestor"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "氏族；家族",
+        "english": "a group of families claiming a common ancestor",
+        "example": "The man had given his title, not his clan's name; clearly he had no wish to be tied to the Sandfolk again."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cheek"
+    ],
+    "phonetic": "/tʃiːk/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the side of the face below the eye"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "面颊；脸颊",
+        "english": "the side of the face below the eye",
+        "example": "Beads of sweat stood on the girl's small nose, and her cheeks, white tinged with red, glowed with such vitality that simply watching her lifted one's spirits."
+      }
+    ]
+  },
+  {
+    "word": [
+      "melt"
+    ],
+    "phonetic": "/melt/",
+    "english_synonyms": [
+      "thaw"
+    ],
+    "english_explanations": [
+      "to turn from solid into liquid through heat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "熔化；融化",
+        "english": "to turn from solid into liquid through heat",
+        "example": "\"Next, then. Let's try using it to melt an iron ingot.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "sigh"
+    ],
+    "phonetic": "/saɪ/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "to breathe out slowly and audibly, showing tiredness or relief"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "叹气；叹息",
+        "english": "to breathe out slowly and audibly, showing tiredness or relief",
+        "example": "Roland sighed. \"That... witches are evil, yes, but Anna..."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cough"
+    ],
+    "phonetic": "/kɒf/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "to push air out of the throat with a sudden loud sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "咳嗽",
+        "english": "to push air out of the throat with a sudden loud sound",
+        "example": "He looked away and coughed twice."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cement"
+    ],
+    "phonetic": "/sɪˈment/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a grey powder that hardens like stone when mixed with water"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "水泥",
+        "english": "a grey powder that hardens like stone when mixed with water",
+        "example": "And with limestone came cement."
+      }
+    ]
+  },
+  {
+    "word": [
+      "leap"
+    ],
+    "phonetic": "/liːp/",
+    "english_synonyms": [
+      "jump",
+      "spring"
+    ],
+    "english_explanations": [
+      "to jump high or far"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "跳；跃动",
+        "english": "to jump high or far",
+        "example": "She gazed at her fingertip, utterly absorbed, the leaping fire mirrored in her lake-clear eyes like a spirit sealed in a sapphire."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pierce"
+    ],
+    "phonetic": "/pɪəs/",
+    "english_synonyms": [
+      "penetrate",
+      "puncture"
+    ],
+    "english_explanations": [
+      "to push a sharp point through something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "刺穿；穿透",
+        "english": "to push a sharp point through something",
+        "example": "Crossbow bolts cannot pierce it beyond fifty paces; one must hold fire until forty paces, thirty, and only the Stronghold's elite soldiers can manage that."
+      }
+    ]
+  },
+  {
+    "word": [
+      "absorbed"
+    ],
+    "phonetic": "/əbˈzɔːbd/",
+    "english_synonyms": [
+      "engrossed",
+      "rapt"
+    ],
+    "english_explanations": [
+      "giving all your attention to something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "全神贯注的",
+        "english": "giving all your attention to something",
+        "example": "She gazed at her fingertip, utterly absorbed, the leaping fire mirrored in her lake-clear eyes like a spirit sealed in a sapphire."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ab-",
+        "meaning": "去掉"
+      },
+      {
+        "root": "sorb",
+        "meaning": "吸入"
+      },
+      {
+        "root": "-ed",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "glow"
+    ],
+    "phonetic": "/ɡləʊ/",
+    "english_synonyms": [
+      "shine",
+      "radiate"
+    ],
+    "english_explanations": [
+      "to give out steady light or warmth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "发光；容光焕发",
+        "english": "to give out steady light or warmth; of a face, to look bright",
+        "example": "Beads of sweat stood on the girl's small nose, and her cheeks, white tinged with red, glowed with such vitality that simply watching her lifted one's spirits."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stare"
+    ],
+    "phonetic": "/steə/",
+    "english_synonyms": [
+      "gaze",
+      "peer"
+    ],
+    "english_explanations": [
+      "to look at something or someone for a long time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "凝视；盯着看",
+        "english": "to look at something or someone for a long time",
+        "example": "Only now did Roland notice how long he had been staring."
+      }
+    ]
+  },
+  {
+    "word": [
+      "supernatural"
+    ],
+    "phonetic": "/ˌsuːpəˈnætʃrəl/",
+    "english_synonyms": [
+      "paranormal"
+    ],
+    "english_explanations": [
+      "existing beyond the natural world"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "超自然的",
+        "english": "existing beyond the natural world",
+        "example": "Not a conjurer's trick, not a chemistry stunt, but genuinely supernatural power."
+      }
+    ],
+    "roots": [
+      {
+        "root": "super-",
+        "meaning": "超过"
+      },
+      {
+        "root": "natur",
+        "meaning": "自然"
+      },
+      {
+        "root": "-al",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "consume"
+    ],
+    "phonetic": "/kənˈsjuːm/",
+    "english_synonyms": [
+      "use up",
+      "expend"
+    ],
+    "english_explanations": [
+      "to use up a supply of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "消耗；耗费",
+        "english": "to use up a supply of something",
+        "example": "Concrete was out of the question: not beyond his technique, but the cement it consumed would be far too great; he could not count on calcining that much cement powder in three months."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con-",
+        "meaning": "完全"
+      },
+      {
+        "root": "sume",
+        "meaning": "拿取"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fringe"
+    ],
+    "phonetic": "/frɪndʒ/",
+    "english_synonyms": [
+      "edge",
+      "border"
+    ],
+    "english_explanations": [
+      "the outer edge or limit of an area"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "边缘；外围",
+        "english": "the outer edge or limit of an area",
+        "example": "The Mojins: the Sandfolk of the desert on the kingdom's southwestern fringe, said to be descendants of the sand giants."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stunt"
+    ],
+    "phonetic": "/stʌnt/",
+    "english_synonyms": [
+      "trick"
+    ],
+    "english_explanations": [
+      "a trick or skill performed to impress people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "特技；噱头",
+        "english": "a trick or skill performed to impress people",
+        "example": "Not a conjurer's trick, not a chemistry stunt, but genuinely supernatural power."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fade"
+    ],
+    "phonetic": "/feɪd/",
+    "english_synonyms": [
+      "dim",
+      "disappear"
+    ],
+    "english_explanations": [
+      "to lose brightness, color, or strength little by little"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "褪去；逐渐消失",
+        "english": "to lose brightness, color, or strength little by little",
+        "example": "The marks the jail had left on her had faded; she still seldom smiled, but her face no longer held that lifelessness."
+      }
+    ]
+  },
+  {
+    "word": [
+      "toddler"
+    ],
+    "phonetic": "/ˈtɒdlə/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a very young child who has just learned to walk"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "学步的幼儿",
+        "english": "a very young child who has just learned to walk",
+        "example": "She wagged her finger, and the flame, like a toddler taking its first steps, moved slowly toward her fingertip."
+      }
+    ]
+  },
+  {
+    "word": [
+      "calcium"
+    ],
+    "phonetic": "/ˈkælsiəm/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a pale metal chemical element found in bones and limestone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "钙",
+        "english": "a pale metal chemical element found in bones and limestone",
+        "example": "The broken faces of that rock were grey-white, rich in calcium carbonate; ground up, it could serve as limestone."
+      }
+    ],
+    "roots": [
+      {
+        "root": "calc",
+        "meaning": "石灰；钙"
+      },
+      {
+        "root": "-ium",
+        "meaning": "元素后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "surround"
+    ],
+    "phonetic": "/səˈraʊnd/",
+    "english_synonyms": [
+      "encircle",
+      "enclose"
+    ],
+    "english_explanations": [
+      "to close in on all sides"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "环绕；包围",
+        "english": "to close in on all sides",
+        "example": "And years of mining had left the North Slope mine surrounded by heaps of broken rock dug out of the tunnels."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sur-",
+        "meaning": "在外面"
+      },
+      {
+        "root": "round",
+        "meaning": "周围"
+      }
+    ]
+  },
+  {
+    "word": [
+      "limestone"
+    ],
+    "phonetic": "/ˈlaɪmstəʊn/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a white or grey rock rich in calcium, used in making cement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "石灰岩；石灰石",
+        "english": "a white or grey rock rich in calcium, used in making cement",
+        "example": "The broken faces of that rock were grey-white, rich in calcium carbonate; ground up, it could serve as limestone."
+      }
+    ],
+    "roots": [
+      {
+        "root": "lime",
+        "meaning": "石灰"
+      },
+      {
+        "root": "stone",
+        "meaning": "石"
+      }
+    ]
+  },
+  {
+    "word": [
+      "nod"
+    ],
+    "phonetic": "/nɒd/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "to move your head down and up again to show agreement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "点头；上下摆动",
+        "english": "to move your head down and up again to show agreement",
+        "example": "A small tuft of flame had appeared quietly in her palm, its tip bobbing up and down though there was no wind, as if nodding to her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hydraulic"
+    ],
+    "phonetic": "/haɪˈdrɒlɪk/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "worked or moved by the pressure of water or liquid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "水力的；液压的",
+        "english": "worked or moved by the pressure of water or liquid",
+        "example": "This hydraulic material, the one that changed the whole history of building, was broad in its sources and simple to prepare, truly one of the sharpest tools of kingdom-building."
+      }
+    ],
+    "roots": [
+      {
+        "root": "hydr",
+        "meaning": "水"
+      },
+      {
+        "root": "aul",
+        "meaning": "管"
+      },
+      {
+        "root": "-ic",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "irregular"
+    ],
+    "phonetic": "/ɪˈreɡjələ/",
+    "english_synonyms": [
+      "uneven",
+      "erratic"
+    ],
+    "english_explanations": [
+      "not regular in shape, pattern, or timing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不规则的；无规律的",
+        "english": "not regular in shape, pattern, or timing",
+        "example": "Stone like that, all irregular edges and angles, cannot be stacked as it is; masons must work it into a bricklike block before use."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ir-",
+        "meaning": "不"
+      },
+      {
+        "root": "regular",
+        "meaning": "规则的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "gaze"
+    ],
+    "phonetic": "/ɡeɪz/",
+    "english_synonyms": [
+      "stare"
+    ],
+    "english_explanations": [
+      "to look steadily at something for a long time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "凝视；注视",
+        "english": "to look steadily at something for a long time",
+        "example": "She gazed at her fingertip, utterly absorbed, the leaping fire mirrored in her lake-clear eyes like a spirit sealed in a sapphire."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bead"
+    ],
+    "phonetic": "/biːd/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a small drop of liquid, or a little ball with a hole for threading"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "珠子；（一）滴",
+        "english": "a small drop of liquid, or a little ball with a hole for threading",
+        "example": "Beads of sweat stood on the girl's small nose, and her cheeks, white tinged with red, glowed with such vitality that simply watching her lifted one's spirits."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ale"
+    ],
+    "phonetic": "/eɪl/",
+    "english_synonyms": [
+      "beer"
+    ],
+    "english_explanations": [
+      "a type of beer, traditionally darker and stronger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "麦芽酒；淡色啤酒",
+        "english": "a type of beer, traditionally darker and stronger",
+        "example": "\"I will protect you to the death!\" * * * In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
+      }
+    ]
+  },
+  {
+    "word": [
+      "reinforce"
+    ],
+    "phonetic": "/ˌriːɪnˈfɔːs/",
+    "english_synonyms": [
+      "strengthen",
+      "fortify"
+    ],
+    "english_explanations": [
+      "to make something stronger, especially with added material"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "加固；增强",
+        "english": "to make something stronger, especially with added material",
+        "example": "Concrete was brittle besides, and only reached its full form paired with reinforcing steel, so a wall of concrete was plainly unrealistic."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "再"
+      },
+      {
+        "root": "in-",
+        "meaning": "加强"
+      },
+      {
+        "root": "force",
+        "meaning": "力量"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sip"
+    ],
+    "phonetic": "/sɪp/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "to drink a little at a time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "小口喝；啜饮",
+        "english": "to drink a little at a time",
+        "example": "\"I will protect you to the death!\" * * * In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
+      }
+    ]
+  },
+  {
+    "word": [
+      "seldom"
+    ],
+    "phonetic": "/ˈseldəm/",
+    "english_synonyms": [
+      "rarely",
+      "hardly ever"
+    ],
+    "english_explanations": [
+      "not often; almost never"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "很少；难得",
+        "english": "not often; almost never",
+        "example": "The marks the jail had left on her had faded; she still seldom smiled, but her face no longer held that lifelessness."
+      }
+    ]
+  },
+  {
+    "word": [
+      "utmost"
+    ],
+    "phonetic": "/ˈʌtməʊst/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the greatest possible degree or amount"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "极限；最大程度",
+        "english": "the greatest possible degree or amount",
+        "example": "To save cement to the utmost and use what materials lay at hand, the rubble gravity wall was the most fitting choice."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ut",
+        "meaning": "出；最"
+      },
+      {
+        "root": "most",
+        "meaning": "最"
+      }
+    ]
+  },
+  {
+    "word": [
+      "heap"
+    ],
+    "phonetic": "/hiːp/",
+    "english_synonyms": [
+      "pile",
+      "mound"
+    ],
+    "english_explanations": [
+      "a messy collection of things laid on top of each other"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "堆；一堆",
+        "english": "a messy collection of things laid on top of each other",
+        "example": "And years of mining had left the North Slope mine surrounded by heaps of broken rock dug out of the tunnels."
+      }
+    ]
+  },
+  {
+    "word": [
+      "clap"
+    ],
+    "phonetic": "/klæp/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "to hit your hands together repeatedly to show praise"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拍手；鼓掌",
+        "english": "to hit your hands together repeatedly to show praise",
+        "example": "Roland clapped his hands."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unrealistic"
+    ],
+    "phonetic": "/ˌʌnrɪəˈlɪstɪk/",
+    "english_synonyms": [
+      "impractical"
+    ],
+    "english_explanations": [
+      "not sensible or possible in real conditions"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不切实际的",
+        "english": "not sensible or possible in real conditions",
+        "example": "Concrete was brittle besides, and only reached its full form paired with reinforcing steel, so a wall of concrete was plainly unrealistic."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不"
+      },
+      {
+        "root": "real",
+        "meaning": "真实的"
+      },
+      {
+        "root": "-istic",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pastry"
+    ],
+    "phonetic": "/ˈpeɪstri/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a sweet baked food made of dough"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "糕点；酥皮点心",
+        "english": "a sweet baked food made of dough",
+        "example": "\"I will protect you to the death!\" * * * In the castle garden, Roland sipped his bitter ale and watched Anna give her whole attention to her cream pastries, and his mood recovered considerably."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rubble"
+    ],
+    "phonetic": "/ˈrʌbl/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "broken stone or bricks left from building work"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "碎石；瓦砾",
+        "english": "broken stone or bricks left from building work",
+        "example": "Calcining cement, building with rubble; both were brand-new things here."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sapphire"
+    ],
+    "phonetic": "/ˈsæfaɪə/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a bright blue precious stone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "蓝宝石",
+        "english": "a bright blue precious stone",
+        "example": "She gazed at her fingertip, utterly absorbed, the leaping fire mirrored in her lake-clear eyes like a spirit sealed in a sapphire."
+      }
+    ]
+  },
+  {
+    "word": [
+      "vitality"
+    ],
+    "phonetic": "/vaɪˈtæləti/",
+    "english_synonyms": [
+      "energy",
+      "liveliness"
+    ],
+    "english_explanations": [
+      "lively energy and force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "活力；生气",
+        "english": "lively energy and force",
+        "example": "Beads of sweat stood on the girl's small nose, and her cheeks, white tinged with red, glowed with such vitality that simply watching her lifted one's spirits."
+      }
+    ],
+    "roots": [
+      {
+        "root": "vit",
+        "meaning": "生命"
+      },
+      {
+        "root": "-al",
+        "meaning": "形容词后缀"
+      },
+      {
+        "root": "-ity",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": [
+      "fiendish",
+      "devilish"
+    ],
+    "english_explanations": [
+      "of or like an evil spirit; fearsome"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的；魔化的",
+        "english": "of or like an evil spirit; fearsome",
+        "example": "He had decided to hold the demonic beasts at Border Town."
+      }
+    ],
+    "roots": [
+      {
+        "root": "demon",
+        "meaning": "恶魔"
+      },
+      {
+        "root": "-ic",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "binder"
+    ],
+    "phonetic": "/ˈbaɪndə/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a material that holds other materials together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "粘合剂；粘结料",
+        "english": "a material that holds other materials together",
+        "example": "A rubble wall, though, uses cement as the binder: stone of whatever odd shape can be piled on, and cement fills the gaps between stone and stone, sparing the cement and accepting any stone."
+      }
+    ],
+    "roots": [
+      {
+        "root": "bind",
+        "meaning": "捆绑"
+      },
+      {
+        "root": "-er",
+        "meaning": "物"
+      }
+    ]
+  },
+  {
+    "word": [
+      "descendant"
+    ],
+    "phonetic": "/dɪˈsendənt/",
+    "english_synonyms": [
+      "offspring",
+      "heir"
+    ],
+    "english_explanations": [
+      "a person descended from an ancestor"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "后代；子孙",
+        "english": "a person descended from an ancestor",
+        "example": "The Mojins: the Sandfolk of the desert on the kingdom's southwestern fringe, said to be descendants of the sand giants."
+      }
+    ],
+    "roots": [
+      {
+        "root": "de-",
+        "meaning": "向下"
+      },
+      {
+        "root": "scend",
+        "meaning": "爬"
+      },
+      {
+        "root": "-ant",
+        "meaning": "人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "whim"
+    ],
+    "phonetic": "/wɪm/",
+    "english_synonyms": [
+      "impulse",
+      "caprice"
+    ],
+    "english_explanations": [
+      "a sudden wish to do something without a serious reason"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一时的兴致；心血来潮",
+        "english": "a sudden wish to do something without a serious reason",
+        "example": "This was no sudden whim."
+      }
+    ]
+  },
+  {
+    "word": [
+      "brittle"
+    ],
+    "phonetic": "/ˈbrɪtl/",
+    "english_synonyms": [
+      "fragile",
+      "crumbly"
+    ],
+    "english_explanations": [
+      "hard but likely to crack or break easily"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "易碎的；脆的",
+        "english": "hard but likely to crack or break easily",
+        "example": "Concrete was brittle besides, and only reached its full form paired with reinforcing steel, so a wall of concrete was plainly unrealistic."
+      }
+    ]
+  },
+  {
+    "word": [
+      "carbonate"
+    ],
+    "phonetic": "/ˈkɑːbənət/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a salt or compound formed with carbon and oxygen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "碳酸盐",
+        "english": "a salt or compound formed with carbon and oxygen",
+        "example": "The broken faces of that rock were grey-white, rich in calcium carbonate; ground up, it could serve as limestone."
+      }
+    ],
+    "roots": [
+      {
+        "root": "carbon",
+        "meaning": "碳"
+      },
+      {
+        "root": "-ate",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "crossbow"
+    ],
+    "phonetic": "/ˈkrɒsbəʊ/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a weapon like a bow fixed on a stock that shoots short, heavy arrows"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弩",
+        "english": "a weapon like a bow fixed on a stock that shoots short, heavy arrows",
+        "example": "Crossbow bolts cannot pierce it beyond fifty paces; one must hold fire until forty paces, thirty, and only the Stronghold's elite soldiers can manage that."
+      }
+    ],
+    "roots": [
+      {
+        "root": "cross",
+        "meaning": "交叉"
+      },
+      {
+        "root": "bow",
+        "meaning": "弓"
+      }
+    ]
+  },
+  {
+    "word": [
+      "wag"
+    ],
+    "phonetic": "/wæɡ/",
+    "english_synonyms": [
+      "wiggle"
+    ],
+    "english_explanations": [
+      "to move from side to side with quick short movements"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摇摆；摇动",
+        "english": "to move from side to side with quick short movements",
+        "example": "She wagged her finger, and the flame, like a toddler taking its first steps, moved slowly toward her fingertip."
+      }
+    ]
+  },
+  {
+    "word": [
+      "chisel"
+    ],
+    "phonetic": "/ˈtʃɪzl/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "to cut or shape stone or wood with a sharp-edged metal tool"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "凿；修凿",
+        "english": "to cut or shape stone or wood with a sharp-edged metal tool",
+        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "rudeness"
+    ],
+    "phonetic": "/ˈruːdnəs/",
+    "english_synonyms": [
+      "impoliteness",
+      "discourtesy"
+    ],
+    "english_explanations": [
+      "behavior that shows no respect for others"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "无礼；粗鲁",
+        "english": "behavior that shows no respect for others",
+        "example": "\"Even nonsense has its limits. If the time comes and you still refuse to leave, then you must forgive my rudeness.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "rude",
+        "meaning": "粗鲁的"
+      },
+      {
+        "root": "-ness",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tinge"
+    ],
+    "phonetic": "/tɪndʒ/",
+    "english_synonyms": [
+      "tint",
+      "color"
+    ],
+    "english_explanations": [
+      "to add a small amount of color to something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "略染；使略带色彩",
+        "english": "to add a small amount of color to something",
+        "example": "Beads of sweat stood on the girl's small nose, and her cheeks, white tinged with red, glowed with such vitality that simply watching her lifted one's spirits."
+      }
+    ]
+  },
+  {
+    "word": [
+      "defile"
+    ],
+    "phonetic": "/ˈdiːfaɪl/",
+    "english_synonyms": [
+      "pass",
+      "gorge"
+    ],
+    "english_explanations": [
+      "a narrow pass or gorge between hills"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "隘口；狭道",
+        "english": "a narrow pass or gorge between hills",
+        "example": "He had surveyed the area around Border Town (though not in person), and the memory still held clear images: at their nearest, the foot of North Slope hill and the Redwater River were barely six hundred meters apart, a natural defile."
+      }
+    ],
+    "roots": [
+      {
+        "root": "de-",
+        "meaning": "离开"
+      },
+      {
+        "root": "file",
+        "meaning": "排成纵列"
+      }
+    ]
+  },
+  {
+    "word": [
+      "exasperation"
+    ],
+    "phonetic": "/ɪɡˌzæspəˈreɪʃn/",
+    "english_synonyms": [
+      "irritation",
+      "annoyance"
+    ],
+    "english_explanations": [
+      "great annoyance, often after repeated attempts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恼怒；气恼",
+        "english": "great annoyance, often after repeated attempts",
+        "example": "The knight laughed in exasperation."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "加强"
+      },
+      {
+        "root": "asper",
+        "meaning": "粗糙"
+      },
+      {
+        "root": "-ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "townsfolk"
+    ],
+    "phonetic": "/ˈtaʊnsfəʊk/",
+    "english_synonyms": [
+      "townspeople"
+    ],
+    "english_explanations": [
+      "the people who live in a town"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "镇民；市民",
+        "english": "the people who live in a town",
+        "example": "\"I carry half Mojin blood. The townsfolk call me Iron Axe.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "tuft"
+    ],
+    "phonetic": "/tʌft/",
+    "english_synonyms": [
+      "clump",
+      "cluster"
+    ],
+    "english_explanations": [
+      "a small bunch or cluster of something, such as hair or threads"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一簇；一绺",
+        "english": "a small bunch or cluster of something, such as hair or threads",
+        "example": "A small tuft of flame had appeared quietly in her palm, its tip bobbing up and down though there was no wind, as if nodding to her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "guardsman"
+    ],
+    "phonetic": "/ˈɡɑːdzmən/",
+    "english_synonyms": [
+      "guard",
+      "sentry"
+    ],
+    "english_explanations": [
+      "a soldier employed to protect a ruler or important place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "卫兵",
+        "english": "a soldier employed to protect a ruler or important place",
+        "example": "Without solid walls to stand behind, local guardsmen alone would break once their dead and wounded passed one in ten.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "ingot"
+    ],
+    "phonetic": "/ˈɪŋɡət/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a block of metal, usually rectangular, made by casting"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "锭；铸块",
+        "english": "a block of metal, usually rectangular, made by casting",
+        "example": "\"Next, then. Let's try using it to melt an iron ingot.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "tamp"
+    ],
+    "phonetic": "/tæmp/",
+    "english_synonyms": [
+      "pack",
+      "compress"
+    ],
+    "english_explanations": [
+      "to press something loose down firmly, layer by layer"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "夯实；捣实",
+        "english": "to press something loose down firmly, layer by layer",
+        "example": "A wall takes a great host of workers, rammed up from the foundations with mixed earth, tamped down once every foot or two of fill, or the height itself risks collapse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "godforsaken"
+    ],
+    "phonetic": "/ˈɡɒdfəˌseɪkən/",
+    "english_synonyms": [
+      "desolate",
+      "bleak"
+    ],
+    "english_explanations": [
+      "dull, remote, and unpleasant; seemingly abandoned by everyone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "荒凉的；偏僻的",
+        "english": "dull, remote, and unpleasant; seemingly abandoned by everyone",
+        "example": "\"Understood. And you need not rush to conclusions. If there is no reliable wall when the time comes, I will withdraw to Longsong Stronghold with you. I have no intention of losing my life in this godforsaken place.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "god",
+        "meaning": "神"
+      },
+      {
+        "root": "forsaken",
+        "meaning": "被抛弃的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "conjurer"
+    ],
+    "phonetic": "/ˈkʌndʒərə/",
+    "english_synonyms": [
+      "magician"
+    ],
+    "english_explanations": [
+      "a performer who does tricks that seem impossible"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "魔术师；变戏法的人",
+        "english": "a performer who does tricks that seem impossible",
+        "example": "Not a conjurer's trick, not a chemistry stunt, but genuinely supernatural power."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con-",
+        "meaning": "共同；对着"
+      },
+      {
+        "root": "jur",
+        "meaning": "发誓；念咒"
+      },
+      {
+        "root": "-er",
+        "meaning": "人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "enunciate"
+    ],
+    "phonetic": "/ɪˈnʌnsieɪt/",
+    "english_synonyms": [
+      "articulate",
+      "pronounce"
+    ],
+    "english_explanations": [
+      "to say words clearly, one by one, with care"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "清晰地吐字；逐字念出",
+        "english": "to say words clearly, one by one, with care",
+        "example": "\"I will give you a wall, between the foot of North Slope hill and the Redwater River,\" Roland said, enunciating every word."
+      }
+    ],
+    "roots": [
+      {
+        "root": "e-",
+        "meaning": "向外"
+      },
+      {
+        "root": "nunci",
+        "meaning": "说出；告知"
+      },
+      {
+        "root": "-ate",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "calcine"
+    ],
+    "phonetic": "/ˈkælsaɪn/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "to heat a substance strongly so that it changes chemically"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "煅烧；焙烧",
+        "english": "to heat a substance strongly so that it changes chemically",
+        "example": "Calcining cement, building with rubble; both were brand-new things here."
+      }
+    ],
+    "roots": [
+      {
+        "root": "calc",
+        "meaning": "石灰"
+      },
+      {
+        "root": "-ine",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "lifelessness"
+    ],
+    "phonetic": "/ˈlaɪfləsnəs/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the state of having no energy or signs of life"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "死气；毫无生气",
+        "english": "the state of having no energy or signs of life",
+        "example": "The marks the jail had left on her had faded; she still seldom smiled, but her face no longer held that lifelessness."
+      }
+    ],
+    "roots": [
+      {
+        "root": "life",
+        "meaning": "生命"
+      },
+      {
+        "root": "-less",
+        "meaning": "无…的"
+      },
+      {
+        "root": "-ness",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "elite"
+    ],
+    "phonetic": "/eɪˈliːt/",
+    "english_synonyms": [
+      "first-rate",
+      "select"
+    ],
+    "english_explanations": [
+      "belonging to the most powerful, skilled, or best-trained group"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "精锐的；精英的",
+        "english": "belonging to the most powerful, skilled, or best-trained group",
+        "example": "Crossbow bolts cannot pierce it beyond fifty paces; one must hold fire until forty paces, thirty, and only the Stronghold's elite soldiers can manage that."
+      }
+    ]
+  },
+  {
+    "word": [
+      "concern"
+    ],
+    "phonetic": "/kənˈsɜːn/",
+    "english_synonyms": [
+      "worry"
+    ],
+    "english_explanations": [
+      "to be about, involve, or interest oneself in something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "关心；在意",
+        "english": "to be about, involve, or interest oneself in something",
+        "example": "Border Town did not concern itself with origins."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con-",
+        "meaning": "共同"
+      },
+      {
+        "root": "cern",
+        "meaning": "区分；观察"
+      }
+    ]
+  },
+  {
+    "word": [
+      "origin"
+    ],
+    "phonetic": "/ˈɒrɪdʒɪn/",
+    "english_synonyms": [
+      "source",
+      "beginning"
+    ],
+    "english_explanations": [
+      "the point or background from which something or someone comes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "出身；起源",
+        "english": "the point or background from which something or someone comes",
+        "example": "Border Town did not concern itself with origins."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ori",
+        "meaning": "升起"
+      },
+      {
+        "root": "gin",
+        "meaning": "产生"
+      }
+    ]
+  },
+  {
+    "word": [
+      "remote"
+    ],
+    "phonetic": "/rɪˈməʊt/",
+    "english_synonyms": [
+      "isolated",
+      "distant"
+    ],
+    "english_explanations": [
+      "far away from other places or people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "偏远的；遥远的",
+        "english": "far away from other places or people",
+        "example": "As for why he had come from the southwestern border to this remote corner, there was probably a string of bitter stories behind it."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "回；远离"
+      },
+      {
+        "root": "mote",
+        "meaning": "移动"
+      }
+    ]
+  },
+  {
+    "word": [
+      "host"
+    ],
+    "phonetic": "/həʊst/",
+    "english_synonyms": [
+      "multitude",
+      "crowd"
+    ],
+    "english_explanations": [
+      "a very large number of people or things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "大批；一大群",
+        "english": "a very large number of people or things",
+        "example": "A wall takes a great host of workers, rammed up from the foundations with mixed earth, tamped down once every foot or two of fill, or the height itself risks collapse."
+      }
+    ]
+  },
+  {
+    "word": [
+      "survey"
+    ],
+    "phonetic": "/səˈveɪ/",
+    "english_synonyms": [
+      "inspect",
+      "measure"
+    ],
+    "english_explanations": [
+      "to examine and measure an area of land"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "勘察；测量",
+        "english": "to examine and measure an area of land",
+        "example": "He had surveyed the area around Border Town (though not in person), and the memory still held clear images: at their nearest, the foot of North Slope hill and the Redwater River were barely six hundred meters apart, a natural defile."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sur-",
+        "meaning": "在上面"
+      },
+      {
+        "root": "vey",
+        "meaning": "看"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bob"
+    ],
+    "phonetic": "/bɒb/",
+    "english_synonyms": [
+      "bounce",
+      "dip"
+    ],
+    "english_explanations": [
+      "to move up and down with short, light movements"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "上下摆动；浮动",
+        "english": "to move up and down with short, light movements",
+        "example": "A small tuft of flame had appeared quietly in her palm, its tip bobbing up and down though there was no wind, as if nodding to her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "legend"
+    ],
+    "phonetic": "/ˈledʒənd/",
+    "english_synonyms": [
+      "myth"
+    ],
+    "english_explanations": [
+      "an old, well-known story that may not be true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "传说；传奇",
+        "english": "an old, well-known story that may not be true",
+        "example": "\"A wall of brick and stone is slower still: hundreds of masons must first chisel the stones square, then set them in place one by one. Your Highness, every city wall in history was built this way; there has never been an exception. A city rising overnight exists only in myths and legends.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "leg",
+        "meaning": "讲述"
+      },
+      {
+        "root": "-end",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "barely"
+    ],
+    "phonetic": "/ˈbeəli/",
+    "english_synonyms": [
+      "hardly",
+      "scarcely"
+    ],
+    "english_explanations": [
+      "only just; almost not"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "勉强；仅仅",
+        "english": "only just; almost not",
+        "example": "He had surveyed the area around Border Town (though not in person), and the memory still held clear images: at their nearest, the foot of North Slope hill and the Redwater River were barely six hundred meters apart, a natural defile."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scheme"
+    ],
+    "phonetic": "/skiːm/",
+    "english_synonyms": [
+      "plan",
+      "project"
+    ],
+    "english_explanations": [
+      "a careful plan or arrangement for doing something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "计划；方案",
+        "english": "a careful plan or arrangement for doing something",
+        "example": "To raise a wall linking North Slope to the Redwater River within three months, he would need a sound scheme and technology ahead of its time."
+      }
+    ]
+  },
+  {
+    "word": [
+      "brand-new"
+    ],
+    "phonetic": "/ˌbrændˈnjuː/",
+    "english_synonyms": [
+      "fresh"
+    ],
+    "english_explanations": [
+      "completely new and not used before"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "崭新的；全新的",
+        "english": "completely new and not used before",
+        "example": "Calcining cement, building with rubble; both were brand-new things here."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [],
+    "english_explanations": [
+      "a respectful title for speaking to a prince or other royal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（对王族成员的尊称）",
+        "english": "a respectful title for speaking to a prince or other royal",
+        "example": "\"Absolutely not, Your Highness!\" the knight said loudly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic beast"
+    ],
+    "english_synonyms": [
+      "monster",
+      "fiend"
+    ],
+    "english_explanations": [
+      "a wild animal twisted by evil power into a horrifying creature"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "魔兽；魔化野兽",
+        "english": "a wild animal twisted by evil power into a horrifying creature",
+        "example": "He had decided to hold the demonic beasts at Border Town."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hold fire"
+    ],
+    "english_synonyms": [
+      "wait to shoot"
+    ],
+    "english_explanations": [
+      "to wait before shooting"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "暂不开火；待机射击",
+        "english": "to wait before shooting",
+        "example": "Crossbow bolts cannot pierce it beyond fifty paces; one must hold fire until forty paces, thirty, and only the Stronghold's elite soldiers can manage that."
+      }
+    ]
+  },
+  {
+    "word": [
+      "look at the bright side"
+    ],
+    "english_synonyms": [
+      "be optimistic"
+    ],
+    "english_explanations": [
+      "to think about the good parts of a bad situation"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "看到好的一面；往好处想",
+        "english": "to think about the good parts of a bad situation",
+        "example": "\"You said the same before you met the witch. Must you never look at the bright side?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "what if"
+    ],
+    "english_synonyms": [],
+    "english_explanations": [
+      "used to ask about a possible situation or suggestion"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "要是…会怎样；倘若",
+        "english": "used to ask about a possible situation or suggestion",
+        "example": "\"Is that so? And what if I gave you a wall?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "as for"
+    ],
+    "english_synonyms": [],
+    "english_explanations": [
+      "used to begin talking about a particular person or thing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "至于；说到",
+        "english": "used to begin talking about a particular person or thing",
+        "example": "As for why he had come from the southwestern border to this remote corner, there was probably a string of bitter stories behind it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "a string of"
+    ],
+    "english_synonyms": [
+      "a series of"
+    ],
+    "english_explanations": [
+      "a series of similar things or events following one after another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一连串的；一系列",
+        "english": "a series of similar things or events following one after another",
+        "example": "As for why he had come from the southwestern border to this remote corner, there was probably a string of bitter stories behind it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "as one"
+    ],
+    "english_synonyms": [
+      "in unison"
+    ],
+    "english_explanations": [
+      "all together, at the same time and in the same way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "齐声；一致地",
+        "english": "all together, at the same time and in the same way",
+        "example": "\"Many thanks for Your Highness's reward,\" the three said as one."
+      }
+    ]
+  },
+  {
+    "word": [
+      "out of the question"
+    ],
+    "english_synonyms": [
+      "impossible"
+    ],
+    "english_explanations": [
+      "not possible or allowed at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不可能；不予考虑",
+        "english": "not possible or allowed at all",
+        "example": "Concrete was out of the question: not beyond his technique, but the cement it consumed would be far too great; he could not count on calcining that much cement powder in three months."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in person"
+    ],
+    "english_synonyms": [],
+    "english_explanations": [
+      "physically present, not acting through someone else"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "亲自；本人",
+        "english": "physically present, not acting through someone else",
+        "example": "He had surveyed the area around Border Town (though not in person), and the memory still held clear images: at their nearest, the foot of North Slope hill and the Redwater River were barely six hundred meters apart, a natural defile."
+      }
+    ]
+  },
+  {
+    "word": [
+      "at hand"
+    ],
+    "english_synonyms": [
+      "nearby",
+      "available"
+    ],
+    "english_explanations": [
+      "nearby and ready to be used"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "在手边；近处",
+        "english": "nearby and ready to be used",
+        "example": "To save cement to the utmost and use what materials lay at hand, the rubble gravity wall was the most fitting choice."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in practice"
+    ],
+    "english_synonyms": [
+      "in reality"
+    ],
+    "english_explanations": [
+      "in reality, as opposed to what exists only in theory"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "实际上；在实践中",
+        "english": "in reality, as opposed to what exists only in theory",
+        "example": "That settled the general direction, but in practice, Roland figured, he would still have to do it with his own hands."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ahead of its time"
+    ],
+    "english_synonyms": [
+      "innovative"
+    ],
+    "english_explanations": [
+      "more advanced than the current ideas or technology of the day"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "超越时代的",
+        "english": "more advanced than the current ideas or technology of the day",
+        "example": "To raise a wall linking North Slope to the Redwater River within three months, he would need a sound scheme and technology ahead of its time."
+      }
+    ]
+  },
+  {
+    "word": [
+      "before long"
+    ],
+    "english_synonyms": [
+      "soon",
+      "shortly"
+    ],
+    "english_explanations": [
+      "soon; after a short time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不久之后",
+        "english": "soon; after a short time",
+        "example": "Before long, it seemed, she would master this power, Roland thought."
+      }
+    ]
+  },
+  {
+    "word": [
+      "save for"
+    ],
+    "english_synonyms": [
+      "except for",
+      "apart from"
+    ],
+    "english_explanations": [
+      "except for; not counting"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "除…之外",
+        "english": "except for; not counting",
+        "example": "In these days, save for meals and sleep, she practiced in the shed over and over, and her drive put Roland to shame — he had never worked so hard even for the college entrance exams."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rush to conclusions"
+    ],
+    "english_synonyms": [],
+    "english_explanations": [
+      "to decide something too quickly, without enough thought"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "匆忙下结论；贸然断定",
+        "english": "to decide something too quickly, without enough thought",
+        "example": "And you need not rush to conclusions."
+      }
+    ]
+  },
+  {
+    "word": [
+      "index finger"
+    ],
+    "english_synonyms": [],
+    "english_explanations": [
+      "the pointing digit next to the thumb"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "食指",
+        "english": "the pointing digit next to the thumb",
+        "example": "At last it settled at the top of her index finger and grew still."
+      }
+    ]
+  }
+]

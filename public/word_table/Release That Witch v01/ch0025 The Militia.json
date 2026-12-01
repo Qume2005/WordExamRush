@@ -1,0 +1,2933 @@
+[
+  {
+    "word": [
+      "refuse"
+    ],
+    "phonetic": "/rɪˈfjuːz/",
+    "english_synonyms": [
+      "decline",
+      "reject",
+      "turn down"
+    ],
+    "english_explanations": [
+      "to say firmly that you will not do or accept something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拒绝",
+        "english": "to say that you will not do or accept something",
+        "example": "Roland refused. He had no liking for that breed of men who fought for coin."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "回、相反"
+      },
+      {
+        "root": "fuse",
+        "meaning": "倒、灌"
+      }
+    ]
+  },
+  {
+    "word": [
+      "discover"
+    ],
+    "phonetic": "/dɪˈskʌvə/",
+    "english_synonyms": [
+      "find out",
+      "notice",
+      "realise"
+    ],
+    "english_explanations": [
+      "to find out or become aware of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "发现；察觉",
+        "english": "to become aware of a fact",
+        "example": "Not until the prince called a rest did Fanna discover his back was soaked through with sweat, and the whole time on his feet was not long, two quarter hours at most."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis",
+        "meaning": "去掉、揭去"
+      },
+      {
+        "root": "cover",
+        "meaning": "盖子、遮盖"
+      }
+    ]
+  },
+  {
+    "word": [
+      "vital"
+    ],
+    "phonetic": "/ˈvaɪtl/",
+    "english_synonyms": [
+      "crucial",
+      "essential",
+      "indispensable"
+    ],
+    "english_explanations": [
+      "completely necessary for success or survival"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "至关重要的；必不可少的",
+        "english": "absolutely necessary; essential",
+        "example": "Across history, the ranks of any strong and vital army had to come from the people."
+      }
+    ],
+    "roots": [
+      {
+        "root": "vit",
+        "meaning": "生命"
+      },
+      {
+        "root": "al",
+        "meaning": "…的（形容词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "regret"
+    ],
+    "phonetic": "/rɪˈɡret/",
+    "english_synonyms": [
+      "remorse",
+      "sorrow",
+      "rue"
+    ],
+    "english_explanations": [
+      "a feeling of sadness about something that has happened or been done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "遗憾；懊悔",
+        "english": "a feeling of sadness over a fact or an action",
+        "example": "Those who had not lasted to the end were sick with regret, as if they could see the round eggs drifting away from them."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stretch"
+    ],
+    "phonetic": "/stretʃ/",
+    "english_synonyms": [
+      "extend",
+      "reach out",
+      "spread"
+    ],
+    "english_explanations": [
+      "to extend or continue over a distance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "绵延；伸展",
+        "english": "to extend or continue over an area",
+        "example": "Behind them rose the wall still under construction; before their eyes stretched the unbroken sweep of the Misty Forest."
+      }
+    ]
+  },
+  {
+    "word": [
+      "devil"
+    ],
+    "phonetic": "/ˈdevl/",
+    "english_synonyms": [
+      "demon",
+      "fiend",
+      "evil spirit"
+    ],
+    "english_explanations": [
+      "the supreme spirit of evil; a cruel being"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "魔鬼；魔王",
+        "english": "an evil supernatural being",
+        "example": "It was temptation straight from the Devil."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "phonetic": "/biːst/",
+    "english_synonyms": [
+      "creature",
+      "animal",
+      "monster"
+    ],
+    "english_explanations": [
+      "a wild or dangerous animal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；猛兽",
+        "english": "a large wild animal, especially a dangerous one",
+        "example": "Besides, he was building an army for more than beating back the demonic beasts."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sole"
+    ],
+    "phonetic": "/səʊl/",
+    "english_synonyms": [
+      "the underside of a shoe or foot"
+    ],
+    "english_explanations": [
+      "the bottom surface of a shoe or of the foot"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "鞋底；脚底",
+        "english": "the underside of the foot or of footwear",
+        "example": "Rain had fallen only days before; the ground was still wet mud, and water seeped in through the seams of his shoes to the soles of his feet, leaving him uncomfortable all over."
+      }
+    ]
+  },
+  {
+    "word": [
+      "knight"
+    ],
+    "phonetic": "/naɪt/",
+    "english_synonyms": [
+      "cavalier",
+      "warrior"
+    ],
+    "english_explanations": [
+      "a man of noble rank trained to fight for a ruler in the Middle Ages"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士",
+        "english": "a noble soldier serving a ruler in the Middle Ages",
+        "example": "\"Very well, Your Highness, your word decides,\" the knight shrugged."
+      }
+    ]
+  },
+  {
+    "word": [
+      "copper"
+    ],
+    "phonetic": "/ˈkɒpə/",
+    "english_synonyms": [
+      "coins",
+      "change"
+    ],
+    "english_explanations": [
+      "small coins made of reddish metal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "铜币；铜钱",
+        "english": "low-value coins of reddish metal",
+        "example": "For a whole month no food was distributed, and Fanna had earned a few coppers unloading cargo at the docks to buy black bread and share it with him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "noble"
+    ],
+    "phonetic": "/ˈnəʊbl/",
+    "english_synonyms": [
+      "aristocrat",
+      "peer"
+    ],
+    "english_explanations": [
+      "a person of high social rank belonging to the aristocracy"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "贵族",
+        "english": "a person of the highest social class",
+        "example": "Roland naturally did not count on the few nobles of Border Town fighting for him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "strict"
+    ],
+    "phonetic": "/strɪkt/",
+    "english_synonyms": [
+      "severe",
+      "rigorous",
+      "exacting"
+    ],
+    "english_explanations": [
+      "demanding that rules be obeyed completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "严格的；严厉的",
+        "english": "insisting on rules being followed",
+        "example": "The screening proved fairly strict."
+      }
+    ]
+  },
+  {
+    "word": [
+      "blade"
+    ],
+    "phonetic": "/bleɪd/",
+    "english_synonyms": [
+      "edge",
+      "sword",
+      "knife"
+    ],
+    "english_explanations": [
+      "the flat cutting part of a knife or sword; a sword itself"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刀刃；刀剑",
+        "english": "the cutting part of a weapon; a weapon",
+        "example": "Most of these nobles kept a body of knights and hired blades as their personal force."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cargo"
+    ],
+    "phonetic": "/ˈkɑːɡəʊ/",
+    "english_synonyms": [
+      "freight",
+      "goods",
+      "consignment"
+    ],
+    "english_explanations": [
+      "goods carried by a ship, vehicle or aircraft"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "货物",
+        "english": "goods transported in bulk",
+        "example": "For a whole month no food was distributed, and Fanna had earned a few coppers unloading cargo at the docks to buy black bread and share it with him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "uncomfortable"
+    ],
+    "phonetic": "/ʌnˈkʌmftəbl/",
+    "english_synonyms": [
+      "uneasy",
+      "ill at ease"
+    ],
+    "english_explanations": [
+      "not at ease physically or mentally"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不舒服的；不自在的",
+        "english": "feeling slight pain or embarrassment",
+        "example": "Rain had fallen only days before; the ground was still wet mud, and water seeped in through the seams of his shoes to the soles of his feet, leaving him uncomfortable all over."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "不"
+      },
+      {
+        "root": "comfort",
+        "meaning": "舒适"
+      },
+      {
+        "root": "able",
+        "meaning": "能…的（形容词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grain"
+    ],
+    "phonetic": "/ɡreɪn/",
+    "english_synonyms": [
+      "cereal",
+      "corn",
+      "seed"
+    ],
+    "english_explanations": [
+      "seeds of food crops such as wheat or rice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "谷物；粮食",
+        "english": "food crop seeds eaten or stored",
+        "example": "Could standing still help a man carry a few more sacks of grain?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "earl"
+    ],
+    "phonetic": "/ɜːl/",
+    "english_synonyms": [
+      "count",
+      "nobleman"
+    ],
+    "english_explanations": [
+      "a British nobleman ranking just below a marquess"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "伯爵",
+        "english": "a high-ranking nobleman",
+        "example": "of calling such fighting war), he would summon the enfeoffed nobles of his territory, and those nobles would summon the lesser enfeoffed nobles of their own lands: a duke calling his earls, an earl calling his viscounts and barons, and so on down the ladder."
+      }
+    ]
+  },
+  {
+    "word": [
+      "viscount"
+    ],
+    "phonetic": "/ˈvaɪkaʊnt/",
+    "english_synonyms": [
+      "nobleman"
+    ],
+    "english_explanations": [
+      "a British nobleman ranking below an earl"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "子爵",
+        "english": "a nobleman of middle rank",
+        "example": "a duke calling his earls, an earl calling his viscounts and barons, and so on down the ladder"
+      }
+    ]
+  },
+  {
+    "word": [
+      "enfeoffed"
+    ],
+    "phonetic": "/ɪnˈfiːft/",
+    "english_synonyms": [
+      "given a fief"
+    ],
+    "english_explanations": [
+      "given land by a lord in exchange for service"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "受封的；被分封的",
+        "english": "granted an estate by a superior lord",
+        "example": "lord decided to start a war (or a brawl, for Roland would never dream of calling such fighting war), he would summon the enfeoffed nobles of his territory, and those nobles would summon the lesser enfeoffed nobles of their own lands: a duke calling his earls, an earl calling his viscounts and barons, and so on down the ladder."
+      }
+    ],
+    "roots": [
+      {
+        "root": "en",
+        "meaning": "使、授予"
+      },
+      {
+        "root": "feoff",
+        "meaning": "封地"
+      },
+      {
+        "root": "ed",
+        "meaning": "被…的（形容词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "lesser"
+    ],
+    "phonetic": "/ˈlesə/",
+    "english_synonyms": [
+      "minor",
+      "lower",
+      "inferior"
+    ],
+    "english_explanations": [
+      "smaller in importance, rank or size"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "次等的；较小的",
+        "english": "of lower rank or importance",
+        "example": "he would summon the enfeoffed nobles of his territory, and those nobles would summon the lesser enfeoffed nobles of their own lands"
+      }
+    ]
+  },
+  {
+    "word": [
+      "vertical"
+    ],
+    "phonetic": "/ˈvɜːtɪkl/",
+    "english_synonyms": [
+      "upright",
+      "erect",
+      "plumb"
+    ],
+    "english_explanations": [
+      "standing or pointing straight up"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "竖直的；垂直的",
+        "english": "in an upright position",
+        "example": "Worse, the stance the prince demanded was no ordinary one: hands pressed vertical against the sides of the thighs, spine held perfectly straight."
+      }
+    ],
+    "roots": [
+      {
+        "root": "vert",
+        "meaning": "顶点、直"
+      },
+      {
+        "root": "ical",
+        "meaning": "…的（形容词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "mason"
+    ],
+    "phonetic": "/ˈmeɪsn/",
+    "english_synonyms": [
+      "stonecutter",
+      "bricklayer"
+    ],
+    "english_explanations": [
+      "a craftsman who builds or cuts stone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "石匠；泥瓦匠",
+        "english": "a worker skilled in building with stone",
+        "example": "That already matched a skilled mason's pay!"
+      }
+    ]
+  },
+  {
+    "word": [
+      "patrol"
+    ],
+    "phonetic": "/pəˈtrəʊl/",
+    "english_synonyms": [
+      "guard duty",
+      "sentry walk"
+    ],
+    "english_explanations": [
+      "a group watching an area, or the act of watching it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "巡逻；巡逻队",
+        "english": "the act of guarding an area by moving through it",
+        "example": "It would be hauling loads for the noble lords, or running errands for the patrols."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sweat"
+    ],
+    "phonetic": "/swet/",
+    "english_synonyms": [
+      "perspiration",
+      "body moisture"
+    ],
+    "english_explanations": [
+      "liquid that the body releases through the skin"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "汗水",
+        "english": "moisture given off by the skin",
+        "example": "Not until the prince called a rest did Fanna discover his back was soaked through with sweat, and the whole time on his feet was not long, two quarter hours at most."
+      }
+    ]
+  },
+  {
+    "word": [
+      "combined"
+    ],
+    "phonetic": "/kəmˈbaɪnd/",
+    "english_synonyms": [
+      "joint",
+      "collective",
+      "total"
+    ],
+    "english_explanations": [
+      "counted or acting together as one total"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "合计的；联合的",
+        "english": "regarded together as one amount",
+        "example": "The two of you can watch how I do it first.\" * * * The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
+      }
+    ]
+  },
+  {
+    "word": [
+      "urge"
+    ],
+    "phonetic": "/ɜːdʒ/",
+    "english_synonyms": [
+      "impulse",
+      "desire",
+      "longing"
+    ],
+    "english_explanations": [
+      "a strong wish or impulse to do something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "冲动；强烈的愿望",
+        "english": "a strong inner push toward an action",
+        "example": "Roland looked over the crowd of ragged commoners before him, and felt the urge to turn around and walk straight off."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grip"
+    ],
+    "phonetic": "/ɡrɪp/",
+    "english_synonyms": [
+      "clutch",
+      "grasp",
+      "clasp"
+    ],
+    "english_explanations": [
+      "to take and hold something very firmly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "握紧；抓牢",
+        "english": "to hold something tightly",
+        "example": "Look at them: which one of them could grip a sword?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "belly"
+    ],
+    "phonetic": "/ˈbeli/",
+    "english_synonyms": [
+      "stomach",
+      "tummy",
+      "abdomen"
+    ],
+    "english_explanations": [
+      "the part of the body below the chest"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "肚子；腹部",
+        "english": "the front of the body below the chest",
+        "example": "In a world this backward, a full belly was already a struggle, and dressing poorly was only natural."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drill"
+    ],
+    "phonetic": "/drɪl/",
+    "english_synonyms": [
+      "training",
+      "exercise",
+      "practice"
+    ],
+    "english_explanations": [
+      "training in ordered movements or routines"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "操练；训练",
+        "english": "repeated practice of ordered movements",
+        "example": "They were ignorant and slow, could not read documents, could not grasp orders, and had never been through professional drill."
+      }
+    ]
+  },
+  {
+    "word": [
+      "leak"
+    ],
+    "phonetic": "/liːk/",
+    "english_synonyms": [
+      "let in",
+      "admit air or water"
+    ],
+    "english_explanations": [
+      "to let liquid, gas or air pass through a hole"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "漏；渗漏",
+        "english": "to allow something to escape or enter through a hole",
+        "example": "The slum's shacks leaked wind everywhere, and that little bit of food could not keep a body's heat."
+      }
+    ]
+  },
+  {
+    "word": [
+      "breed"
+    ],
+    "phonetic": "/briːd/",
+    "english_synonyms": [
+      "kind",
+      "type",
+      "strain"
+    ],
+    "english_explanations": [
+      "a type or kind, especially of people or animals"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "类型；（某类）人",
+        "english": "a sort of person or animal",
+        "example": "He had no liking for that breed of men who fought for coin."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unbelievable"
+    ],
+    "phonetic": "/ˌʌnbɪˈliːvəbl/",
+    "english_synonyms": [
+      "incredible",
+      "astonishing",
+      "implausible"
+    ],
+    "english_explanations": [
+      "too extraordinary to be believed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "难以置信的",
+        "english": "very hard to accept as true",
+        "example": "The two of you can watch how I do it first.\" * * * The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "不"
+      },
+      {
+        "root": "believ",
+        "meaning": "相信"
+      },
+      {
+        "root": "able",
+        "meaning": "能…的（形容词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "approve"
+    ],
+    "phonetic": "/əˈpruːv/",
+    "english_synonyms": [
+      "endorse",
+      "back",
+      "favour"
+    ],
+    "english_explanations": [
+      "to consider something good or right"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "赞成；认可",
+        "english": "to judge something acceptable or good",
+        "example": "Most of the prince's reasoning had gone over his head, but of the decision itself he approved from the bottom of his heart."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ap",
+        "meaning": "朝、向"
+      },
+      {
+        "root": "prove",
+        "meaning": "证明、认可"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ignorant"
+    ],
+    "phonetic": "/ˈɪɡnərənt/",
+    "english_synonyms": [
+      "uninformed",
+      "uneducated",
+      "unaware"
+    ],
+    "english_explanations": [
+      "lacking knowledge or awareness"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无知的；不了解的",
+        "english": "knowing little; not informed",
+        "example": "They were ignorant and slow, could not read documents, could not grasp orders, and had never been through professional drill."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ignor",
+        "meaning": "不知道"
+      },
+      {
+        "root": "ant",
+        "meaning": "…的（形容词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stance"
+    ],
+    "phonetic": "/stɑːns/",
+    "english_synonyms": [
+      "posture",
+      "position",
+      "attitude"
+    ],
+    "english_explanations": [
+      "the way a person stands; a settled attitude"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "站姿；姿势",
+        "english": "the position of the body while standing",
+        "example": "Worse, the stance the prince demanded was no ordinary one: hands pressed vertical against the sides of the thighs, spine held perfectly straight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mob"
+    ],
+    "phonetic": "/mɒb/",
+    "english_synonyms": [
+      "crowd",
+      "throng",
+      "rabble"
+    ],
+    "english_explanations": [
+      "a large noisy disorderly crowd"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "乌合之众；暴民",
+        "english": "a disorderly crowd acting together",
+        "example": "When the demonic beasts come, they will scatter in a rush, and a scattering mob will shake the defense line itself."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cannon"
+    ],
+    "phonetic": "/ˈkænən/",
+    "english_synonyms": [
+      "artillery",
+      "gun"
+    ],
+    "english_explanations": [
+      "a large heavy gun fixed on wheels"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火炮；大炮",
+        "english": "a big mounted gun firing shot",
+        "example": "At the same time they would conscript the commoners and farmers of their lands to fight alongside — which in practice meant hauling grain for the host, and charging in the first line whenever cannon fodder was needed to fill a gap."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wheat"
+    ],
+    "phonetic": "/wiːt/",
+    "english_synonyms": [
+      "cereal",
+      "corn"
+    ],
+    "english_explanations": [
+      "a cereal plant whose grain makes flour"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "小麦",
+        "english": "the grain used for bread flour",
+        "example": "He had also seen the docks piled high with wheat shipped in from elsewhere, carried into the castle batch by batch."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dock"
+    ],
+    "phonetic": "/dɒk/",
+    "english_synonyms": [
+      "quay",
+      "wharf",
+      "harbour"
+    ],
+    "english_explanations": [
+      "the place where ships are loaded and unloaded"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "码头；船坞",
+        "english": " waterside where ships load goods",
+        "example": "He had also seen the docks piled high with wheat shipped in from elsewhere, carried into the castle batch by batch."
+      }
+    ]
+  },
+  {
+    "word": [
+      "armor"
+    ],
+    "phonetic": "/ˈɑːmə/",
+    "english_synonyms": [
+      "mail",
+      "protective covering"
+    ],
+    "english_explanations": [
+      "metal covering worn to protect the body in battle"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "盔甲；甲胄",
+        "english": "protective metal wear for fighting",
+        "example": "These were the main strength in battle, near all of them in full armor with fine weapons."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grasp"
+    ],
+    "phonetic": "/ɡrɑːsp/",
+    "english_synonyms": [
+      "understand",
+      "comprehend",
+      "seize"
+    ],
+    "english_explanations": [
+      "to understand something; to seize firmly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "领会；抓住",
+        "english": "to understand or hold firmly",
+        "example": "They were ignorant and slow, could not read documents, could not grasp orders, and had never been through professional drill."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sweep"
+    ],
+    "phonetic": "/swiːp/",
+    "english_synonyms": [
+      "expanse",
+      "stretch",
+      "extent"
+    ],
+    "english_explanations": [
+      "a long wide curved extent or range"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "绵延的一片；辽阔范围",
+        "english": "a wide unbroken extent",
+        "example": "Behind them rose the wall still under construction; before their eyes stretched the unbroken sweep of the Misty Forest."
+      }
+    ]
+  },
+  {
+    "word": [
+      "countless"
+    ],
+    "phonetic": "/ˈkaʊntləs/",
+    "english_synonyms": [
+      "innumerable",
+      "numberless",
+      "myriad"
+    ],
+    "english_explanations": [
+      "too many to be counted"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "数不清的；无数的",
+        "english": "very many; beyond counting",
+        "example": "Feudal armies, early-modern armies, modern armies had all proved that rule countless times."
+      }
+    ],
+    "roots": [
+      {
+        "root": "count",
+        "meaning": "数、计算"
+      },
+      {
+        "root": "less",
+        "meaning": "无、不（形容词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "spine"
+    ],
+    "phonetic": "/spaɪn/",
+    "english_synonyms": [
+      "backbone",
+      "vertebral column"
+    ],
+    "english_explanations": [
+      "the row of bones down the middle of the back"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "脊柱；脊椎",
+        "english": "the bone chain supporting the back",
+        "example": "Worse, the stance the prince demanded was no ordinary one: hands pressed vertical against the sides of the thighs, spine held perfectly straight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "batch"
+    ],
+    "phonetic": "/bætʃ/",
+    "english_synonyms": [
+      "group",
+      "lot",
+      "consignment"
+    ],
+    "english_explanations": [
+      "a quantity produced or dealt with at one time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一批；一组",
+        "english": "an amount treated as one group",
+        "example": "He had also seen the docks piled high with wheat shipped in from elsewhere, carried into the castle batch by batch."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sack"
+    ],
+    "phonetic": "/sæk/",
+    "english_synonyms": [
+      "bag",
+      "pouch"
+    ],
+    "english_explanations": [
+      "a large strong bag for carrying goods"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "麻袋；大口袋",
+        "english": "a big bag for grain or goods",
+        "example": "Could standing still help a man carry a few more sacks of grain?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "scrap"
+    ],
+    "phonetic": "/skræp/",
+    "english_synonyms": [
+      "leftovers",
+      "bits",
+      "remnants"
+    ],
+    "english_explanations": [
+      "a small piece of food left over; bits of waste"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "残羹剩饭；碎屑",
+        "english": "small bits of leftover food or material",
+        "example": "His treatment as a prince had let him overlook it: step outside the castle and everywhere was ragged vagrants, clothes barely covering them, living off scraps."
+      }
+    ]
+  },
+  {
+    "word": [
+      "recruit"
+    ],
+    "phonetic": "/rɪˈkruːt/",
+    "english_synonyms": [
+      "enlist",
+      "take on",
+      "sign up"
+    ],
+    "english_explanations": [
+      "to bring in new members or workers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "征募；招募",
+        "english": "to enrol people into a group or force",
+        "example": "The Militia \"This is who you recruited?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "militia"
+    ],
+    "phonetic": "/mɪˈlɪʃə/",
+    "english_synonyms": [
+      "citizen army",
+      "reserve force"
+    ],
+    "english_explanations": [
+      "a force of ordinary citizens trained for emergency service"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "民兵；民兵组织",
+        "english": "a citizen force for local defence",
+        "example": "As for what the notice said this militia would actually do, he had paid it no attention at all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "baron"
+    ],
+    "phonetic": "/ˈbærən/",
+    "english_synonyms": [
+      "nobleman",
+      "lord"
+    ],
+    "english_explanations": [
+      "a nobleman of the lowest hereditary rank"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "男爵",
+        "english": "a low-ranking nobleman",
+        "example": "In fact they had nothing to do with Border Town: most were barons enfeoffed by the lord of Longsong Stronghold, their lands lying inside the stronghold's territory."
+      }
+    ]
+  },
+  {
+    "word": [
+      "haul"
+    ],
+    "phonetic": "/hɔːl/",
+    "english_synonyms": [
+      "tow",
+      "drag",
+      "lug"
+    ],
+    "english_explanations": [
+      "to pull or transport something heavy with effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拖运；搬运",
+        "english": "to pull or carry something heavy",
+        "example": "It would be hauling loads for the noble lords, or running errands for the patrols."
+      }
+    ]
+  },
+  {
+    "word": [
+      "swallow"
+    ],
+    "phonetic": "/ˈswɒləʊ/",
+    "english_synonyms": [
+      "gulp",
+      "ingest"
+    ],
+    "english_explanations": [
+      "to make food or drink go down the throat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "吞咽；咽下",
+        "english": "the act of making food go down the throat",
+        "example": "Fanna heard the sound of swallowing all around him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "maid"
+    ],
+    "phonetic": "/meɪd/",
+    "english_synonyms": [
+      "servant",
+      "attendant",
+      "house servant"
+    ],
+    "english_explanations": [
+      "a female servant working in a household"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女仆；侍女",
+        "english": "a woman employed to do housework",
+        "example": "Come next spring he meant to marry Sheryl, the tavern maid, so how could he not save every coin he could?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "yell"
+    ],
+    "phonetic": "/jel/",
+    "english_synonyms": [
+      "shout",
+      "cry out",
+      "holler"
+    ],
+    "english_explanations": [
+      "to shout loudly, as from anger or excitement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "叫喊；大喊",
+        "english": "to give a loud cry",
+        "example": "If it had not been the honored Prince himself drilling them, he would have started yelling long ago."
+      }
+    ]
+  },
+  {
+    "word": [
+      "afterward"
+    ],
+    "phonetic": "/ˈɑːftəwəd/",
+    "english_synonyms": [
+      "later",
+      "after that",
+      "subsequently"
+    ],
+    "english_explanations": [
+      "at a later time; after that"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "之后；随后",
+        "english": "at some time after",
+        "example": "Would there not be two eggs to eat afterward?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "after",
+        "meaning": "在…之后"
+      },
+      {
+        "root": "ward",
+        "meaning": "朝向（副词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "drift"
+    ],
+    "phonetic": "/drɪft/",
+    "english_synonyms": [
+      "float",
+      "wander",
+      "glide"
+    ],
+    "english_explanations": [
+      "to move slowly and aimlessly, carried along"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "缓缓移动；飘移",
+        "english": "to move gently without purpose",
+        "example": "Those who had not lasted to the end were sick with regret, as if they could see the round eggs drifting away from them."
+      }
+    ]
+  },
+  {
+    "word": [
+      "distribute"
+    ],
+    "phonetic": "/dɪˈstrɪbjuːt/",
+    "english_synonyms": [
+      "hand out",
+      "give out",
+      "allocate"
+    ],
+    "english_explanations": [
+      "to give things out to a number of people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "分发；分配",
+        "english": "to share things out among people",
+        "example": "For a whole month no food was distributed, and Fanna had earned a few coppers unloading cargo at the docks to buy black bread and share it with him."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis",
+        "meaning": "分开"
+      },
+      {
+        "root": "tribute",
+        "meaning": "给予、分配"
+      }
+    ]
+  },
+  {
+    "word": [
+      "thigh"
+    ],
+    "phonetic": "/θaɪ/",
+    "english_synonyms": [
+      "upper leg"
+    ],
+    "english_explanations": [
+      "the part of the leg between the hip and the knee"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "大腿",
+        "english": "the upper part of the leg",
+        "example": "Worse, the stance the prince demanded was no ordinary one: hands pressed vertical against the sides of the thighs, spine held perfectly straight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "temptation"
+    ],
+    "phonetic": "/tempˈteɪʃn/",
+    "english_synonyms": [
+      "allurement",
+      "lure",
+      "enticement"
+    ],
+    "english_explanations": [
+      "a strong wish to do something enjoyable but unwise"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "诱惑；引诱",
+        "english": "something that attracts toward wrong doing",
+        "example": "It was temptation straight from the Devil."
+      }
+    ],
+    "roots": [
+      {
+        "root": "tempt",
+        "meaning": "诱惑"
+      },
+      {
+        "root": "ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "backward"
+    ],
+    "phonetic": "/ˈbækwəd/",
+    "english_synonyms": [
+      "underdeveloped",
+      "behind the times"
+    ],
+    "english_explanations": [
+      "behind others in progress or development"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "落后的；迟缓的",
+        "english": "less developed than others",
+        "example": "In a world this backward, a full belly was already a struggle, and dressing poorly was only natural."
+      }
+    ],
+    "roots": [
+      {
+        "root": "back",
+        "meaning": "后"
+      },
+      {
+        "root": "ward",
+        "meaning": "朝向（形容词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "limb"
+    ],
+    "phonetic": "/lɪm/",
+    "english_synonyms": [
+      "arm",
+      "leg",
+      "appendage"
+    ],
+    "english_explanations": [
+      "an arm or a leg of a person or animal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "四肢；肢体",
+        "english": "a main arm or leg of the body",
+        "example": "\"Male, no criminals, past eighteen and under forty, no missing limbs... I checked each one carefully.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "gaze"
+    ],
+    "phonetic": "/ɡeɪz/",
+    "english_synonyms": [
+      "stare",
+      "look",
+      "peer"
+    ],
+    "english_explanations": [
+      "a long steady look"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "凝视；注视",
+        "english": "a fixed look of attention",
+        "example": "The gaze of the knight in gleaming armor frightened Fanna a little."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ransom"
+    ],
+    "phonetic": "/ˈrænsəm/",
+    "english_synonyms": [
+      "redemption payment"
+    ],
+    "english_explanations": [
+      "money paid to free someone who is held captive"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "赎金",
+        "english": "money demanded for freeing a captive",
+        "example": "In fights between nobles, a captured man who survived the field was generally treated well and held for ransom."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sway"
+    ],
+    "phonetic": "/sweɪ/",
+    "english_synonyms": [
+      "rock",
+      "swing",
+      "totter"
+    ],
+    "english_explanations": [
+      "to move slowly from side to side"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摇晃；摇摆",
+        "english": "to lean or move side to side",
+        "example": "Clearly everyone around him felt the same: swaying as they were, most of them held out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "carrot"
+    ],
+    "phonetic": "/ˈkærət/",
+    "english_synonyms": [
+      "root vegetable"
+    ],
+    "english_explanations": [
+      "a long orange root vegetable; a promised reward used as bait"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "胡萝卜；（喻）诱饵",
+        "english": "an orange root; a reward dangled as bait",
+        "example": "Dangling a carrot on a stick and leading everyone around in circles."
+      }
+    ]
+  },
+  {
+    "word": [
+      "soak"
+    ],
+    "phonetic": "/səʊk/",
+    "english_synonyms": [
+      "drench",
+      "saturate",
+      "steep"
+    ],
+    "english_explanations": [
+      "to make something very wet; to become wet through"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "浸透；泡湿",
+        "english": "to become wet through completely",
+        "example": "Not until the prince called a rest did Fanna discover his back was soaked through with sweat, and the whole time on his feet was not long, two quarter hours at most."
+      }
+    ]
+  },
+  {
+    "word": [
+      "quarry"
+    ],
+    "phonetic": "/ˈkwɒri/",
+    "english_synonyms": [
+      "stone pit",
+      "excavation"
+    ],
+    "english_explanations": [
+      "an open place where stone is dug out"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "采石场",
+        "english": "a surface excavation for stone",
+        "example": "Fanna felt worn out after barely a quarter hour of standing; this was harder than swinging the big hammer at the quarry."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ragged"
+    ],
+    "phonetic": "/ˈræɡɪd/",
+    "english_synonyms": [
+      "tattered",
+      "shabby",
+      "worn"
+    ],
+    "english_explanations": [
+      "wearing torn or worn clothes; rough and uneven"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "衣衫褴褛的；破旧的",
+        "english": "in torn, worn clothing",
+        "example": "Roland looked over the crowd of ragged commoners before him, and felt the urge to turn around and walk straight off."
+      }
+    ]
+  },
+  {
+    "word": [
+      "summon"
+    ],
+    "phonetic": "/ˈsʌmən/",
+    "english_synonyms": [
+      "call",
+      "send for",
+      "convoke"
+    ],
+    "english_explanations": [
+      "to order someone to come; to call up"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "召唤；召集",
+        "english": "to order someone to come or appear",
+        "example": "\"Summon that hunter we took on last time. The two of you can watch how I do it first.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "tavern"
+    ],
+    "phonetic": "/ˈtævən/",
+    "english_synonyms": [
+      "inn",
+      "pub",
+      "alehouse"
+    ],
+    "english_explanations": [
+      "a place where drinks are served; an inn"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "酒馆；客栈",
+        "english": "a house selling drink and lodging",
+        "example": "Come next spring he meant to marry Sheryl, the tavern maid, so how could he not save every coin he could?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "brawl"
+    ],
+    "phonetic": "/brɔːl/",
+    "english_synonyms": [
+      "fight",
+      "scuffle",
+      "melee"
+    ],
+    "english_explanations": [
+      "a rough, noisy fight in a public place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "斗殴；闹事",
+        "english": "a noisy unorganised fight",
+        "example": "Hmm... a cut above a gang brawl, perhaps."
+      }
+    ]
+  },
+  {
+    "word": [
+      "overlook"
+    ],
+    "phonetic": "/ˌəʊvəˈlʊk/",
+    "english_synonyms": [
+      "miss",
+      "neglect",
+      "ignore"
+    ],
+    "english_explanations": [
+      "to fail to see or notice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "忽视；未注意到",
+        "english": "to fail to take account of",
+        "example": "His treatment as a prince had let him overlook it: step outside the castle and everywhere was ragged vagrants, clothes barely covering them, living off scraps."
+      }
+    ],
+    "roots": [
+      {
+        "root": "over",
+        "meaning": "在…之上、越过"
+      },
+      {
+        "root": "look",
+        "meaning": "看"
+      }
+    ]
+  },
+  {
+    "word": [
+      "starved"
+    ],
+    "phonetic": "/stɑːvd/",
+    "english_synonyms": [
+      "famished",
+      "underfed"
+    ],
+    "english_explanations": [
+      "suffering or dying from lack of food"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "饿死的；长期挨饿的",
+        "english": "weakened or killed by hunger",
+        "example": "Even the royal capital Graycastle had a trade called corpse-collector — a man whose work was dragging the starved dead off the streets each day to be burned."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nobility"
+    ],
+    "phonetic": "/nəʊˈbɪləti/",
+    "english_synonyms": [
+      "aristocracy",
+      "peerage",
+      "upper class"
+    ],
+    "english_explanations": [
+      "the group of people who hold noble rank in a country"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "贵族阶层",
+        "english": "people of the highest social rank",
+        "example": "Damn it all, was this some trick in fashion among the kingdom's nobility?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "nobil",
+        "meaning": "高贵"
+      },
+      {
+        "root": "ity",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "imaginative"
+    ],
+    "phonetic": "/ɪˈmædʒɪnətɪv/",
+    "english_synonyms": [
+      "creative",
+      "inventive",
+      "original"
+    ],
+    "english_explanations": [
+      "good at producing new and original ideas"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "富于想象力的；新颖的",
+        "english": "showing creativity of thought",
+        "example": "An army made up entirely of commoners was, in this era, a wildly imaginative thing."
+      }
+    ],
+    "roots": [
+      {
+        "root": "imagin",
+        "meaning": "想象"
+      },
+      {
+        "root": "ative",
+        "meaning": "…的（形容词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sturdy"
+    ],
+    "phonetic": "/ˈstɜːdi/",
+    "english_synonyms": [
+      "strong",
+      "robust",
+      "solid"
+    ],
+    "english_explanations": [
+      "physically strong and well made"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "结实的；强健的",
+        "english": "solidly built and strong",
+        "example": "Luckily his sturdy frame passed review, while many a skin-and-bone fellow was yanked out of the line."
+      }
+    ]
+  },
+  {
+    "word": [
+      "seam"
+    ],
+    "phonetic": "/siːm/",
+    "english_synonyms": [
+      "joint",
+      "suture",
+      "stitch line"
+    ],
+    "english_explanations": [
+      "a line where two pieces of cloth or leather join"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "接缝；线缝",
+        "english": "the joining line of cloth pieces",
+        "example": "Rain had fallen only days before; the ground was still wet mud, and water seeped in through the seams of his shoes to the soles of his feet, leaving him uncomfortable all over."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shack"
+    ],
+    "phonetic": "/ʃæk/",
+    "english_synonyms": [
+      "hut",
+      "hovel",
+      "cabin"
+    ],
+    "english_explanations": [
+      "a small roughly built hut"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "窝棚；简陋小屋",
+        "english": "a crude, flimsy dwelling",
+        "example": "The slum's shacks leaked wind everywhere, and that little bit of food could not keep a body's heat."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grit"
+    ],
+    "phonetic": "/ɡrɪt/",
+    "english_synonyms": [
+      "clench",
+      "press together"
+    ],
+    "english_explanations": [
+      "to press the teeth tightly together in anger or resolve"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "咬紧（牙关）",
+        "english": "to clench the teeth tightly",
+        "example": "But he gritted his teeth and held on, because His Highness had said before they began that whoever moved would lose one egg at lunch."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stronghold"
+    ],
+    "phonetic": "/ˈstrɒŋhəʊld/",
+    "english_synonyms": [
+      "fortress",
+      "citadel",
+      "bastion"
+    ],
+    "english_explanations": [
+      "a well-protected fortress or place of strength"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "要塞；据点",
+        "english": "a fortified place of safety",
+        "example": "In fact they had nothing to do with Border Town: most were barons enfeoffed by the lord of Longsong Stronghold, their lands lying inside the stronghold's territory."
+      }
+    ],
+    "roots": [
+      {
+        "root": "strong",
+        "meaning": "坚固"
+      },
+      {
+        "root": "hold",
+        "meaning": "据守之地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "scatter"
+    ],
+    "phonetic": "/ˈskætə/",
+    "english_synonyms": [
+      "disperse",
+      "spread out",
+      "strew"
+    ],
+    "english_explanations": [
+      "to move or spread in many different directions"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "四散；散开",
+        "english": "to break up and spread in all directions",
+        "example": "When the demonic beasts come, they will scatter in a rush, and a scattering mob will shake the defense line itself."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fodder"
+    ],
+    "phonetic": "/ˈfɒdə/",
+    "english_synonyms": [
+      "feed",
+      "forage",
+      "provender"
+    ],
+    "english_explanations": [
+      "food for livestock; soldiers seen as expendable material"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "饲料；（喻）炮灰",
+        "english": "livestock feed; men treated as expendable",
+        "example": "The heaviest losses always fell on this fodder."
+      }
+    ]
+  },
+  {
+    "word": [
+      "feudal"
+    ],
+    "phonetic": "/ˈfjuːdl/",
+    "english_synonyms": [
+      "medieval",
+      "manorial"
+    ],
+    "english_explanations": [
+      "of the medieval system where lords held land from the crown"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "封建的；封地的",
+        "english": "of the lord-vassal land system",
+        "example": "Feudal armies, early-modern armies, modern armies had all proved that rule countless times."
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": [
+      "fiendish",
+      "diabolical",
+      "devilish"
+    ],
+    "english_explanations": [
+      "belonging to or like a cruel supernatural evil"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的；凶残的",
+        "english": "of or like an evil spirit",
+        "example": "It could not possibly be climbing the city walls to stand against mad demonic beasts."
+      }
+    ],
+    "roots": [
+      {
+        "root": "demon",
+        "meaning": "恶魔"
+      },
+      {
+        "root": "ic",
+        "meaning": "…的（形容词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "shrug"
+    ],
+    "phonetic": "/ʃrʌɡ/",
+    "english_synonyms": [
+      "hunch the shoulders"
+    ],
+    "english_explanations": [
+      "to raise the shoulders to show indifference or doubt"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "耸肩",
+        "english": "to lift the shoulders in doubt",
+        "example": "\"Very well, Your Highness, your word decides,\" the knight shrugged."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mercenary"
+    ],
+    "phonetic": "/ˈmɜːsənəri/",
+    "english_synonyms": [
+      "soldier of fortune",
+      "hired soldier"
+    ],
+    "english_explanations": [
+      "a soldier who fights for money, not loyalty"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "雇佣兵",
+        "english": "a paid professional soldier",
+        "example": "My advice is to hire professional mercenaries from Willow Town or elsewhere to man the wall, and keep these men for odd jobs.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "slum"
+    ],
+    "phonetic": "/slʌm/",
+    "english_synonyms": [
+      "shantytown",
+      "ghetto"
+    ],
+    "english_explanations": [
+      "a very poor and crowded urban district"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "贫民窟",
+        "english": "a squalid crowded city area",
+        "example": "Fanna's younger brother had died two years ago in the stronghold's slum."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unload"
+    ],
+    "phonetic": "/ˌʌnˈləʊd/",
+    "english_synonyms": [
+      "offload",
+      "discharge"
+    ],
+    "english_explanations": [
+      "to remove a load from a vehicle or ship"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "卸（货）；卸下",
+        "english": "to take a load off a carrier",
+        "example": "For a whole month no food was distributed, and Fanna had earned a few coppers unloading cargo at the docks to buy black bread and share it with him."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "相反动作"
+      },
+      {
+        "root": "load",
+        "meaning": "装载"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tempt"
+    ],
+    "phonetic": "/tempt/",
+    "english_synonyms": [
+      "entice",
+      "lure",
+      "seduce"
+    ],
+    "english_explanations": [
+      "to attract someone toward something unwise"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "诱惑；引诱",
+        "english": "to draw someone toward an action",
+        "example": "And of course, what tempted him to drop his rock-breaking work and rush to sign up was also the wage: ten silver wolves a month."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unbroken"
+    ],
+    "phonetic": "/ˌʌnˈbrəʊkən/",
+    "english_synonyms": [
+      "continuous",
+      "uninterrupted",
+      "intact"
+    ],
+    "english_explanations": [
+      "continuous; without interruption"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "连绵不断的；未中断的",
+        "english": "not interrupted or broken",
+        "example": "Behind them rose the wall still under construction; before their eyes stretched the unbroken sweep of the Misty Forest."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "不"
+      },
+      {
+        "root": "broken",
+        "meaning": "被打断的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "frighten"
+    ],
+    "phonetic": "/ˈfraɪtn/",
+    "english_synonyms": [
+      "scare",
+      "terrify",
+      "alarm"
+    ],
+    "english_explanations": [
+      "to make someone afraid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使惊恐；惊吓",
+        "english": "to fill with fear",
+        "example": "The gaze of the knight in gleaming armor frightened Fanna a little."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fright",
+        "meaning": "惊吓"
+      },
+      {
+        "root": "en",
+        "meaning": "动词后缀（使…）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "errand"
+    ],
+    "phonetic": "/ˈerənd/",
+    "english_synonyms": [
+      "chore",
+      "delivery job",
+      "task"
+    ],
+    "english_explanations": [
+      "a short trip to do or get something for someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "差事；跑腿",
+        "english": "a short job away from home",
+        "example": "It would be hauling loads for the noble lords, or running errands for the patrols."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grassland"
+    ],
+    "phonetic": "/ˈɡrɑːslænd/",
+    "english_synonyms": [
+      "meadow",
+      "prairie",
+      "pasture"
+    ],
+    "english_explanations": [
+      "open land covered with grass"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "草原；草地",
+        "english": "wide open grassy land",
+        "example": "Those who passed were led to the grassland west of Border Town."
+      }
+    ],
+    "roots": [
+      {
+        "root": "grass",
+        "meaning": "草"
+      },
+      {
+        "root": "land",
+        "meaning": "地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "drool"
+    ],
+    "phonetic": "/druːl/",
+    "english_synonyms": [
+      "saliva",
+      "slobber"
+    ],
+    "english_explanations": [
+      "saliva that runs from the mouth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "口水；涎",
+        "english": "liquid dripping from the mouth",
+        "example": "Fanna wiped the drool from the corner of his mouth."
+      }
+    ]
+  },
+  {
+    "word": [
+      "yank"
+    ],
+    "phonetic": "/jæŋk/",
+    "english_synonyms": [
+      "jerk",
+      "tug",
+      "pull sharply"
+    ],
+    "english_explanations": [
+      "to pull something suddenly and forcefully"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛拉；猛拽",
+        "english": "to pull with a sudden hard motion",
+        "example": "Luckily his sturdy frame passed review, while many a skin-and-bone fellow was yanked out of the line."
+      }
+    ]
+  },
+  {
+    "word": [
+      "outnumber"
+    ],
+    "phonetic": "/ˌaʊtˈnʌmbə/",
+    "english_synonyms": [
+      "exceed in number",
+      "surpass in count"
+    ],
+    "english_explanations": [
+      "to be greater in number than"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "数量上超过",
+        "english": "to be more numerous than",
+        "example": "The two of you can watch how I do it first.\" * * * The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
+      }
+    ],
+    "roots": [
+      {
+        "root": "out",
+        "meaning": "超过"
+      },
+      {
+        "root": "number",
+        "meaning": "数目"
+      }
+    ]
+  },
+  {
+    "word": [
+      "gleaming"
+    ],
+    "phonetic": "/ˈɡliːmɪŋ/",
+    "english_synonyms": [
+      "shining",
+      "polished",
+      "lustrous"
+    ],
+    "english_explanations": [
+      "shining brightly and cleanly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "闪闪发亮的；光洁的",
+        "english": "bright with reflected light",
+        "example": "The gaze of the knight in gleaming armor frightened Fanna a little."
+      }
+    ]
+  },
+  {
+    "word": [
+      "commoner"
+    ],
+    "phonetic": "/ˈkɒmənə/",
+    "english_synonyms": [
+      "plebeian",
+      "civilian"
+    ],
+    "english_explanations": [
+      "a person who is not of noble rank"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "平民；庶民",
+        "english": "one without noble title",
+        "example": "Roland looked over the crowd of ragged commoners before him, and felt the urge to turn around and walk straight off."
+      }
+    ],
+    "roots": [
+      {
+        "root": "common",
+        "meaning": "普通"
+      },
+      {
+        "root": "er",
+        "meaning": "…的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "seep"
+    ],
+    "phonetic": "/siːp/",
+    "english_synonyms": [
+      "permeate",
+      "ooze",
+      "trickle"
+    ],
+    "english_explanations": [
+      "to flow slowly through small openings"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "渗入；渗漏",
+        "english": "to pass slowly through tiny gaps",
+        "example": "Rain had fallen only days before; the ground was still wet mud, and water seeped in through the seams of his shoes to the soles of his feet, leaving him uncomfortable all over."
+      }
+    ]
+  },
+  {
+    "word": [
+      "vagrant"
+    ],
+    "phonetic": "/ˈveɪɡrənt/",
+    "english_synonyms": [
+      "tramp",
+      "drifter",
+      "itinerant"
+    ],
+    "english_explanations": [
+      "a person with no home or regular work who wanders about"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "流浪者；无业游民",
+        "english": "a homeless wanderer",
+        "example": "His treatment as a prince had let him overlook it: step outside the castle and everywhere was ragged vagrants, clothes barely covering them, living off scraps."
+      }
+    ],
+    "roots": [
+      {
+        "root": "vagr",
+        "meaning": "流浪"
+      },
+      {
+        "root": "ant",
+        "meaning": "…的人（名词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stupor"
+    ],
+    "phonetic": "/ˈstjuːpə/",
+    "english_synonyms": [
+      "daze",
+      "trance",
+      " coma"
+    ],
+    "english_explanations": [
+      "a state of near unconsciousness; stunned inactivity"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "昏睡；神志恍惚",
+        "english": "a dazed, barely conscious state",
+        "example": "His brother fell sick, sank into a stupor, and never woke again."
+      }
+    ]
+  },
+  {
+    "word": [
+      "barely"
+    ],
+    "phonetic": "/ˈbeəli/",
+    "english_synonyms": [
+      "hardly",
+      "scarcely",
+      "only just"
+    ],
+    "english_explanations": [
+      "in a way that is only just possible; almost not"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "勉强；几乎不",
+        "english": "only just; almost not",
+        "example": "By the end, barely a hundred of those who came remained."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [
+      "formal address to royalty"
+    ],
+    "english_explanations": [
+      "a respectful title used when speaking to a prince or princess"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下",
+        "english": "a respectful form of address to royal personages",
+        "example": "\"Your Highness, this is exactly the screening you asked for,\" Carter counted off on his fingers."
+      }
+    ]
+  },
+  {
+    "word": [
+      "His Highness"
+    ],
+    "english_synonyms": [
+      "formal reference to royalty"
+    ],
+    "english_explanations": [
+      "a respectful title used when speaking about a prince"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（他称）",
+        "english": "the respectful title for a prince mentioned by others",
+        "example": "Who would have thought that after a brief rest, His Highness's second order would be stranger still."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Chief Knight"
+    ],
+    "english_synonyms": [
+      "guard commander",
+      "captain of the guard"
+    ],
+    "english_explanations": [
+      "the officer who commands a ruler's guard"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "首席骑士",
+        "english": "the head officer of a ruler's guard",
+        "example": "First you take them through forming ranks and running—\" It struck Roland that the Chief Knight might never have drilled such things himself, so he changed course."
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic beasts"
+    ],
+    "english_synonyms": [
+      "monsters"
+    ],
+    "english_explanations": [
+      "monstrous creatures that attack human lands"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "魔兽；恶魔兽",
+        "english": "ferocious monster-like creatures",
+        "example": "Besides, he was building an army for more than beating back the demonic beasts."
+      }
+    ]
+  },
+  {
+    "word": [
+      "laid eyes on"
+    ],
+    "english_synonyms": [
+      "witness",
+      "beheld"
+    ],
+    "english_explanations": [
+      "to see someone or something yourself"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "亲眼见到",
+        "english": "to look at with your own sight",
+        "example": "He had actually laid eyes on the Fourth Prince of the kingdom, Roland Wimbledon, at close range."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in his wildest dreams"
+    ],
+    "english_synonyms": [
+      "beyond imagining"
+    ],
+    "english_explanations": [
+      "used to say something is beyond imagining"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "做梦也想不到",
+        "english": "even in the most extreme imagination",
+        "example": "But what Fanna had never imagined in his wildest dreams was that the one drilling them would be His Highness the prince himself!"
+      }
+    ]
+  },
+  {
+    "word": [
+      "to begin with"
+    ],
+    "english_synonyms": [
+      "in the first place",
+      "at the outset"
+    ],
+    "english_explanations": [
+      "in the first place; at the start"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "首先；压根",
+        "english": "as the first point; from the start",
+        "example": "\"Your Highness, this plan cannot work to begin with."
+      }
+    ]
+  },
+  {
+    "word": [
+      "at close range"
+    ],
+    "english_synonyms": [
+      "point-blank",
+      "nearby"
+    ],
+    "english_explanations": [
+      "from a short distance away"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "近距离地",
+        "english": "only a short distance off",
+        "example": "He had actually laid eyes on the Fourth Prince of the kingdom, Roland Wimbledon, at close range."
+      }
+    ]
+  },
+  {
+    "word": [
+      "so much for"
+    ],
+    "english_synonyms": [
+      "that ends that"
+    ],
+    "english_explanations": [
+      "used to dismiss a hope as ended"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "…到此为止；白指望…",
+        "english": "that idea has come to nothing",
+        "example": "Well, so much for expecting much."
+      }
+    ]
+  },
+  {
+    "word": [
+      "a cut above"
+    ],
+    "english_synonyms": [
+      "better than",
+      "superior to"
+    ],
+    "english_explanations": [
+      "better than the ordinary standard"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "高出一筹；略胜一筹",
+        "english": "of higher quality than usual",
+        "example": "Hmm... a cut above a gang brawl, perhaps."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in fashion"
+    ],
+    "english_synonyms": [
+      "in vogue",
+      "popular",
+      "trendy"
+    ],
+    "english_explanations": [
+      "popular at a given time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "流行；时兴",
+        "english": "currently favoured by many",
+        "example": "Damn it all, was this some trick in fashion among the kingdom's nobility?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sign up"
+    ],
+    "english_synonyms": [
+      "enrol",
+      "join",
+      "register"
+    ],
+    "english_explanations": [
+      "to join an activity by adding your name to a list"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "报名；签约加入",
+        "english": "to enrol oneself for work or service",
+        "example": "And of course, what tempted him to drop his rock-breaking work and rush to sign up was also the wage: ten silver wolves a month."
+      }
+    ]
+  },
+  {
+    "word": [
+      "worn out"
+    ],
+    "english_synonyms": [
+      "exhausted",
+      "fatigued",
+      "drained"
+    ],
+    "english_explanations": [
+      "extremely tired; exhausted"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "筋疲力尽的；累坏了的",
+        "english": "very tired after effort",
+        "example": "Fanna felt worn out after barely a quarter hour of standing; this was harder than swinging the big hammer at the quarry."
+      }
+    ]
+  },
+  {
+    "word": [
+      "under construction"
+    ],
+    "english_synonyms": [
+      "being built"
+    ],
+    "english_explanations": [
+      "being built at the present time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "正在修建中",
+        "english": "in the process of being built",
+        "example": "Behind them rose the wall still under construction; before their eyes stretched the unbroken sweep of the Misty Forest."
+      }
+    ]
+  },
+  {
+    "word": [
+      "from the bottom of his heart"
+    ],
+    "english_synonyms": [
+      "sincerely",
+      "genuinely"
+    ],
+    "english_explanations": [
+      "with complete sincerity"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "发自内心地",
+        "english": "in the most sincere way",
+        "example": "Most of the prince's reasoning had gone over his head, but of the decision itself he approved from the bottom of his heart."
+      }
+    ]
+  },
+  {
+    "word": [
+      "odd jobs"
+    ],
+    "english_synonyms": [
+      "small tasks",
+      "chores"
+    ],
+    "english_explanations": [
+      "small pieces of unskilled work"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "零活；杂活",
+        "english": "casual small pieces of work",
+        "example": "My advice is to hire professional mercenaries from Willow Town or elsewhere to man the wall, and keep these men for odd jobs.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "cannon fodder"
+    ],
+    "english_synonyms": [
+      "expendable troops"
+    ],
+    "english_explanations": [
+      "soldiers treated as expendable material"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "炮灰",
+        "english": "men sent in to be killed uselessly",
+        "example": "At the same time they would conscript the commoners and farmers of their lands to fight alongside — which in practice meant hauling grain for the host, and charging in the first line whenever cannon fodder was needed to fill a gap."
+      }
+    ]
+  },
+  {
+    "word": [
+      "as a rule"
+    ],
+    "english_synonyms": [
+      "usually",
+      "in most cases",
+      "generally"
+    ],
+    "english_explanations": [
+      "usually; in most cases"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "通常；一般来说",
+        "english": "in the ordinary course of things",
+        "example": "As a rule, when a lord decided to start a war (or a brawl, for Roland would never dream of calling such fighting war),"
+      }
+    ]
+  },
+  {
+    "word": [
+      "in practice"
+    ],
+    "english_synonyms": [
+      "in reality",
+      "in actual use"
+    ],
+    "english_explanations": [
+      "in reality; when actually done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "实际上；在实践中",
+        "english": "as things work out in real cases",
+        "example": "At the same time they would conscript the commoners and farmers of their lands to fight alongside — which in practice meant hauling grain for the host, and charging in the first line whenever cannon fodder was needed to fill a gap."
+      }
+    ]
+  },
+  {
+    "word": [
+      "at most"
+    ],
+    "english_synonyms": [
+      "no more than",
+      "at the outside"
+    ],
+    "english_explanations": [
+      "no more than; not exceeding"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "至多；不超过",
+        "english": "as an upper limit",
+        "example": "Not until the prince called a rest did Fanna discover his back was soaked through with sweat, and the whole time on his feet was not long, two quarter hours at most."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in a row"
+    ],
+    "english_synonyms": [
+      "consecutively",
+      "in succession"
+    ],
+    "english_explanations": [
+      "one after another without interruption"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "连续地；一连",
+        "english": "in an unbroken series",
+        "example": "In Border Town he at least had a house of mud brick, where he need not fear days of heavy snow in a row."
+      }
+    ]
+  },
+  {
+    "word": [
+      "word spread"
+    ],
+    "english_synonyms": [
+      "news travelled",
+      "talk went round"
+    ],
+    "english_explanations": [
+      "news travelled among people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "消息传开",
+        "english": "the news was passed from person to person",
+        "example": "So the moment word spread that the Fourth Prince was recruiting a militia, Fanna hurried over at once."
+      }
+    ]
+  },
+  {
+    "word": [
+      "might well"
+    ],
+    "english_synonyms": [
+      "very likely",
+      "could easily"
+    ],
+    "english_explanations": [
+      "very likely to be or happen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "很可能；完全可能",
+        "english": "almost certainly",
+        "example": "The two of you can watch how I do it first.\" * * * The unbelievable things Fanna ran into today might well outnumber everything from his previous twenty years combined."
+      }
+    ]
+  }
+]

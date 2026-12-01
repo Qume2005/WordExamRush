@@ -1,0 +1,2809 @@
+[
+  {
+    "word": [
+      "ache"
+    ],
+    "phonetic": "/eɪk/",
+    "english_synonyms": [
+      "long",
+      "yearn",
+      "hurt"
+    ],
+    "english_explanations": [
+      "to want something very much; to suffer a steady pain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "渴望；疼痛",
+        "english": "to want something very much; to have a continuous pain",
+        "example": "Fanna ached to turn and see which way the beast would strike, but Iron Axe's drilled warning held him: the moment your attention is pulled behind you, what stands in front becomes the deadliest ground."
+      }
+    ]
+  },
+  {
+    "word": [
+      "alarm"
+    ],
+    "phonetic": "/əˈlɑːm/",
+    "english_synonyms": [
+      "warning signal",
+      "alert",
+      "siren"
+    ],
+    "english_explanations": [
+      "a signal or call showing that danger is near"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "警报",
+        "english": "a signal or call showing that danger is near",
+        "example": "The alarm for full assembly sounded only when the patrol could not handle what it faced."
+      }
+    ],
+    "roots": [
+      {
+        "root": "al",
+        "meaning": "朝；向（ad 的变体）"
+      },
+      {
+        "root": "arm",
+        "meaning": "武器"
+      }
+    ]
+  },
+  {
+    "word": [
+      "at the ready"
+    ],
+    "english_synonyms": [
+      "poised",
+      "on standby"
+    ],
+    "english_explanations": [
+      "prepared for immediate use or action"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "准备就绪",
+        "english": "prepared for immediate use or action",
+        "example": "Fanna forced himself to look composed and held his stance, spear at the ready."
+      }
+    ]
+  },
+  {
+    "word": [
+      "atop"
+    ],
+    "phonetic": "/əˈtɒp/",
+    "english_synonyms": [
+      "on top of",
+      "upon"
+    ],
+    "english_explanations": [
+      "on or at the highest part of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "在…顶上",
+        "english": "on or at the highest part of something",
+        "example": "Fanna would swear ten oxen stacked one atop another would not equal the thing in front of him."
+      }
+    ],
+    "roots": [
+      {
+        "root": "a",
+        "meaning": "在；于"
+      },
+      {
+        "root": "top",
+        "meaning": "顶；顶端"
+      }
+    ]
+  },
+  {
+    "word": [
+      "band together"
+    ],
+    "english_synonyms": [
+      "unite",
+      "team up"
+    ],
+    "english_explanations": [
+      "to form a group for a shared purpose"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "联合起来，抱团",
+        "english": "to form a group for a shared purpose",
+        "example": "But these beasts are not one kind, so they ought not to band together."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bare"
+    ],
+    "phonetic": "/beə/",
+    "english_synonyms": [
+      "expose",
+      "uncover",
+      "reveal"
+    ],
+    "english_explanations": [
+      "to uncover or show something that was hidden"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "露出，暴露",
+        "english": "to uncover or show something that was hidden",
+        "example": "It landed, rolled, and came up on its feet with its fangs bared."
+      }
+    ]
+  },
+  {
+    "word": [
+      "barely"
+    ],
+    "phonetic": "/ˈbeəli/",
+    "english_synonyms": [
+      "scarcely",
+      "hardly",
+      "only just"
+    ],
+    "english_explanations": [
+      "only by a little; almost not at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "仅仅，几乎不",
+        "english": "only by a little; almost not at all",
+        "example": "The whole fight had lasted barely an hour, and it had emptied him from head to toe."
+      }
+    ],
+    "roots": [
+      {
+        "root": "bare",
+        "meaning": "仅有的；赤裸的"
+      },
+      {
+        "root": "ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "phonetic": "/biːst/",
+    "english_synonyms": [
+      "creature",
+      "monster",
+      "brute"
+    ],
+    "english_explanations": [
+      "an animal, especially a large, dangerous or wild one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；凶猛的动物",
+        "english": "an animal, especially a large, dangerous or wild one",
+        "example": "The prince counted them off: some twenty beasts, give or take."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beaten back"
+    ],
+    "english_synonyms": [
+      "repelled",
+      "driven off"
+    ],
+    "english_explanations": [
+      "forced to withdraw by an attack or strong force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "被击退",
+        "english": "forced to withdraw by an attack or strong force",
+        "example": "One wolf was beaten back."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bellow"
+    ],
+    "phonetic": "/ˈbeləʊ/",
+    "english_synonyms": [
+      "roar",
+      "yell",
+      "bawl"
+    ],
+    "english_explanations": [
+      "to shout in a deep, loud voice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吼叫，大声喊",
+        "english": "to shout in a deep, loud voice",
+        "example": "\"Hold formation!\" the hunter bellowed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "belly"
+    ],
+    "phonetic": "/ˈbeli/",
+    "english_synonyms": [
+      "stomach",
+      "tummy",
+      "abdomen"
+    ],
+    "english_explanations": [
+      "the part of the front body below the chest"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "腹部，肚子",
+        "english": "the part of the front body below the chest",
+        "example": "My belly—!\" someone screamed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beneath"
+    ],
+    "phonetic": "/bɪˈniːθ/",
+    "english_synonyms": [
+      "under",
+      "underneath",
+      "below"
+    ],
+    "english_explanations": [
+      "in or to a lower position than something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "在…下方",
+        "english": "in or to a lower position than something",
+        "example": "Since the Months of Demons began, watching the hunter squads pick off stray beasts one by one beneath the wall had eased his fear; he had thought himself a brave man already seasoned by many battles."
+      }
+    ],
+    "roots": [
+      {
+        "root": "be",
+        "meaning": "在；于"
+      },
+      {
+        "root": "neath",
+        "meaning": "下面"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bind"
+    ],
+    "phonetic": "/baɪnd/",
+    "english_synonyms": [
+      "tie",
+      "wrap",
+      "fasten"
+    ],
+    "english_explanations": [
+      "to tie or hold a thing firmly with rope or cloth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "捆绑；包扎",
+        "english": "to tie or hold a thing firmly with rope or cloth",
+        "example": "\"Save me…\" \"Damn it, someone bring a cloth to bind it!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "bristle"
+    ],
+    "phonetic": "/ˈbrɪsl/",
+    "english_synonyms": [
+      "stiff hairs",
+      "coarse hair"
+    ],
+    "english_explanations": [
+      "short stiff hairs growing on an animal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "鬃毛，硬毛",
+        "english": "short stiff hairs growing on an animal",
+        "example": "Leading them came a bull-kind, two black horns on its skull thick as his own arm, the bristle along its spine hanging over its body like a cloak, hiding it end to end."
+      }
+    ]
+  },
+  {
+    "word": [
+      "brow"
+    ],
+    "phonetic": "/braʊ/",
+    "english_synonyms": [
+      "forehead",
+      "temple"
+    ],
+    "english_explanations": [
+      "the part of the face above the eyes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "眉；额头",
+        "english": "the upper part of the face just above the eyes",
+        "example": "Unfortunately for it, Iron Axe's muzzle was already pressed to its brow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "burst"
+    ],
+    "phonetic": "/bɜːst/",
+    "english_synonyms": [
+      "explode",
+      "crack open",
+      "shatter"
+    ],
+    "english_explanations": [
+      "to break open suddenly and violently"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "爆裂；炸开",
+        "english": "to break open suddenly and violently",
+        "example": "It slammed headlong into the wall just as it was, its skull bursting apart on impact, black blood spattering the stones."
+      }
+    ]
+  },
+  {
+    "word": [
+      "carry out"
+    ],
+    "english_synonyms": [
+      "perform",
+      "execute",
+      "fulfil"
+    ],
+    "english_explanations": [
+      "to do or complete a duty, order or plan"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "执行，落实",
+        "english": "to do or complete a duty, order or plan",
+        "example": "A militiaman's first duty was to carry out orders and regulations."
+      }
+    ]
+  },
+  {
+    "word": [
+      "chaos"
+    ],
+    "phonetic": "/ˈkeɪɒs/",
+    "english_synonyms": [
+      "disorder",
+      "confusion",
+      "mayhem"
+    ],
+    "english_explanations": [
+      "a state of complete disorder where nothing is controlled"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "混乱，无序",
+        "english": "a state of complete disorder where nothing is controlled",
+        "example": "The wall-top was in chaos."
+      }
+    ]
+  },
+  {
+    "word": [
+      "clamp"
+    ],
+    "phonetic": "/klæmp/",
+    "english_synonyms": [
+      "grip",
+      "press",
+      "pin"
+    ],
+    "english_explanations": [
+      "to press or hold something firmly so it cannot move"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "夹紧，钳住",
+        "english": "to press or hold something firmly so it cannot move",
+        "example": "Out the corner of his eye, Fanna saw a militiaman slumped against the parapet, hands clamped over his belly, both soaked with blood."
+      }
+    ]
+  },
+  {
+    "word": [
+      "claw"
+    ],
+    "phonetic": "/klɔː/",
+    "english_synonyms": [
+      "talon",
+      "nail of an animal"
+    ],
+    "english_explanations": [
+      "a sharp curved nail on the foot of an animal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "爪，脚爪",
+        "english": "a sharp curved nail on the foot of an animal",
+        "example": "\"The wolf's claws caught him when it sprang!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "cloak"
+    ],
+    "phonetic": "/kləʊk/",
+    "english_synonyms": [
+      "cape",
+      "mantle",
+      "shawl"
+    ],
+    "english_explanations": [
+      "a loose outer garment hung from the shoulders"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "斗篷，披风",
+        "english": "a loose outer garment hung from the shoulders",
+        "example": "Leading them came a bull-kind, two black horns on its skull thick as his own arm, the bristle along its spine hanging over its body like a cloak, hiding it end to end."
+      }
+    ]
+  },
+  {
+    "word": [
+      "colossus"
+    ],
+    "phonetic": "/kəˈlɒsəs/",
+    "english_synonyms": [
+      "giant",
+      "mammoth thing"
+    ],
+    "english_explanations": [
+      "something enormous in size, like a giant statue"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "巨物，庞然大物",
+        "english": "something enormous in size, like a giant statue",
+        "example": "It was still a long way off, yet even as a silhouette it could only be a colossus."
+      }
+    ]
+  },
+  {
+    "word": [
+      "combined"
+    ],
+    "phonetic": "/kəmˈbaɪnd/",
+    "english_synonyms": [
+      "joint",
+      "united",
+      "collective"
+    ],
+    "english_explanations": [
+      "formed or acting together with another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "联合的，共同的",
+        "english": "formed or acting together with another",
+        "example": "The combined thrust worked far worse than in drill: the rank's spears went out one after another instead of together, some men stabbing the instant the wolves leapt, others still rooted half a shout later."
+      }
+    ]
+  },
+  {
+    "word": [
+      "composed"
+    ],
+    "phonetic": "/kəmˈpəʊzd/",
+    "english_synonyms": [
+      "calm",
+      "self-possessed",
+      "unruffled"
+    ],
+    "english_explanations": [
+      "showing no anxiety; keeping control of yourself"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "镇定的，沉着的",
+        "english": "showing no anxiety; keeping control of yourself",
+        "example": "Fanna forced himself to look composed and held his stance, spear at the ready."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crossbow"
+    ],
+    "phonetic": "/ˈkrɒsbəʊ/",
+    "english_synonyms": [
+      "bow gun",
+      "medieval ranged weapon"
+    ],
+    "english_explanations": [
+      "a medieval weapon shaped like a bow fixed flat on a stock, shooting short bolts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弩",
+        "english": "a medieval weapon shaped like a bow fixed flat on a stock, shooting short bolts",
+        "example": "Luckily the next beasts to reach the wall were all boar-kind: thick-hided as they were, at this range the hunters' hand crossbows turned the whole lot of them into pincushions."
+      }
+    ],
+    "roots": [
+      {
+        "root": "cross",
+        "meaning": "十字"
+      },
+      {
+        "root": "bow",
+        "meaning": "弓"
+      }
+    ]
+  },
+  {
+    "word": [
+      "damp"
+    ],
+    "phonetic": "/dæmp/",
+    "english_synonyms": [
+      "moist",
+      "humid",
+      "slightly wet"
+    ],
+    "english_explanations": [
+      "slightly wet, often in an unpleasant way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "潮湿的",
+        "english": "slightly wet, often in an unpleasant way",
+        "example": "Fanna's palms had gone damp, and the spear shaft was slipping in his grip."
+      }
+    ]
+  },
+  {
+    "word": [
+      "deadly"
+    ],
+    "phonetic": "/ˈdedli/",
+    "english_synonyms": [
+      "lethal",
+      "fatal"
+    ],
+    "english_explanations": [
+      "able to cause death"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "致命的",
+        "english": "able to cause death",
+        "example": "Fanna ached to turn and see which way the beast would strike, but Iron Axe's drilled warning held him: the moment your attention is pulled behind you, what stands in front becomes the deadliest ground."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dead",
+        "meaning": "死"
+      },
+      {
+        "root": "ly",
+        "meaning": "…的，形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "degradation"
+    ],
+    "phonetic": "/ˌdeɡrəˈdeɪʃən/",
+    "english_synonyms": [
+      "deterioration",
+      "decline",
+      "downgrade"
+    ],
+    "english_explanations": [
+      "the process of becoming worse in quality or condition"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "退化；堕落",
+        "english": "the process of becoming worse in quality or condition",
+        "example": "Degradation had raised the beast's strength and hide both; a blow like that would do it no great harm."
+      }
+    ],
+    "roots": [
+      {
+        "root": "de",
+        "meaning": "向下"
+      },
+      {
+        "root": "grad",
+        "meaning": "走；级"
+      },
+      {
+        "root": "ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": [
+      "fiendish",
+      "devilish"
+    ],
+    "english_explanations": [
+      "like a devil; evil and terrifying"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的，凶残的",
+        "english": "like a devil; evil and terrifying",
+        "example": "He had lived in the Western Region more than ten years, and what he had heard most were tales of the demonic beasts' savagery."
+      }
+    ],
+    "roots": [
+      {
+        "root": "demon",
+        "meaning": "恶魔"
+      },
+      {
+        "root": "ic",
+        "meaning": "…的，形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic beast"
+    ],
+    "english_synonyms": [
+      "monster",
+      "mutated animal"
+    ],
+    "english_explanations": [
+      "an animal transformed into a monster that hunts by hunger alone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "魔兽",
+        "english": "an animal transformed into a monster that hunts by hunger alone",
+        "example": "A demonic beast was an animal remade, and it kept most of an animal's habits, with its hunger to prey far stronger."
+      }
+    ]
+  },
+  {
+    "word": [
+      "deputy"
+    ],
+    "phonetic": "/ˈdepjuti/",
+    "english_synonyms": [
+      "second-in-command",
+      "proxy",
+      "lieutenant"
+    ],
+    "english_explanations": [
+      "a person chosen to act for a superior"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "副手，代理人",
+        "english": "a person chosen to act in place of a superior",
+        "example": "He had been picked by His Highness himself as deputy of the spear squad."
+      }
+    ]
+  },
+  {
+    "word": [
+      "discourse"
+    ],
+    "phonetic": "/ˈdɪskɔːs/",
+    "english_synonyms": [
+      "lecture",
+      "treatise",
+      "disquisition"
+    ],
+    "english_explanations": [
+      "a long and serious talk or written treatment of a subject"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "论述，长篇讲话",
+        "english": "a long and serious talk or written treatment of a subject",
+        "example": "Assembly Roland was warming to a long discourse on how to build a proper market when a horn's drone rose from far off!"
+      }
+    ]
+  },
+  {
+    "word": [
+      "drill"
+    ],
+    "phonetic": "/drɪl/",
+    "english_synonyms": [
+      "practice",
+      "exercise",
+      "training"
+    ],
+    "english_explanations": [
+      "training by repeating a movement or order again and again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "操练，训练",
+        "english": "training by repeating a movement or order again and again",
+        "example": "\"Has everyone forgotten what the drills taught for a wounded man? Do it by the regulations!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "drone"
+    ],
+    "phonetic": "/drəʊn/",
+    "english_synonyms": [
+      "hum",
+      "buzz",
+      "monotone"
+    ],
+    "english_explanations": [
+      "a continuous low sound that does not change"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "嗡嗡声，低鸣",
+        "english": "a continuous low sound that does not change",
+        "example": "Assembly Roland was warming to a long discourse on how to build a proper market when a horn's drone rose from far off!"
+      }
+    ]
+  },
+  {
+    "word": [
+      "dull"
+    ],
+    "phonetic": "/dʌl/",
+    "english_synonyms": [
+      "sluggish",
+      "slow-witted",
+      "dim"
+    ],
+    "english_explanations": [
+      "slow to think or feel; not sharp"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "迟钝的",
+        "english": "slow to think or feel; not sharp",
+        "example": "In a sense, a demonic beast was duller than the beast it had been, for the frenzy in it had burned away even the instinct to seek gain and shun harm."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ease"
+    ],
+    "phonetic": "/iːz/",
+    "english_synonyms": [
+      "lessen",
+      "relieve",
+      "soothe"
+    ],
+    "english_explanations": [
+      "to make a pain or worry less strong"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "减轻，缓和",
+        "english": "to make a pain or worry less strong",
+        "example": "Since the Months of Demons began, watching the hunter squads pick off stray beasts one by one beneath the wall had eased his fear; he had thought himself a brave man already seasoned by many battles."
+      }
+    ]
+  },
+  {
+    "word": [
+      "falchions"
+    ],
+    "phonetic": "/ˈfɔːltʃənz/",
+    "english_synonyms": [
+      "curved swords",
+      "heavy blades"
+    ],
+    "english_explanations": [
+      "broad, curved swords with a short point, used in the Middle Ages"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弯刀，军刀",
+        "english": "broad, curved swords with a short point, used in the Middle Ages",
+        "example": "The wolves had not yet landed when the hunters' falchions were out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fancy"
+    ],
+    "phonetic": "/ˈfænsi/",
+    "english_synonyms": [
+      "imagine",
+      "suppose",
+      "believe"
+    ],
+    "english_explanations": [
+      "to think or imagine something without being certain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "以为，猜想",
+        "english": "to think or imagine something without being certain",
+        "example": "At thirty feet from the wall, Fanna fancied he could feel the ground trembling."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fang"
+    ],
+    "phonetic": "/fæŋ/",
+    "english_synonyms": [
+      "tusk",
+      "sharp pointed tooth"
+    ],
+    "english_explanations": [
+      "a long sharp tooth of an animal used to bite"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "尖牙，毒牙",
+        "english": "a long sharp tooth of an animal used to bite",
+        "example": "It landed, rolled, and came up on its feet with its fangs bared."
+      }
+    ]
+  },
+  {
+    "word": [
+      "formation"
+    ],
+    "phonetic": "/fɔːˈmeɪʃən/",
+    "english_synonyms": [
+      "array",
+      "battle order",
+      "lineup"
+    ],
+    "english_explanations": [
+      "an arrangement of soldiers or things in a fixed shape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "队形；编队",
+        "english": "an arrangement of soldiers or things in a fixed shape",
+        "example": "\"Hold formation!\" the hunter bellowed."
+      }
+    ],
+    "roots": [
+      {
+        "root": "form",
+        "meaning": "形状；形成"
+      },
+      {
+        "root": "ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "frenzy"
+    ],
+    "phonetic": "/ˈfrenzi/",
+    "english_synonyms": [
+      "mania",
+      "wild agitation"
+    ],
+    "english_explanations": [
+      "a state of uncontrolled wild activity or emotion"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "狂乱，疯狂",
+        "english": "a state of uncontrolled wild activity or emotion",
+        "example": "In a sense, a demonic beast was duller than the beast it had been, for the frenzy in it had burned away even the instinct to seek gain and shun harm."
+      }
+    ]
+  },
+  {
+    "word": [
+      "funnel"
+    ],
+    "phonetic": "/ˈfʌnl/",
+    "english_synonyms": [
+      "channel",
+      "direct",
+      "concentrate"
+    ],
+    "english_explanations": [
+      "to move things so they pass through a narrow space or toward one place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "汇集，引导",
+        "english": "to move things so they pass through a narrow space or toward one place",
+        "example": "They were still being herded along by the obstacles and traps Iron Axe had laid out, funneled toward the ground front and center of the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "give or take"
+    ],
+    "english_synonyms": [
+      "approximately",
+      "more or less"
+    ],
+    "english_explanations": [
+      "used after an amount to show it is not exact"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "左右，上下（误差）",
+        "english": "used after an amount to show it is not exact",
+        "example": "The prince counted them off: some twenty beasts, give or take."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gone to waste"
+    ],
+    "english_synonyms": [
+      "be squandered",
+      "sit unused"
+    ],
+    "english_explanations": [
+      "to be spoiled or unused instead of being used well"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "被浪费掉",
+        "english": "to be spoiled or unused instead of being used well",
+        "example": "Roland took some comfort in the sight — all those eggs had not gone to waste after all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grasp"
+    ],
+    "phonetic": "/ɡrɑːsp/",
+    "english_synonyms": [
+      "understand",
+      "comprehend",
+      "appreciate"
+    ],
+    "english_explanations": [
+      "to succeed in understanding something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "理解，领会",
+        "english": "to succeed in understanding something",
+        "example": "But that was no proof they had suddenly grown wise enough to grasp the value of a pack."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grip"
+    ],
+    "phonetic": "/ɡrɪp/",
+    "english_synonyms": [
+      "hold",
+      "clutch",
+      "grasp"
+    ],
+    "english_explanations": [
+      "a very firm hold with the hand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "紧握，抓牢",
+        "english": "a very firm hold with the hand",
+        "example": "Fanna's palms had gone damp, and the spear shaft was slipping in his grip."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gut"
+    ],
+    "phonetic": "/ɡʌt/",
+    "english_synonyms": [
+      "intestines",
+      "bowels",
+      "innards"
+    ],
+    "english_explanations": [
+      "the long tubes inside the body through which food passes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "内脏，肠子",
+        "english": "the long tubes inside the body through which food passes",
+        "example": "\"His guts are coming out.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "handful"
+    ],
+    "phonetic": "/ˈhændfʊl/",
+    "english_synonyms": [
+      "sprinkling",
+      "small number"
+    ],
+    "english_explanations": [
+      "an amount that fits in one hand; a very small number"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一把；少数",
+        "english": "an amount that fits in one hand; a very small number",
+        "example": "This wave had looked numerous, but only a handful had ever posed a threat to the men on top."
+      }
+    ],
+    "roots": [
+      {
+        "root": "hand",
+        "meaning": "手"
+      },
+      {
+        "root": "ful",
+        "meaning": "充满…的（full 的变体）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "headlong"
+    ],
+    "phonetic": "/ˈhedlɒŋ/",
+    "english_synonyms": [
+      "headfirst",
+      "recklessly"
+    ],
+    "english_explanations": [
+      "with the head first; moving without stopping to think"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "头向前地；猛冲地",
+        "english": "with the head first; moving fast without stopping",
+        "example": "It slammed headlong into the wall just as it was, its skull bursting apart on impact, black blood spattering the stones."
+      }
+    ],
+    "roots": [
+      {
+        "root": "head",
+        "meaning": "头"
+      },
+      {
+        "root": "long",
+        "meaning": "向前（-ling 的变体）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "hedge"
+    ],
+    "phonetic": "/hedʒ/",
+    "english_synonyms": [
+      "barrier",
+      "fence of bushes"
+    ],
+    "english_explanations": [
+      "a row of bushes planted to form a low wall or barrier"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "树篱；（列阵而成的）屏障",
+        "english": "a row of bushes or a dense line of weapons forming a barrier",
+        "example": "By the time they reached the top of the wall, the militia was at its posts, a hedge of spears standing along the parapet."
+      }
+    ]
+  },
+  {
+    "word": [
+      "herd"
+    ],
+    "phonetic": "/hɜːd/",
+    "english_synonyms": [
+      "drive",
+      "round up"
+    ],
+    "english_explanations": [
+      "to make a group of animals move together as one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "驱赶（畜群）",
+        "english": "to make a group of animals move together as one",
+        "example": "They were still being herded along by the obstacles and traps Iron Axe had laid out, funneled toward the ground front and center of the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "His Highness"
+    ],
+    "english_synonyms": [
+      "royal title",
+      "third-person royal address"
+    ],
+    "english_explanations": [
+      "title used when speaking about a prince or princess"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（他称）",
+        "english": "title used when speaking about a prince or princess",
+        "example": "He had been picked by His Highness himself as deputy of the spear squad."
+      }
+    ]
+  },
+  {
+    "word": [
+      "horn"
+    ],
+    "phonetic": "/hɔːn/",
+    "english_synonyms": [
+      "trumpet",
+      "bugle"
+    ],
+    "english_explanations": [
+      "a curved metal instrument blown to give signals"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "号角",
+        "english": "a curved metal instrument blown to give signals",
+        "example": "Assembly Roland was warming to a long discourse on how to build a proper market when a horn's drone rose from far off!"
+      },
+      {
+        "pos": "n.",
+        "meaning": "（兽）角",
+        "english": "one of the hard pointed growths on the heads of some animals",
+        "example": "Leading them came a bull-kind, two black horns on its skull thick as his own arm, the bristle along its spine hanging over its body like a cloak, hiding it end to end."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hunger"
+    ],
+    "phonetic": "/ˈhʌŋɡə/",
+    "english_synonyms": [
+      "appetite",
+      "craving"
+    ],
+    "english_explanations": [
+      "the strong wish or need to eat; a strong desire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "饥饿；（捕食的）欲望",
+        "english": "the strong need to eat; a strong desire for something",
+        "example": "A demonic beast was an animal remade, and it kept most of an animal's habits, with its hunger to prey far stronger."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hybrid"
+    ],
+    "phonetic": "/ˈhaɪbrɪd/",
+    "english_synonyms": [
+      "crossbreed",
+      "half-breed",
+      "mixture"
+    ],
+    "english_explanations": [
+      "something formed by mixing two different kinds"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "杂交种；混合体",
+        "english": "something formed by mixing two different kinds",
+        "example": "No doubt about it: a hybrid."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in a sense"
+    ],
+    "english_synonyms": [
+      "in a way",
+      "in some respect"
+    ],
+    "english_explanations": [
+      "in one way of looking at it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "在某种意义上",
+        "english": "in one way of looking at it",
+        "example": "In a sense, a demonic beast was duller than the beast it had been, for the frenzy in it had burned away even the instinct to seek gain and shun harm."
+      }
+    ]
+  },
+  {
+    "word": [
+      "instant"
+    ],
+    "phonetic": "/ˈɪnstənt/",
+    "english_synonyms": [
+      "moment",
+      "second",
+      "flash"
+    ],
+    "english_explanations": [
+      "a very short space of time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "瞬间，顷刻",
+        "english": "a very short space of time",
+        "example": "The combined thrust worked far worse than in drill: the rank's spears went out one after another instead of together, some men stabbing the instant the wolves leapt, others still rooted half a shout later."
+      }
+    ]
+  },
+  {
+    "word": [
+      "instinct"
+    ],
+    "phonetic": "/ˈɪnstɪŋkt/",
+    "english_synonyms": [
+      "intuition",
+      "impulse",
+      "natural urge"
+    ],
+    "english_explanations": [
+      "a natural tendency to act without thinking"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "本能，天性",
+        "english": "a natural tendency to act without thinking",
+        "example": "The hunter's roar hit his ears and Fanna's spear shot out on instinct — though the wolf had not jumped at his section."
+      }
+    ],
+    "roots": [
+      {
+        "root": "in",
+        "meaning": "在内；进入"
+      },
+      {
+        "root": "stinct",
+        "meaning": "刺；驱使"
+      }
+    ]
+  },
+  {
+    "word": [
+      "laid out"
+    ],
+    "english_synonyms": [
+      "arranged",
+      "deployed"
+    ],
+    "english_explanations": [
+      "placed or arranged according to a plan"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "布置，铺设",
+        "english": "placed or arranged according to a plan",
+        "example": "They were still being herded along by the obstacles and traps Iron Axe had laid out, funneled toward the ground front and center of the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "leap"
+    ],
+    "phonetic": "/liːp/",
+    "english_synonyms": [
+      "jump",
+      "spring",
+      "vault"
+    ],
+    "english_explanations": [
+      "to jump high or a long way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "跳，跃",
+        "english": "to jump high or a long way",
+        "example": "Before Fanna could breathe out, two wolf-kind right behind were already leaping from the bull's back at the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lick"
+    ],
+    "phonetic": "/lɪk/",
+    "english_synonyms": [
+      "tongue",
+      "wet with the tongue"
+    ],
+    "english_explanations": [
+      "to pass the tongue over something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "舔",
+        "english": "to pass the tongue over something",
+        "example": "He licked his dry lips and waited for the hunter's order to thrust."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lookout"
+    ],
+    "phonetic": "/ˈlʊkaʊt/",
+    "english_synonyms": [
+      "watch",
+      "sentry duty"
+    ],
+    "english_explanations": [
+      "the act or place of watching for danger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "瞭望；守望",
+        "english": "the act or place of watching for danger",
+        "example": "Just then the hunter keeping watch on the lookout tower shouted again."
+      }
+    ],
+    "roots": [
+      {
+        "root": "look",
+        "meaning": "看"
+      },
+      {
+        "root": "out",
+        "meaning": "向外"
+      }
+    ]
+  },
+  {
+    "word": [
+      "militia"
+    ],
+    "phonetic": "/mɪˈlɪʃə/",
+    "english_synonyms": [
+      "citizen army",
+      "reserve force"
+    ],
+    "english_explanations": [
+      "a force of ordinary citizens trained to act as soldiers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "民兵",
+        "english": "a force of ordinary citizens trained to act as soldiers",
+        "example": "By the time they reached the top of the wall, the militia was at its posts, a hedge of spears standing along the parapet."
+      }
+    ]
+  },
+  {
+    "word": [
+      "militiaman"
+    ],
+    "phonetic": "/məˈlɪʃəmən/",
+    "english_synonyms": [
+      "citizen soldier",
+      "member of the militia"
+    ],
+    "english_explanations": [
+      "a man serving in a citizen army"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "民兵（一员）",
+        "english": "a man serving in a citizen army",
+        "example": "Out the corner of his eye, Fanna saw a militiaman slumped against the parapet, hands clamped over his belly, both soaked with blood."
+      }
+    ],
+    "roots": [
+      {
+        "root": "militia",
+        "meaning": "民兵组织"
+      },
+      {
+        "root": "man",
+        "meaning": "人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "musket"
+    ],
+    "phonetic": "/ˈmʌskɪt/",
+    "english_synonyms": [
+      "old firearm",
+      "muzzle-loading gun"
+    ],
+    "english_explanations": [
+      "an old long gun carried by infantry"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火枪，滑膛枪",
+        "english": "an old long gun carried by infantry",
+        "example": "Iron Axe was quicker still: two strides put him in front of the beast, and he swung his musket stock up and slammed it into the wolf's waist, sending it rolling through the air."
+      }
+    ]
+  },
+  {
+    "word": [
+      "muzzle"
+    ],
+    "phonetic": "/ˈmʌzl/",
+    "english_synonyms": [
+      "barrel opening",
+      "snout"
+    ],
+    "english_explanations": [
+      "the open end of a gun barrel; the nose and jaw of an animal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "枪口；（动物的）口鼻",
+        "english": "the open end of a gun barrel; the nose and jaw of an animal",
+        "example": "Unfortunately for it, Iron Axe's muzzle was already pressed to its brow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nail"
+    ],
+    "phonetic": "/neɪl/",
+    "english_synonyms": [
+      "fix",
+      "fasten"
+    ],
+    "english_explanations": [
+      "to fix the eyes or a thing firmly in one place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "盯住；钉牢",
+        "english": "to fix the eyes or a thing firmly in one place",
+        "example": "He nailed his eyes to the next wave coming and squeezed the spear shaft."
+      }
+    ]
+  },
+  {
+    "word": [
+      "obstacle"
+    ],
+    "phonetic": "/ˈɒbstəkl/",
+    "english_synonyms": [
+      "barrier",
+      "hurdle",
+      "hindrance"
+    ],
+    "english_explanations": [
+      "a thing that blocks the way or makes progress hard"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "障碍（物）",
+        "english": "a thing that blocks the way or makes progress hard",
+        "example": "They were still being herded along by the obstacles and traps Iron Axe had laid out, funneled toward the ground front and center of the wall."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ob",
+        "meaning": "逆；对着"
+      },
+      {
+        "root": "sta",
+        "meaning": "站立"
+      },
+      {
+        "root": "cle",
+        "meaning": "器物名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "one by one"
+    ],
+    "english_synonyms": [
+      "singly",
+      "in sequence"
+    ],
+    "english_explanations": [
+      "one at a time, in turn"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一个接一个地，逐个地",
+        "english": "one at a time, in turn",
+        "example": "Since the Months of Demons began, watching the hunter squads pick off stray beasts one by one beneath the wall had eased his fear; he had thought himself a brave man already seasoned by many battles."
+      }
+    ]
+  },
+  {
+    "word": [
+      "oxen"
+    ],
+    "phonetic": "/ˈɒksn/",
+    "english_synonyms": [
+      "draft cattle",
+      "bullocks"
+    ],
+    "english_explanations": [
+      "adult cattle used for pulling heavy loads (plural of ox)"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "牛（复数，单数 ox）",
+        "english": "adult cattle used for pulling heavy loads (plural of ox)",
+        "example": "Fanna would swear ten oxen stacked one atop another would not equal the thing in front of him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "palm"
+    ],
+    "phonetic": "/pɑːm/",
+    "english_synonyms": [
+      "inner hand",
+      "open hand"
+    ],
+    "english_explanations": [
+      "the inner flat surface of the hand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "手掌",
+        "english": "the inner flat surface of the hand",
+        "example": "Fanna's palms had gone damp, and the spear shaft was slipping in his grip."
+      }
+    ]
+  },
+  {
+    "word": [
+      "panic"
+    ],
+    "phonetic": "/ˈpænɪk/",
+    "english_synonyms": [
+      "freak out",
+      "lose one's nerve"
+    ],
+    "english_explanations": [
+      "to be suddenly gripped by wild fear and lose calm"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惊慌失措",
+        "english": "to be suddenly gripped by wild fear and lose calm",
+        "example": "\"Nobody panic!\" Roland, who until this moment had been held back by Nightingale and unable to push through, called out at the top of his voice."
+      }
+    ]
+  },
+  {
+    "word": [
+      "parapet"
+    ],
+    "phonetic": "/ˈpærəpet/",
+    "english_synonyms": [
+      "protective wall",
+      "rampart"
+    ],
+    "english_explanations": [
+      "a low wall along the edge of a raised place, for protection"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "护栏，胸墙",
+        "english": "a low wall along the edge of a raised place, for protection",
+        "example": "By the time they reached the top of the wall, the militia was at its posts, a hedge of spears standing along the parapet."
+      }
+    ],
+    "roots": [
+      {
+        "root": "para",
+        "meaning": "防御；抵挡"
+      },
+      {
+        "root": "pet",
+        "meaning": "胸（意 petto）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "patrol"
+    ],
+    "phonetic": "/pəˈtrəʊl/",
+    "english_synonyms": [
+      "sentry duty",
+      "guard round"
+    ],
+    "english_explanations": [
+      "the act of going around to watch for danger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "巡逻；巡逻队",
+        "english": "the act of going around to watch for danger",
+        "example": "The alarm for full assembly sounded only when the patrol could not handle what it faced."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pick off"
+    ],
+    "english_synonyms": [
+      "shoot down",
+      "single out"
+    ],
+    "english_explanations": [
+      "to shoot or remove targets one at a time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "逐个击落（摘除）",
+        "english": "to shoot or remove targets one at a time",
+        "example": "Since the Months of Demons began, watching the hunter squads pick off stray beasts one by one beneath the wall had eased his fear; he had thought himself a brave man already seasoned by many battles."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pincushion"
+    ],
+    "phonetic": "/ˈpɪnkʊʃən/",
+    "english_synonyms": [
+      "pin holder",
+      "pin pad"
+    ],
+    "english_explanations": [
+      "a small pad into which pins are stuck"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "针垫，针插",
+        "english": "a small pad into which pins are stuck",
+        "example": "Luckily the next beasts to reach the wall were all boar-kind: thick-hided as they were, at this range the hunters' hand crossbows turned the whole lot of them into pincushions."
+      }
+    ],
+    "roots": [
+      {
+        "root": "pin",
+        "meaning": "别针；针"
+      },
+      {
+        "root": "cushion",
+        "meaning": "垫子"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pose"
+    ],
+    "phonetic": "/pəʊz/",
+    "english_synonyms": [
+      "present",
+      "create",
+      "constitute"
+    ],
+    "english_explanations": [
+      "to cause a problem, danger or question to exist"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "造成，引起（威胁）",
+        "english": "to cause a problem, danger or question to exist",
+        "example": "This wave had looked numerous, but only a handful had ever posed a threat to the men on top."
+      }
+    ]
+  },
+  {
+    "word": [
+      "post"
+    ],
+    "phonetic": "/pəʊst/",
+    "english_synonyms": [
+      "station",
+      "position",
+      "assignment"
+    ],
+    "english_explanations": [
+      "the place where a soldier is ordered to stand duty"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "岗位，哨位",
+        "english": "the place where a soldier is ordered to stand duty",
+        "example": "Iron Axe jogged over from his post, saluted, and reported, \"Your Highness, there's something odd about this pack.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "prey"
+    ],
+    "phonetic": "/preɪ/",
+    "english_synonyms": [
+      "hunt",
+      "feed on"
+    ],
+    "english_explanations": [
+      "to hunt and kill other animals for food"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "捕食，猎杀",
+        "english": "to hunt and kill other animals for food",
+        "example": "A demonic beast was an animal remade, and it kept most of an animal's habits, with its hunger to prey far stronger."
+      }
+    ]
+  },
+  {
+    "word": [
+      "regulation"
+    ],
+    "phonetic": "/ˌreɡjuˈleɪʃən/",
+    "english_synonyms": [
+      "rule",
+      "order",
+      "directive"
+    ],
+    "english_explanations": [
+      "an official rule about how things must be done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "规章，条例",
+        "english": "an official rule about how things must be done",
+        "example": "\"Has everyone forgotten what the drills taught for a wounded man? Do it by the regulations!\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "regul",
+        "meaning": "规定；统治（reg 的派生）"
+      },
+      {
+        "root": "ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "remake"
+    ],
+    "phonetic": "/ˌriːˈmeɪk/",
+    "english_synonyms": [
+      "rebuild",
+      "reshape",
+      "transform"
+    ],
+    "english_explanations": [
+      "to make something into a new or changed form"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "重造，改造",
+        "english": "to make something into a new or changed form",
+        "example": "A demonic beast was an animal remade, and it kept most of an animal's habits, with its hunger to prey far stronger."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "再；重新"
+      },
+      {
+        "root": "make",
+        "meaning": "制作"
+      }
+    ]
+  },
+  {
+    "word": [
+      "resolve"
+    ],
+    "phonetic": "/rɪˈzɒlv/",
+    "english_synonyms": [
+      "clear",
+      "take shape",
+      "settle"
+    ],
+    "english_explanations": [
+      "to come gradually into a clear shape; to settle a doubt"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "（轮廓）变得清晰",
+        "english": "to come gradually into a clear shape; to settle a doubt",
+        "example": "The monsters drew nearer, their shapes resolving."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "再；回"
+      },
+      {
+        "root": "solve",
+        "meaning": "松开；解开"
+      }
+    ]
+  },
+  {
+    "word": [
+      "roar"
+    ],
+    "phonetic": "/rɔː/",
+    "english_synonyms": [
+      "bellow",
+      "howl"
+    ],
+    "english_explanations": [
+      "a loud deep cry or sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "吼声，咆哮",
+        "english": "a loud deep cry or sound",
+        "example": "The hunter's roar hit his ears and Fanna's spear shot out on instinct — though the wolf had not jumped at his section."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rooted"
+    ],
+    "phonetic": "/ˈruːtɪd/",
+    "english_synonyms": [
+      "frozen",
+      "immobile",
+      "fixed"
+    ],
+    "english_explanations": [
+      "unable to move, as if the feet had grown into the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "定在原地的，呆住的",
+        "english": "unable to move, as if the feet had grown into the ground",
+        "example": "The combined thrust worked far worse than in drill: the rank's spears went out one after another instead of together, some men stabbing the instant the wolves leapt, others still rooted half a shout later."
+      }
+    ],
+    "roots": [
+      {
+        "root": "root",
+        "meaning": "根；使固定"
+      },
+      {
+        "root": "ed",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "saddle"
+    ],
+    "phonetic": "/ˈsædl/",
+    "english_synonyms": [
+      "riding seat",
+      "seat on a horse"
+    ],
+    "english_explanations": [
+      "a leather seat fixed on a horse's back for the rider"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "马鞍",
+        "english": "a leather seat fixed on a horse's back for the rider",
+        "example": "The prince's guard already had horses ready; he swung into the saddle and rode for the wall with Carter and the men."
+      }
+    ]
+  },
+  {
+    "word": [
+      "salute"
+    ],
+    "phonetic": "/səˈluːt/",
+    "english_synonyms": [
+      "greet formally",
+      "hail"
+    ],
+    "english_explanations": [
+      "to show respect with a hand sign or polite word"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "敬礼，行礼",
+        "english": "to show respect with a hand sign or polite word",
+        "example": "Iron Axe jogged over from his post, saluted, and reported, \"Your Highness, there's something odd about this pack.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "savagery"
+    ],
+    "phonetic": "/ˈsævɪdʒəri/",
+    "english_synonyms": [
+      "brutality",
+      "ferocity",
+      "cruelty"
+    ],
+    "english_explanations": [
+      "extremely violent and cruel behaviour"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野蛮，凶残",
+        "english": "extremely violent and cruel behaviour",
+        "example": "He had lived in the Western Region more than ten years, and what he had heard most were tales of the demonic beasts' savagery."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scream"
+    ],
+    "phonetic": "/skriːm/",
+    "english_synonyms": [
+      "shriek",
+      "yell"
+    ],
+    "english_explanations": [
+      "to cry out in a loud high voice from fear or pain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "尖叫",
+        "english": "to cry out in a loud high voice from fear or pain",
+        "example": "My belly—!\" someone screamed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "seasoned"
+    ],
+    "phonetic": "/ˈsiːzənd/",
+    "english_synonyms": [
+      "experienced",
+      "veteran",
+      "battle-hardened"
+    ],
+    "english_explanations": [
+      "made able and wise by long experience"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "老练的，经验丰富的",
+        "english": "made able and wise by long experience",
+        "example": "Since the Months of Demons began, watching the hunter squads pick off stray beasts one by one beneath the wall had eased his fear; he had thought himself a brave man already seasoned by many battles."
+      }
+    ],
+    "roots": [
+      {
+        "root": "season",
+        "meaning": "磨练；使经风雨"
+      },
+      {
+        "root": "ed",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "seize"
+    ],
+    "phonetic": "/siːz/",
+    "english_synonyms": [
+      "grab",
+      "snatch",
+      "grasp"
+    ],
+    "english_explanations": [
+      "to take hold of a chance or thing suddenly and firmly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抓住，把握",
+        "english": "to take hold of a chance or thing suddenly and firmly",
+        "example": "Seizing a moment when no one was looking, he wiped his hands dry on his clothes."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shun"
+    ],
+    "phonetic": "/ʃʌn/",
+    "english_synonyms": [
+      "avoid",
+      "eschew",
+      "dodge"
+    ],
+    "english_explanations": [
+      "to keep away from something on purpose"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "回避，避开",
+        "english": "to keep away from something on purpose",
+        "example": "In a sense, a demonic beast was duller than the beast it had been, for the frenzy in it had burned away even the instinct to seek gain and shun harm."
+      }
+    ]
+  },
+  {
+    "word": [
+      "silhouette"
+    ],
+    "phonetic": "/ˌsɪluˈet/",
+    "english_synonyms": [
+      "outline",
+      "profile",
+      "shape"
+    ],
+    "english_explanations": [
+      "a dark shape seen against a lighter background"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "剪影，轮廓",
+        "english": "a dark shape seen against a lighter background",
+        "example": "It was still a long way off, yet even as a silhouette it could only be a colossus."
+      }
+    ]
+  },
+  {
+    "word": [
+      "skull"
+    ],
+    "phonetic": "/skʌl/",
+    "english_synonyms": [
+      "cranium",
+      "head bone"
+    ],
+    "english_explanations": [
+      "the bone frame of the head that holds the brain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "头骨，颅骨",
+        "english": "the bone frame of the head that holds the brain",
+        "example": "A single shot— Its skull flew clean off; the headless body staggered back two steps, twitched, and went down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "slam"
+    ],
+    "phonetic": "/slæm/",
+    "english_synonyms": [
+      "smash",
+      "ram",
+      "bang"
+    ],
+    "english_explanations": [
+      "to hit something with great force and a loud noise"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛撞；猛击",
+        "english": "to hit something with great force and a loud noise",
+        "example": "Iron Axe was quicker still: two strides put him in front of the beast, and he swung his musket stock up and slammed it into the wolf's waist, sending it rolling through the air."
+      }
+    ]
+  },
+  {
+    "word": [
+      "slip"
+    ],
+    "phonetic": "/slɪp/",
+    "english_synonyms": [
+      "slide",
+      "glide",
+      "skid"
+    ],
+    "english_explanations": [
+      "to slide by accident, or to move quietly past"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "滑落；溜过",
+        "english": "to slide by accident, or to move quietly past",
+        "example": "The other slipped through a gap in the hedge of spears and landed on the wall-top."
+      }
+    ]
+  },
+  {
+    "word": [
+      "slump"
+    ],
+    "phonetic": "/slʌmp/",
+    "english_synonyms": [
+      "collapse",
+      "flop",
+      "crumple"
+    ],
+    "english_explanations": [
+      "to fall or sit down heavily, limply"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "瘫倒，颓然倒下",
+        "english": "to fall or sit down heavily, limply",
+        "example": "Out the corner of his eye, Fanna saw a militiaman slumped against the parapet, hands clamped over his belly, both soaked with blood."
+      }
+    ]
+  },
+  {
+    "word": [
+      "soak"
+    ],
+    "phonetic": "/səʊk/",
+    "english_synonyms": [
+      "drench",
+      "saturate",
+      "sop"
+    ],
+    "english_explanations": [
+      "to make something completely wet by liquid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "浸湿，浸透",
+        "english": "to make something completely wet by liquid",
+        "example": "Out the corner of his eye, Fanna saw a militiaman slumped against the parapet, hands clamped over his belly, both soaked with blood."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spatter"
+    ],
+    "phonetic": "/ˈspætə/",
+    "english_synonyms": [
+      "splash",
+      "spray"
+    ],
+    "english_explanations": [
+      "to scatter liquid or blood in small drops"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "溅，洒",
+        "english": "to scatter liquid or blood in small drops",
+        "example": "It slammed headlong into the wall just as it was, its skull bursting apart on impact, black blood spattering the stones."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spear"
+    ],
+    "phonetic": "/spɪə/",
+    "english_synonyms": [
+      "lance",
+      "pike",
+      "javelin"
+    ],
+    "english_explanations": [
+      "a weapon with a long shaft and a pointed head"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "长矛，梭镖",
+        "english": "a weapon with a long shaft and a pointed head",
+        "example": "He had been picked by His Highness himself as deputy of the spear squad."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spine"
+    ],
+    "phonetic": "/spaɪn/",
+    "english_synonyms": [
+      "backbone",
+      "vertebral column"
+    ],
+    "english_explanations": [
+      "the row of bones down the middle of the back"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "脊柱，脊椎",
+        "english": "the row of bones down the middle of the back",
+        "example": "Leading them came a bull-kind, two black horns on its skull thick as his own arm, the bristle along its spine hanging over its body like a cloak, hiding it end to end."
+      }
+    ]
+  },
+  {
+    "word": [
+      "squad"
+    ],
+    "phonetic": "/skwɒd/",
+    "english_synonyms": [
+      "unit",
+      "team",
+      "detachment"
+    ],
+    "english_explanations": [
+      "a small group of soldiers or workers acting together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "班，小队",
+        "english": "a small group of soldiers or workers acting together",
+        "example": "The hunter squad's experience ran far deeper than the spear squad's."
+      }
+    ]
+  },
+  {
+    "word": [
+      "squadmates"
+    ],
+    "english_synonyms": [
+      "comrades",
+      "teammates"
+    ],
+    "english_explanations": [
+      "fellow members of the same small unit"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "同班队友，战友",
+        "english": "fellow members of the same small unit",
+        "example": "He named two of his squadmates."
+      }
+    ],
+    "roots": [
+      {
+        "root": "squad",
+        "meaning": "班；小队"
+      },
+      {
+        "root": "mate",
+        "meaning": "伙伴"
+      },
+      {
+        "root": "s",
+        "meaning": "复数后缀"
+      }
+    ],
+    "phonetic": "/ˈskwɒdmeɪts/"
+  },
+  {
+    "word": [
+      "squeeze"
+    ],
+    "phonetic": "/skwiːz/",
+    "english_synonyms": [
+      "clutch",
+      "compress",
+      "press"
+    ],
+    "english_explanations": [
+      "to press a thing firmly from opposite sides"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "挤，捏",
+        "english": "to press a thing firmly from opposite sides",
+        "example": "He nailed his eyes to the next wave coming and squeezed the spear shaft."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stab"
+    ],
+    "phonetic": "/stæb/",
+    "english_synonyms": [
+      "knife",
+      "pierce",
+      "skewer"
+    ],
+    "english_explanations": [
+      "to wound with a sharp pointed weapon"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "刺，戳",
+        "english": "to wound with a sharp pointed weapon",
+        "example": "The combined thrust worked far worse than in drill: the rank's spears went out one after another instead of together, some men stabbing the instant the wolves leapt, others still rooted half a shout later."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stack"
+    ],
+    "phonetic": "/stæk/",
+    "english_synonyms": [
+      "pile",
+      "heap"
+    ],
+    "english_explanations": [
+      "to arrange things one on top of another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "堆叠，堆起",
+        "english": "to arrange things one on top of another",
+        "example": "Fanna would swear ten oxen stacked one atop another would not equal the thing in front of him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stagger"
+    ],
+    "phonetic": "/ˈstæɡə/",
+    "english_synonyms": [
+      "totter",
+      "lurch",
+      "reel"
+    ],
+    "english_explanations": [
+      "to walk or stand unsteadily, as if about to fall"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "踉跄，蹒跚",
+        "english": "to walk or stand unsteadily, as if about to fall",
+        "example": "A single shot— Its skull flew clean off; the headless body staggered back two steps, twitched, and went down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stance"
+    ],
+    "phonetic": "/stæns/",
+    "english_synonyms": [
+      "posture",
+      "bearing",
+      "position"
+    ],
+    "english_explanations": [
+      "the way a person stands, or a settled attitude"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "站姿；姿态",
+        "english": "the way a person stands, or a settled attitude",
+        "example": "Fanna forced himself to look composed and held his stance, spear at the ready."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stock"
+    ],
+    "phonetic": "/stɒk/",
+    "english_synonyms": [
+      "butt",
+      "grip of a gun"
+    ],
+    "english_explanations": [
+      "the wooden part of a gun held against the shoulder"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "枪托，柄部",
+        "english": "the wooden part of a gun held against the shoulder",
+        "example": "Iron Axe was quicker still: two strides put him in front of the beast, and he swung his musket stock up and slammed it into the wolf's waist, sending it rolling through the air."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stray"
+    ],
+    "phonetic": "/streɪ/",
+    "english_synonyms": [
+      "lost",
+      "wandering",
+      "separated"
+    ],
+    "english_explanations": [
+      "away from the right place or group"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "走失的，离群的",
+        "english": "away from the right place or group",
+        "example": "Since the Months of Demons began, watching the hunter squads pick off stray beasts one by one beneath the wall had eased his fear; he had thought himself a brave man already seasoned by many battles."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stretch"
+    ],
+    "phonetic": "/stretʃ/",
+    "english_synonyms": [
+      "expanse",
+      "span",
+      "section"
+    ],
+    "english_explanations": [
+      "a continuous area or length of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一段，一片",
+        "english": "a continuous area or length of something",
+        "example": "He remembered his duty: as deputy of this stretch of the defense, he was the one to organize rescue when a man fell."
+      }
+    ]
+  },
+  {
+    "word": [
+      "swing"
+    ],
+    "phonetic": "/swɪŋ/",
+    "english_synonyms": [
+      "sway",
+      "vault",
+      "whirl"
+    ],
+    "english_explanations": [
+      "to move with a curved path, or to lift oneself with one sweep"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摆动；纵身跃上",
+        "english": "to move with a curved path, or to lift oneself with one sweep",
+        "example": "The prince's guard already had horses ready; he swung into the saddle and rode for the wall with Carter and the men."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thrust"
+    ],
+    "phonetic": "/θrʌst/",
+    "english_synonyms": [
+      "jab",
+      "pierce",
+      "shove"
+    ],
+    "english_explanations": [
+      "to push a pointed thing suddenly and forcefully"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛刺，戳",
+        "english": "to push a pointed thing suddenly and forcefully",
+        "example": "He licked his dry lips and waited for the hunter's order to thrust."
+      }
+    ]
+  },
+  {
+    "word": [
+      "trap"
+    ],
+    "phonetic": "/træp/",
+    "english_synonyms": [
+      "snare",
+      "pitfall"
+    ],
+    "english_explanations": [
+      "a device for catching animals or people unaware"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "陷阱；圈套",
+        "english": "a device for catching animals or people unaware",
+        "example": "They were still being herded along by the obstacles and traps Iron Axe had laid out, funneled toward the ground front and center of the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tremble"
+    ],
+    "phonetic": "/ˈtrembl/",
+    "english_synonyms": [
+      "shake",
+      "shiver",
+      "quiver"
+    ],
+    "english_explanations": [
+      "to shake with small quick movements from fear or cold"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "颤抖，发抖",
+        "english": "to shake with small quick movements from fear or cold",
+        "example": "At thirty feet from the wall, Fanna fancied he could feel the ground trembling."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tremendous"
+    ],
+    "phonetic": "/trəˈmendəs/",
+    "english_synonyms": [
+      "enormous",
+      "massive",
+      "immense"
+    ],
+    "english_explanations": [
+      "very great in size, force or degree"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "巨大的，极大的",
+        "english": "very great in size, force or degree",
+        "example": "Then a tremendous crash."
+      }
+    ]
+  },
+  {
+    "word": [
+      "twitch"
+    ],
+    "phonetic": "/twɪtʃ/",
+    "english_synonyms": [
+      "jerk",
+      "flinch"
+    ],
+    "english_explanations": [
+      "to make a small sudden movement of the body"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抽搐，痉挛",
+        "english": "to make a small sudden movement of the body",
+        "example": "A single shot— Its skull flew clean off; the headless body staggered back two steps, twitched, and went down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "waist"
+    ],
+    "phonetic": "/weɪst/",
+    "english_synonyms": [
+      "midriff",
+      "middle"
+    ],
+    "english_explanations": [
+      "the narrow middle part of the body between chest and hips"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "腰，腰部",
+        "english": "the narrow middle part of the body between chest and hips",
+        "example": "Iron Axe was quicker still: two strides put him in front of the beast, and he swung his musket stock up and slammed it into the wolf's waist, sending it rolling through the air."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wounded"
+    ],
+    "phonetic": "/ˈwuːndɪd/",
+    "english_synonyms": [
+      "injured",
+      "hurt",
+      "bleeding"
+    ],
+    "english_explanations": [
+      "injured by a weapon or in an attack"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "负伤的，受了伤的",
+        "english": "injured by a weapon or in an attack",
+        "example": "\"Has everyone forgotten what the drills taught for a wounded man? Do it by the regulations!\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "wound",
+        "meaning": "使受伤"
+      },
+      {
+        "root": "ed",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [
+      "direct royal address",
+      "formal address to a prince"
+    ],
+    "english_explanations": [
+      "respectful form of address used when speaking to a prince or princess"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（当面称呼）",
+        "english": "respectful form of address used when speaking to a prince or princess",
+        "example": "Iron Axe jogged over from his post, saluted, and reported, \"Your Highness, there's something odd about this pack.\""
+      }
+    ]
+  }
+]

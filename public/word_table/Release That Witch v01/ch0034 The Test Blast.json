@@ -1,0 +1,3323 @@
+[
+  {
+    "word": [
+      "visible"
+    ],
+    "english_synonyms": [
+      "noticeable",
+      "apparent"
+    ],
+    "english_explanations": [
+      "able to be seen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "可见的，看得见的",
+        "english": "able to be seen",
+        "example": "No visible wound showed on them, but Roland knew they had been killed by the blast's shockwave."
+      }
+    ],
+    "phonetic": "/ˈvɪzəbl/",
+    "roots": [
+      {
+        "root": "vis",
+        "meaning": "看"
+      },
+      {
+        "root": "-ible",
+        "meaning": "可…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pace"
+    ],
+    "english_synonyms": [
+      "step",
+      "stride"
+    ],
+    "english_explanations": [
+      "a single step, or the distance covered in one step"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一步（的距离）；步伐",
+        "english": "a single step, or the distance covered in one step",
+        "example": "Put them five, ten, fifteen, and thirty paces from the center point."
+      }
+    ],
+    "phonetic": "/peɪs/"
+  },
+  {
+    "word": [
+      "achievement"
+    ],
+    "english_synonyms": [
+      "accomplishment",
+      "feat"
+    ],
+    "english_explanations": [
+      "something done successfully with effort or skill"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "成就，成绩",
+        "english": "something done successfully with effort or skill",
+        "example": "An alchemist, on this one achievement alone, would stand far above the astrologers."
+      }
+    ],
+    "phonetic": "/əˈtʃiːvmənt/",
+    "roots": [
+      {
+        "root": "achieve",
+        "meaning": "达到，完成"
+      },
+      {
+        "root": "-ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stretch"
+    ],
+    "english_synonyms": [
+      "expanse",
+      "tract"
+    ],
+    "english_explanations": [
+      "an area or piece of land of some length"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一片（区域），一段",
+        "english": "an area or piece of land of some length",
+        "example": "About two li west of the wall, in the open ground between the Misty Forest and the Impassable Mountain Range, lay the stretch he had marked out for the test blast."
+      }
+    ],
+    "phonetic": "/stretʃ/"
+  },
+  {
+    "word": [
+      "leather"
+    ],
+    "english_synonyms": [
+      "treated animal hide"
+    ],
+    "english_explanations": [
+      "material made from animal skin"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "皮革",
+        "english": "material made from animal skin",
+        "example": "Then he drew out the leather pouch of ground powder, began sprinkling it from the tear, and backed away as he sprinkled."
+      }
+    ],
+    "phonetic": "/ˈleðə/"
+  },
+  {
+    "word": [
+      "tear"
+    ],
+    "english_synonyms": [
+      "rip"
+    ],
+    "english_explanations": [
+      "a hole or line made where something has been ripped"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "裂口；裂缝",
+        "english": "a hole or line made where something has been ripped",
+        "example": "Then he drew out the leather pouch of ground powder, began sprinkling it from the tear, and backed away as he sprinkled."
+      }
+    ],
+    "phonetic": "/teə/"
+  },
+  {
+    "word": [
+      "ease"
+    ],
+    "english_synonyms": [
+      "relieve",
+      "lessen"
+    ],
+    "english_explanations": [
+      "to make something less severe or intense"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "减轻，缓解",
+        "english": "to make something less severe or intense",
+        "example": "If the demonic beasts' wits were close to a wild animal's, perhaps this contraption would prove unexpectedly effective: one thunderous report startling them into scattering in all directions, easing the pressure on the wall's defenders, and so on."
+      }
+    ],
+    "phonetic": "/iːz/"
+  },
+  {
+    "word": [
+      "intention"
+    ],
+    "english_synonyms": [
+      "aim",
+      "purpose"
+    ],
+    "english_explanations": [
+      "what you plan or mean to do"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "意图，打算",
+        "english": "what you plan or mean to do",
+        "example": "\"I have no intention of scaring them off — though this thing's display when it goes off is truly spectacular.\""
+      }
+    ],
+    "phonetic": "/ɪnˈtenʃn/",
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "向，朝"
+      },
+      {
+        "root": "tent",
+        "meaning": "伸展"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "boom"
+    ],
+    "english_synonyms": [
+      "roar",
+      "rumble"
+    ],
+    "english_explanations": [
+      "a deep, loud sound like an explosion"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "轰鸣声，爆响",
+        "english": "a deep, loud sound like an explosion",
+        "example": "Blood seeped in patches through the thin walls of its ears, and it no longer struggled when anyone drew near, as if that boom had stolen its soul."
+      }
+    ],
+    "phonetic": "/buːm/"
+  },
+  {
+    "word": [
+      "blast"
+    ],
+    "english_synonyms": [
+      "explosion",
+      "detonation"
+    ],
+    "english_explanations": [
+      "an explosion, or the wave of force it produces"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "爆炸；爆炸冲击",
+        "english": "an explosion, or the wave of force it produces",
+        "example": "Roland got to his feet and led everyone back to the blast point."
+      }
+    ],
+    "phonetic": "/blɑːst/"
+  },
+  {
+    "word": [
+      "pound"
+    ],
+    "english_synonyms": [
+      "unit of weight",
+      "hammer"
+    ],
+    "english_explanations": [
+      "a unit of weight equal to about 454 grams; to hit something hard and repeatedly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "磅（重量单位）",
+        "english": "a unit of weight equal to about 454 grams",
+        "example": "From the finished black powder Roland weighed out twenty pounds and poured it slowly onto a cut piece of sheepskin."
+      },
+      {
+        "pos": "v.",
+        "meaning": "猛击；捣碎",
+        "english": "to hit something hard and repeatedly",
+        "example": "The powder had been through soaking, pressing, drying, pounding, and sifting, and now lay in grains of even size with excellent burning qualities."
+      }
+    ],
+    "phonetic": "/paʊnd/"
+  },
+  {
+    "word": [
+      "shield"
+    ],
+    "english_synonyms": [
+      "protect",
+      "guard"
+    ],
+    "english_explanations": [
+      "to protect something from danger or attack"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "保护，遮挡",
+        "english": "to protect something from danger or attack",
+        "example": "The shock to Roland was far less than the Chief Knight's: a man who plugged his ears even for firecrackers, he had shielded himself the instant he lit the powder."
+      }
+    ],
+    "phonetic": "/ʃiːld/"
+  },
+  {
+    "word": [
+      "bow"
+    ],
+    "english_synonyms": [
+      "arrow-shooting weapon"
+    ],
+    "english_explanations": [
+      "a weapon made of a curved strip bent by a string, used for shooting arrows"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弓",
+        "english": "a weapon made of a curved strip bent by a string, used for shooting arrows",
+        "example": "As a trump card, this weapon had to be used in concert with firearms, bows, and crossbows."
+      }
+    ],
+    "phonetic": "/bəʊ/"
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "english_synonyms": [
+      "creature",
+      "brute"
+    ],
+    "english_explanations": [
+      "an animal, especially a large, wild or dangerous one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；凶猛的动物",
+        "english": "an animal, especially a large, wild or dangerous one",
+        "example": "\"Your Highness, I fear these animals will not test the effect. They are timid to the bone; the slightest noise scatters them. Even if you frighten them, you will not necessarily frighten a demonic beast.\""
+      }
+    ],
+    "phonetic": "/biːst/"
+  },
+  {
+    "word": [
+      "knight"
+    ],
+    "english_synonyms": [
+      "armoured warrior on horseback"
+    ],
+    "english_explanations": [
+      "a man of noble rank who fought on horseback in the Middle Ages"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士",
+        "english": "a man of noble rank who fought on horseback in the Middle Ages",
+        "example": "On the wall side, knights patrolled to keep anyone from wandering close unawares."
+      }
+    ],
+    "phonetic": "/naɪt/"
+  },
+  {
+    "word": [
+      "vessel"
+    ],
+    "english_synonyms": [
+      "container",
+      "receptacle"
+    ],
+    "english_explanations": [
+      "a container for holding liquids or loose substances"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "容器，器皿",
+        "english": "a container for holding liquids or loose substances",
+        "example": "To keep a collision's spark from setting off an accident, not one metal vessel had been used in the whole process; nearly everything was ceramic or rough-hewn wood."
+      }
+    ],
+    "phonetic": "/ˈvesl/"
+  },
+  {
+    "word": [
+      "powder"
+    ],
+    "english_synonyms": [
+      "dust",
+      "fine grains"
+    ],
+    "english_explanations": [
+      "fine dry particles of a substance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "粉末；火药",
+        "english": "fine dry particles of a substance",
+        "example": "From the finished black powder Roland weighed out twenty pounds and poured it slowly onto a cut piece of sheepskin."
+      }
+    ],
+    "phonetic": "/ˈpaʊdə/"
+  },
+  {
+    "word": [
+      "divine"
+    ],
+    "english_synonyms": [
+      "sacred",
+      "godly"
+    ],
+    "english_explanations": [
+      "connected with a god; sacred"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "神的，神圣的",
+        "english": "connected with a god; sacred",
+        "example": "Only the thunder of divine punishment could compare!"
+      }
+    ],
+    "phonetic": "/dɪˈvaɪn/",
+    "roots": [
+      {
+        "root": "div",
+        "meaning": "神"
+      },
+      {
+        "root": "-ine",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "slight"
+    ],
+    "english_synonyms": [
+      "minor",
+      "negligible"
+    ],
+    "english_explanations": [
+      "very small in degree or importance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "轻微的，微小的",
+        "english": "very small in degree or importance",
+        "example": "They are timid to the bone; the slightest noise scatters them."
+      }
+    ],
+    "phonetic": "/slaɪt/"
+  },
+  {
+    "word": [
+      "wrap"
+    ],
+    "english_synonyms": [
+      "encase",
+      "envelop"
+    ],
+    "english_explanations": [
+      "to cover something completely by folding material around it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "包，裹",
+        "english": "to cover something completely by folding material around it",
+        "example": "Roland stuffed the wrapped powder into Carter's arms and picked up a pouch of finely ground powder for priming."
+      }
+    ],
+    "phonetic": "/ræp/"
+  },
+  {
+    "word": [
+      "bronze"
+    ],
+    "english_synonyms": [
+      "copper-tin alloy"
+    ],
+    "english_explanations": [
+      "a hard yellow-brown metal made from copper and tin"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "青铜",
+        "english": "a hard yellow-brown metal made from copper and tin",
+        "example": "At this distance, and not even packed inside a bronze barrel, whether the snow powder's crack could even carry this far was a question — and His Highness had everyone lying flat."
+      }
+    ],
+    "phonetic": "/brɒnz/"
+  },
+  {
+    "word": [
+      "bulk"
+    ],
+    "english_synonyms": [
+      "mass",
+      "volume"
+    ],
+    "english_explanations": [
+      "large amounts or volume"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "大量；散装",
+        "english": "large amounts or volume",
+        "example": "The saltpeter, bought in bulk from Willow Town, was hauled to a nearby storeroom; only when needed would hired workers grind and weigh it and carry it into the workroom in batches."
+      }
+    ],
+    "phonetic": "/bʌlk/"
+  },
+  {
+    "word": [
+      "blade"
+    ],
+    "english_synonyms": [
+      "edge"
+    ],
+    "english_explanations": [
+      "the cutting part of a knife or sword; by extension, a sword"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刀刃；刀剑",
+        "english": "the cutting part of a knife or sword; by extension, a sword",
+        "example": "It might work on farmhands who had never seen a battlefield; any trained soldier or hired blade would dismiss it out of hand."
+      }
+    ],
+    "phonetic": "/bleɪd/"
+  },
+  {
+    "word": [
+      "trace"
+    ],
+    "english_synonyms": [
+      "sign",
+      "vestige"
+    ],
+    "english_explanations": [
+      "a small sign showing that someone or something was present"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "痕迹，踪迹",
+        "english": "a small sign showing that someone or something was present",
+        "example": "The rabbit nearest the center had vanished without a trace, leaving only a short stump of stake."
+      }
+    ],
+    "phonetic": "/treɪs/"
+  },
+  {
+    "word": [
+      "barrel"
+    ],
+    "english_synonyms": [
+      "gun tube"
+    ],
+    "english_explanations": [
+      "the metal tube of a gun through which the shot passes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "枪管，炮管",
+        "english": "the metal tube of a gun through which the shot passes",
+        "example": "At this distance, and not even packed inside a bronze barrel, whether the snow powder's crack could even carry this far was a question — and His Highness had everyone lying flat."
+      }
+    ],
+    "phonetic": "/ˈbærəl/"
+  },
+  {
+    "word": [
+      "stake"
+    ],
+    "english_synonyms": [
+      "post",
+      "pole"
+    ],
+    "english_explanations": [
+      "a strong pointed post driven into the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "桩，木桩",
+        "english": "a strong pointed post driven into the ground",
+        "example": "\"Good. Put them five, ten, fifteen, and thirty paces from the center point. One animal to each stake.\""
+      }
+    ],
+    "phonetic": "/steɪk/"
+  },
+  {
+    "word": [
+      "patrol"
+    ],
+    "english_synonyms": [
+      "guard",
+      "police"
+    ],
+    "english_explanations": [
+      "to move around an area in order to guard it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "巡逻",
+        "english": "to move around an area in order to guard it",
+        "example": "On the wall side, knights patrolled to keep anyone from wandering close unawares."
+      }
+    ],
+    "phonetic": "/pəˈtrəʊl/"
+  },
+  {
+    "word": [
+      "plug"
+    ],
+    "english_synonyms": [
+      "block",
+      "stop up"
+    ],
+    "english_explanations": [
+      "to fill or block a hole, especially the ears"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "堵住，塞住",
+        "english": "to fill or block a hole, especially the ears",
+        "example": "The shock to Roland was far less than the Chief Knight's: a man who plugged his ears even for firecrackers, he had shielded himself the instant he lit the powder."
+      }
+    ],
+    "phonetic": "/plʌɡ/"
+  },
+  {
+    "word": [
+      "mere"
+    ],
+    "english_synonyms": [
+      "sheer"
+    ],
+    "english_explanations": [
+      "nothing more than; only"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "仅仅的，只不过的",
+        "english": "nothing more than; only",
+        "example": "An improved snow powder, granted, but who could a mere noise intimidate?"
+      }
+    ],
+    "phonetic": "/mɪə/"
+  },
+  {
+    "word": [
+      "likewise"
+    ],
+    "english_synonyms": [
+      "similarly",
+      "also"
+    ],
+    "english_explanations": [
+      "in the same way; also"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "同样地，也",
+        "english": "in the same way; also",
+        "example": "Charcoal and sulfur likewise: the carrying and the mixing of the three raw materials were each done by a different crew, minimizing the risk of leaks."
+      }
+    ],
+    "phonetic": "/ˈlaɪkwaɪz/",
+    "roots": [
+      {
+        "root": "like",
+        "meaning": "相同"
+      },
+      {
+        "root": "-wise",
+        "meaning": "以…方式"
+      }
+    ]
+  },
+  {
+    "word": [
+      "utterly"
+    ],
+    "english_synonyms": [
+      "completely",
+      "entirely"
+    ],
+    "english_explanations": [
+      "completely and without any doubt"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "完全地，彻底地",
+        "english": "completely and without any doubt",
+        "example": "And yet... the Chief Knight turned it over carefully: His Highness's recent undertakings had looked utterly without reason, yet most had delivered astonishing results."
+      }
+    ],
+    "phonetic": "/ˈʌtəli/",
+    "roots": [
+      {
+        "root": "utter",
+        "meaning": "完全的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "timber"
+    ],
+    "english_synonyms": [
+      "wood",
+      "lumber"
+    ],
+    "english_explanations": [
+      "wood prepared for building"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "木材，木料",
+        "english": "wood prepared for building",
+        "example": "Most would be raised around the North Slope mine, where they could be guarded in one place — single-story houses with mud-brick walls and timber roofs went up fast and did not slow the wall's construction."
+      }
+    ],
+    "phonetic": "/ˈtɪmbə/"
+  },
+  {
+    "word": [
+      "survivor"
+    ],
+    "english_synonyms": [
+      "one who remains alive"
+    ],
+    "english_explanations": [
+      "a person or animal that remains alive after others have died"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "幸存者",
+        "english": "a person or animal that remains alive after others have died",
+        "example": "The only survivor was the grey rabbit at thirty paces (about 15 meters)."
+      }
+    ],
+    "phonetic": "/səˈvaɪvə/",
+    "roots": [
+      {
+        "root": "sur-",
+        "meaning": "在…之上，超过"
+      },
+      {
+        "root": "viv",
+        "meaning": "活"
+      },
+      {
+        "root": "-or",
+        "meaning": "人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "spark"
+    ],
+    "english_synonyms": [
+      "ember",
+      "flicker"
+    ],
+    "english_explanations": [
+      "a tiny glowing piece of fire or burning material"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火花，火星",
+        "english": "a tiny glowing piece of fire or burning material",
+        "example": "Carter lay on the ground, watching the spark race away, decidedly unimpressed."
+      }
+    ],
+    "phonetic": "/spɑːk/"
+  },
+  {
+    "word": [
+      "cord"
+    ],
+    "english_synonyms": [
+      "string",
+      "twine"
+    ],
+    "english_explanations": [
+      "thin rope made of twisted threads"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "细绳，绳索",
+        "english": "thin rope made of twisted threads",
+        "example": "When the powder was poured, Roland folded the sheepskin over it layer by layer, wrapped it to three thicknesses, and tied it tight with cord."
+      }
+    ],
+    "phonetic": "/kɔːd/"
+  },
+  {
+    "word": [
+      "manufacture"
+    ],
+    "english_synonyms": [
+      "produce",
+      "mass-produce"
+    ],
+    "english_explanations": [
+      "to make goods in large quantities, especially with machines"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "制造，批量生产",
+        "english": "to make goods in large quantities, especially with machines",
+        "example": "\"Your Highness, if the militia could have such a weapon, Border Town would never again fear the menace of the demonic beasts. Might it be manufactured in quantity?\""
+      }
+    ],
+    "phonetic": "/ˌmænjuˈfæktʃə/",
+    "roots": [
+      {
+        "root": "manu",
+        "meaning": "手"
+      },
+      {
+        "root": "fact",
+        "meaning": "做"
+      },
+      {
+        "root": "-ure",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grasp"
+    ],
+    "english_synonyms": [
+      "comprehend",
+      "fathom"
+    ],
+    "english_explanations": [
+      "to succeed in understanding something difficult"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "领会，理解",
+        "english": "to succeed in understanding something difficult",
+        "example": "The hum in his ears gradually faded, and only now did he grasp what His Highness had meant by \"no intention of scaring them off.\""
+      }
+    ],
+    "phonetic": "/ɡrɑːsp/"
+  },
+  {
+    "word": [
+      "explosive"
+    ],
+    "english_synonyms": [
+      "blasting material"
+    ],
+    "english_explanations": [
+      "a substance able to blow things up"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "炸药；爆炸物",
+        "english": "a substance able to blow things up",
+        "example": "Spend it all on explosives and the supply would soon run dry."
+      }
+    ],
+    "phonetic": "/ɪkˈspləʊsɪv/",
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "向外"
+      },
+      {
+        "root": "plos",
+        "meaning": "爆响"
+      },
+      {
+        "root": "-ive",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "wit"
+    ],
+    "english_synonyms": [
+      "intelligence",
+      "brains"
+    ],
+    "english_explanations": [
+      "quick intelligence; the ability to think sensibly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "智力，头脑",
+        "english": "quick intelligence; the ability to think sensibly",
+        "example": "If the demonic beasts' wits were close to a wild animal's, perhaps this contraption would prove unexpectedly effective: one thunderous report startling them into scattering in all directions, easing the pressure on the wall's defenders, and so on."
+      }
+    ],
+    "phonetic": "/wɪt/"
+  },
+  {
+    "word": [
+      "collision"
+    ],
+    "english_synonyms": [
+      "crash",
+      "impact"
+    ],
+    "english_explanations": [
+      "an accident in which two objects hit each other forcefully"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "碰撞",
+        "english": "an accident in which two objects hit each other forcefully",
+        "example": "To keep a collision's spark from setting off an accident, not one metal vessel had been used in the whole process; nearly everything was ceramic or rough-hewn wood."
+      }
+    ],
+    "phonetic": "/kəˈlɪʒn/",
+    "roots": [
+      {
+        "root": "col-",
+        "meaning": "共同"
+      },
+      {
+        "root": "lis",
+        "meaning": "撞"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bundle"
+    ],
+    "english_synonyms": [
+      "bunch",
+      "package"
+    ],
+    "english_explanations": [
+      "a group of things tied or wrapped together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "捆，包",
+        "english": "a group of things tied or wrapped together",
+        "example": "He led the Chief Knight to the center of the circle, set down the powder bundle, and slit a small opening with his dagger, letting some of the powder spill."
+      }
+    ],
+    "phonetic": "/ˈbʌndl/",
+    "roots": [
+      {
+        "root": "bund",
+        "meaning": "捆绑"
+      },
+      {
+        "root": "-le",
+        "meaning": "小物件后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "batch"
+    ],
+    "english_synonyms": [
+      "lot",
+      "group"
+    ],
+    "english_explanations": [
+      "a number of things produced or dealt with at one time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一批",
+        "english": "a number of things produced or dealt with at one time",
+        "example": "The saltpeter, bought in bulk from Willow Town, was hauled to a nearby storeroom; only when needed would hired workers grind and weigh it and carry it into the workroom in batches."
+      }
+    ],
+    "phonetic": "/bætʃ/"
+  },
+  {
+    "word": [
+      "haul"
+    ],
+    "english_synonyms": [
+      "drag",
+      "tow"
+    ],
+    "english_explanations": [
+      "to pull or carry something heavy with effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拖运，搬运",
+        "english": "to pull or carry something heavy with effort",
+        "example": "The saltpeter, bought in bulk from Willow Town, was hauled to a nearby storeroom; only when needed would hired workers grind and weigh it and carry it into the workroom in batches."
+      }
+    ],
+    "phonetic": "/hɔːl/"
+  },
+  {
+    "word": [
+      "militia"
+    ],
+    "english_synonyms": [
+      "civilian army"
+    ],
+    "english_explanations": [
+      "a military force of trained ordinary citizens"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "民兵",
+        "english": "a military force of trained ordinary citizens",
+        "example": "\"Your Highness, if the militia could have such a weapon, Border Town would never again fear the menace of the demonic beasts. Might it be manufactured in quantity?\""
+      }
+    ],
+    "phonetic": "/mɪˈlɪʃə/",
+    "roots": [
+      {
+        "root": "mil",
+        "meaning": "士兵"
+      },
+      {
+        "root": "-it-",
+        "meaning": "连接成分"
+      },
+      {
+        "root": "-ia",
+        "meaning": "集合名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fade"
+    ],
+    "english_synonyms": [
+      "dim",
+      "wane"
+    ],
+    "english_explanations": [
+      "to become weaker or less bright little by little"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "逐渐减弱；褪色",
+        "english": "to become weaker or less bright little by little",
+        "example": "The hum in his ears gradually faded, and only now did he grasp what His Highness had meant by \"no intention of scaring them off.\""
+      }
+    ],
+    "phonetic": "/feɪd/"
+  },
+  {
+    "word": [
+      "lime"
+    ],
+    "english_synonyms": [
+      "white alkaline mineral"
+    ],
+    "english_explanations": [
+      "a white mineral used in building materials and farming"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "石灰",
+        "english": "a white mineral used in building materials and farming",
+        "example": "This era's means of producing it were primitive: pouring a lime mixture into human and livestock waste pits and collecting the potassium nitrate crystals that separated out."
+      }
+    ],
+    "phonetic": "/laɪm/"
+  },
+  {
+    "word": [
+      "dismiss"
+    ],
+    "english_synonyms": [
+      "reject",
+      "disregard"
+    ],
+    "english_explanations": [
+      "to treat something as unimportant and not worth considering"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "不予理会；对…不屑一顾",
+        "english": "to treat something as unimportant and not worth considering",
+        "example": "It might work on farmhands who had never seen a battlefield; any trained soldier or hired blade would dismiss it out of hand."
+      }
+    ],
+    "phonetic": "/dɪsˈmɪs/",
+    "roots": [
+      {
+        "root": "dis-",
+        "meaning": "分开，离开"
+      },
+      {
+        "root": "miss",
+        "meaning": "送"
+      }
+    ]
+  },
+  {
+    "word": [
+      "heel"
+    ],
+    "english_synonyms": [
+      "back of the foot"
+    ],
+    "english_explanations": [
+      "the back part of the foot below the ankle"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "脚后跟；紧随其后",
+        "english": "the back part of the foot; close behind someone",
+        "example": "Hearing that His Highness the Prince had a task for them, they had hurried over at Iron Axe's heels, unable to wait."
+      }
+    ],
+    "phonetic": "/hiːl/"
+  },
+  {
+    "word": [
+      "spill"
+    ],
+    "english_synonyms": [
+      "overflow",
+      "slop"
+    ],
+    "english_explanations": [
+      "to flow or fall out of a container by accident"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "洒出，溢出",
+        "english": "to flow or fall out of a container by accident",
+        "example": "He led the Chief Knight to the center of the circle, set down the powder bundle, and slit a small opening with his dagger, letting some of the powder spill."
+      }
+    ],
+    "phonetic": "/spɪl/"
+  },
+  {
+    "word": [
+      "creep"
+    ],
+    "english_synonyms": [
+      "crawl",
+      "sneak"
+    ],
+    "english_explanations": [
+      "to move or spread slowly and quietly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "悄悄移动；逐渐蔓延",
+        "english": "to move or spread slowly and quietly",
+        "example": "The winter ground was cold through and through; even across chain mail he felt it creeping up."
+      }
+    ],
+    "phonetic": "/kriːp/"
+  },
+  {
+    "word": [
+      "refine"
+    ],
+    "english_synonyms": [
+      "purify",
+      "process"
+    ],
+    "english_explanations": [
+      "to purify a substance by removing unwanted material"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "提纯，精炼",
+        "english": "to purify a substance by removing unwanted material",
+        "example": "Apart from the alchemy workshop and the high nobility, almost no one had a use for it, so such refining yards were few."
+      }
+    ],
+    "phonetic": "/rɪˈfaɪn/",
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "再次"
+      },
+      {
+        "root": "fine",
+        "meaning": "精细，纯净"
+      }
+    ]
+  },
+  {
+    "word": [
+      "livestock"
+    ],
+    "english_synonyms": [
+      "cattle",
+      "farm animals"
+    ],
+    "english_explanations": [
+      "farm animals such as cattle and sheep"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "牲畜，家畜",
+        "english": "farm animals such as cattle and sheep",
+        "example": "This era's means of producing it were primitive: pouring a lime mixture into human and livestock waste pits and collecting the potassium nitrate crystals that separated out."
+      }
+    ],
+    "phonetic": "/ˈlaɪvstɒk/",
+    "roots": [
+      {
+        "root": "live",
+        "meaning": "活的"
+      },
+      {
+        "root": "stock",
+        "meaning": "牲畜，存货"
+      }
+    ]
+  },
+  {
+    "word": [
+      "archer"
+    ],
+    "english_synonyms": [
+      "bowman"
+    ],
+    "english_explanations": [
+      "a person skilled in shooting with a bow"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弓箭手",
+        "english": "a person skilled in shooting with a bow",
+        "example": "Apart from Iron Axe himself, all were locals, and the best archers of the lot besides."
+      }
+    ],
+    "phonetic": "/ˈɑːtʃə/",
+    "roots": [
+      {
+        "root": "arch",
+        "meaning": "弓"
+      },
+      {
+        "root": "-er",
+        "meaning": "人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "primitive"
+    ],
+    "english_synonyms": [
+      "rudimentary",
+      "crude"
+    ],
+    "english_explanations": [
+      "very simple and old-fashioned; belonging to an early stage of development"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "原始的，简陋的",
+        "english": "very simple and old-fashioned; belonging to an early stage of development",
+        "example": "It was a windless day, ideal for such a primitive method of ignition."
+      }
+    ],
+    "phonetic": "/ˈprɪmətɪv/",
+    "roots": [
+      {
+        "root": "prim",
+        "meaning": "第一，最初"
+      },
+      {
+        "root": "-itive",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "minimize"
+    ],
+    "english_synonyms": [
+      "reduce",
+      "lessen"
+    ],
+    "english_explanations": [
+      "to reduce something as far as possible"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使减到最少",
+        "english": "to reduce something as far as possible",
+        "example": "Charcoal and sulfur likewise: the carrying and the mixing of the three raw materials were each done by a different crew, minimizing the risk of leaks."
+      }
+    ],
+    "phonetic": "/ˈmɪnɪmaɪz/",
+    "roots": [
+      {
+        "root": "minim",
+        "meaning": "最小"
+      },
+      {
+        "root": "-ize",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "thickness"
+    ],
+    "english_synonyms": [
+      "measure of how thick something is"
+    ],
+    "english_explanations": [
+      "how thick something is"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "厚度",
+        "english": "how thick something is",
+        "example": "When the powder was poured, Roland folded the sheepskin over it layer by layer, wrapped it to three thicknesses, and tied it tight with cord."
+      }
+    ],
+    "phonetic": "/ˈθɪknəs/",
+    "roots": [
+      {
+        "root": "thick",
+        "meaning": "厚"
+      },
+      {
+        "root": "-ness",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ceramic"
+    ],
+    "english_synonyms": [
+      "made of fired clay"
+    ],
+    "english_explanations": [
+      "made of baked clay"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "陶（瓷）的",
+        "english": "made of baked clay",
+        "example": "To keep a collision's spark from setting off an accident, not one metal vessel had been used in the whole process; nearly everything was ceramic or rough-hewn wood."
+      }
+    ],
+    "phonetic": "/səˈræmɪk/"
+  },
+  {
+    "word": [
+      "blink"
+    ],
+    "english_synonyms": [
+      "flash",
+      "split second"
+    ],
+    "english_explanations": [
+      "the short time it takes to close your eyes once"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一眨眼的工夫；瞬间",
+        "english": "the short time it takes to close your eyes once",
+        "example": "The flash was gone in a blink; the blast wave heaved up masses of mud and clods and flung them some ten meters into the air."
+      }
+    ],
+    "phonetic": "/blɪŋk/"
+  },
+  {
+    "word": [
+      "undertaking"
+    ],
+    "english_synonyms": [
+      "venture",
+      "enterprise"
+    ],
+    "english_explanations": [
+      "a task or project someone takes on"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "事业；承担的事",
+        "english": "a task or project someone takes on",
+        "example": "And yet... the Chief Knight turned it over carefully: His Highness's recent undertakings had looked utterly without reason, yet most had delivered astonishing results."
+      }
+    ],
+    "phonetic": "/ˌʌndəˈteɪkɪŋ/"
+  },
+  {
+    "word": [
+      "milestone"
+    ],
+    "english_synonyms": [
+      "landmark",
+      "breakthrough"
+    ],
+    "english_explanations": [
+      "an important event marking a stage of progress"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "里程碑",
+        "english": "an important event marking a stage of progress",
+        "example": "What he cared about was that this would be a great moment: from today, firearms would formally step onto the stage, and he would be written into history's milestones as the man who led the way."
+      }
+    ],
+    "phonetic": "/ˈmaɪlstəʊn/",
+    "roots": [
+      {
+        "root": "mile",
+        "meaning": "英里"
+      },
+      {
+        "root": "stone",
+        "meaning": "石"
+      }
+    ]
+  },
+  {
+    "word": [
+      "gravel"
+    ],
+    "english_synonyms": [
+      "pebbles",
+      "loose small stones"
+    ],
+    "english_explanations": [
+      "small loose stones"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "碎石，砂砾",
+        "english": "small loose stones",
+        "example": "The shudder of the earth passed in an instant; he raised his head to see a black cloud rising slowly, then gravel and mud raining down."
+      }
+    ],
+    "phonetic": "/ˈɡrævl/"
+  },
+  {
+    "word": [
+      "firearm"
+    ],
+    "english_synonyms": [
+      "gun"
+    ],
+    "english_explanations": [
+      "a gun that fires bullets using gunpowder"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火器，枪械",
+        "english": "a gun that fires bullets using gunpowder",
+        "example": "As a trump card, this weapon had to be used in concert with firearms, bows, and crossbows."
+      }
+    ],
+    "phonetic": "/ˈfaɪərɑːm/",
+    "roots": [
+      {
+        "root": "fire",
+        "meaning": "火"
+      },
+      {
+        "root": "arm",
+        "meaning": "武器"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ignition"
+    ],
+    "english_synonyms": [
+      "lighting",
+      "kindling"
+    ],
+    "english_explanations": [
+      "the act of setting something alight"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "点火，点燃",
+        "english": "the act of setting something alight",
+        "example": "It was a windless day, ideal for such a primitive method of ignition."
+      }
+    ],
+    "phonetic": "/ɪɡˈnɪʃn/"
+  },
+  {
+    "word": [
+      "astonishing"
+    ],
+    "english_synonyms": [
+      "amazing",
+      "astounding"
+    ],
+    "english_explanations": [
+      "extremely surprising and impressive"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "令人惊讶的，惊人的",
+        "english": "extremely surprising and impressive",
+        "example": "And yet... the Chief Knight turned it over carefully: His Highness's recent undertakings had looked utterly without reason, yet most had delivered astonishing results."
+      }
+    ],
+    "phonetic": "/əˈstɒnɪʃɪŋ/",
+    "roots": [
+      {
+        "root": "a-",
+        "meaning": "加强"
+      },
+      {
+        "root": "ston",
+        "meaning": "轰鸣，震惊"
+      },
+      {
+        "root": "-ish",
+        "meaning": "动词后缀"
+      },
+      {
+        "root": "-ing",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "wander"
+    ],
+    "english_synonyms": [
+      "roam",
+      "ramble"
+    ],
+    "english_explanations": [
+      "to move about slowly with no fixed purpose"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "闲逛；徘徊",
+        "english": "to move about slowly with no fixed purpose",
+        "example": "On the wall side, knights patrolled to keep anyone from wandering close unawares."
+      }
+    ],
+    "phonetic": "/ˈwɒndə/"
+  },
+  {
+    "word": [
+      "soak"
+    ],
+    "english_synonyms": [
+      "drench",
+      "immerse"
+    ],
+    "english_explanations": [
+      "to leave something in liquid so it becomes wet through"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "浸泡",
+        "english": "to leave something in liquid so it becomes wet through",
+        "example": "The powder had been through soaking, pressing, drying, pounding, and sifting, and now lay in grains of even size with excellent burning qualities."
+      }
+    ],
+    "phonetic": "/səʊk/"
+  },
+  {
+    "word": [
+      "stint"
+    ],
+    "english_synonyms": [
+      "skimp"
+    ],
+    "english_explanations": [
+      "to be unwilling to give much money, time or effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吝惜",
+        "english": "to be unwilling to give much money, time or effort",
+        "example": "Everyone knew by now that Border Town's new lord never stinted on hired wages."
+      }
+    ],
+    "phonetic": "/stɪnt/"
+  },
+  {
+    "word": [
+      "quarry"
+    ],
+    "english_synonyms": [
+      "prey"
+    ],
+    "english_explanations": [
+      "an animal being hunted"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "猎物",
+        "english": "an animal being hunted",
+        "example": "\"Have you brought the quarry?\""
+      }
+    ],
+    "phonetic": "/ˈkwɒri/"
+  },
+  {
+    "word": [
+      "hum"
+    ],
+    "english_synonyms": [
+      "buzz",
+      "drone"
+    ],
+    "english_explanations": [
+      "a continuous low buzzing sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "嗡嗡声，呜呜声",
+        "english": "a continuous low buzzing sound",
+        "example": "His ears went numb with a hum, and the world abruptly fell silent."
+      }
+    ],
+    "phonetic": "/hʌm/"
+  },
+  {
+    "word": [
+      "charcoal"
+    ],
+    "english_synonyms": [
+      "black fuel made from wood"
+    ],
+    "english_explanations": [
+      "a black fuel made by burning wood slowly with little air"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "木炭",
+        "english": "a black fuel made by burning wood slowly with little air",
+        "example": "Charcoal and sulfur likewise: the carrying and the mixing of the three raw materials were each done by a different crew, minimizing the risk of leaks."
+      }
+    ],
+    "phonetic": "/ˈtʃɑːkəʊl/",
+    "roots": [
+      {
+        "root": "char",
+        "meaning": "烧焦"
+      },
+      {
+        "root": "coal",
+        "meaning": "煤，炭"
+      }
+    ]
+  },
+  {
+    "word": [
+      "potassium"
+    ],
+    "english_synonyms": [
+      "chemical element"
+    ],
+    "english_explanations": [
+      "a soft metal chemical element; its nitrate is used in gunpowder"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "钾",
+        "english": "a soft metal chemical element; its nitrate is used in gunpowder",
+        "example": "This era's means of producing it were primitive: pouring a lime mixture into human and livestock waste pits and collecting the potassium nitrate crystals that separated out."
+      }
+    ],
+    "phonetic": "/pəˈtæsiəm/",
+    "roots": [
+      {
+        "root": "potass",
+        "meaning": "钾碱"
+      },
+      {
+        "root": "-ium",
+        "meaning": "元素后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "dagger"
+    ],
+    "english_synonyms": [
+      "short pointed knife"
+    ],
+    "english_explanations": [
+      "a weapon like a very small sword"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "匕首",
+        "english": "a weapon like a very small sword",
+        "example": "He led the Chief Knight to the center of the circle, set down the powder bundle, and slit a small opening with his dagger, letting some of the powder spill."
+      }
+    ],
+    "phonetic": "/ˈdæɡə/"
+  },
+  {
+    "word": [
+      "menace"
+    ],
+    "english_synonyms": [
+      "threat",
+      "danger"
+    ],
+    "english_explanations": [
+      "a threat of harm or danger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "威胁",
+        "english": "a threat of harm or danger",
+        "example": "\"Your Highness, if the militia could have such a weapon, Border Town would never again fear the menace of the demonic beasts. Might it be manufactured in quantity?\""
+      }
+    ],
+    "phonetic": "/ˈmenəs/"
+  },
+  {
+    "word": [
+      "numb"
+    ],
+    "english_synonyms": [
+      "deprived of feeling"
+    ],
+    "english_explanations": [
+      "unable to feel anything, as from cold or shock"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "麻木的，失去知觉的",
+        "english": "unable to feel anything, as from cold or shock",
+        "example": "His ears went numb with a hum, and the world abruptly fell silent."
+      }
+    ],
+    "phonetic": "/nʌm/"
+  },
+  {
+    "word": [
+      "outing"
+    ],
+    "english_synonyms": [
+      "excursion",
+      "trip"
+    ],
+    "english_explanations": [
+      "a short trip taken for pleasure or a special purpose"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "外出；出行",
+        "english": "a short trip taken for pleasure or a special purpose",
+        "example": "Only Iron Axe had known this outing was to test a new weapon, but he had never imagined the weapon would put on such a display."
+      }
+    ],
+    "phonetic": "/ˈaʊtɪŋ/",
+    "roots": [
+      {
+        "root": "out",
+        "meaning": "外出"
+      },
+      {
+        "root": "-ing",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "slit"
+    ],
+    "english_synonyms": [
+      "cut open",
+      "slash"
+    ],
+    "english_explanations": [
+      "to make a long narrow cut in something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "划开，割开",
+        "english": "to make a long narrow cut in something",
+        "example": "He led the Chief Knight to the center of the circle, set down the powder bundle, and slit a small opening with his dagger, letting some of the powder spill."
+      }
+    ],
+    "phonetic": "/slɪt/"
+  },
+  {
+    "word": [
+      "nobility"
+    ],
+    "english_synonyms": [
+      "aristocracy"
+    ],
+    "english_explanations": [
+      "people of the highest social rank; the class itself"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "贵族（阶层）",
+        "english": "people of the highest social rank; the class itself",
+        "example": "Apart from the alchemy workshop and the high nobility, almost no one had a use for it, so such refining yards were few."
+      }
+    ],
+    "phonetic": "/nəʊˈbɪləti/",
+    "roots": [
+      {
+        "root": "nob",
+        "meaning": "高贵，显名"
+      },
+      {
+        "root": "-il-",
+        "meaning": "连接成分"
+      },
+      {
+        "root": "-ity",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stump"
+    ],
+    "english_synonyms": [
+      "remaining base"
+    ],
+    "english_explanations": [
+      "the short part left after the rest has been cut or broken off"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "残桩；残余部分",
+        "english": "the short part left after the rest has been cut or broken off",
+        "example": "The rabbit nearest the center had vanished without a trace, leaving only a short stump of stake."
+      }
+    ],
+    "phonetic": "/stʌmp/"
+  },
+  {
+    "word": [
+      "pouch"
+    ],
+    "english_synonyms": [
+      "sack",
+      "pocket"
+    ],
+    "english_explanations": [
+      "a small bag for carrying things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "小袋，荷包",
+        "english": "a small bag for carrying things",
+        "example": "Roland stuffed the wrapped powder into Carter's arms and picked up a pouch of finely ground powder for priming."
+      }
+    ],
+    "phonetic": "/paʊtʃ/"
+  },
+  {
+    "word": [
+      "sulfur"
+    ],
+    "english_synonyms": [
+      "yellow element"
+    ],
+    "english_explanations": [
+      "a yellow chemical element that burns with a strong smell"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "硫，硫磺",
+        "english": "a yellow chemical element that burns with a strong smell",
+        "example": "Charcoal and sulfur likewise: the carrying and the mixing of the three raw materials were each done by a different crew, minimizing the risk of leaks."
+      }
+    ],
+    "phonetic": "/ˈsʌlfə/"
+  },
+  {
+    "word": [
+      "startle"
+    ],
+    "english_synonyms": [
+      "alarm",
+      "shock"
+    ],
+    "english_explanations": [
+      "to make someone suddenly surprised or frightened"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使大吃一惊",
+        "english": "to make someone suddenly surprised or frightened",
+        "example": "If the demonic beasts' wits were close to a wild animal's, perhaps this contraption would prove unexpectedly effective: one thunderous report startling them into scattering in all directions, easing the pressure on the wall's defenders, and so on."
+      }
+    ],
+    "phonetic": "/ˈstɑːtl/",
+    "roots": [
+      {
+        "root": "start",
+        "meaning": "惊跳"
+      },
+      {
+        "root": "-le",
+        "meaning": "反复动作后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "scatter"
+    ],
+    "english_synonyms": [
+      "disperse",
+      "strew"
+    ],
+    "english_explanations": [
+      "to make things move quickly in different directions"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使散开，驱散",
+        "english": "to make things move quickly in different directions",
+        "example": "They are timid to the bone; the slightest noise scatters them."
+      }
+    ],
+    "phonetic": "/ˈskætə/"
+  },
+  {
+    "word": [
+      "sprinkle"
+    ],
+    "english_synonyms": [
+      "scatter",
+      "strew"
+    ],
+    "english_explanations": [
+      "to drop small amounts of something here and there"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "洒，撒",
+        "english": "to drop small amounts of something here and there",
+        "example": "Then he drew out the leather pouch of ground powder, began sprinkling it from the tear, and backed away as he sprinkled."
+      }
+    ],
+    "phonetic": "/ˈsprɪŋkl/"
+  },
+  {
+    "word": [
+      "vanish"
+    ],
+    "english_synonyms": [
+      "disappear",
+      "evaporate"
+    ],
+    "english_explanations": [
+      "to disappear suddenly and completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "消失",
+        "english": "to disappear suddenly and completely",
+        "example": "The rabbit nearest the center had vanished without a trace, leaving only a short stump of stake."
+      }
+    ],
+    "phonetic": "/ˈvænɪʃ/",
+    "roots": [
+      {
+        "root": "van",
+        "meaning": "空，消失"
+      },
+      {
+        "root": "-ish",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "decidedly"
+    ],
+    "english_synonyms": [
+      "definitely",
+      "unmistakably"
+    ],
+    "english_explanations": [
+      "clearly and definitely; without doubt"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "明显地；肯定地",
+        "english": "clearly and definitely; without doubt",
+        "example": "Carter lay on the ground, watching the spark race away, decidedly unimpressed."
+      }
+    ],
+    "phonetic": "/dɪˈsaɪdɪdli/",
+    "roots": [
+      {
+        "root": "de-",
+        "meaning": "去掉"
+      },
+      {
+        "root": "cid",
+        "meaning": "切，断"
+      },
+      {
+        "root": "-ed",
+        "meaning": "形容词后缀"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "english_synonyms": [
+      "devilish",
+      "fiendish"
+    ],
+    "english_explanations": [
+      "of or like a devil; evil and frightening"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的",
+        "english": "of or like a devil; evil and frightening",
+        "example": "\"Your Highness, I fear these animals will not test the effect. They are timid to the bone; the slightest noise scatters them. Even if you frighten them, you will not necessarily frighten a demonic beast.\""
+      }
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "roots": [
+      {
+        "root": "demon",
+        "meaning": "恶魔"
+      },
+      {
+        "root": "-ic",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fling"
+    ],
+    "english_synonyms": [
+      "hurl",
+      "throw"
+    ],
+    "english_explanations": [
+      "to throw something with force and speed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛投，抛",
+        "english": "to throw something with force and speed",
+        "example": "The flash was gone in a blink; the blast wave heaved up masses of mud and clods and flung them some ten meters into the air."
+      }
+    ],
+    "phonetic": "/flɪŋ/"
+  },
+  {
+    "word": [
+      "intimidate"
+    ],
+    "english_synonyms": [
+      "frighten",
+      "bully"
+    ],
+    "english_explanations": [
+      "to frighten someone into doing what you want"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "恐吓，威慑",
+        "english": "to frighten someone into doing what you want",
+        "example": "An improved snow powder, granted, but who could a mere noise intimidate?"
+      }
+    ],
+    "phonetic": "/ɪnˈtɪmɪdeɪt/",
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "使"
+      },
+      {
+        "root": "timid",
+        "meaning": "胆怯"
+      },
+      {
+        "root": "-ate",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "timid"
+    ],
+    "english_synonyms": [
+      "shy",
+      "fearful"
+    ],
+    "english_explanations": [
+      "easily frightened; shy and nervous"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "胆怯的，胆小的",
+        "english": "easily frightened; shy and nervous",
+        "example": "They are timid to the bone; the slightest noise scatters them."
+      }
+    ],
+    "phonetic": "/ˈtɪmɪd/",
+    "roots": [
+      {
+        "root": "tim",
+        "meaning": "怕"
+      },
+      {
+        "root": "-id",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "nitrate"
+    ],
+    "english_synonyms": [
+      "nitrogen salt"
+    ],
+    "english_explanations": [
+      "a chemical salt containing nitrogen, used in explosives"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "硝酸盐",
+        "english": "a chemical salt containing nitrogen, used in explosives",
+        "example": "This era's means of producing it were primitive: pouring a lime mixture into human and livestock waste pits and collecting the potassium nitrate crystals that separated out."
+      }
+    ],
+    "phonetic": "/ˈnaɪtreɪt/",
+    "roots": [
+      {
+        "root": "nitr",
+        "meaning": "氮，硝"
+      },
+      {
+        "root": "-ate",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "alchemy"
+    ],
+    "english_synonyms": [
+      "medieval chemistry"
+    ],
+    "english_explanations": [
+      "the old study that tried to turn cheap metals into gold"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "炼金术；炼丹术",
+        "english": "the old study that tried to turn cheap metals into gold",
+        "example": "Apart from the alchemy workshop and the high nobility, almost no one had a use for it, so such refining yards were few."
+      }
+    ],
+    "phonetic": "/ˈælkəmi/",
+    "roots": [
+      {
+        "root": "al-",
+        "meaning": "阿拉伯语定冠词"
+      },
+      {
+        "root": "chem",
+        "meaning": "炼金，化学"
+      },
+      {
+        "root": "-y",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "shudder"
+    ],
+    "english_synonyms": [
+      "tremor",
+      "shiver"
+    ],
+    "english_explanations": [
+      "a shaking movement caused by cold, fear or force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "颤动，震颤",
+        "english": "a shaking movement caused by cold, fear or force",
+        "example": "The shudder of the earth passed in an instant; he raised his head to see a black cloud rising slowly, then gravel and mud raining down."
+      }
+    ],
+    "phonetic": "/ˈʃʌdə/"
+  },
+  {
+    "word": [
+      "alchemist"
+    ],
+    "english_synonyms": [
+      "student of alchemy"
+    ],
+    "english_explanations": [
+      "a person who practices alchemy"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "炼金术师",
+        "english": "a person who practices alchemy",
+        "example": "An alchemist, on this one achievement alone, would stand far above the astrologers."
+      }
+    ],
+    "phonetic": "/ˈælkəmɪst/",
+    "roots": [
+      {
+        "root": "al-",
+        "meaning": "阿拉伯语定冠词"
+      },
+      {
+        "root": "chem",
+        "meaning": "炼金，化学"
+      },
+      {
+        "root": "-ist",
+        "meaning": "人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "crossbow"
+    ],
+    "english_synonyms": [
+      "mounted shooting weapon"
+    ],
+    "english_explanations": [
+      "a short bow fixed crosswise on a stock, shooting bolts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弩",
+        "english": "a short bow fixed crosswise on a stock, shooting bolts",
+        "example": "As a trump card, this weapon had to be used in concert with firearms, bows, and crossbows."
+      }
+    ],
+    "phonetic": "/ˈkrɒsbəʊ/",
+    "roots": [
+      {
+        "root": "cross",
+        "meaning": "交叉"
+      },
+      {
+        "root": "bow",
+        "meaning": "弓"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pheasant"
+    ],
+    "english_synonyms": [
+      "game bird"
+    ],
+    "english_explanations": [
+      "a large bird with a long tail, hunted for food"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野鸡，雉",
+        "english": "a large bird with a long tail, hunted for food",
+        "example": "Carter saw it held several pheasants and rabbits."
+      }
+    ],
+    "phonetic": "/ˈfeznt/"
+  },
+  {
+    "word": [
+      "sift"
+    ],
+    "english_synonyms": [
+      "sieve",
+      "strain"
+    ],
+    "english_explanations": [
+      "to put a powder through a sieve to remove lumps"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "筛，过筛",
+        "english": "to put a powder through a sieve to remove lumps",
+        "example": "The powder had been through soaking, pressing, drying, pounding, and sifting, and now lay in grains of even size with excellent burning qualities."
+      }
+    ],
+    "phonetic": "/sɪft/"
+  },
+  {
+    "word": [
+      "motionless"
+    ],
+    "english_synonyms": [
+      "still",
+      "immobile"
+    ],
+    "english_explanations": [
+      "completely still; not moving at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "一动不动的",
+        "english": "completely still; not moving at all",
+        "example": "The pheasants set at ten and fifteen paces lay motionless on the ground, plainly dead."
+      }
+    ],
+    "phonetic": "/ˈməʊʃənləs/",
+    "roots": [
+      {
+        "root": "motion",
+        "meaning": "运动"
+      },
+      {
+        "root": "-less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "heave"
+    ],
+    "english_synonyms": [
+      "hoist",
+      "lift"
+    ],
+    "english_explanations": [
+      "to lift or throw something heavy with great effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛然掀起；隆起",
+        "english": "to lift or throw something heavy with great effort",
+        "example": "The flash was gone in a blink; the blast wave heaved up masses of mud and clods and flung them some ten meters into the air."
+      }
+    ],
+    "phonetic": "/hiːv/"
+  },
+  {
+    "word": [
+      "contraption"
+    ],
+    "english_synonyms": [
+      "gadget",
+      "device"
+    ],
+    "english_explanations": [
+      "a strange-looking device or machine"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "奇特的装置",
+        "english": "a strange-looking device or machine",
+        "example": "If the demonic beasts' wits were close to a wild animal's, perhaps this contraption would prove unexpectedly effective: one thunderous report startling them into scattering in all directions, easing the pressure on the wall's defenders, and so on."
+      }
+    ],
+    "phonetic": "/kənˈtræpʃn/"
+  },
+  {
+    "word": [
+      "staggering"
+    ],
+    "english_synonyms": [
+      "astounding",
+      "stunning"
+    ],
+    "english_explanations": [
+      "so great or shocking that it is hard to believe"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "惊人的；难以置信的",
+        "english": "so great or shocking that it is hard to believe",
+        "example": "Carter shifted his body, and as he turned his chest aside, a staggering boom went off— The distance was so short that blast and shockwave arrived nearly together."
+      }
+    ],
+    "phonetic": "/ˈstæɡərɪŋ/",
+    "roots": [
+      {
+        "root": "stagger",
+        "meaning": "摇晃，震撼"
+      },
+      {
+        "root": "-ing",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "astrologer"
+    ],
+    "english_synonyms": [
+      "fortune-teller using the stars"
+    ],
+    "english_explanations": [
+      "a person who claims to read events in the positions of the stars"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "占星师",
+        "english": "a person who claims to read events in the positions of the stars",
+        "example": "An alchemist, on this one achievement alone, would stand far above the astrologers."
+      }
+    ],
+    "phonetic": "/əˈstrɒlədʒə/",
+    "roots": [
+      {
+        "root": "astro",
+        "meaning": "星"
+      },
+      {
+        "root": "log",
+        "meaning": "推算，言说"
+      },
+      {
+        "root": "-er",
+        "meaning": "人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "seep"
+    ],
+    "english_synonyms": [
+      "ooze",
+      "trickle"
+    ],
+    "english_explanations": [
+      "to flow slowly through small openings"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "渗出，渗漏",
+        "english": "to flow slowly through small openings",
+        "example": "Blood seeped in patches through the thin walls of its ears, and it no longer struggled when anyone drew near, as if that boom had stolen its soul."
+      }
+    ],
+    "phonetic": "/siːp/"
+  },
+  {
+    "word": [
+      "thunderous"
+    ],
+    "english_synonyms": [
+      "deafening",
+      "roaring"
+    ],
+    "english_explanations": [
+      "extremely loud, like thunder"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "雷鸣般的，震耳欲聋的",
+        "english": "extremely loud, like thunder",
+        "example": "If the demonic beasts' wits were close to a wild animal's, perhaps this contraption would prove unexpectedly effective: one thunderous report startling them into scattering in all directions, easing the pressure on the wall's defenders, and so on."
+      }
+    ],
+    "phonetic": "/ˈθʌndərəs/",
+    "roots": [
+      {
+        "root": "thunder",
+        "meaning": "雷"
+      },
+      {
+        "root": "-ous",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "inwardly"
+    ],
+    "english_synonyms": [
+      "internally",
+      "secretly"
+    ],
+    "english_explanations": [
+      "in one's mind or private feelings; not openly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "在心里；暗自",
+        "english": "in one's mind or private feelings; not openly",
+        "example": "Carter shook his head inwardly and stepped forward."
+      }
+    ],
+    "phonetic": "/ˈɪnwədli/",
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "向内"
+      },
+      {
+        "root": "-ward",
+        "meaning": "朝向"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "shockwave"
+    ],
+    "english_synonyms": [
+      "pressure wave"
+    ],
+    "english_explanations": [
+      "a moving wave of pressure from an explosion"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "冲击波",
+        "english": "a moving wave of pressure from an explosion",
+        "example": "No visible wound showed on them, but Roland knew they had been killed by the blast's shockwave."
+      }
+    ],
+    "phonetic": "/ˈʃɒkweɪv/",
+    "roots": [
+      {
+        "root": "shock",
+        "meaning": "冲击"
+      },
+      {
+        "root": "wave",
+        "meaning": "波"
+      }
+    ]
+  },
+  {
+    "word": [
+      "firecracker"
+    ],
+    "english_synonyms": [
+      "small exploding firework"
+    ],
+    "english_explanations": [
+      "a small firework that explodes with a loud crack"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "鞭炮",
+        "english": "a small firework that explodes with a loud crack",
+        "example": "The shock to Roland was far less than the Chief Knight's: a man who plugged his ears even for firecrackers, he had shielded himself the instant he lit the powder."
+      }
+    ],
+    "phonetic": "/ˈfaɪəkrækə/",
+    "roots": [
+      {
+        "root": "fire",
+        "meaning": "火"
+      },
+      {
+        "root": "cracker",
+        "meaning": "爆响物"
+      }
+    ]
+  },
+  {
+    "word": [
+      "storeroom"
+    ],
+    "english_synonyms": [
+      "stockroom"
+    ],
+    "english_explanations": [
+      "a room where supplies are kept"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "储藏室",
+        "english": "a room where supplies are kept",
+        "example": "The saltpeter, bought in bulk from Willow Town, was hauled to a nearby storeroom; only when needed would hired workers grind and weigh it and carry it into the workroom in batches."
+      }
+    ],
+    "phonetic": "/ˈstɔːruːm/",
+    "roots": [
+      {
+        "root": "store",
+        "meaning": "储藏"
+      },
+      {
+        "root": "room",
+        "meaning": "室"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sheepskin"
+    ],
+    "english_synonyms": [
+      "treated sheep hide"
+    ],
+    "english_explanations": [
+      "the skin of a sheep, used as leather"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "羊皮",
+        "english": "the skin of a sheep, used as leather",
+        "example": "From the finished black powder Roland weighed out twenty pounds and poured it slowly onto a cut piece of sheepskin."
+      }
+    ],
+    "phonetic": "/ˈʃiːpskɪn/",
+    "roots": [
+      {
+        "root": "sheep",
+        "meaning": "羊"
+      },
+      {
+        "root": "skin",
+        "meaning": "皮"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unawares"
+    ],
+    "english_synonyms": [
+      "unexpectedly",
+      "off guard"
+    ],
+    "english_explanations": [
+      "without noticing; by surprise"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "不知不觉地；猝不及防地",
+        "english": "without noticing; by surprise",
+        "example": "On the wall side, knights patrolled to keep anyone from wandering close unawares."
+      }
+    ],
+    "phonetic": "/ˌʌnəˈweəz/",
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不"
+      },
+      {
+        "root": "aware",
+        "meaning": "察觉"
+      },
+      {
+        "root": "-s",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "workroom"
+    ],
+    "english_synonyms": [
+      "room set aside for work"
+    ],
+    "english_explanations": [
+      "a room where practical work is done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "工作间",
+        "english": "a room where practical work is done",
+        "example": "The saltpeter, bought in bulk from Willow Town, was hauled to a nearby storeroom; only when needed would hired workers grind and weigh it and carry it into the workroom in batches."
+      }
+    ],
+    "phonetic": "/ˈwɜːkruːm/",
+    "roots": [
+      {
+        "root": "work",
+        "meaning": "工作"
+      },
+      {
+        "root": "room",
+        "meaning": "室"
+      }
+    ]
+  },
+  {
+    "word": [
+      "clod"
+    ],
+    "english_synonyms": [
+      "lump"
+    ],
+    "english_explanations": [
+      "a lump of earth or clay"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "土块，泥块",
+        "english": "a lump of earth or clay",
+        "example": "The flash was gone in a blink; the blast wave heaved up masses of mud and clods and flung them some ten meters into the air."
+      }
+    ],
+    "phonetic": "/klɒd/"
+  },
+  {
+    "word": [
+      "saltpeter"
+    ],
+    "english_synonyms": [
+      "potassium nitrate"
+    ],
+    "english_explanations": [
+      "potassium nitrate, the key substance of gunpowder"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "硝石",
+        "english": "potassium nitrate, the key substance of gunpowder",
+        "example": "The sticking point was saltpeter."
+      }
+    ],
+    "phonetic": "/ˈsɒltpiːtə/",
+    "roots": [
+      {
+        "root": "salt",
+        "meaning": "盐"
+      },
+      {
+        "root": "peter",
+        "meaning": "岩石"
+      }
+    ]
+  },
+  {
+    "word": [
+      "farmhand"
+    ],
+    "english_synonyms": [
+      "laborer",
+      "field hand"
+    ],
+    "english_explanations": [
+      "a person hired to work on a farm"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "农场雇工，长工",
+        "english": "a person hired to work on a farm",
+        "example": "It might work on farmhands who had never seen a battlefield; any trained soldier or hired blade would dismiss it out of hand."
+      }
+    ],
+    "phonetic": "/ˈfɑːmhænd/",
+    "roots": [
+      {
+        "root": "farm",
+        "meaning": "农场"
+      },
+      {
+        "root": "hand",
+        "meaning": "人手"
+      }
+    ]
+  },
+  {
+    "word": [
+      "windless"
+    ],
+    "english_synonyms": [
+      "calm",
+      "still"
+    ],
+    "english_explanations": [
+      "with no wind blowing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无风的",
+        "english": "with no wind blowing",
+        "example": "It was a windless day, ideal for such a primitive method of ignition."
+      }
+    ],
+    "phonetic": "/ˈwɪndləs/",
+    "roots": [
+      {
+        "root": "wind",
+        "meaning": "风"
+      },
+      {
+        "root": "-less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "calcine"
+    ],
+    "english_synonyms": [
+      "roast"
+    ],
+    "english_explanations": [
+      "to heat a substance strongly without melting it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "煅烧，焙烧",
+        "english": "to heat a substance strongly without melting it",
+        "example": "The Test Blast Back when the cement calcining room was first put up, Roland had already laid out the plan for the test buildings of the projects to come."
+      }
+    ],
+    "phonetic": "/ˈkælsaɪn/",
+    "roots": [
+      {
+        "root": "calc",
+        "meaning": "石灰"
+      },
+      {
+        "root": "-ine",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "granted"
+    ],
+    "english_synonyms": [
+      "admittedly"
+    ],
+    "english_explanations": [
+      "admitted as true, often before a different point is made"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "诚然；固然",
+        "english": "admitted as true, often before a different point is made",
+        "example": "An improved snow powder, granted, but who could a mere noise intimidate?"
+      }
+    ],
+    "phonetic": "/ˈɡrɑːntɪd/",
+    "roots": [
+      {
+        "root": "grant",
+        "meaning": "承认，准予"
+      },
+      {
+        "root": "-ed",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [
+      "respectful address for royalty"
+    ],
+    "english_explanations": [
+      "a respectful way to address a prince or princess"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（当面尊称王室成员）",
+        "english": "a respectful way to address a prince or princess",
+        "example": "\"Your Highness, I fear these animals will not test the effect. They are timid to the bone; the slightest noise scatters them. Even if you frighten them, you will not necessarily frighten a demonic beast.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "His Highness"
+    ],
+    "english_synonyms": [
+      "respectful reference to royalty"
+    ],
+    "english_explanations": [
+      "a respectful way to refer to a prince or king"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（第三人称尊称王室成员）",
+        "english": "a respectful way to refer to a prince or king",
+        "example": "And yet... the Chief Knight turned it over carefully: His Highness's recent undertakings had looked utterly without reason, yet most had delivered astonishing results."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Chief Knight"
+    ],
+    "english_synonyms": [
+      "head of a lord's armed warriors"
+    ],
+    "english_explanations": [
+      "the top-ranking warrior who leads a lord's forces"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "骑士长",
+        "english": "the top-ranking warrior who leads a lord's forces",
+        "example": "He led the Chief Knight to the center of the circle, set down the powder bundle, and slit a small opening with his dagger, letting some of the powder spill."
+      }
+    ]
+  },
+  {
+    "word": [
+      "taken aback"
+    ],
+    "english_synonyms": [
+      "startled",
+      "surprised"
+    ],
+    "english_explanations": [
+      "surprised so suddenly that you stop for a moment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "吃了一惊，猝然失措",
+        "english": "surprised so suddenly that you stop for a moment",
+        "example": "Roland was briefly taken aback, then caught on."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in an instant"
+    ],
+    "english_synonyms": [
+      "in a moment",
+      "immediately"
+    ],
+    "english_explanations": [
+      "in a single very short moment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "转眼间，一瞬间",
+        "english": "in a single very short moment",
+        "example": "The shudder of the earth passed in an instant; he raised his head to see a black cloud rising slowly, then gravel and mud raining down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fell silent"
+    ],
+    "english_synonyms": [
+      "went quiet",
+      "hushed"
+    ],
+    "english_explanations": [
+      "became completely quiet"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "陷入沉默，鸦雀无声",
+        "english": "became completely quiet",
+        "example": "His ears went numb with a hum, and the world abruptly fell silent."
+      }
+    ]
+  },
+  {
+    "word": [
+      "out of hand"
+    ],
+    "english_synonyms": [
+      "without consideration",
+      "carelessly"
+    ],
+    "english_explanations": [
+      "without thinking about or checking something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不假思索地；不经考虑地",
+        "english": "without thinking about or checking something",
+        "example": "It might work on farmhands who had never seen a battlefield; any trained soldier or hired blade would dismiss it out of hand."
+      }
+    ]
+  },
+  {
+    "word": [
+      "without a trace"
+    ],
+    "english_synonyms": [
+      "leaving no sign"
+    ],
+    "english_explanations": [
+      "leaving no sign at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "无影无踪",
+        "english": "leaving no sign at all",
+        "example": "The rabbit nearest the center had vanished without a trace, leaving only a short stump of stake."
+      }
+    ]
+  },
+  {
+    "word": [
+      "black powder"
+    ],
+    "english_synonyms": [
+      "early explosive"
+    ],
+    "english_explanations": [
+      "an early explosive made from saltpeter, charcoal and sulfur"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "黑火药",
+        "english": "an early explosive made from saltpeter, charcoal and sulfur",
+        "example": "From the finished black powder Roland weighed out twenty pounds and poured it slowly onto a cut piece of sheepskin."
+      }
+    ]
+  },
+  {
+    "word": [
+      "raw materials"
+    ],
+    "english_synonyms": [
+      "basic substances"
+    ],
+    "english_explanations": [
+      "the basic substances used to make things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "原材料",
+        "english": "the basic substances used to make things",
+        "example": "Charcoal and sulfur likewise: the carrying and the mixing of the three raw materials were each done by a different crew, minimizing the risk of leaks."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in concert with"
+    ],
+    "english_synonyms": [
+      "together with",
+      "in cooperation"
+    ],
+    "english_explanations": [
+      "acting together with something else"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "与…协同，配合",
+        "english": "acting together with something else",
+        "example": "As a trump card, this weapon had to be used in concert with firearms, bows, and crossbows."
+      }
+    ]
+  },
+  {
+    "word": [
+      "trump card"
+    ],
+    "english_synonyms": [
+      "hidden advantage",
+      "ace"
+    ],
+    "english_explanations": [
+      "a hidden advantage kept ready for the right moment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "王牌，杀手锏",
+        "english": "a hidden advantage kept ready for the right moment",
+        "example": "As a trump card, this weapon had to be used in concert with firearms, bows, and crossbows."
+      }
+    ]
+  },
+  {
+    "word": [
+      "chain mail"
+    ],
+    "english_synonyms": [
+      "ring armour"
+    ],
+    "english_explanations": [
+      "armour made of small metal rings linked together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "锁子甲",
+        "english": "armour made of small metal rings linked together",
+        "example": "The winter ground was cold through and through; even across chain mail he felt it creeping up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sticking point"
+    ],
+    "english_synonyms": [
+      "blocking issue"
+    ],
+    "english_explanations": [
+      "the thing that blocks progress or an agreement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "症结，关键难题",
+        "english": "the thing that blocks progress or an agreement",
+        "example": "The sticking point was saltpeter."
+      }
+    ]
+  },
+  {
+    "word": [
+      "through and through"
+    ],
+    "english_synonyms": [
+      "utterly",
+      "in every respect"
+    ],
+    "english_explanations": [
+      "completely, in every way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "彻头彻尾，十足地",
+        "english": "completely, in every way",
+        "example": "The winter ground was cold through and through; even across chain mail he felt it creeping up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "run dry"
+    ],
+    "english_synonyms": [
+      "be used up",
+      "give out"
+    ],
+    "english_explanations": [
+      "to be completely used up so nothing is left"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "枯竭，用光",
+        "english": "to be completely used up so nothing is left",
+        "example": "Spend it all on explosives and the supply would soon run dry."
+      }
+    ]
+  },
+  {
+    "word": [
+      "struck dumb"
+    ],
+    "english_synonyms": [
+      "speechless",
+      "astonished"
+    ],
+    "english_explanations": [
+      "so shocked that no words come"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "惊得说不出话",
+        "english": "so shocked that no words come",
+        "example": "As for Iron Axe and the other hunters, they stood struck dumb."
+      }
+    ]
+  }
+]

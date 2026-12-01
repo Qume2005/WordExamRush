@@ -1,0 +1,2917 @@
+[
+  {
+    "word": [
+      "uniform"
+    ],
+    "phonetic": "/ˈjuːnɪfɔːm/",
+    "english_synonyms": [
+      "attire",
+      "garb"
+    ],
+    "english_explanations": [
+      "a special set of clothes worn by all members of a group"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "制服；团体制服",
+        "english": "a special set of clothes worn by all members of a group",
+        "example": "As for the maid's uniform, well, what could possibly be more fitting?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "uni",
+        "meaning": "一"
+      },
+      {
+        "root": "form",
+        "meaning": "形式"
+      }
+    ]
+  },
+  {
+    "word": [
+      "courage"
+    ],
+    "phonetic": "/ˈkʌrɪdʒ/",
+    "english_synonyms": [
+      "bravery",
+      "valor",
+      "nerve"
+    ],
+    "english_explanations": [
+      "the quality that lets you act when you are afraid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "勇气；胆量",
+        "english": "the quality that lets you act when you are afraid",
+        "example": "If she could eat food like this every day, she would have more courage to resist, even when the demons came to prey on her flesh, wouldn't she?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "cour",
+        "meaning": "心"
+      },
+      {
+        "root": "age",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "laboratory"
+    ],
+    "phonetic": "/ləˈbɒrətri/",
+    "english_synonyms": [
+      "lab"
+    ],
+    "english_explanations": [
+      "a room or building where scientific work is done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "实验室",
+        "english": "a room or building where scientific work is done",
+        "example": "As a laboratory, though, the place was still crude."
+      }
+    ],
+    "roots": [
+      {
+        "root": "labor",
+        "meaning": "劳动；工作"
+      },
+      {
+        "root": "atory",
+        "meaning": "场所后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bow"
+    ],
+    "phonetic": "/baʊ/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a knot of ribbon with two loops, used for decorating"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "蝴蝶结",
+        "english": "a knot of ribbon with two loops, used for decorating",
+        "example": "So Roland simply had Tyre cut one of his own garments down to Anna's figure, shortened the skirt, turned the long sleeves short and the round collar into a folded one, and tied on a ribbon bow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cape"
+    ],
+    "phonetic": "/keɪp/",
+    "english_synonyms": [
+      "cloak"
+    ],
+    "english_explanations": [
+      "a sleeveless piece of clothing hanging from the shoulders"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "披肩；斗篷",
+        "english": "a sleeveless piece of clothing hanging from the shoulders",
+        "example": "Add a pointed sorceress hat (made to order), black knee-high boots (ready-made), and a short cape that stopped above the knees (made to order), and a character Roland had only ever seen in films was standing there in the flesh."
+      }
+    ]
+  },
+  {
+    "word": [
+      "brick"
+    ],
+    "phonetic": "/brɪk/",
+    "english_synonyms": [
+      "block"
+    ],
+    "english_explanations": [
+      "a hard block of baked clay used for building"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "砖",
+        "english": "a hard block of baked clay used for building",
+        "example": "At the center of the shed stood a square pool built of grey brick, about three meters to a side, packed full of yellow earth."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tunnel"
+    ],
+    "phonetic": "/ˈtʌnl/",
+    "english_synonyms": [
+      "passage",
+      "underpass"
+    ],
+    "english_explanations": [
+      "a passage dug through or under the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "隧道；坑道",
+        "english": "a passage dug through or under the ground",
+        "example": "Her father worked in the mine tunnels all day, his wages set by how much ore he brought up; even in his best months he earned no more than a single silver wolf."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shed"
+    ],
+    "phonetic": "/ʃed/",
+    "english_synonyms": [
+      "hut",
+      "shack"
+    ],
+    "english_explanations": [
+      "a small simple building for storing things or keeping animals"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "棚屋；小屋",
+        "english": "a small simple building for storing things or keeping animals",
+        "example": "Standing now in this wooden shed that was neither a royal bedchamber nor a cage, she quietly made up her mind."
+      }
+    ]
+  },
+  {
+    "word": [
+      "outfit"
+    ],
+    "phonetic": "/ˈaʊtfɪt/",
+    "english_synonyms": [
+      "costume",
+      "ensemble"
+    ],
+    "english_explanations": [
+      "a set of clothes worn together for a particular purpose"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "全套服装；装束",
+        "english": "a set of clothes worn together for a particular purpose",
+        "example": "Even though this world had no true maid's uniform yet, that was no obstacle: servants' work clothes already carried the seed of the later outfit."
+      }
+    ],
+    "roots": [
+      {
+        "root": "out",
+        "meaning": "外"
+      },
+      {
+        "root": "fit",
+        "meaning": "合适；装配"
+      }
+    ]
+  },
+  {
+    "word": [
+      "slight"
+    ],
+    "phonetic": "/slaɪt/",
+    "english_synonyms": [
+      "slender",
+      "slim",
+      "fragile"
+    ],
+    "english_explanations": [
+      "small and thin in build; not strong"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "瘦小的；纤弱的",
+        "english": "small and thin in build; not strong",
+        "example": "She was still thin, so slight a frame that a push might topple her, yet her cheeks had taken on color, and the bruises and rope marks on her neck had faded greatly since yesterday."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hood"
+    ],
+    "phonetic": "/hʊd/",
+    "english_synonyms": [
+      "cowl"
+    ],
+    "english_explanations": [
+      "the part of a coat that covers your head"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "兜帽；风帽",
+        "english": "the part of a coat that covers your head",
+        "example": "But when the hood came off, what she saw was not a gallows or an executioner's block but a grand, splendid house."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flesh"
+    ],
+    "phonetic": "/fleʃ/",
+    "english_synonyms": [
+      "meat"
+    ],
+    "english_explanations": [
+      "the soft substance of the body between skin and bone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "肉；肉体",
+        "english": "the soft substance of the body between skin and bone",
+        "example": "If she could eat food like this every day, she would have more courage to resist, even when the demons came to prey on her flesh, wouldn't she?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "precisely"
+    ],
+    "phonetic": "/prɪˈsaɪsli/",
+    "english_synonyms": [
+      "exactly",
+      "just"
+    ],
+    "english_explanations": [
+      "used to stress that something is completely correct"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "恰恰；正是",
+        "english": "exactly; used to stress that something is completely correct",
+        "example": "It was precisely this that had decided Roland on the spot."
+      }
+    ],
+    "roots": [
+      {
+        "root": "precise",
+        "meaning": "精确的"
+      },
+      {
+        "root": "ly",
+        "meaning": "地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "resist"
+    ],
+    "phonetic": "/rɪˈzɪst/",
+    "english_synonyms": [
+      "oppose",
+      "withstand",
+      "defy"
+    ],
+    "english_explanations": [
+      "to fight back against someone or something that attacks you"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抵抗；抗拒",
+        "english": "to fight back against someone or something that attacks you",
+        "example": "If she could eat food like this every day, she would have more courage to resist, even when the demons came to prey on her flesh, wouldn't she?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "回；相反"
+      },
+      {
+        "root": "sist",
+        "meaning": "站立"
+      }
+    ]
+  },
+  {
+    "word": [
+      "resolve"
+    ],
+    "phonetic": "/rɪˈzɒlv/",
+    "english_synonyms": [
+      "decide",
+      "determine"
+    ],
+    "english_explanations": [
+      "to make a firm decision to do something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "决心；下定决心",
+        "english": "to make a firm decision to do something",
+        "example": "She had resolved to die."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "再；回"
+      },
+      {
+        "root": "solve",
+        "meaning": "解决；松开"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ash"
+    ],
+    "phonetic": "/æʃ/",
+    "english_synonyms": [
+      "cinders",
+      "embers"
+    ],
+    "english_explanations": [
+      "the grey powder left after something burns"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "灰；灰烬",
+        "english": "the grey powder left after something burns",
+        "example": "A mage robe out of a game looked impressive enough, but it hampered her at every turn, and a fully enclosing hem caught sparks easily and burned to ash."
+      }
+    ]
+  },
+  {
+    "word": [
+      "creature"
+    ],
+    "phonetic": "/ˈkriːtʃə/",
+    "english_synonyms": [
+      "being",
+      "animal"
+    ],
+    "english_explanations": [
+      "any living thing that is not a plant"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "生物；造物",
+        "english": "any living thing that is not a plant",
+        "example": "A bloodline tainted by the demons, an unclean creature fallen of its own will: anyone who learned her true nature would shun her on sight."
+      }
+    ],
+    "roots": [
+      {
+        "root": "creat",
+        "meaning": "创造"
+      },
+      {
+        "root": "ure",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "warrior"
+    ],
+    "phonetic": "/ˈwɒriə/",
+    "english_synonyms": [
+      "soldier",
+      "fighter"
+    ],
+    "english_explanations": [
+      "a person experienced in fighting, especially in wars"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "战士；勇士",
+        "english": "a person experienced in fighting, especially in wars",
+        "example": "They know that training day after day can make a strong warrior, but no one knows how one becomes a witch."
+      }
+    ]
+  },
+  {
+    "word": [
+      "workshop"
+    ],
+    "phonetic": "/ˈwɜːkʃɒp/",
+    "english_synonyms": [
+      "studio",
+      "workroom"
+    ],
+    "english_explanations": [
+      "a room or building where things are made or repaired by hand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "工坊；车间",
+        "english": "a room or building where things are made or repaired by hand",
+        "example": "Something thrown together in a single night could hardly be called ideal, and the proper workshop would have to wait until Barov finished gathering his information before a site was chosen and work begun."
+      }
+    ],
+    "roots": [
+      {
+        "root": "work",
+        "meaning": "工作"
+      },
+      {
+        "root": "shop",
+        "meaning": "工场"
+      }
+    ]
+  },
+  {
+    "word": [
+      "blank"
+    ],
+    "phonetic": "/blæŋk/",
+    "english_synonyms": [
+      "empty",
+      "expressionless"
+    ],
+    "english_explanations": [
+      "showing no expression or understanding"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "茫然的；空洞的",
+        "english": "showing no expression or understanding",
+        "example": "He turned around, looked at Anna's blank face, and asked with a smile."
+      }
+    ]
+  },
+  {
+    "word": [
+      "protective"
+    ],
+    "phonetic": "/prəˈtektɪv/",
+    "english_synonyms": [
+      "defensive",
+      "shielding"
+    ],
+    "english_explanations": [
+      "giving cover from harm, heat, or danger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "防护的；保护的",
+        "english": "giving cover from harm, heat, or danger",
+        "example": "A full-body protective suit for ironwork was far too heavy for her."
+      }
+    ],
+    "roots": [
+      {
+        "root": "protect",
+        "meaning": "保护"
+      },
+      {
+        "root": "ive",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "cage"
+    ],
+    "phonetic": "/keɪdʒ/",
+    "english_synonyms": [
+      "pen",
+      "enclosure"
+    ],
+    "english_explanations": [
+      "a structure of bars or wires in which animals or people are kept"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "笼子",
+        "english": "a structure of bars or wires in which animals or people are kept",
+        "example": "Standing now in this wooden shed that was neither a royal bedchamber nor a cage, she quietly made up her mind."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress",
+      "hag"
+    ],
+    "english_explanations": [
+      "a woman thought to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫",
+        "english": "a woman thought to have magic powers",
+        "example": "The new witch uniform was ready."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ore"
+    ],
+    "phonetic": "/ɔː/",
+    "english_synonyms": [
+      "mineral"
+    ],
+    "english_explanations": [
+      "rock from which metal can be dug out and extracted"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "矿石",
+        "english": "rock from which metal can be dug out and extracted",
+        "example": "Her father worked in the mine tunnels all day, his wages set by how much ore he brought up; even in his best months he earned no more than a single silver wolf."
+      }
+    ]
+  },
+  {
+    "word": [
+      "servant"
+    ],
+    "phonetic": "/ˈsɜːvənt/",
+    "english_synonyms": [
+      "attendant",
+      "aide"
+    ],
+    "english_explanations": [
+      "a person who works in someone else's home, cleaning or cooking"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "仆人；佣人",
+        "english": "a person who works in someone else's home, cleaning or cooking",
+        "example": "When she opened her eyes the next day it was already noon, and lunch arrived by a servant's hand: bread, cheese, and a steak besides."
+      }
+    ],
+    "roots": [
+      {
+        "root": "serv",
+        "meaning": "服务；仆"
+      },
+      {
+        "root": "ant",
+        "meaning": "人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unbelievable"
+    ],
+    "phonetic": "/ˌʌnbiˈliːvəbl/",
+    "english_synonyms": [
+      "incredible",
+      "unimaginable"
+    ],
+    "english_explanations": [
+      "too extreme to be believed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "难以置信的",
+        "english": "too extreme to be believed",
+        "example": "Since he had need of her, she was willing to try anything he asked, whether wearing such strange clothes or calling up that unbelievable power."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "不"
+      },
+      {
+        "root": "believ",
+        "meaning": "相信"
+      },
+      {
+        "root": "able",
+        "meaning": "可…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "curse"
+    ],
+    "phonetic": "/kɜːs/",
+    "english_synonyms": [
+      "damn",
+      "hex"
+    ],
+    "english_explanations": [
+      "to call on bad things to happen to someone or something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "诅咒；使受苦",
+        "english": "to call on bad things to happen to someone or something",
+        "example": "When they had stuffed her into a sack and dragged her out of the dungeon, she had believed this cursed life would soon find its release."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beard"
+    ],
+    "phonetic": "/bɪəd/",
+    "english_synonyms": [
+      "whiskers"
+    ],
+    "english_explanations": [
+      "the hair that grows on a man's cheeks and chin"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "胡须",
+        "english": "the hair that grows on a man's cheeks and chin",
+        "example": "Last came an old man with a grizzled beard."
+      }
+    ]
+  },
+  {
+    "word": [
+      "demon"
+    ],
+    "phonetic": "/ˈdiːmən/",
+    "english_synonyms": [
+      "devil",
+      "fiend"
+    ],
+    "english_explanations": [
+      "an evil spirit in stories and religions"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恶魔",
+        "english": "an evil spirit in stories and religions",
+        "example": "Even if the prince's curiosity ran so strong that he feared not even the demons, he need not have paid her anything at all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rope"
+    ],
+    "phonetic": "/rəʊp/",
+    "english_synonyms": [
+      "cord",
+      "cable",
+      "line"
+    ],
+    "english_explanations": [
+      "thick strong cord made of twisted fibres, used for tying"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "绳；绳索",
+        "english": "thick strong cord made of twisted fibres, used for tying",
+        "example": "She was still thin, so slight a frame that a push might topple her, yet her cheeks had taken on color, and the bruises and rope marks on her neck had faded greatly since yesterday."
+      }
+    ]
+  },
+  {
+    "word": [
+      "collar"
+    ],
+    "phonetic": "/ˈkɒlə/",
+    "english_synonyms": [
+      "neckband"
+    ],
+    "english_explanations": [
+      "the part of a shirt or coat that fits around the neck"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "衣领",
+        "english": "the part of a shirt or coat that fits around the neck",
+        "example": "So Roland simply had Tyre cut one of his own garments down to Anna's figure, shortened the skirt, turned the long sleeves short and the round collar into a folded one, and tied on a ribbon bow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flavor"
+    ],
+    "phonetic": "/ˈfleɪvə/",
+    "english_synonyms": [
+      "taste",
+      "savor"
+    ],
+    "english_explanations": [
+      "how food or drink feels in the mouth; its particular quality"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "味道；风味",
+        "english": "how food or drink feels in the mouth; its particular quality",
+        "example": "Meat juice and pepper melted together in her mouth, the rich pungency laced with a thread of sweetness washing over her taste buds again and again, and the flavor still filled her mouth after she swallowed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "utterly"
+    ],
+    "phonetic": "/ˈʌtəli/",
+    "english_synonyms": [
+      "completely",
+      "totally",
+      "entirely"
+    ],
+    "english_explanations": [
+      "to the fullest degree"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "全然；彻底地",
+        "english": "to the fullest degree",
+        "example": "They believe a witch's power comes from the demons, that it is something utterly evil."
+      }
+    ],
+    "roots": [
+      {
+        "root": "utter",
+        "meaning": "完全的"
+      },
+      {
+        "root": "ly",
+        "meaning": "地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "crude"
+    ],
+    "phonetic": "/kruːd/",
+    "english_synonyms": [
+      "primitive",
+      "rough"
+    ],
+    "english_explanations": [
+      "simple and not finished or developed properly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "简陋的；粗糙的",
+        "english": "simple and not finished or developed properly",
+        "example": "As a laboratory, though, the place was still crude."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spark"
+    ],
+    "phonetic": "/spɑːk/",
+    "english_synonyms": [
+      "flicker",
+      "glint"
+    ],
+    "english_explanations": [
+      "a tiny burning piece that flies from a fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火花；火星",
+        "english": "a tiny burning piece that flies from a fire",
+        "example": "A mage robe out of a game looked impressive enough, but it hampered her at every turn, and a fully enclosing hem caught sparks easily and burned to ash."
+      }
+    ]
+  },
+  {
+    "word": [
+      "steep"
+    ],
+    "phonetic": "/stiːp/",
+    "english_synonyms": [
+      "soak",
+      "immerse",
+      "saturate"
+    ],
+    "english_explanations": [
+      "to soak something in a liquid so it takes on a quality; (of a laugh) filled with something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "浸泡；浸润着（某种气质）",
+        "english": "to soak something in a liquid so it takes on a quality",
+        "example": "How could someone who believed herself evil have produced a laugh so steeped in mockery?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "prey"
+    ],
+    "phonetic": "/preɪ/",
+    "english_synonyms": [
+      "hunt",
+      "pounce on"
+    ],
+    "english_explanations": [
+      "to hunt and feed on other living things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "捕食；侵害（与 on 连用）",
+        "english": "to hunt and feed on other living things",
+        "example": "If she could eat food like this every day, she would have more courage to resist, even when the demons came to prey on her flesh, wouldn't she?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "steak"
+    ],
+    "phonetic": "/steɪk/",
+    "english_synonyms": [
+      "cutlet"
+    ],
+    "english_explanations": [
+      "a thick flat piece of good meat, usually fried or grilled"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "牛排",
+        "english": "a thick flat piece of good meat, usually fried or grilled",
+        "example": "When she opened her eyes the next day it was already noon, and lunch arrived by a servant's hand: bread, cheese, and a steak besides."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rub"
+    ],
+    "phonetic": "/rʌb/",
+    "english_synonyms": [
+      "friction",
+      "scraping"
+    ],
+    "english_explanations": [
+      "the act of pressing and moving something against a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "摩擦",
+        "english": "the act of pressing and moving something against a surface",
+        "example": "She had not known that putting on clothes required attendants, still less that clothes could feel so comfortable — soft against her skin, without the least rub of friction."
+      }
+    ]
+  },
+  {
+    "word": [
+      "curiosity"
+    ],
+    "phonetic": "/ˌkjʊəriˈɒsəti/",
+    "english_synonyms": [
+      "interest",
+      "inquisitiveness"
+    ],
+    "english_explanations": [
+      "a strong wish to know about something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "好奇心",
+        "english": "a strong wish to know about something",
+        "example": "Even if the prince's curiosity ran so strong that he feared not even the demons, he need not have paid her anything at all."
+      }
+    ],
+    "roots": [
+      {
+        "root": "curios",
+        "meaning": "好奇"
+      },
+      {
+        "root": "ity",
+        "meaning": "性质"
+      }
+    ]
+  },
+  {
+    "word": [
+      "cheek"
+    ],
+    "phonetic": "/tʃiːk/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the soft round part of the face below the eye"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "面颊；脸颊",
+        "english": "the soft round part of the face below the eye",
+        "example": "She was still thin, so slight a frame that a push might topple her, yet her cheeks had taken on color, and the bruises and rope marks on her neck had faded greatly since yesterday."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sleeve"
+    ],
+    "phonetic": "/sliːv/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the part of a garment that covers the arm"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "袖子",
+        "english": "the part of a garment that covers the arm",
+        "example": "So Roland simply had Tyre cut one of his own garments down to Anna's figure, shortened the skirt, turned the long sleeves short and the round collar into a folded one, and tied on a ribbon bow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sack"
+    ],
+    "phonetic": "/sæk/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a large strong bag for storing or carrying goods"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "麻袋；大口袋",
+        "english": "a large strong bag for storing or carrying goods",
+        "example": "When they had stuffed her into a sack and dragged her out of the dungeon, she had believed this cursed life would soon find its release."
+      }
+    ]
+  },
+  {
+    "word": [
+      "haul"
+    ],
+    "phonetic": "/hɔːl/",
+    "english_synonyms": [
+      "drag",
+      "lug",
+      "tug"
+    ],
+    "english_explanations": [
+      "to pull or carry something heavy with effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拖运；搬运",
+        "english": "to pull or carry something heavy with effort",
+        "example": "A few iron ingots lay heaped on top; Carter Lannis had hauled them over from the smithy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "attachment"
+    ],
+    "phonetic": "/əˈtætʃmənt/",
+    "english_synonyms": [
+      "affection",
+      "fondness"
+    ],
+    "english_explanations": [
+      "a feeling of being fond of someone or something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "依恋；眷恋",
+        "english": "a feeling of being fond of someone or something",
+        "example": "What attachment toward this world could remain in someone who had given up even her own life?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "attach",
+        "meaning": "依附；连接"
+      },
+      {
+        "root": "ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fade"
+    ],
+    "phonetic": "/feɪd/",
+    "english_synonyms": [
+      "dim",
+      "vanish"
+    ],
+    "english_explanations": [
+      "to slowly disappear or lose color and brightness"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "逐渐消失；褪色",
+        "english": "to slowly disappear or lose color and brightness",
+        "example": "She was still thin, so slight a frame that a push might topple her, yet her cheeks had taken on color, and the bruises and rope marks on her neck had faded greatly since yesterday."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lace"
+    ],
+    "phonetic": "/leɪs/",
+    "english_synonyms": [
+      "interweave",
+      "infuse"
+    ],
+    "english_explanations": [
+      "to twist through another thing, or add a small amount of a quality"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "交织；掺入（与某物混合）",
+        "english": "to twist through another thing, or add a small amount of a quality",
+        "example": "Meat juice and pepper melted together in her mouth, the rich pungency laced with a thread of sweetness washing over her taste buds again and again, and the flavor still filled her mouth after she swallowed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ribbon"
+    ],
+    "phonetic": "/ˈrɪbən/",
+    "english_synonyms": [
+      "band",
+      "sash"
+    ],
+    "english_explanations": [
+      "a narrow strip of silky cloth used for tying or decorating"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "缎带；丝带",
+        "english": "a narrow strip of silky cloth used for tying or decorating",
+        "example": "So Roland simply had Tyre cut one of his own garments down to Anna's figure, shortened the skirt, turned the long sleeves short and the round collar into a folded one, and tied on a ribbon bow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "prejudice"
+    ],
+    "phonetic": "/ˈpredʒʊdɪs/",
+    "english_synonyms": [
+      "bias",
+      "bigotry"
+    ],
+    "english_explanations": [
+      "an unfair opinion formed before knowing the facts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "偏见",
+        "english": "an unfair opinion formed before knowing the facts",
+        "example": "\"Most people in this world hold a prejudice against you. They believe a witch's power comes from the demons, that it is something utterly evil. And they are wrong,\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "pre",
+        "meaning": "预先"
+      },
+      {
+        "root": "jud",
+        "meaning": "判断"
+      },
+      {
+        "root": "ice",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "faint"
+    ],
+    "phonetic": "/feɪnt/",
+    "english_synonyms": [
+      "weak",
+      "dim",
+      "slight"
+    ],
+    "english_explanations": [
+      "not strong or clear; hard to notice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "微弱的；模糊的",
+        "english": "not strong or clear; hard to notice",
+        "example": "Her skin had never known care, but youth made up for it, and the faint freckles across her nose lent her an air of youthful life."
+      }
+    ]
+  },
+  {
+    "word": [
+      "splendid"
+    ],
+    "phonetic": "/ˈsplendɪd/",
+    "english_synonyms": [
+      "magnificent",
+      "glorious",
+      "grand"
+    ],
+    "english_explanations": [
+      "very beautiful and impressive"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "壮丽的；辉煌的",
+        "english": "very beautiful and impressive",
+        "example": "But when the hood came off, what she saw was not a gallows or an executioner's block but a grand, splendid house."
+      }
+    ]
+  },
+  {
+    "word": [
+      "whisper"
+    ],
+    "phonetic": "/ˈwɪspə/",
+    "english_synonyms": [
+      "murmur",
+      "mutter"
+    ],
+    "english_explanations": [
+      "to speak very quietly so only someone close can hear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "低声说；耳语",
+        "english": "to speak very quietly so only someone close can hear",
+        "example": "During the bath she had indeed overheard the maids whispering exactly that, but she did not think herself worth such a price."
+      }
+    ]
+  },
+  {
+    "word": [
+      "blink"
+    ],
+    "phonetic": "/blɪŋk/",
+    "english_synonyms": [
+      "wink"
+    ],
+    "english_explanations": [
+      "to shut and open the eyes quickly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "眨眼",
+        "english": "to shut and open the eyes quickly",
+        "example": "The witch blinked her pretty blue eyes."
+      }
+    ]
+  },
+  {
+    "word": [
+      "obstacle"
+    ],
+    "phonetic": "/ˈɒbstəkl/",
+    "english_synonyms": [
+      "hindrance",
+      "barrier",
+      "hurdle"
+    ],
+    "english_explanations": [
+      "something that makes it difficult to move forward or succeed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "障碍（物）",
+        "english": "something that makes it difficult to move forward or succeed",
+        "example": "Even though this world had no true maid's uniform yet, that was no obstacle: servants' work clothes already carried the seed of the later outfit."
+      }
+    ]
+  },
+  {
+    "word": [
+      "friction"
+    ],
+    "phonetic": "/ˈfrɪkʃn/",
+    "english_synonyms": [
+      "resistance",
+      "rubbing"
+    ],
+    "english_explanations": [
+      "the force that slows movement when two surfaces move against each other"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "摩擦（力）",
+        "english": "the force that slows movement when two surfaces move against each other",
+        "example": "She had not known that putting on clothes required attendants, still less that clothes could feel so comfortable — soft against her skin, without the least rub of friction."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fric",
+        "meaning": "摩擦"
+      },
+      {
+        "root": "tion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "astonishing"
+    ],
+    "phonetic": "/əˈstɒnɪʃɪŋ/",
+    "english_synonyms": [
+      "astounding",
+      "amazing",
+      "staggering"
+    ],
+    "english_explanations": [
+      "so surprising that it is hard to believe"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "令人惊讶的；惊人的",
+        "english": "so surprising that it is hard to believe",
+        "example": "\"If that robber had owned such astonishing power, I wouldn't dare stand before him.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "astonish",
+        "meaning": "使惊讶"
+      },
+      {
+        "root": "ing",
+        "meaning": "令人…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unfamiliar"
+    ],
+    "phonetic": "/ˌʌnfəˈmɪliə/",
+    "english_synonyms": [
+      "unknown",
+      "strange",
+      "alien"
+    ],
+    "english_explanations": [
+      "not known or recognized"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不熟悉的；陌生的",
+        "english": "not known or recognized",
+        "example": "\"Resisting an attack is no wrong. You did right. People fear you because they don't understand you. They know that training day after day can make a strong warrior, but no one knows how one becomes a witch. Unfamiliar power is always frightening.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "不"
+      },
+      {
+        "root": "familiar",
+        "meaning": "熟悉的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "attendant"
+    ],
+    "phonetic": "/əˈtendənt/",
+    "english_synonyms": [
+      "aide"
+    ],
+    "english_explanations": [
+      "someone whose job is to serve or look after others"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "侍从；随员",
+        "english": "someone whose job is to serve or look after others",
+        "example": "She had not known that putting on clothes required attendants, still less that clothes could feel so comfortable — soft against her skin, without the least rub of friction."
+      }
+    ],
+    "roots": [
+      {
+        "root": "attend",
+        "meaning": "照料；出席"
+      },
+      {
+        "root": "ant",
+        "meaning": "人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "heap"
+    ],
+    "phonetic": "/hiːp/",
+    "english_synonyms": [
+      "pile up",
+      "stack"
+    ],
+    "english_explanations": [
+      "to put things in a pile, or lie in a pile"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "堆起；堆积",
+        "english": "to put things in a pile, or lie in a pile",
+        "example": "A few iron ingots lay heaped on top; Carter Lannis had hauled them over from the smithy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "garment"
+    ],
+    "phonetic": "/ˈɡɑːmənt/",
+    "english_synonyms": [
+      "attire",
+      "garb"
+    ],
+    "english_explanations": [
+      "an item of clothing, especially one of a particular type"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "（一件）衣服",
+        "english": "an item of clothing, especially one of a particular type",
+        "example": "So Roland simply had Tyre cut one of his own garments down to Anna's figure, shortened the skirt, turned the long sleeves short and the round collar into a folded one, and tied on a ribbon bow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dungeon"
+    ],
+    "phonetic": "/ˈdʌndʒən/",
+    "english_synonyms": [
+      "cell"
+    ],
+    "english_explanations": [
+      "a dark underground room used as a prison"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "地牢",
+        "english": "a dark underground room used as a prison",
+        "example": "When they had stuffed her into a sack and dragged her out of the dungeon, she had believed this cursed life would soon find its release."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hesitation"
+    ],
+    "phonetic": "/ˌhezɪˈteɪʃn/",
+    "english_synonyms": [
+      "indecision",
+      "delay"
+    ],
+    "english_explanations": [
+      "the act of pausing before doing something because you are unsure"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "犹豫",
+        "english": "the act of pausing before doing something because you are unsure",
+        "example": "So she asked the question once more, and this time there was no hesitation."
+      }
+    ],
+    "roots": [
+      {
+        "root": "hesitat",
+        "meaning": "犹豫"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "summon"
+    ],
+    "phonetic": "/ˈsʌmən/",
+    "english_synonyms": [
+      "conjure",
+      "call up"
+    ],
+    "english_explanations": [
+      "to order a spirit, power, or person to come"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "召唤；唤起",
+        "english": "to order a spirit, power, or person to come",
+        "example": "\"For now, what you need is to control your power. Practice it over and over, until you can summon it and let it go at will.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "robe"
+    ],
+    "phonetic": "/rəʊb/",
+    "english_synonyms": [
+      "gown"
+    ],
+    "english_explanations": [
+      "a long loose piece of clothing like a gown"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "长袍",
+        "english": "a long loose piece of clothing like a gown",
+        "example": "A mage robe out of a game looked impressive enough, but it hampered her at every turn, and a fully enclosing hem caught sparks easily and burned to ash."
+      }
+    ]
+  },
+  {
+    "word": [
+      "glossy"
+    ],
+    "phonetic": "/ˈɡlɒsi/",
+    "english_synonyms": [
+      "shiny",
+      "polished",
+      "lustrous"
+    ],
+    "english_explanations": [
+      "smooth and shining"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "有光泽的；光滑的",
+        "english": "smooth and shining",
+        "example": "The witch looked nothing like the person she had been in the jail — washed carefully clean, her flaxen hair fell past her shoulders, smooth and glossy."
+      }
+    ],
+    "roots": [
+      {
+        "root": "gloss",
+        "meaning": "光泽"
+      },
+      {
+        "root": "y",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "carve"
+    ],
+    "phonetic": "/kɑːv/",
+    "english_synonyms": [
+      "sculpt",
+      "cut",
+      "engrave"
+    ],
+    "english_explanations": [
+      "to shape a material by cutting it with care"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "雕刻；削切",
+        "english": "to shape a material by cutting it with care",
+        "example": "Dampened with the right amount of water, the earth was hard to set alight yet plastic enough that a small trowel could carve it into whatever shape was wanted."
+      }
+    ]
+  },
+  {
+    "word": [
+      "taint"
+    ],
+    "phonetic": "/teɪnt/",
+    "english_synonyms": [
+      "contaminate",
+      "sully",
+      "corrupt"
+    ],
+    "english_explanations": [
+      "to spoil something good with something bad or shameful"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "玷污；败坏",
+        "english": "to spoil something good with something bad or shameful",
+        "example": "A bloodline tainted by the demons, an unclean creature fallen of its own will: anyone who learned her true nature would shun her on sight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mockery"
+    ],
+    "phonetic": "/ˈmɒkəri/",
+    "english_synonyms": [
+      "ridicule",
+      "derision"
+    ],
+    "english_explanations": [
+      "comments or laughter that make someone look stupid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "嘲笑；嘲弄",
+        "english": "comments or laughter that make someone look stupid",
+        "example": "How could someone who believed herself evil have produced a laugh so steeped in mockery?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "mock",
+        "meaning": "嘲笑"
+      },
+      {
+        "root": "ery",
+        "meaning": "行为"
+      }
+    ]
+  },
+  {
+    "word": [
+      "hamper"
+    ],
+    "phonetic": "/ˈhæmpə/",
+    "english_synonyms": [
+      "hinder",
+      "impede",
+      "obstruct"
+    ],
+    "english_explanations": [
+      "to prevent someone from moving or acting freely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "妨碍；阻碍",
+        "english": "to prevent someone from moving or acting freely",
+        "example": "A mage robe out of a game looked impressive enough, but it hampered her at every turn, and a fully enclosing hem caught sparks easily and burned to ash."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crouch"
+    ],
+    "phonetic": "/kraʊtʃ/",
+    "english_synonyms": [
+      "squat",
+      "stoop"
+    ],
+    "english_explanations": [
+      "to lower the body with the knees bent"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "蹲伏；蜷缩",
+        "english": "to lower the body with the knees bent",
+        "example": "And they are wrong,\" Roland said, crouching down to bring his eyes level with hers."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hem"
+    ],
+    "phonetic": "/hem/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the folded edge at the bottom of a skirt or sleeve openings"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "（衣服的）褶边；下摆",
+        "english": "the folded edge at the bottom of a skirt or sleeve openings",
+        "example": "A mage robe out of a game looked impressive enough, but it hampered her at every turn, and a fully enclosing hem caught sparks easily and burned to ash."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shun"
+    ],
+    "phonetic": "/ʃʌn/",
+    "english_synonyms": [
+      "avoid",
+      "ostracize",
+      "spurn"
+    ],
+    "english_explanations": [
+      "to refuse to go near someone or have anything to do with them"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "回避；避开",
+        "english": "to refuse to go near someone or have anything to do with them",
+        "example": "A bloodline tainted by the demons, an unclean creature fallen of its own will: anyone who learned her true nature would shun her on sight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bathe"
+    ],
+    "phonetic": "/beɪð/",
+    "english_synonyms": [
+      "wash",
+      "cleanse"
+    ],
+    "english_explanations": [
+      "to wash someone in a bath"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "给…洗澡；沐浴",
+        "english": "to wash someone in a bath",
+        "example": "Then a crowd of people had poured in, stripped her, and bathed her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "perverse"
+    ],
+    "phonetic": "/pəˈvɜːs/",
+    "english_synonyms": [
+      "contrary",
+      "wayward",
+      "twisted"
+    ],
+    "english_explanations": [
+      "deliberately choosing what others would not expect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "任性的；反常的",
+        "english": "deliberately choosing what others would not expect",
+        "example": "The clothes Anna wore now were what he had painstakingly chosen from several options, all to gratify his own perverse little taste."
+      }
+    ],
+    "roots": [
+      {
+        "root": "per",
+        "meaning": "偏离；错误"
+      },
+      {
+        "root": "verse",
+        "meaning": "转"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bruise"
+    ],
+    "phonetic": "/bruːz/",
+    "english_synonyms": [
+      "contusion",
+      "welt"
+    ],
+    "english_explanations": [
+      "a dark mark on the skin where it was hit"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "瘀伤；青肿",
+        "english": "a dark mark on the skin where it was hit",
+        "example": "She was still thin, so slight a frame that a push might topple her, yet her cheeks had taken on color, and the bruises and rope marks on her neck had faded greatly since yesterday."
+      }
+    ]
+  },
+  {
+    "word": [
+      "executioner"
+    ],
+    "phonetic": "/ˌeksɪˈkjuːʃənə/",
+    "english_synonyms": [
+      "headsman"
+    ],
+    "english_explanations": [
+      "an official whose job is to put criminals to death"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刽子手",
+        "english": "an official whose job is to put criminals to death",
+        "example": "But when the hood came off, what she saw was not a gallows or an executioner's block but a grand, splendid house."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gallows"
+    ],
+    "phonetic": "/ˈɡæləʊz/",
+    "english_synonyms": [
+      "scaffold"
+    ],
+    "english_explanations": [
+      "a wooden frame from which criminals are hanged"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "绞刑架",
+        "english": "a wooden frame from which criminals are hanged",
+        "example": "But when the hood came off, what she saw was not a gallows or an executioner's block but a grand, splendid house."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mage"
+    ],
+    "phonetic": "/meɪdʒ/",
+    "english_synonyms": [
+      "sorcerer",
+      "magician",
+      "wizard"
+    ],
+    "english_explanations": [
+      "a person with magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "法师；魔法师",
+        "english": "a person with magic powers",
+        "example": "A mage robe out of a game looked impressive enough, but it hampered her at every turn, and a fully enclosing hem caught sparks easily and burned to ash."
+      }
+    ]
+  },
+  {
+    "word": [
+      "alight"
+    ],
+    "phonetic": "/əˈlaɪt/",
+    "english_synonyms": [
+      "ablaze",
+      "burning"
+    ],
+    "english_explanations": [
+      "burning; on fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "燃着的（与 set 连用）",
+        "english": "burning; on fire",
+        "example": "Dampened with the right amount of water, the earth was hard to set alight yet plastic enough that a small trowel could carve it into whatever shape was wanted."
+      }
+    ],
+    "roots": [
+      {
+        "root": "a",
+        "meaning": "处于…状态"
+      },
+      {
+        "root": "light",
+        "meaning": "火；光"
+      }
+    ]
+  },
+  {
+    "word": [
+      "armpit"
+    ],
+    "phonetic": "/ˈɑːmpɪt/",
+    "english_synonyms": [
+      "underarm"
+    ],
+    "english_explanations": [
+      "the hollow place under the arm where it joins the shoulder"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "腋窝",
+        "english": "the hollow place under the arm where it joins the shoulder",
+        "example": "From her armpits to the spaces between her toes, nothing had been left unscrubbed."
+      }
+    ],
+    "roots": [
+      {
+        "root": "arm",
+        "meaning": "手臂"
+      },
+      {
+        "root": "pit",
+        "meaning": "坑；凹陷"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bloodline"
+    ],
+    "phonetic": "/ˈblʌdlaɪn/",
+    "english_synonyms": [
+      "lineage",
+      "descent",
+      "pedigree"
+    ],
+    "english_explanations": [
+      "the family line a person comes from"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "血统；世系",
+        "english": "the family line a person comes from",
+        "example": "A bloodline tainted by the demons, an unclean creature fallen of its own will: anyone who learned her true nature would shun her on sight."
+      }
+    ],
+    "roots": [
+      {
+        "root": "blood",
+        "meaning": "血"
+      },
+      {
+        "root": "line",
+        "meaning": "系；线"
+      }
+    ]
+  },
+  {
+    "word": [
+      "topple"
+    ],
+    "phonetic": "/ˈtɒpl/",
+    "english_synonyms": [
+      "overturn",
+      "fall over"
+    ],
+    "english_explanations": [
+      "to become unsteady and fall"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "倒下；倒塌",
+        "english": "to become unsteady and fall",
+        "example": "She was still thin, so slight a frame that a push might topple her, yet her cheeks had taken on color, and the bruises and rope marks on her neck had faded greatly since yesterday."
+      }
+    ]
+  },
+  {
+    "word": [
+      "painstakingly"
+    ],
+    "phonetic": "/ˈpeɪnzteɪkɪŋli/",
+    "english_synonyms": [
+      "meticulously",
+      "thoroughly"
+    ],
+    "english_explanations": [
+      "with great care and attention to every small detail"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "精心地；煞费苦心地",
+        "english": "with great care and attention to every small detail",
+        "example": "The clothes Anna wore now were what he had painstakingly chosen from several options, all to gratify his own perverse little taste."
+      }
+    ],
+    "roots": [
+      {
+        "root": "pains",
+        "meaning": "费力；辛劳"
+      },
+      {
+        "root": "taking",
+        "meaning": "花费的"
+      },
+      {
+        "root": "ly",
+        "meaning": "地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "enclose"
+    ],
+    "phonetic": "/ɪnˈkləʊz/",
+    "english_synonyms": [
+      "surround",
+      "encircle"
+    ],
+    "english_explanations": [
+      "to close something in on all sides"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "围住；包住",
+        "english": "to close something in on all sides",
+        "example": "A mage robe out of a game looked impressive enough, but it hampered her at every turn, and a fully enclosing hem caught sparks easily and burned to ash."
+      }
+    ],
+    "roots": [
+      {
+        "root": "en",
+        "meaning": "使…"
+      },
+      {
+        "root": "close",
+        "meaning": "关闭"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sorceress"
+    ],
+    "phonetic": "/ˈsɔːsərəs/",
+    "english_synonyms": [
+      "witch",
+      "enchantress"
+    ],
+    "english_explanations": [
+      "a woman who uses magic"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女术士；女魔法师",
+        "english": "a woman who uses magic",
+        "example": "Add a pointed sorceress hat (made to order), black knee-high boots (ready-made), and a short cape that stopped above the knees (made to order), and a character Roland had only ever seen in films was standing there in the flesh."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sorcer",
+        "meaning": "施魔法者"
+      },
+      {
+        "root": "ess",
+        "meaning": "女性"
+      }
+    ]
+  },
+  {
+    "word": [
+      "overhear"
+    ],
+    "phonetic": "/ˌəʊvəˈhɪə/",
+    "english_synonyms": [
+      "eavesdrop"
+    ],
+    "english_explanations": [
+      "to hear by chance what others say without them knowing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "偷听到；偶然听到",
+        "english": "to hear by chance what others say without them knowing",
+        "example": "During the bath she had indeed overheard the maids whispering exactly that, but she did not think herself worth such a price."
+      }
+    ],
+    "roots": [
+      {
+        "root": "over",
+        "meaning": "在…之外；非故意"
+      },
+      {
+        "root": "hear",
+        "meaning": "听"
+      }
+    ]
+  },
+  {
+    "word": [
+      "dampen"
+    ],
+    "phonetic": "/ˈdæmpən/",
+    "english_synonyms": [
+      "moisten",
+      "wet"
+    ],
+    "english_explanations": [
+      "to make something slightly wet"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使潮湿；弄湿",
+        "english": "to make something slightly wet",
+        "example": "Dampened with the right amount of water, the earth was hard to set alight yet plastic enough that a small trowel could carve it into whatever shape was wanted."
+      }
+    ],
+    "roots": [
+      {
+        "root": "damp",
+        "meaning": "潮湿的"
+      },
+      {
+        "root": "en",
+        "meaning": "使…"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grizzled"
+    ],
+    "phonetic": "/ˈɡrɪzld/",
+    "english_synonyms": [
+      "grey",
+      "silver-haired"
+    ],
+    "english_explanations": [
+      "having hair that has turned grey with age"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "灰白的（须发）",
+        "english": "having hair that has turned grey with age",
+        "example": "Last came an old man with a grizzled beard."
+      }
+    ]
+  },
+  {
+    "word": [
+      "smithy"
+    ],
+    "phonetic": "/ˈsmɪði/",
+    "english_synonyms": [
+      "forge"
+    ],
+    "english_explanations": [
+      "a place where metal is heated and hammered into shape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "铁匠铺",
+        "english": "a place where metal is heated and hammered into shape",
+        "example": "A few iron ingots lay heaped on top; Carter Lannis had hauled them over from the smithy."
+      }
+    ],
+    "roots": [
+      {
+        "root": "smith",
+        "meaning": "铁匠"
+      },
+      {
+        "root": "y",
+        "meaning": "场所后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bedchamber"
+    ],
+    "phonetic": "/ˈbedtʃeɪmbə/",
+    "english_synonyms": [
+      "bedroom",
+      "chamber"
+    ],
+    "english_explanations": [
+      "a room for sleeping in, especially in a grand house"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "卧房；寝宫",
+        "english": "a room for sleeping in, especially in a grand house",
+        "example": "Standing now in this wooden shed that was neither a royal bedchamber nor a cage, she quietly made up her mind."
+      }
+    ],
+    "roots": [
+      {
+        "root": "bed",
+        "meaning": "床"
+      },
+      {
+        "root": "chamber",
+        "meaning": "房间"
+      }
+    ]
+  },
+  {
+    "word": [
+      "trowel"
+    ],
+    "phonetic": "/ˈtraʊəl/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a small hand tool with a flat blade for digging or spreading"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "小铲子；抹子",
+        "english": "a small hand tool with a flat blade for digging or spreading",
+        "example": "Dampened with the right amount of water, the earth was hard to set alight yet plastic enough that a small trowel could carve it into whatever shape was wanted."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ingot"
+    ],
+    "phonetic": "/ˈɪŋɡət/",
+    "english_synonyms": [
+      "bar"
+    ],
+    "english_explanations": [
+      "a solid block of metal, usually rectangular"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "金属锭；铸块",
+        "english": "a solid block of metal, usually rectangular",
+        "example": "A few iron ingots lay heaped on top; Carter Lannis had hauled them over from the smithy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "freckle"
+    ],
+    "phonetic": "/ˈfrekl/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a small light-brown spot on the skin"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "雀斑",
+        "english": "a small light-brown spot on the skin",
+        "example": "Her skin had never known care, but youth made up for it, and the faint freckles across her nose lent her an air of youthful life."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fineness"
+    ],
+    "phonetic": "/ˈfaɪnnəs/",
+    "english_synonyms": [
+      "purity"
+    ],
+    "english_explanations": [
+      "the amount of pure precious metal in a coin"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "纯度；成色",
+        "english": "the amount of pure precious metal in a coin",
+        "example": "A hundred silver wolves made one gold dragon, and even then it depended on whether the coins were of full fineness."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fine",
+        "meaning": "纯净的；优质的"
+      },
+      {
+        "root": "ness",
+        "meaning": "性质"
+      }
+    ]
+  },
+  {
+    "word": [
+      "gratify"
+    ],
+    "phonetic": "/ˈɡrætɪfaɪ/",
+    "english_synonyms": [
+      "please",
+      "satisfy",
+      "indulge"
+    ],
+    "english_explanations": [
+      "to give someone pleasure or satisfy a wish"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使满足；使高兴",
+        "english": "to give someone pleasure or satisfy a wish",
+        "example": "The clothes Anna wore now were what he had painstakingly chosen from several options, all to gratify his own perverse little taste."
+      }
+    ],
+    "roots": [
+      {
+        "root": "grat",
+        "meaning": "高兴；使人满意"
+      },
+      {
+        "root": "ify",
+        "meaning": "使…化"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ironwork"
+    ],
+    "phonetic": "/ˈaɪənwɜːk/",
+    "english_synonyms": [
+      "metalwork"
+    ],
+    "english_explanations": [
+      "things made of iron, or work done with iron"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "铁器；锻铁制品",
+        "english": "things made of iron, or work done with iron",
+        "example": "A full-body protective suit for ironwork was far too heavy for her."
+      }
+    ],
+    "roots": [
+      {
+        "root": "iron",
+        "meaning": "铁"
+      },
+      {
+        "root": "work",
+        "meaning": "制品；工作"
+      }
+    ]
+  },
+  {
+    "word": [
+      "flaxen"
+    ],
+    "phonetic": "/ˈflæksən/",
+    "english_synonyms": [
+      "golden",
+      "fair"
+    ],
+    "english_explanations": [
+      "pale yellow like linen thread, of hair"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "亚麻色的；淡黄色的",
+        "english": "pale yellow like linen thread, of hair",
+        "example": "The witch looked nothing like the person she had been in the jail — washed carefully clean, her flaxen hair fell past her shoulders, smooth and glossy."
+      }
+    ],
+    "roots": [
+      {
+        "root": "flax",
+        "meaning": "亚麻"
+      },
+      {
+        "root": "en",
+        "meaning": "…色的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pungency"
+    ],
+    "phonetic": "/ˈpʌndʒənsi/",
+    "english_synonyms": [
+      "sharpness",
+      "tang"
+    ],
+    "english_explanations": [
+      "a strong sharp taste or smell"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "辛辣；刺激性",
+        "english": "a strong sharp taste or smell",
+        "example": "Meat juice and pepper melted together in her mouth, the rich pungency laced with a thread of sweetness washing over her taste buds again and again, and the flavor still filled her mouth after she swallowed."
+      }
+    ],
+    "roots": [
+      {
+        "root": "pung",
+        "meaning": "刺"
+      },
+      {
+        "root": "ency",
+        "meaning": "性质"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unscrubbed"
+    ],
+    "phonetic": "/ʌnˈskrʌbd/",
+    "english_synonyms": [
+      "unwashed"
+    ],
+    "english_explanations": [
+      "not cleaned by hard rubbing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "未擦洗的",
+        "english": "not cleaned by hard rubbing",
+        "example": "From her armpits to the spaces between her toes, nothing had been left unscrubbed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grant"
+    ],
+    "phonetic": "/ɡrɑːnt/",
+    "english_synonyms": [
+      "bestow",
+      "confer",
+      "give"
+    ],
+    "english_explanations": [
+      "to give someone something they deserve or have asked for"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "授予；赐予",
+        "english": "to give someone something they deserve or have asked for",
+        "example": "Roland suspected that magic power, beyond granting witches their gifts, also improved their bodies."
+      }
+    ]
+  },
+  {
+    "word": [
+      "suspect"
+    ],
+    "phonetic": "/səˈspekt/",
+    "english_synonyms": [
+      "suppose",
+      "surmise",
+      "gather"
+    ],
+    "english_explanations": [
+      "to think something is likely without proof"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "怀疑；推测",
+        "english": "to think something is likely without proof",
+        "example": "Roland suspected that magic power, beyond granting witches their gifts, also improved their bodies."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sus",
+        "meaning": "在下方"
+      },
+      {
+        "root": "pect",
+        "meaning": "看（spect 的变体）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "contract"
+    ],
+    "phonetic": "/ˈkɒntrækt/",
+    "english_synonyms": [
+      "agreement",
+      "deed"
+    ],
+    "english_explanations": [
+      "a written agreement that has the force of law"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "合同；契约",
+        "english": "a written agreement that has the force of law",
+        "example": "He sent everyone else out, then laid a contract before her."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "共同；相互"
+      },
+      {
+        "root": "tract",
+        "meaning": "拉；收缩"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pour"
+    ],
+    "phonetic": "/pɔː/",
+    "english_synonyms": [
+      "stream",
+      "flood",
+      "gush"
+    ],
+    "english_explanations": [
+      "to flow or come in quickly and in large amounts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "涌入；源源而来",
+        "english": "to flow or come in quickly and in large amounts",
+        "example": "Then a crowd of people had poured in, stripped her, and bathed her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "slip"
+    ],
+    "phonetic": "/slɪp/",
+    "english_synonyms": [
+      "slide",
+      "escape"
+    ],
+    "english_explanations": [
+      "to move smoothly and gradually out of place or away"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "溜走；（能力、时间）逐渐流失",
+        "english": "to move smoothly and gradually out of place or away",
+        "example": "Anna truly could not follow the mind of this great lord; she felt her ability to think slipping away."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [],
+    "english_explanations": [
+      "a formal way of addressing a prince or princess directly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "殿下（对王子、公主的尊称）",
+        "english": "a formal way of addressing a prince or princess directly",
+        "example": "\"Your Highness, you... what do you need me to do?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "taste bud"
+    ],
+    "english_synonyms": [],
+    "english_explanations": [
+      "one of the tiny sense organs on the tongue that detect flavours"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "味蕾",
+        "english": "one of the tiny sense organs on the tongue that detect flavours",
+        "example": "Meat juice and pepper melted together in her mouth, the rich pungency laced with a thread of sweetness washing over her taste buds again and again, and the flavor still filled her mouth after she swallowed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "made to order"
+    ],
+    "english_synonyms": [
+      "custom-built",
+      "bespoke"
+    ],
+    "english_explanations": [
+      "produced specially for a particular customer"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "定做的；定制",
+        "english": "produced specially for a particular customer",
+        "example": "Add a pointed sorceress hat (made to order), black knee-high boots (ready-made), and a short cape that stopped above the knees (made to order), and a character Roland had only ever seen in films was standing there in the flesh."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ready-made"
+    ],
+    "phonetic": "/ˌrediˈmeɪd/",
+    "english_synonyms": [
+      "prefabricated",
+      "stock"
+    ],
+    "english_explanations": [
+      "existing already and available without waiting"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "现成的；预先做好的",
+        "english": "existing already and available without waiting",
+        "example": "Add a pointed sorceress hat (made to order), black knee-high boots (ready-made), and a short cape that stopped above the knees (made to order), and a character Roland had only ever seen in films was standing there in the flesh."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in the flesh"
+    ],
+    "english_synonyms": [
+      "in person"
+    ],
+    "english_explanations": [
+      "physically present, in real life rather than in a picture"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "本人；亲自到场",
+        "english": "physically present, in real life rather than in a picture",
+        "example": "Add a pointed sorceress hat (made to order), black knee-high boots (ready-made), and a short cape that stopped above the knees (made to order), and a character Roland had only ever seen in films was standing there in the flesh."
+      }
+    ]
+  },
+  {
+    "word": [
+      "at every turn"
+    ],
+    "english_synonyms": [
+      "constantly",
+      "repeatedly"
+    ],
+    "english_explanations": [
+      "on each occasion; continually"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "处处；动不动就",
+        "english": "on each occasion; continually",
+        "example": "A mage robe out of a game looked impressive enough, but it hampered her at every turn, and a fully enclosing hem caught sparks easily and burned to ash."
+      }
+    ]
+  },
+  {
+    "word": [
+      "on sight"
+    ],
+    "english_synonyms": [
+      "on seeing"
+    ],
+    "english_explanations": [
+      "as soon as someone or something is seen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一看见（就）",
+        "english": "as soon as someone or something is seen",
+        "example": "A bloodline tainted by the demons, an unclean creature fallen of its own will: anyone who learned her true nature would shun her on sight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "on the spot"
+    ],
+    "english_synonyms": [
+      "immediately",
+      "then and there"
+    ],
+    "english_explanations": [
+      "at the very place and moment something happens"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "当场；立即",
+        "english": "at the very place and moment something happens",
+        "example": "It was precisely this that had decided Roland on the spot."
+      }
+    ]
+  },
+  {
+    "word": [
+      "at will"
+    ],
+    "english_synonyms": [
+      "freely",
+      "as one pleases"
+    ],
+    "english_explanations": [
+      "whenever one chooses; without restriction"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "随心所欲地；随意",
+        "english": "whenever one chooses; without restriction",
+        "example": "\"For now, what you need is to control your power. Practice it over and over, until you can summon it and let it go at will.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "cut in"
+    ],
+    "english_synonyms": [
+      "interrupt",
+      "chip in"
+    ],
+    "english_explanations": [
+      "to interrupt someone while they are speaking"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "插嘴；打断",
+        "english": "to interrupt someone while they are speaking",
+        "example": "\"You mean the demons'—\" \"No, no, Miss Anna,\" Roland cut in."
+      }
+    ]
+  },
+  {
+    "word": [
+      "an air of"
+    ],
+    "english_synonyms": [
+      "a hint of",
+      "a suggestion of"
+    ],
+    "english_explanations": [
+      "a quality that someone or something seems to have"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一种…的气息；一副…的样子",
+        "english": "a quality that someone or something seems to have",
+        "example": "Her skin had never known care, but youth made up for it, and the faint freckles across her nose lent her an air of youthful life."
+      }
+    ]
+  },
+  {
+    "word": [
+      "made up for"
+    ],
+    "english_synonyms": [
+      "compensated for",
+      "offset"
+    ],
+    "english_explanations": [
+      "did something to correct a loss or shortcoming"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "弥补；补偿",
+        "english": "did something to correct a loss or shortcoming",
+        "example": "Her skin had never known care, but youth made up for it, and the faint freckles across her nose lent her an air of youthful life."
+      }
+    ]
+  },
+  {
+    "word": [
+      "made up her mind"
+    ],
+    "english_synonyms": [
+      "decided",
+      "resolved"
+    ],
+    "english_explanations": [
+      "decided firmly after thinking about it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "打定了主意",
+        "english": "decided firmly after thinking about it",
+        "example": "Standing now in this wooden shed that was neither a royal bedchamber nor a cage, she quietly made up her mind."
+      }
+    ]
+  },
+  {
+    "word": [
+      "make it up to"
+    ],
+    "english_synonyms": [
+      "compensate",
+      "repay"
+    ],
+    "english_explanations": [
+      "do something good for someone you have let down"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "补偿（某人）",
+        "english": "do something good for someone you have let down",
+        "example": "\"After all the terrible things you've been through, you should have had several more days of rest, but time is simply too tight. I'll have to make it up to you later.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "welled up"
+    ],
+    "english_synonyms": [
+      "surged",
+      "rose"
+    ],
+    "english_explanations": [
+      "rose strongly from inside, as feelings do"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "（眼泪）涌了上来",
+        "english": "rose strongly from inside, as feelings do",
+        "example": "But when the steak touched her tongue, tears welled up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Fourth Prince"
+    ],
+    "english_synonyms": [],
+    "english_explanations": [
+      "a title for a king's son, showing his place among the royal children"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "四王子（排行第四的王子）",
+        "english": "a title for a king's son, showing his place among the royal children",
+        "example": "Only then did she understand: the one who had spoken of hiring her in the jail was none other than the Fourth Prince of the kingdom, and the offer had been no joke."
+      }
+    ]
+  },
+  {
+    "word": [
+      "maid"
+    ],
+    "phonetic": "/meɪd/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a female worker who cleans and serves in a house"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女仆",
+        "english": "a female worker who cleans and serves in a house",
+        "example": "During the bath she had indeed overheard the maids whispering exactly that, but she did not think herself worth such a price."
+      }
+    ]
+  }
+]

@@ -1,0 +1,2346 @@
+[
+  {
+    "word": [
+      "belong"
+    ],
+    "phonetic": "/bɪˈlɒŋ/",
+    "english_synonyms": [
+      "fit in",
+      "be part of"
+    ],
+    "english_explanations": [
+      "to be in the place where you should be"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "属于；应在（某处）",
+        "english": "to be in the place where you should be",
+        "example": "\"To the Association. That is where they belong.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "be-",
+        "meaning": "加强语气"
+      },
+      {
+        "root": "long",
+        "meaning": "相依；顺着"
+      }
+    ]
+  },
+  {
+    "word": [
+      "merely"
+    ],
+    "phonetic": "/ˈmɪəli/",
+    "english_synonyms": [
+      "only",
+      "simply"
+    ],
+    "english_explanations": [
+      "used to emphasize that something is small or unimportant"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "仅仅；只不过",
+        "english": "used to emphasize that something is small or unimportant",
+        "example": "\"I know. And had you truly done it, I would not have come merely to talk...\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "mere",
+        "meaning": "仅仅的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "impression"
+    ],
+    "phonetic": "/ɪmˈpreʃn/",
+    "english_synonyms": [
+      "effect",
+      "notion"
+    ],
+    "english_explanations": [
+      "the idea or feeling that something leaves in your mind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "印象；感受",
+        "english": "the idea or feeling that something leaves in your mind",
+        "example": "\"The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power. But I never much listened to them anyway. Killing a prince over one witch might be going too far, yet leaving you a deep impression is well within my ability.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "im-",
+        "meaning": "进入；朝向"
+      },
+      {
+        "root": "press",
+        "meaning": "压"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "knock"
+    ],
+    "phonetic": "/nɒk/",
+    "english_synonyms": [
+      "tap",
+      "rap"
+    ],
+    "english_explanations": [
+      "to hit a door with your hand to announce that you are there"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "敲；（喻）找上门",
+        "english": "to hit a door with your hand to announce that you are there",
+        "example": "\"Your Highness, even if you do not fear witches, your people do. And the moment we stand in plain sight, the Church's lackeys will come knocking before long.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "ease"
+    ],
+    "phonetic": "/iːz/",
+    "english_synonyms": [
+      "comfort",
+      "relaxation"
+    ],
+    "english_explanations": [
+      "the state of being relaxed and free from worry or pain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "安适；自在",
+        "english": "the state of being relaxed and free from worry or pain",
+        "example": "If anything, it set Roland more at ease."
+      }
+    ]
+  },
+  {
+    "word": [
+      "swing"
+    ],
+    "phonetic": "/swɪŋ/",
+    "english_synonyms": [
+      "shift",
+      "fluctuate"
+    ],
+    "english_explanations": [
+      "to change quickly from one mood or state to another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "（情绪等）突变；摇摆",
+        "english": "to change quickly from one mood or state to another",
+        "example": "Hey, hey, could the mood not swing this fast?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "romance"
+    ],
+    "phonetic": "/rəʊˈmæns/",
+    "english_synonyms": [
+      "love story",
+      "courtship"
+    ],
+    "english_explanations": [
+      "a feeling of excitement and mystery associated with love"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "浪漫；爱情故事",
+        "english": "a feeling of excitement and mystery associated with love",
+        "example": "One moment it was straight out of an assassin's tale, and the next it had turned into some overbearing-CEO romance."
+      }
+    ]
+  },
+  {
+    "word": [
+      "seal"
+    ],
+    "phonetic": "/siːl/",
+    "english_synonyms": [
+      "stamp",
+      "insignia"
+    ],
+    "english_explanations": [
+      "an official mark or design pressed onto something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "印记；徽记",
+        "english": "an official mark or design pressed onto something",
+        "example": "\"The pattern on the coins... is the seal of the Holy Mountain and the Demon Eye, the emblem of the Witch Cooperation Association.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "affair"
+    ],
+    "phonetic": "/əˈfeə/",
+    "english_synonyms": [
+      "matters",
+      "business"
+    ],
+    "english_explanations": [
+      "events and activities, especially in public or political life"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "事务；事情",
+        "english": "events and activities, especially in public or political life",
+        "example": "\"The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power. But I never much listened to them anyway. Killing a prince over one witch might be going too far, yet leaving you a deep impression is well within my ability.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "phonetic": "/biːst/",
+    "english_synonyms": [
+      "creature",
+      "monster"
+    ],
+    "english_explanations": [
+      "a wild and dangerous animal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；凶兽",
+        "english": "a wild and dangerous animal",
+        "example": "\"In two months the whole country outside will belong to the demonic beasts. In the mountains you may dodge men, but you cannot dodge the beasts. Better yet: the Holy Mountain can be searched for at any time. Why not all of you come and winter in Border Town, and go looking for it once winter ends?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "tale"
+    ],
+    "phonetic": "/teɪl/",
+    "english_synonyms": [
+      "story",
+      "narrative"
+    ],
+    "english_explanations": [
+      "a story, often one that may not be true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "故事；传说",
+        "english": "a story, often one that may not be true",
+        "example": "One moment it was straight out of an assassin's tale, and the next it had turned into some overbearing-CEO romance."
+      }
+    ]
+  },
+  {
+    "word": [
+      "breathe"
+    ],
+    "phonetic": "/briːð/",
+    "english_synonyms": [
+      "respire"
+    ],
+    "english_explanations": [
+      "to take air into and push it out of your lungs"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "呼吸；呼出",
+        "english": "to take air into and push it out of your lungs",
+        "example": "Hearing her admit it, Roland quietly breathed out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shelter"
+    ],
+    "phonetic": "/ˈʃeltə/",
+    "english_synonyms": [
+      "refuge",
+      "cover"
+    ],
+    "english_explanations": [
+      "a place that protects you from bad weather or danger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "庇护所；栖身之处",
+        "english": "a place that protects you from bad weather or danger",
+        "example": "Warm shelter? And the Months of Demons are nearly here; the whole northwest will become dangerous ground."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gather"
+    ],
+    "phonetic": "/ˈɡæðə/",
+    "english_synonyms": [
+      "assemble",
+      "collect"
+    ],
+    "english_explanations": [
+      "to bring together into one place or group"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "聚集；集合",
+        "english": "to bring together into one place or group",
+        "example": "\"Only by going to the Holy Mountain can a witch find true peace. The Association was founded to gather witches in one place and search for the Holy Mountain together.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "brush"
+    ],
+    "phonetic": "/brʌʃ/",
+    "english_synonyms": [
+      "graze",
+      "skim"
+    ],
+    "english_explanations": [
+      "to touch something lightly in passing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "轻触；拂过",
+        "english": "to touch something lightly in passing",
+        "example": "Her hand rose and brushed lightly across Roland's cheek."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hood"
+    ],
+    "phonetic": "/hʊd/",
+    "english_synonyms": [
+      "cowl",
+      "head cover"
+    ],
+    "english_explanations": [
+      "the part of a coat that covers the head"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "兜帽；风帽",
+        "english": "the part of a coat that covers the head",
+        "example": "She pulled back her hood as she spoke."
+      }
+    ]
+  },
+  {
+    "word": [
+      "coin"
+    ],
+    "phonetic": "/kɔɪn/",
+    "english_synonyms": [
+      "piece of money"
+    ],
+    "english_explanations": [
+      "a flat round piece of metal used as money"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "硬币",
+        "english": "a flat round piece of metal used as money",
+        "example": "\"The pattern on the coins... is the seal of the Holy Mountain and the Demon Eye, the emblem of the Witch Cooperation Association.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "trace"
+    ],
+    "phonetic": "/treɪs/",
+    "english_synonyms": [
+      "hint",
+      "touch"
+    ],
+    "english_explanations": [
+      "a very small amount of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一丝；微量痕迹",
+        "english": "a very small amount of something",
+        "example": "Her nose was high and straight, her eyes bright and quick, and where Anna and Nanawa's faces still held a trace of girlhood, her features carried the charm of a grown woman."
+      }
+    ]
+  },
+  {
+    "word": [
+      "burst"
+    ],
+    "phonetic": "/bɜːst/",
+    "english_synonyms": [
+      "erupt",
+      "break out"
+    ],
+    "english_explanations": [
+      "to come out suddenly and with force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "突然冲出；迸发",
+        "english": "to come out suddenly and with force",
+        "example": "Roland's heart lurched and the word burst out of him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "northwest"
+    ],
+    "phonetic": "/ˌnɔːθˈwest/",
+    "english_synonyms": [
+      "northern and western parts"
+    ],
+    "english_explanations": [
+      "the direction halfway between north and west"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "西北；西北方",
+        "english": "the direction halfway between north and west",
+        "example": "And the Months of Demons are nearly here; the whole northwest will become dangerous ground."
+      }
+    ],
+    "roots": [
+      {
+        "root": "north",
+        "meaning": "北"
+      },
+      {
+        "root": "west",
+        "meaning": "西"
+      }
+    ]
+  },
+  {
+    "word": [
+      "charm"
+    ],
+    "phonetic": "/tʃɑːm/",
+    "english_synonyms": [
+      "allure",
+      "appeal"
+    ],
+    "english_explanations": [
+      "a quality that attracts and delights people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "魅力；吸引力",
+        "english": "a quality that attracts and delights people",
+        "example": "Her nose was high and straight, her eyes bright and quick, and where Anna and Nanawa's faces still held a trace of girlhood, her features carried the charm of a grown woman."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress",
+      "enchantress"
+    ],
+    "english_explanations": [
+      "a woman believed to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫",
+        "english": "a woman believed to have magic powers",
+        "example": "\"Quite right. The Association is somewhere in the Impassable Mountain Range now. For witches, it is absolutely safe.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "laughter"
+    ],
+    "phonetic": "/ˈlɑːftə/",
+    "english_synonyms": [
+      "mirth",
+      "giggling"
+    ],
+    "english_explanations": [
+      "the sound of laughing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "笑声",
+        "english": "the sound of laughing",
+        "example": "A ripple of soft laughter."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scare"
+    ],
+    "phonetic": "/skeə/",
+    "english_synonyms": [
+      "frighten",
+      "alarm"
+    ],
+    "english_explanations": [
+      "to make someone feel afraid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使惊恐；吓唬",
+        "english": "to make someone feel afraid",
+        "example": "\"Come sit over here. I am not frightening to look at. I won't scare you.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "demon"
+    ],
+    "phonetic": "/ˈdiːmən/",
+    "english_synonyms": [
+      "devil",
+      "fiend"
+    ],
+    "english_explanations": [
+      "an evil spirit"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恶魔；魔物",
+        "english": "an evil spirit",
+        "example": "\"Coming of age is the first ordeal every witch must cross. The earlier one becomes a witch, the harder it is to survive. Your Highness, do you know why we are seen as the incarnation of demons?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "savage"
+    ],
+    "phonetic": "/ˈsævɪdʒ/",
+    "english_synonyms": [
+      "barbarian",
+      "brute"
+    ],
+    "english_explanations": [
+      "a person thought to be wild and uncivilized"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野人；未开化的人",
+        "english": "a person thought to be wild and uncivilized",
+        "example": "Wintering wild in the mountains like savages, and that is safe?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "beg"
+    ],
+    "phonetic": "/beɡ/",
+    "english_synonyms": [
+      "plead",
+      "implore"
+    ],
+    "english_explanations": [
+      "to ask for something in a very earnest way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "恳求；乞求",
+        "english": "to ask for something in a very earnest way",
+        "example": "\"I beg you to excuse me from answering that.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "tire"
+    ],
+    "phonetic": "/ˈtaɪə/",
+    "english_synonyms": [
+      "exhaust",
+      "fatigue"
+    ],
+    "english_explanations": [
+      "to make someone feel they need rest"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使疲倦；使劳累",
+        "english": "to make someone feel they need rest",
+        "example": "\"Does standing tire Your Highness?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "wipe"
+    ],
+    "phonetic": "/waɪp/",
+    "english_synonyms": [
+      "rub dry",
+      "clean off"
+    ],
+    "english_explanations": [
+      "to clean or dry something by rubbing its surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "擦；拭去",
+        "english": "to clean or dry something by rubbing its surface",
+        "example": "Roland wiped his brow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "curiosity"
+    ],
+    "phonetic": "/ˌkjʊəriˈɒsəti/",
+    "english_synonyms": [
+      "inquisitiveness",
+      "interest"
+    ],
+    "english_explanations": [
+      "the wish to know or learn about something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "好奇心",
+        "english": "the wish to know or learn about something",
+        "example": "\"Only curiosity.\" Roland coughed awkwardly and turned his head away."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cheek"
+    ],
+    "phonetic": "/tʃiːk/",
+    "english_synonyms": [
+      "side of the face"
+    ],
+    "english_explanations": [
+      "the soft part of the face below each eye"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "面颊；脸颊",
+        "english": "the soft part of the face below each eye",
+        "example": "Her hand rose and brushed lightly across Roland's cheek."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cough"
+    ],
+    "phonetic": "/kɒf/",
+    "english_synonyms": [
+      "hack",
+      "clear the throat"
+    ],
+    "english_explanations": [
+      "to push air out of the throat with a sudden rough sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "咳嗽",
+        "english": "to push air out of the throat with a sudden rough sound",
+        "example": "Roland coughed awkwardly and turned his head away."
+      }
+    ]
+  },
+  {
+    "word": [
+      "triangle"
+    ],
+    "phonetic": "/ˈtraɪæŋɡl/",
+    "english_synonyms": [
+      "three-sided shape"
+    ],
+    "english_explanations": [
+      "a flat shape with three straight sides and three angles"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "三角形",
+        "english": "a flat shape with three straight sides and three angles",
+        "example": "Three triangles side by side, shaped like eyes..."
+      }
+    ],
+    "roots": [
+      {
+        "root": "tri",
+        "meaning": "三"
+      },
+      {
+        "root": "angle",
+        "meaning": "角"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bloom"
+    ],
+    "phonetic": "/bluːm/",
+    "english_synonyms": [
+      "blossom",
+      "flower"
+    ],
+    "english_explanations": [
+      "to open into flowers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "绽放；盛开",
+        "english": "to open into flowers",
+        "example": "The moment the hood fell, Nightingale's golden curls spilled down like a waterfall, pools of gold blooming slowly in the candlelight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dodge"
+    ],
+    "phonetic": "/dɒdʒ/",
+    "english_synonyms": [
+      "evade",
+      "sidestep"
+    ],
+    "english_explanations": [
+      "to move quickly out of the way of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "躲避；闪开",
+        "english": "to move quickly out of the way of something",
+        "example": "In the mountains you may dodge men, but you cannot dodge the beasts."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dislike"
+    ],
+    "phonetic": "/dɪsˈlaɪk/",
+    "english_synonyms": [
+      "object to",
+      "shun"
+    ],
+    "english_explanations": [
+      "to consider something unpleasant and not want it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "不喜欢；厌恶",
+        "english": "to consider something unpleasant and not want it",
+        "example": "\"The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power. But I never much listened to them anyway. Killing a prince over one witch might be going too far, yet leaving you a deep impression is well within my ability.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis-",
+        "meaning": "不；相反"
+      },
+      {
+        "root": "like",
+        "meaning": "喜欢"
+      }
+    ]
+  },
+  {
+    "word": [
+      "candle"
+    ],
+    "phonetic": "/ˈkændl/",
+    "english_synonyms": [
+      "wax light"
+    ],
+    "english_explanations": [
+      "a stick of wax that gives light when it burns"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "蜡烛",
+        "english": "a stick of wax that gives light when it burns",
+        "example": "The candle threw her shadow onto the wall behind her, and it filled most of that wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "swallow"
+    ],
+    "phonetic": "/ˈswɒləʊ/",
+    "english_synonyms": [
+      "gulp",
+      "engulf"
+    ],
+    "english_explanations": [
+      "to make food or drink pass down the throat; to completely cover something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吞下；吞没",
+        "english": "to make food or drink pass down the throat; to completely cover something",
+        "example": "Roland swallowed and turned around slowly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spill"
+    ],
+    "phonetic": "/spɪl/",
+    "english_synonyms": [
+      "pour out",
+      "cascade"
+    ],
+    "english_explanations": [
+      "to fall or spread out in large amounts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "洒落；倾泻",
+        "english": "to fall or spread out in large amounts",
+        "example": "The moment the hood fell, Nightingale's golden curls spilled down like a waterfall, pools of gold blooming slowly in the candlelight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "refusal"
+    ],
+    "phonetic": "/rɪˈfjuːzl/",
+    "english_synonyms": [
+      "rejection",
+      "denial"
+    ],
+    "english_explanations": [
+      "the act of saying no to something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "拒绝",
+        "english": "the act of saying no to something",
+        "example": "Nightingale showed no anger at the refusal; her voice stayed level."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "回；相反"
+      },
+      {
+        "root": "fus",
+        "meaning": "流；倾注"
+      },
+      {
+        "root": "-al",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "thankfully"
+    ],
+    "phonetic": "/ˈθæŋkfəli/",
+    "english_synonyms": [
+      "fortunately",
+      "luckily"
+    ],
+    "english_explanations": [
+      "it is a good thing that; fortunately"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "所幸；谢天谢地",
+        "english": "it is a good thing that; fortunately",
+        "example": "Thankfully she collected herself quickly."
+      }
+    ],
+    "roots": [
+      {
+        "root": "thank",
+        "meaning": "感谢"
+      },
+      {
+        "root": "-ful",
+        "meaning": "充满…的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "nod"
+    ],
+    "phonetic": "/nɒd/",
+    "english_synonyms": [
+      "gesture assent"
+    ],
+    "english_explanations": [
+      "to move your head down and up, for example to show agreement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "点头",
+        "english": "to move your head down and up, for example to show agreement",
+        "example": "She nodded. \"I reached this town a week ago; I simply never showed myself to you."
+      }
+    ]
+  },
+  {
+    "word": [
+      "persecution"
+    ],
+    "phonetic": "/ˌpɜːsɪˈkjuːʃn/",
+    "english_synonyms": [
+      "oppression",
+      "victimization"
+    ],
+    "english_explanations": [
+      "cruel and unfair treatment of a group of people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "迫害；残害",
+        "english": "cruel and unfair treatment of a group of people",
+        "example": "\"The Association's members are their own kind. No scorn, no persecution... and no more need to hide what they are.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "per-",
+        "meaning": "贯穿；彻底"
+      },
+      {
+        "root": "secut",
+        "meaning": "跟随"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "frightening"
+    ],
+    "phonetic": "/ˈfraɪtnɪŋ/",
+    "english_synonyms": [
+      "scary",
+      "terrifying"
+    ],
+    "english_explanations": [
+      "making you afraid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "吓人的；令人恐惧的",
+        "english": "making you afraid",
+        "example": "Frightening was the last thing she was; she could fairly be called beautiful."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fright",
+        "meaning": "惊吓"
+      },
+      {
+        "root": "-en",
+        "meaning": "使动后缀"
+      },
+      {
+        "root": "-ing",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "rash"
+    ],
+    "phonetic": "/ræʃ/",
+    "english_synonyms": [
+      "reckless",
+      "impulsive"
+    ],
+    "english_explanations": [
+      "acting or done too quickly, without careful thought"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "轻率的；鲁莽的",
+        "english": "acting or done too quickly, without careful thought",
+        "example": "Nightingale \"Please don't do anything rash, Your Highness."
+      }
+    ]
+  },
+  {
+    "word": [
+      "assassin"
+    ],
+    "phonetic": "/əˈsæsɪn/",
+    "english_synonyms": [
+      "hired killer",
+      "murderer"
+    ],
+    "english_explanations": [
+      "a person hired to kill someone important"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刺客；杀手",
+        "english": "a person hired to kill someone important",
+        "example": "So long as she was no assassin sent by one of those siblings of his, fine."
+      }
+    ]
+  },
+  {
+    "word": [
+      "veto"
+    ],
+    "phonetic": "/ˈviːtəʊ/",
+    "english_synonyms": [
+      "reject",
+      "overrule"
+    ],
+    "english_explanations": [
+      "to refuse to allow or approve something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "否决",
+        "english": "to refuse to allow or approve something",
+        "example": "\"In that case, I will never agree to it,\" Roland vetoed it flatly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "evenly"
+    ],
+    "phonetic": "/ˈiːvnli/",
+    "english_synonyms": [
+      "calmly",
+      "levelly"
+    ],
+    "english_explanations": [
+      "in a steady way, without sudden change"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "平静地；平稳地",
+        "english": "in a steady way, without sudden change",
+        "example": "As if she had read the question in his eyes, Nightingale explained evenly."
+      }
+    ],
+    "roots": [
+      {
+        "root": "even",
+        "meaning": "平坦的；均匀的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "dim"
+    ],
+    "phonetic": "/dɪm/",
+    "english_synonyms": [
+      "faint",
+      "gloomy"
+    ],
+    "english_explanations": [
+      "not bright and hard to see in"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "昏暗的；暗淡的",
+        "english": "not bright and hard to see in",
+        "example": "The dim light made close study impossible, but the pleasing play of shadow across her face was proof enough of her beauty."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sibling"
+    ],
+    "phonetic": "/ˈsɪblɪŋ/",
+    "english_synonyms": [
+      "brother or sister"
+    ],
+    "english_explanations": [
+      "one of two or more children of the same parents"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "兄弟姐妹；同胞",
+        "english": "one of two or more children of the same parents",
+        "example": "So long as she was no assassin sent by one of those siblings of his, fine."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sib",
+        "meaning": "亲属"
+      },
+      {
+        "root": "-ling",
+        "meaning": "名词后缀（属于某类的人）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "emblem"
+    ],
+    "phonetic": "/ˈembləm/",
+    "english_synonyms": [
+      "symbol",
+      "insignia"
+    ],
+    "english_explanations": [
+      "an object or design that stands for a group or idea"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "徽记；标志",
+        "english": "an object or design that stands for a group or idea",
+        "example": "\"The pattern on the coins... is the seal of the Holy Mountain and the Demon Eye, the emblem of the Witch Cooperation Association.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "em-",
+        "meaning": "使；进入"
+      },
+      {
+        "root": "blem",
+        "meaning": "投；嵌入"
+      }
+    ]
+  },
+  {
+    "word": [
+      "brow"
+    ],
+    "phonetic": "/braʊ/",
+    "english_synonyms": [
+      "forehead"
+    ],
+    "english_explanations": [
+      "the part of the face above the eyes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "额头",
+        "english": "the part of the face above the eyes",
+        "example": "Roland wiped his brow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dagger"
+    ],
+    "phonetic": "/ˈdæɡə/",
+    "english_synonyms": [
+      "dirk",
+      "short knife"
+    ],
+    "english_explanations": [
+      "a short pointed knife used as a weapon"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "匕首；短剑",
+        "english": "a short pointed knife used as a weapon",
+        "example": "With a dagger in play, he had best do as she said."
+      }
+    ]
+  },
+  {
+    "word": [
+      "waterfall"
+    ],
+    "phonetic": "/ˈwɔːtəfɔːl/",
+    "english_synonyms": [
+      "cascade",
+      "falls"
+    ],
+    "english_explanations": [
+      "water falling from a height, or a stream like it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "瀑布",
+        "english": "water falling from a height, or a stream like it",
+        "example": "The moment the hood fell, Nightingale's golden curls spilled down like a waterfall, pools of gold blooming slowly in the candlelight."
+      }
+    ],
+    "roots": [
+      {
+        "root": "water",
+        "meaning": "水"
+      },
+      {
+        "root": "fall",
+        "meaning": "落下"
+      }
+    ]
+  },
+  {
+    "word": [
+      "robe"
+    ],
+    "phonetic": "/rəʊb/",
+    "english_synonyms": [
+      "gown",
+      "garment"
+    ],
+    "english_explanations": [
+      "a long loose piece of clothing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "长袍；袍子",
+        "english": "a long loose piece of clothing",
+        "example": "Roland noticed the pattern on her robe glinting strangely in the firelight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "curl"
+    ],
+    "phonetic": "/kɜːl/",
+    "english_synonyms": [
+      "ringlet",
+      "lock of hair"
+    ],
+    "english_explanations": [
+      "a small bunch of twisted hair"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "卷发；鬈发",
+        "english": "a small bunch of twisted hair",
+        "example": "The moment the hood fell, Nightingale's golden curls spilled down like a waterfall, pools of gold blooming slowly in the candlelight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ordeal"
+    ],
+    "phonetic": "/ɔːˈdiːl/",
+    "english_synonyms": [
+      "trial",
+      "tribulation"
+    ],
+    "english_explanations": [
+      "a painful or frightening experience"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "磨难；严酷考验",
+        "english": "a painful or frightening experience",
+        "example": "\"Coming of age is the first ordeal every witch must cross. The earlier one becomes a witch, the harder it is to survive. Your Highness, do you know why we are seen as the incarnation of demons?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "incarnation"
+    ],
+    "phonetic": "/ˌɪnkɑːˈneɪʃn/",
+    "english_synonyms": [
+      "embodiment",
+      "personification"
+    ],
+    "english_explanations": [
+      "a person or thing that shows a quality in human form"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "化身；体现",
+        "english": "a person or thing that shows a quality in human form",
+        "example": "\"Coming of age is the first ordeal every witch must cross. The earlier one becomes a witch, the harder it is to survive. Your Highness, do you know why we are seen as the incarnation of demons?\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "进入"
+      },
+      {
+        "root": "carn",
+        "meaning": "肉；肉体"
+      },
+      {
+        "root": "-ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ripple"
+    ],
+    "phonetic": "/ˈrɪpl/",
+    "english_synonyms": [
+      "wavelet",
+      "undulation"
+    ],
+    "english_explanations": [
+      "a small wave or slight movement across a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "涟漪；（笑声的）轻漾",
+        "english": "a small wave or slight movement across a surface",
+        "example": "A ripple of soft laughter."
+      }
+    ]
+  },
+  {
+    "word": [
+      "worldly"
+    ],
+    "phonetic": "/ˈwɜːldli/",
+    "english_synonyms": [
+      "secular",
+      "earthly"
+    ],
+    "english_explanations": [
+      "relating to ordinary life rather than spiritual matters"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "世俗的；尘世的",
+        "english": "relating to ordinary life rather than spiritual matters",
+        "example": "\"The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power. But I never much listened to them anyway. Killing a prince over one witch might be going too far, yet leaving you a deep impression is well within my ability.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "world",
+        "meaning": "世界"
+      },
+      {
+        "root": "-ly",
+        "meaning": "形容词后缀（如…的）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "malice"
+    ],
+    "phonetic": "/ˈmælɪs/",
+    "english_synonyms": [
+      "spite",
+      "hostility"
+    ],
+    "english_explanations": [
+      "the wish to harm someone or see them suffer"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恶意；怨恨",
+        "english": "the wish to harm someone or see them suffer",
+        "example": "\"I reached this town a week ago; I simply never showed myself to you. I have seen everything you have done. I don't quite understand why you carry none of the malice toward witches that ordinary people do, but whatever the reason: on behalf of the Witch Cooperation Association, I thank you.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "mal",
+        "meaning": "恶；坏"
+      },
+      {
+        "root": "-ice",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": [
+      "devilish",
+      "fiendish"
+    ],
+    "english_explanations": [
+      "having the nature of an evil spirit"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的；魔性的",
+        "english": "having the nature of an evil spirit",
+        "example": "\"In two months the whole country outside will belong to the demonic beasts. In the mountains you may dodge men, but you cannot dodge the beasts. Better yet: the Holy Mountain can be searched for at any time. Why not all of you come and winter in Border Town, and go looking for it once winter ends?\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "demon",
+        "meaning": "恶魔"
+      },
+      {
+        "root": "-ic",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bitterly"
+    ],
+    "phonetic": "/ˈbɪtəli/",
+    "english_synonyms": [
+      "resentfully",
+      "sharply"
+    ],
+    "english_explanations": [
+      "in an angry and unhappy way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "苦涩地；愤愤地",
+        "english": "in an angry and unhappy way",
+        "example": "Nightingale smiled bitterly, but the look on her face told Roland plainly that he had guessed right."
+      }
+    ],
+    "roots": [
+      {
+        "root": "bitter",
+        "meaning": "苦的；痛苦的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "awkwardly"
+    ],
+    "phonetic": "/ˈɔːkwədli/",
+    "english_synonyms": [
+      "clumsily",
+      "embarrassedly"
+    ],
+    "english_explanations": [
+      "in an uncomfortable or embarrassed way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "尴尬地；笨拙地",
+        "english": "in an uncomfortable or embarrassed way",
+        "example": "Roland coughed awkwardly and turned his head away."
+      }
+    ],
+    "roots": [
+      {
+        "root": "awkward",
+        "meaning": "尴尬的；笨拙的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "hem"
+    ],
+    "phonetic": "/hem/",
+    "english_synonyms": [
+      "folded edge of cloth"
+    ],
+    "english_explanations": [
+      "the edge of a piece of clothing folded and sewn flat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "衣褶边；下摆",
+        "english": "the edge of a piece of clothing folded and sewn flat",
+        "example": "She rose, gathered the hem of her robe, and sank into a half-kneel: a perfect noblewoman's curtsy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scorn"
+    ],
+    "phonetic": "/skɔːn/",
+    "english_synonyms": [
+      "contempt",
+      "disdain"
+    ],
+    "english_explanations": [
+      "a strong feeling that someone or something deserves no respect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "蔑视；轻蔑",
+        "english": "a strong feeling that someone or something deserves no respect",
+        "example": "\"The Association's members are their own kind. No scorn, no persecution... and no more need to hide what they are.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "candlelight"
+    ],
+    "phonetic": "/ˈkændllaɪt/",
+    "english_synonyms": [
+      "glow of candles"
+    ],
+    "english_explanations": [
+      "the soft light made by burning candles"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "烛光",
+        "english": "the soft light made by burning candles",
+        "example": "The moment the hood fell, Nightingale's golden curls spilled down like a waterfall, pools of gold blooming slowly in the candlelight."
+      }
+    ],
+    "roots": [
+      {
+        "root": "candle",
+        "meaning": "蜡烛"
+      },
+      {
+        "root": "light",
+        "meaning": "光"
+      }
+    ]
+  },
+  {
+    "word": [
+      "flatly"
+    ],
+    "phonetic": "/ˈflætli/",
+    "english_synonyms": [
+      "emphatically",
+      "categorically"
+    ],
+    "english_explanations": [
+      "in a firm and definite way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "断然地；直截了当地",
+        "english": "in a firm and definite way",
+        "example": "\"In that case, I will never agree to it,\" Roland vetoed it flatly."
+      }
+    ],
+    "roots": [
+      {
+        "root": "flat",
+        "meaning": "平的；直率的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "lackey"
+    ],
+    "phonetic": "/ˈlæki/",
+    "english_synonyms": [
+      "flunkey",
+      "toady"
+    ],
+    "english_explanations": [
+      "a servant who follows orders too eagerly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "走狗；仆从",
+        "english": "a servant who follows orders too eagerly",
+        "example": "\"Your Highness, even if you do not fear witches, your people do. And the moment we stand in plain sight, the Church's lackeys will come knocking before long.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "meddle"
+    ],
+    "phonetic": "/ˈmedl/",
+    "english_synonyms": [
+      "interfere",
+      "intrude"
+    ],
+    "english_explanations": [
+      "to get involved in something that is not your business"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "干涉；插手",
+        "english": "to get involved in something that is not your business",
+        "example": "\"The Association dislikes it when anyone meddles in worldly affairs, still more affairs touching royal power. But I never much listened to them anyway. Killing a prince over one witch might be going too far, yet leaving you a deep impression is well within my ability.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "backwater"
+    ],
+    "phonetic": "/ˈbɔːkwɔːtə/",
+    "english_synonyms": [
+      "isolated place",
+      "provincial town"
+    ],
+    "english_explanations": [
+      "a quiet place far away from important activity or progress"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "死水；闭塞落后之地",
+        "english": "a quiet place far away from important activity or progress",
+        "example": "\"You've come to this backwater for the witch of the North Slope mine? I don't know where your news came from, but you're far too late. If I had truly meant to hang her, she would be dead already.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "back",
+        "meaning": "后面；回流"
+      },
+      {
+        "root": "water",
+        "meaning": "水"
+      }
+    ]
+  },
+  {
+    "word": [
+      "lurch"
+    ],
+    "phonetic": "/lɜːtʃ/",
+    "english_synonyms": [
+      "jerk",
+      "stagger"
+    ],
+    "english_explanations": [
+      "to move forward suddenly and unsteadily"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "（心）猛地一沉；突然倾斜",
+        "english": "to move forward suddenly and unsteadily",
+        "example": "Roland's heart lurched and the word burst out of him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "glint"
+    ],
+    "phonetic": "/ɡlɪnt/",
+    "english_synonyms": [
+      "gleam",
+      "sparkle"
+    ],
+    "english_explanations": [
+      "to give small bright flashes of light"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "闪烁；闪现微光",
+        "english": "to give small bright flashes of light",
+        "example": "Roland noticed the pattern on her robe glinting strangely in the firelight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "winter"
+    ],
+    "phonetic": "/ˈwɪntə/",
+    "english_synonyms": [
+      "pass the cold season"
+    ],
+    "english_explanations": [
+      "to spend the coldest season of the year somewhere"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "过冬",
+        "english": "to spend the coldest season of the year somewhere",
+        "example": "Wintering wild in the mountains like savages, and that is safe?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unreadable"
+    ],
+    "phonetic": "/ʌnˈriːdəbl/",
+    "english_synonyms": [
+      "inscrutable",
+      "impenetrable"
+    ],
+    "english_explanations": [
+      "impossible to tell what someone is thinking"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "难以解读的；看不出心思的",
+        "english": "impossible to tell what someone is thinking",
+        "example": "In the dim candlelight he made her out at last: she sat on the edge of his bed, her whole body swallowed by a robe, a hood drawn over her head, her true face unreadable."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不；相反"
+      },
+      {
+        "root": "read",
+        "meaning": "读"
+      },
+      {
+        "root": "-able",
+        "meaning": "可…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "girlhood"
+    ],
+    "phonetic": "/ˈɡɜːlhʊd/",
+    "english_synonyms": [
+      "early years",
+      "youth"
+    ],
+    "english_explanations": [
+      "the period of life when someone is a girl"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "少女时代；少女期",
+        "english": "the period of life when someone is a girl",
+        "example": "Her nose was high and straight, her eyes bright and quick, and where Anna and Nanawa's faces still held a trace of girlhood, her features carried the charm of a grown woman."
+      }
+    ],
+    "roots": [
+      {
+        "root": "girl",
+        "meaning": "女孩"
+      },
+      {
+        "root": "-hood",
+        "meaning": "时期；身份"
+      }
+    ]
+  },
+  {
+    "word": [
+      "firelight"
+    ],
+    "phonetic": "/ˈfaɪəlaɪt/",
+    "english_synonyms": [
+      "glow of a fire"
+    ],
+    "english_explanations": [
+      "the light given out by a fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火光",
+        "english": "the light given out by a fire",
+        "example": "Roland noticed the pattern on her robe glinting strangely in the firelight."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fire",
+        "meaning": "火"
+      },
+      {
+        "root": "light",
+        "meaning": "光"
+      }
+    ]
+  },
+  {
+    "word": [
+      "noblewoman"
+    ],
+    "phonetic": "/ˌnəʊblˈwʊmən/",
+    "english_synonyms": [
+      "aristocrat",
+      "lady of rank"
+    ],
+    "english_explanations": [
+      "a woman of high social position"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "贵妇；贵族女子",
+        "english": "a woman of high social position",
+        "example": "She rose, gathered the hem of her robe, and sank into a half-kneel: a perfect noblewoman's curtsy."
+      }
+    ],
+    "roots": [
+      {
+        "root": "noble",
+        "meaning": "高贵的"
+      },
+      {
+        "root": "woman",
+        "meaning": "女人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "curtsy"
+    ],
+    "phonetic": "/ˈkɜːtsi/",
+    "english_synonyms": [
+      "bow"
+    ],
+    "english_explanations": [
+      "to bend the knees and lower the body slightly to show respect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "行屈膝礼",
+        "english": "to bend the knees and lower the body slightly to show respect",
+        "example": "She rose, gathered the hem of her robe, and sank into a half-kneel: a perfect noblewoman's curtsy."
+      }
+    ]
+  },
+  {
+    "word": [
+      "evildoer"
+    ],
+    "phonetic": "/ˈiːvlduːə/",
+    "english_synonyms": [
+      "wrongdoer",
+      "villain"
+    ],
+    "english_explanations": [
+      "a person who does bad or wicked things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "作恶者；恶人",
+        "english": "a person who does bad or wicked things",
+        "example": "Let the witches help the town through the Months of Demons, and his people would come to see on their own that these women were no evildoers."
+      }
+    ],
+    "roots": [
+      {
+        "root": "evil",
+        "meaning": "邪恶"
+      },
+      {
+        "root": "do",
+        "meaning": "做"
+      },
+      {
+        "root": "-er",
+        "meaning": "做…的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "threat"
+    ],
+    "phonetic": "/θret/",
+    "english_synonyms": [
+      "menace",
+      "intimidation"
+    ],
+    "english_explanations": [
+      "a statement that harm will be done if demands are not met"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "威胁；恐吓",
+        "english": "a statement that harm will be done if demands are not met",
+        "example": "A naked threat. If anything, it set Roland more at ease."
+      }
+    ]
+  },
+  {
+    "word": [
+      "proof"
+    ],
+    "phonetic": "/pruːf/",
+    "english_synonyms": [
+      "evidence",
+      "confirmation"
+    ],
+    "english_explanations": [
+      "facts or signs that show something is true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "证据；证明",
+        "english": "facts or signs that show something is true",
+        "example": "The dim light made close study impossible, but the pleasing play of shadow across her face was proof enough of her beauty."
+      }
+    ]
+  },
+  {
+    "word": [
+      "overbearing"
+    ],
+    "phonetic": "/ˌəʊvəˈbeərɪŋ/",
+    "english_synonyms": [
+      "domineering",
+      "bossy"
+    ],
+    "english_explanations": [
+      "behaving so as to control others and leave them no freedom"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "专横的；盛气凌人的",
+        "english": "behaving so as to control others and leave them no freedom",
+        "example": "One moment it was straight out of an assassin's tale, and the next it had turned into some overbearing-CEO romance."
+      }
+    ],
+    "roots": [
+      {
+        "root": "over-",
+        "meaning": "过度；在上面"
+      },
+      {
+        "root": "bear",
+        "meaning": "承受；压"
+      },
+      {
+        "root": "-ing",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "collect"
+    ],
+    "phonetic": "/kəˈlekt/",
+    "english_synonyms": [
+      "compose yourself",
+      "pull yourself together"
+    ],
+    "english_explanations": [
+      "to become calm and control your feelings again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使（自己）镇定；平复心神",
+        "english": "to become calm and control your feelings again",
+        "example": "Thankfully she collected herself quickly."
+      }
+    ],
+    "roots": [
+      {
+        "root": "col-",
+        "meaning": "共同"
+      },
+      {
+        "root": "lect",
+        "meaning": "收集；选择"
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [
+      "formal address to a prince or princess"
+    ],
+    "english_explanations": [
+      "used when speaking politely to a prince or princess"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（对王室成员的尊称）",
+        "english": "used when speaking politely to a prince or princess",
+        "example": "\"First of all, allow me to thank you, Your Highness Roland Wimbledon.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "at ease"
+    ],
+    "english_synonyms": [
+      "relaxed",
+      "comfortable"
+    ],
+    "english_explanations": [
+      "relaxed and free from worry"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "安心；放松",
+        "english": "relaxed and free from worry",
+        "example": "If anything, it set Roland more at ease."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in play"
+    ],
+    "english_synonyms": [
+      "in operation",
+      "in effect"
+    ],
+    "english_explanations": [
+      "active in a situation and affecting what happens"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "在起作用；构成现实变数",
+        "english": "active in a situation and affecting what happens",
+        "example": "With a dagger in play, he had best do as she said."
+      }
+    ]
+  },
+  {
+    "word": [
+      "had best"
+    ],
+    "english_synonyms": [
+      "should",
+      "ought to"
+    ],
+    "english_explanations": [
+      "would be wisest to; ought to"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "最好；应当",
+        "english": "would be wisest to; ought to",
+        "example": "With a dagger in play, he had best do as she said."
+      }
+    ]
+  },
+  {
+    "word": [
+      "so long as"
+    ],
+    "english_synonyms": [
+      "provided that",
+      "only if"
+    ],
+    "english_explanations": [
+      "on the condition that"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "只要；在…前提下",
+        "english": "on the condition that",
+        "example": "So long as she was no assassin sent by one of those siblings of his, fine."
+      }
+    ]
+  },
+  {
+    "word": [
+      "side by side"
+    ],
+    "english_synonyms": [
+      "next to each other",
+      "shoulder to shoulder"
+    ],
+    "english_explanations": [
+      "close together in a row"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "并排；并肩",
+        "english": "close together in a row",
+        "example": "Three triangles side by side, shaped like eyes..."
+      }
+    ]
+  },
+  {
+    "word": [
+      "on behalf of"
+    ],
+    "english_synonyms": [
+      "representing",
+      "as a representative of"
+    ],
+    "english_explanations": [
+      "as the representative of someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "代表；以…的名义",
+        "english": "as the representative of someone",
+        "example": "\"I reached this town a week ago; I simply never showed myself to you. I have seen everything you have done. I don't quite understand why you carry none of the malice toward witches that ordinary people do, but whatever the reason: on behalf of the Witch Cooperation Association, I thank you.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "in plain sight"
+    ],
+    "english_synonyms": [
+      "in full view",
+      "out in the open"
+    ],
+    "english_explanations": [
+      "fully visible and not hidden"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "在明处；众目睽睽之下",
+        "english": "fully visible and not hidden",
+        "example": "\"Your Highness, even if you do not fear witches, your people do. And the moment we stand in plain sight, the Church's lackeys will come knocking before long.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "before long"
+    ],
+    "english_synonyms": [
+      "soon",
+      "shortly"
+    ],
+    "english_explanations": [
+      "after a brief time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不久；很快",
+        "english": "after a brief time",
+        "example": "\"Your Highness, even if you do not fear witches, your people do. And the moment we stand in plain sight, the Church's lackeys will come knocking before long.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "coming of age"
+    ],
+    "english_synonyms": [
+      "reaching adulthood"
+    ],
+    "english_explanations": [
+      "the point at which a person becomes an adult"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "成年；成年礼",
+        "english": "the point at which a person becomes an adult",
+        "example": "\"There is one more reason I want to take them away. Anna is close to her coming of age.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "come all this way"
+    ],
+    "english_synonyms": [
+      "travel so far",
+      "make the long journey"
+    ],
+    "english_explanations": [
+      "to have travelled a great distance to be here"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "大老远赶来；专程前来",
+        "english": "to have travelled a great distance to be here",
+        "example": "\"Fine. You say you want to talk. You didn't come all this way just to say thanks, I take it?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "stopped short"
+    ],
+    "english_synonyms": [
+      "halted suddenly",
+      "cut off abruptly"
+    ],
+    "english_explanations": [
+      "to cease speaking or acting all at once"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "突然停住；话到一半戛然而止",
+        "english": "to cease speaking or acting all at once",
+        "example": "What in the world are you thi—\" Here Roland stopped short."
+      }
+    ]
+  },
+  {
+    "word": [
+      "struck dumb"
+    ],
+    "english_synonyms": [
+      "speechless with shock",
+      "stunned"
+    ],
+    "english_explanations": [
+      "so shocked that one cannot speak for a moment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "惊得说不出话；目瞪口呆",
+        "english": "so shocked that one cannot speak for a moment",
+        "example": "Now it was Nightingale's turn to be struck dumb."
+      }
+    ]
+  }
+]

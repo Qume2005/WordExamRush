@@ -1,0 +1,2797 @@
+[
+  {
+    "word": [
+      "abandon"
+    ],
+    "phonetic": "/əˈbændən/",
+    "english_synonyms": [
+      "desert",
+      "forsake",
+      "give up"
+    ],
+    "english_explanations": [
+      "to leave someone or something completely and finally"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抛弃；舍弃",
+        "english": "to leave someone or something completely and finally",
+        "example": "\"I can hardly abandon my companions.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "arrange"
+    ],
+    "phonetic": "/əˈreɪndʒ/",
+    "english_synonyms": [
+      "organize",
+      "set up",
+      "fix"
+    ],
+    "english_explanations": [
+      "to plan or prepare the way something will happen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "安排；策划",
+        "english": "to plan or prepare the way something will happen",
+        "example": "If it was a matter of bribery, anyone could have arranged it..."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ar",
+        "meaning": "向；使"
+      },
+      {
+        "root": "range",
+        "meaning": "排列"
+      }
+    ]
+  },
+  {
+    "word": [
+      "assassin"
+    ],
+    "phonetic": "/əˈsæsɪn/",
+    "english_synonyms": [
+      "hitman",
+      "killer",
+      "cutthroat"
+    ],
+    "english_explanations": [
+      "a person who kills an important or famous person for money or belief"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刺客",
+        "english": "a person who kills an important or famous person for money or belief",
+        "example": "\"That assassins slipped into the castle is my failure. I ask to be punished.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "assassination"
+    ],
+    "phonetic": "/əˌsæsɪˈneɪʃn/",
+    "english_synonyms": [
+      "murder",
+      "political killing"
+    ],
+    "english_explanations": [
+      "the killing of an important person, often for political reasons"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "暗杀；行刺",
+        "english": "the killing of an important person, often for political reasons",
+        "example": "\"Might you tell me who it was that stopped the assassination? From what I saw at the scene, they...\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "assassin",
+        "meaning": "刺客"
+      },
+      {
+        "root": "ation",
+        "meaning": "行为"
+      }
+    ]
+  },
+  {
+    "word": [
+      "audience"
+    ],
+    "phonetic": "/ˈɔːdiəns/",
+    "english_synonyms": [
+      "formal meeting",
+      "reception"
+    ],
+    "english_explanations": [
+      "a formal meeting with an important person"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "接见；召见",
+        "english": "a formal meeting with an important person",
+        "example": "\"The badly wounded patrol captain... I believe I granted him an audience once.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "audi",
+        "meaning": "听；听讲"
+      },
+      {
+        "root": "ence",
+        "meaning": "场合"
+      }
+    ]
+  },
+  {
+    "word": [
+      "attacker"
+    ],
+    "phonetic": "/əˈtækə/",
+    "english_synonyms": [
+      "assailant",
+      "aggressor"
+    ],
+    "english_explanations": [
+      "a person who attacks someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "攻击者",
+        "english": "a person who attacks someone",
+        "example": "In theory, anyone surrounded fell into a grave disadvantage — real combat was never like the movies, where a ring of enemies still meant one attacker at a time."
+      }
+    ],
+    "roots": [
+      {
+        "root": "attack",
+        "meaning": "攻击"
+      },
+      {
+        "root": "er",
+        "meaning": "…者"
+      }
+    ]
+  },
+  {
+    "word": [
+      "basement"
+    ],
+    "phonetic": "/ˈbeɪsmənt/",
+    "english_synonyms": [
+      "cellar",
+      "underground floor"
+    ],
+    "english_explanations": [
+      "a room or rooms built below the main level of a building"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "地下室",
+        "english": "a room or rooms built below the main level of a building",
+        "example": "If he hadn't held up the others all by himself, I would never have noticed so quickly that rats had slipped into the basement."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beg"
+    ],
+    "phonetic": "/beɡ/",
+    "english_synonyms": [
+      "plead",
+      "implore",
+      "beseech"
+    ],
+    "english_explanations": [
+      "to ask for something in an anxious or desperate way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "乞求；哀求",
+        "english": "to ask for something in an anxious or desperate way",
+        "example": "\"Either way, your knight has gone down to the dungeon for the man's confession, and I'd wager he has the truth soon enough. Compared to the pieces your sister plants, that fellow is poor stuff — he was on his knees begging me not to kill him.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "beggar"
+    ],
+    "phonetic": "/ˈbeɡə/",
+    "english_synonyms": [
+      "defy",
+      "surpass"
+    ],
+    "english_explanations": [
+      "(of something extreme) to be beyond what the mind can accept"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使（信念等）无法承受",
+        "english": "(of something extreme) to be beyond what the mind can accept",
+        "example": "Forgive my bluntness, Your Highness, but it beggars belief.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "beg",
+        "meaning": "乞求"
+      },
+      {
+        "root": "gar",
+        "meaning": "…者"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bluntness"
+    ],
+    "phonetic": "/ˈblʌtnəs/",
+    "english_synonyms": [
+      "frankness",
+      "directness"
+    ],
+    "english_explanations": [
+      "the quality of saying exactly what one thinks, without softening it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "直言不讳",
+        "english": "the quality of saying exactly what one thinks, without softening it",
+        "example": "Forgive my bluntness, Your Highness, but it beggars belief.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "blunt",
+        "meaning": "直率的"
+      },
+      {
+        "root": "ness",
+        "meaning": "性质"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bound to"
+    ],
+    "english_synonyms": [
+      "certain to",
+      "sure to"
+    ],
+    "english_explanations": [
+      "certain or sure to happen or be true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "必定；肯定会",
+        "english": "certain or sure to happen or be true",
+        "example": "Confronted with something beyond understanding, he was bound to doubt himself — if the sword could reach such perfection, what was everything he took pride in from day to day?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bribe"
+    ],
+    "phonetic": "/braɪb/",
+    "english_synonyms": [
+      "kickback",
+      "payoff"
+    ],
+    "english_explanations": [
+      "money given secretly to make someone act in your interest"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "贿赂（的钱财）",
+        "english": "money given secretly to make someone act in your interest",
+        "example": "\"In any case, I want everything out of him. Who masterminded it, who made contact, who paid the bribes — that investigation is yours.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "bribery"
+    ],
+    "phonetic": "/ˈbraɪbəri/",
+    "english_synonyms": [
+      "corruption",
+      "graft"
+    ],
+    "english_explanations": [
+      "the giving or taking of money to influence someone improperly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "行贿；受贿（行为）",
+        "english": "the giving or taking of money to influence someone improperly",
+        "example": "If it was a matter of bribery, anyone could have arranged it..."
+      }
+    ],
+    "roots": [
+      {
+        "root": "brib",
+        "meaning": "贿赂"
+      },
+      {
+        "root": "ery",
+        "meaning": "行为"
+      }
+    ]
+  },
+  {
+    "word": [
+      "butcher"
+    ],
+    "phonetic": "/ˈbʊtʃə/",
+    "english_synonyms": [
+      "slaughter",
+      "massacre"
+    ],
+    "english_explanations": [
+      "to kill people cruelly and violently"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "屠杀；残杀",
+        "english": "to kill people cruelly and violently",
+        "example": "He had never imagined anyone would truly dare to storm the castle itself; if Nightingale hadn't discovered them in time, he might already be lying there butchered."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Chief Knight"
+    ],
+    "english_synonyms": [
+      "captain of the guard"
+    ],
+    "english_explanations": [
+      "the highest-ranking armored warrior serving a prince"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "首席骑士；骑士团长",
+        "english": "the highest-ranking armored warrior serving a prince",
+        "example": "Footsteps sounded outside, and Chief Knight Carter Lannis pushed the door open."
+      }
+    ]
+  },
+  {
+    "word": [
+      "commotion"
+    ],
+    "phonetic": "/kəˈməʊʃn/",
+    "english_synonyms": [
+      "uproar",
+      "tumult",
+      "disturbance"
+    ],
+    "english_explanations": [
+      "a sudden noisy confusion"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骚动；混乱",
+        "english": "a sudden noisy confusion",
+        "example": "After all the commotion, she had finally healed the captain of the patrol team, face streaked with tears."
+      }
+    ],
+    "roots": [
+      {
+        "root": "com",
+        "meaning": "完全"
+      },
+      {
+        "root": "mot",
+        "meaning": "动"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "companion"
+    ],
+    "phonetic": "/kəmˈpæniən/",
+    "english_synonyms": [
+      "comrade",
+      "fellow",
+      "partner"
+    ],
+    "english_explanations": [
+      "a person who spends time with or travels with you"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "同伴",
+        "english": "a person who spends time with or travels with you",
+        "example": "\"I can hardly abandon my companions.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "com",
+        "meaning": "共同"
+      },
+      {
+        "root": "pan",
+        "meaning": "面包"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀（人）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "conduct"
+    ],
+    "phonetic": "/ˈkɒndʌkt/",
+    "english_synonyms": [
+      "behavior",
+      "deportment"
+    ],
+    "english_explanations": [
+      "the way a person behaves, especially in public"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "行为；表现",
+        "english": "the way a person behaves, especially in public",
+        "example": "And their conduct at the time was utterly unprofessional, no better than street thugs."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "共同"
+      },
+      {
+        "root": "duct",
+        "meaning": "引导"
+      }
+    ]
+  },
+  {
+    "word": [
+      "confession"
+    ],
+    "phonetic": "/kənˈfeʃn/",
+    "english_synonyms": [
+      "admission",
+      "declaration of guilt"
+    ],
+    "english_explanations": [
+      "a statement in which one admits a crime or fault"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "供词；招供",
+        "english": "a statement in which one admits a crime or fault",
+        "example": "\"Either way, your knight has gone down to the dungeon for the man's confession, and I'd wager he has the truth soon enough. Compared to the pieces your sister plants, that fellow is poor stuff — he was on his knees begging me not to kill him.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "完全"
+      },
+      {
+        "root": "fess",
+        "meaning": "说；承认"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "confront"
+    ],
+    "phonetic": "/kənˈfrʌnt/",
+    "english_synonyms": [
+      "face",
+      "encounter",
+      "be up against"
+    ],
+    "english_explanations": [
+      "to deal with something difficult, or face someone directly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "面对；面临",
+        "english": "to deal with something difficult, or face someone directly",
+        "example": "Confronted with something beyond understanding, he was bound to doubt himself — if the sword could reach such perfection, what was everything he took pride in from day to day?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "共同；正面"
+      },
+      {
+        "root": "front",
+        "meaning": "正面"
+      }
+    ]
+  },
+  {
+    "word": [
+      "cramped"
+    ],
+    "phonetic": "/kræmpt/",
+    "english_synonyms": [
+      "confined",
+      "tight",
+      "restricted"
+    ],
+    "english_explanations": [
+      "too small and crowded for comfort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "狭窄的",
+        "english": "too small and crowded for comfort",
+        "example": "In other words, that person moved through a cramped open space with no cover of any kind."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crate"
+    ],
+    "phonetic": "/kreɪt/",
+    "english_synonyms": [
+      "packing case",
+      "box"
+    ],
+    "english_explanations": [
+      "a large wooden or plastic box used for moving or storing goods"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "板条箱；木箱",
+        "english": "a large wooden or plastic box used for moving or storing goods",
+        "example": "Apart from the blood and the bodies, hardly a thing standing in it was knocked over — the big crates of salted meat don't carry a single sword mark."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dare"
+    ],
+    "phonetic": "/deə/",
+    "english_synonyms": [
+      "venture",
+      "be bold enough"
+    ],
+    "english_explanations": [
+      "to have the courage to do something risky"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "敢于；胆敢",
+        "english": "to have the courage to do something risky",
+        "example": "He had never imagined anyone would truly dare to storm the castle itself; if Nightingale hadn't discovered them in time, he might already be lying there butchered."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dawn"
+    ],
+    "phonetic": "/dɔːn/",
+    "english_synonyms": [
+      "daybreak",
+      "sunrise",
+      "first light"
+    ],
+    "english_explanations": [
+      "the time at the beginning of the day when light first appears"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "黎明；破晓",
+        "english": "the time at the beginning of the day when light first appears",
+        "example": "By the time everything was done, dawn was almost breaking."
+      }
+    ]
+  },
+  {
+    "word": [
+      "deadly"
+    ],
+    "phonetic": "/ˈdedli/",
+    "english_synonyms": [
+      "lethal",
+      "fatal"
+    ],
+    "english_explanations": [
+      "likely to cause death"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "致命的",
+        "english": "likely to cause death",
+        "example": "A strike from your blind side was especially deadly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "decree"
+    ],
+    "phonetic": "/dɪˈkriː/",
+    "english_synonyms": [
+      "edict",
+      "order",
+      "statute"
+    ],
+    "english_explanations": [
+      "an official order given by a ruler or government"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "法令；诏令",
+        "english": "an official order given by a ruler or government",
+        "example": "The Throne-Contest Decree ran five years, and only a few months had gone by."
+      }
+    ],
+    "roots": [
+      {
+        "root": "de",
+        "meaning": "向下；完全"
+      },
+      {
+        "root": "cree",
+        "meaning": "裁定；命令"
+      }
+    ]
+  },
+  {
+    "word": [
+      "disadvantage"
+    ],
+    "phonetic": "/ˌdɪsədˈvɑːntɪdʒ/",
+    "english_synonyms": [
+      "drawback",
+      "handicap",
+      "weakness"
+    ],
+    "english_explanations": [
+      "a condition that makes success less likely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "劣势；不利",
+        "english": "a condition that makes success less likely",
+        "example": "In theory, anyone surrounded fell into a grave disadvantage — real combat was never like the movies, where a ring of enemies still meant one attacker at a time."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis",
+        "meaning": "不"
+      },
+      {
+        "root": "advantage",
+        "meaning": "优势"
+      }
+    ]
+  },
+  {
+    "word": [
+      "discrimination"
+    ],
+    "phonetic": "/dɪˌskrɪmɪˈneɪʃn/",
+    "english_synonyms": [
+      "unfair treatment",
+      "bias"
+    ],
+    "english_explanations": [
+      "unfair treatment of a group of people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "歧视",
+        "english": "unfair treatment of a group of people",
+        "example": "And... witches will be able to walk the streets without facing discrimination."
+      }
+    ]
+  },
+  {
+    "word": [
+      "disappointment"
+    ],
+    "phonetic": "/ˌdɪsəˈpɔɪntmənt/",
+    "english_synonyms": [
+      "letdown",
+      "dashed hope"
+    ],
+    "english_explanations": [
+      "the feeling of sadness when hopes fail"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "失望",
+        "english": "the feeling of sadness when hopes fail",
+        "example": "Carter withdrew, disappointment written across his face."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis",
+        "meaning": "使落空"
+      },
+      {
+        "root": "appoint",
+        "meaning": "指定"
+      },
+      {
+        "root": "ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "discover"
+    ],
+    "phonetic": "/dɪˈskʌvə/",
+    "english_synonyms": [
+      "find out",
+      "detect",
+      "uncover"
+    ],
+    "english_explanations": [
+      "to find something hidden or unknown"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "发现；察觉",
+        "english": "to find something hidden or unknown",
+        "example": "He had never imagined anyone would truly dare to storm the castle itself; if Nightingale hadn't discovered them in time, he might already be lying there butchered."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drag"
+    ],
+    "phonetic": "/dræɡ/",
+    "english_synonyms": [
+      "haul",
+      "pull along",
+      "tow"
+    ],
+    "english_explanations": [
+      "to pull someone or something along with effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拖；拽",
+        "english": "to pull someone or something along with effort",
+        "example": "Being dragged out of bed by Nightingale in the small hours had left his head muddled."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dreadfully"
+    ],
+    "phonetic": "/ˈdredfəli/",
+    "english_synonyms": [
+      "terribly",
+      "extremely"
+    ],
+    "english_explanations": [
+      "very; extremely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "极其；非常",
+        "english": "very; extremely",
+        "example": "\"Mm-hm. She was dreadfully frightened.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "dread",
+        "meaning": "恐惧"
+      },
+      {
+        "root": "ful",
+        "meaning": "…的"
+      },
+      {
+        "root": "ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "drill"
+    ],
+    "phonetic": "/drɪl/",
+    "english_synonyms": [
+      "practice",
+      "train",
+      "exercise"
+    ],
+    "english_explanations": [
+      "to practice again and again until perfect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "操练；苦练",
+        "english": "to practice again and again until perfect",
+        "example": "A swordsman drills techniques refined over hundreds of years and holds them for truth."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dungeon"
+    ],
+    "phonetic": "/ˈdʌndʒən/",
+    "english_synonyms": [
+      "underground prison",
+      "cell"
+    ],
+    "english_explanations": [
+      "a dark underground room used to hold prisoners"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "地牢",
+        "english": "a dark underground room used to hold prisoners",
+        "example": "\"Your Highness, we have identified the dead. Seven of the eight bodies were members of the old patrol team; the last is unidentified. Of the two who are still alive, one was treated by the witch — no, by Miss Pine — and has yet to wake. The other has been thrown into the dungeon and is under close watch.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "evenly"
+    ],
+    "phonetic": "/ˈiːvnli/",
+    "english_synonyms": [
+      "equally",
+      "uniformly"
+    ],
+    "english_explanations": [
+      "in equal amounts or degree"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "均匀地；不相上下地",
+        "english": "in equal amounts or degree",
+        "example": "\"If the sides had been evenly matched, the scene would not be so clean, and the wounds would vary,\" Carter said quietly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "evildoer"
+    ],
+    "phonetic": "/ˈiːvlduːə/",
+    "english_synonyms": [
+      "wrongdoer",
+      "malefactor"
+    ],
+    "english_explanations": [
+      "a person who does bad or evil things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恶人；作恶者",
+        "english": "a person who does bad or evil things",
+        "example": "\"Then bring them all over. Once winter ends, Border Town will start building on a grand scale — room enough for as many as come. And... witches will be able to walk the streets without facing discrimination. No one will treat you as evildoers.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "evil",
+        "meaning": "邪恶"
+      },
+      {
+        "root": "do",
+        "meaning": "做"
+      },
+      {
+        "root": "er",
+        "meaning": "…者"
+      }
+    ]
+  },
+  {
+    "word": [
+      "exception"
+    ],
+    "phonetic": "/ɪkˈsepʃn/",
+    "english_synonyms": [
+      "anomaly",
+      "odd one out"
+    ],
+    "english_explanations": [
+      "a person or thing not included in a general rule"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "例外",
+        "english": "a person or thing not included in a general rule",
+        "example": "\"They were all patrol team men, and the one exception carried nothing on him that spoke to identity. If it was a matter of bribery, anyone could have arranged it... My feeling is that this may have nothing to do with Your Highness's brothers and sisters at all.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex",
+        "meaning": "在外"
+      },
+      {
+        "root": "cept",
+        "meaning": "取"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "faint"
+    ],
+    "phonetic": "/feɪnt/",
+    "english_synonyms": [
+      "pass out",
+      "black out",
+      "collapse"
+    ],
+    "english_explanations": [
+      "to suddenly lose consciousness for a short time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "昏倒",
+        "english": "to suddenly lose consciousness for a short time",
+        "example": "A girl who had never treated anything but chickens took one look at a man covered in blood and fainted on the spot."
+      }
+    ]
+  },
+  {
+    "word": [
+      "footsteps"
+    ],
+    "phonetic": "/ˈfʊtsteps/",
+    "english_synonyms": [
+      "footfall",
+      "tread"
+    ],
+    "english_explanations": [
+      "the sound of someone's step"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "脚步；脚步声",
+        "english": "the sound of someone's step",
+        "example": "Footsteps sounded outside, and Chief Knight Carter Lannis pushed the door open."
+      }
+    ]
+  },
+  {
+    "word": [
+      "forgive"
+    ],
+    "phonetic": "/fəˈɡɪv/",
+    "english_synonyms": [
+      "pardon",
+      "excuse"
+    ],
+    "english_explanations": [
+      "to stop being angry at someone for a fault"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "原谅；请恕",
+        "english": "to stop being angry at someone for a fault",
+        "example": "Forgive my bluntness, Your Highness, but it beggars belief.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "frighten"
+    ],
+    "phonetic": "/ˈfrɪtn/",
+    "english_synonyms": [
+      "scare",
+      "terrify",
+      "alarm"
+    ],
+    "english_explanations": [
+      "to make someone afraid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使惊恐",
+        "english": "to make someone afraid",
+        "example": "\"Mm-hm. She was dreadfully frightened.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "fright",
+        "meaning": "惊吓"
+      },
+      {
+        "root": "en",
+        "meaning": "使…"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grit"
+    ],
+    "phonetic": "/ɡrɪt/",
+    "english_synonyms": [
+      "clench",
+      "gnash"
+    ],
+    "english_explanations": [
+      "to press the jaw tightly together, in anger or resolve"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "咬紧（牙关）",
+        "english": "to press the jaw tightly together, in anger or resolve",
+        "example": "He had known that band, raised by the old lord, could not be trusted, Roland thought through gritted teeth."
+      }
+    ]
+  },
+  {
+    "word": [
+      "heal"
+    ],
+    "phonetic": "/hiːl/",
+    "english_synonyms": [
+      "cure",
+      "restore",
+      "make well"
+    ],
+    "english_explanations": [
+      "to make a wound or a sick person well again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "治愈",
+        "english": "to make a wound or a sick person well again",
+        "example": "After all the commotion, she had finally healed the captain of the patrol team, face streaked with tears."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hesitate"
+    ],
+    "phonetic": "/ˈhezɪteɪt/",
+    "english_synonyms": [
+      "waver",
+      "hang back",
+      "be unsure"
+    ],
+    "english_explanations": [
+      "to pause before doing something because one is unsure"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "犹豫",
+        "english": "to pause before doing something because one is unsure",
+        "example": "Carter hesitated. \"Might you tell me who it was that stopped the assassination?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "take it"
+    ],
+    "english_synonyms": [
+      "I suppose",
+      "presumably"
+    ],
+    "english_explanations": [
+      "used to say you suppose something is true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "我猜；想必",
+        "english": "used to say you suppose something is true",
+        "example": "\"Nana has been safely returned, I take it?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "infighting"
+    ],
+    "phonetic": "/ˈɪnfaɪtɪŋ/",
+    "english_synonyms": [
+      "internal strife",
+      "factional conflict"
+    ],
+    "english_explanations": [
+      "quarreling and competition inside one group"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "内讧",
+        "english": "quarreling and competition inside one group",
+        "example": "One operation, many men, yet the crew fell to infighting."
+      }
+    ],
+    "roots": [
+      {
+        "root": "in",
+        "meaning": "内部"
+      },
+      {
+        "root": "fight",
+        "meaning": "争斗"
+      },
+      {
+        "root": "ing",
+        "meaning": "…行为"
+      }
+    ]
+  },
+  {
+    "word": [
+      "irritation"
+    ],
+    "phonetic": "/ˌɪrɪˈteɪʃn/",
+    "english_synonyms": [
+      "annoyance",
+      "vexation"
+    ],
+    "english_explanations": [
+      "the feeling of being slightly angry"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恼怒",
+        "english": "the feeling of being slightly angry",
+        "example": "Roland slapped the desk in irritation."
+      }
+    ]
+  },
+  {
+    "word": [
+      "keep a close eye on"
+    ],
+    "english_synonyms": [
+      "watch carefully",
+      "monitor"
+    ],
+    "english_explanations": [
+      "to observe someone or something very carefully"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "密切注视",
+        "english": "to observe someone or something very carefully",
+        "example": "\"The one in the cell — remind your men to keep a close eye on him. Don't let him poison himself like last time!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "knight"
+    ],
+    "phonetic": "/naɪt/",
+    "english_synonyms": [
+      "cavalier",
+      "armored warrior"
+    ],
+    "english_explanations": [
+      "a man of noble rank who served a lord as an armored warrior"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士",
+        "english": "a man of noble rank who served a lord as an armored warrior",
+        "example": "Roland nodded; he understood what the knight meant."
+      }
+    ]
+  },
+  {
+    "word": [
+      "loyal"
+    ],
+    "phonetic": "/ˈlɔɪəl/",
+    "english_synonyms": [
+      "faithful",
+      "devoted",
+      "steadfast"
+    ],
+    "english_explanations": [
+      "firm and true to a person, group or cause"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "忠诚的",
+        "english": "firm and true to a person, group or cause",
+        "example": "Loyal and dependable as the Chief Knight was, and however much he already knew about Anna and Nana being witches, Roland still chose to keep Nightingale's existence hidden."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mastermind"
+    ],
+    "phonetic": "/ˈmɑːstəmaɪnd/",
+    "english_synonyms": [
+      "orchestrate",
+      "engineer",
+      "devise"
+    ],
+    "english_explanations": [
+      "to plan and direct a complicated operation"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "策划；主谋",
+        "english": "to plan and direct a complicated operation",
+        "example": "\"In any case, I want everything out of him. Who masterminded it, who made contact, who paid the bribes — that investigation is yours.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "master",
+        "meaning": "主持；掌控"
+      },
+      {
+        "root": "mind",
+        "meaning": "心智"
+      }
+    ]
+  },
+  {
+    "word": [
+      "militia"
+    ],
+    "phonetic": "/mɪˈlɪʃə/",
+    "english_synonyms": [
+      "citizen army",
+      "reserve force"
+    ],
+    "english_explanations": [
+      "a group of ordinary people trained as soldiers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "民兵",
+        "english": "a group of ordinary people trained as soldiers",
+        "example": "Keeping them out of the militia had been the right call after all."
+      }
+    ],
+    "roots": [
+      {
+        "root": "milit",
+        "meaning": "士兵"
+      },
+      {
+        "root": "ia",
+        "meaning": "集合后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "muddled"
+    ],
+    "phonetic": "/ˈmʌdld/",
+    "english_synonyms": [
+      "confused",
+      "befuddled",
+      "fuddled"
+    ],
+    "english_explanations": [
+      "confused; unable to think clearly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "糊涂的；混乱的",
+        "english": "confused; unable to think clearly",
+        "example": "Being dragged out of bed by Nightingale in the small hours had left his head muddled."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nod"
+    ],
+    "phonetic": "/nɒd/",
+    "english_synonyms": [
+      "gesture agreement"
+    ],
+    "english_explanations": [
+      "to move the head down and up to show yes or agreement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "点头",
+        "english": "to move the head down and up to show yes or agreement",
+        "example": "Roland nodded; he understood what the knight meant."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nothing to do with"
+    ],
+    "english_synonyms": [
+      "unrelated to"
+    ],
+    "english_explanations": [
+      "not connected with or caused by someone or something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "与…毫无关系",
+        "english": "not connected with or caused by someone or something",
+        "example": "\"Enough. You weren't in the castle at the time. This has nothing to do with you.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "on the spot"
+    ],
+    "english_synonyms": [
+      "at once",
+      "there and then"
+    ],
+    "english_explanations": [
+      "immediately, where something happens"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "当场；立即",
+        "english": "immediately, where something happens",
+        "example": "A girl who had never treated anything but chickens took one look at a man covered in blood and fainted on the spot."
+      }
+    ]
+  },
+  {
+    "word": [
+      "opponent"
+    ],
+    "phonetic": "/əˈpəʊnənt/",
+    "english_synonyms": [
+      "adversary",
+      "rival",
+      "foe"
+    ],
+    "english_explanations": [
+      "the person you fight or compete against"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "对手",
+        "english": "the person you fight or compete against",
+        "example": "Against many opponents, the correct play was to use the terrain and surroundings to keep every enemy in front of you."
+      }
+    ]
+  },
+  {
+    "word": [
+      "outrageous"
+    ],
+    "phonetic": "/aʊtˈreɪdʒəs/",
+    "english_synonyms": [
+      "shocking",
+      "scandalous",
+      "excessive"
+    ],
+    "english_explanations": [
+      "very shocking or unacceptable"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "骇人听闻的；无法接受的",
+        "english": "very shocking or unacceptable",
+        "example": "This was outrageous. Was a man not to be allowed a quiet winter?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "outsider"
+    ],
+    "phonetic": "/ˈaʊtsaɪdə/",
+    "english_synonyms": [
+      "stranger",
+      "nonmember"
+    ],
+    "english_explanations": [
+      "a person who does not belong to a group or place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "外人；局外人",
+        "english": "a person who does not belong to a group or place",
+        "example": "That is not how Your Highness's brothers and sisters work; it looks more like the scheme of outsiders."
+      }
+    ],
+    "roots": [
+      {
+        "root": "out",
+        "meaning": "外"
+      },
+      {
+        "root": "sid",
+        "meaning": "边；侧"
+      },
+      {
+        "root": "er",
+        "meaning": "…者"
+      }
+    ]
+  },
+  {
+    "word": [
+      "outright"
+    ],
+    "phonetic": "/ˈaʊtraɪt/",
+    "english_synonyms": [
+      "flatly",
+      "downright",
+      "point-blank"
+    ],
+    "english_explanations": [
+      "openly and completely, without hiding anything"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "断然地；直截了当地",
+        "english": "openly and completely, without hiding anything",
+        "example": "To his surprise, this time she did not refuse outright."
+      }
+    ],
+    "roots": [
+      {
+        "root": "out",
+        "meaning": "完全；外"
+      },
+      {
+        "root": "right",
+        "meaning": "直；正"
+      }
+    ]
+  },
+  {
+    "word": [
+      "owe"
+    ],
+    "phonetic": "/əʊ/",
+    "english_synonyms": [
+      "be indebted to"
+    ],
+    "english_explanations": [
+      "to be obliged to give or repay something to someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "欠；亏欠（人情）",
+        "english": "to be obliged to give or repay something to someone",
+        "example": "\"I'd say you owe him proper thanks. If he hadn't held up the others all by himself, I would never have noticed so quickly that rats had slipped into the basement. Why he did it, I can't say — but the enemy of my enemy is our friend, no?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "patrol"
+    ],
+    "phonetic": "/pəˈtrəʊl/",
+    "english_synonyms": [
+      "guard squad",
+      "sentry detail"
+    ],
+    "english_explanations": [
+      "a small group that goes around an area to watch and guard it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "巡逻队",
+        "english": "a small group that goes around an area to watch and guard it",
+        "example": "The patrol team? He had known that band, raised by the old lord, could not be trusted, Roland thought through gritted teeth."
+      }
+    ]
+  },
+  {
+    "word": [
+      "patrol captain"
+    ],
+    "english_synonyms": [
+      "head of the watch squad",
+      "leader of a guard detail"
+    ],
+    "english_explanations": [
+      "the officer leading a squad that circles and guards an area"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "巡逻队队长",
+        "english": "the officer leading a squad that circles and guards an area",
+        "example": "\"The badly wounded patrol captain... I believe I granted him an audience once.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "perfection"
+    ],
+    "phonetic": "/pəˈfekʃn/",
+    "english_synonyms": [
+      "flawlessness",
+      "excellence"
+    ],
+    "english_explanations": [
+      "the state of being completely without faults"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "完美",
+        "english": "the state of being completely without faults",
+        "example": "Confronted with something beyond understanding, he was bound to doubt himself — if the sword could reach such perfection, what was everything he took pride in from day to day?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "per",
+        "meaning": "完全"
+      },
+      {
+        "root": "fect",
+        "meaning": "做"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "perch"
+    ],
+    "phonetic": "/pɜːtʃ/",
+    "english_synonyms": [
+      "roost",
+      "rest",
+      "sit"
+    ],
+    "english_explanations": [
+      "to sit on the edge or top of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "栖坐；坐在…上",
+        "english": "to sit on the edge or top of something",
+        "example": "Nightingale took form, still perched on the corner of the desk, legs crossed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "plant"
+    ],
+    "phonetic": "/plɑːnt/",
+    "english_synonyms": [
+      "install secretly",
+      "position secretly"
+    ],
+    "english_explanations": [
+      "to place someone secretly in a group, especially as a spy"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "暗中安插；埋伏（眼线）",
+        "english": "to place someone secretly in a group, especially as a spy",
+        "example": "\"Either way, your knight has gone down to the dungeon for the man's confession, and I'd wager he has the truth soon enough. Compared to the pieces your sister plants, that fellow is poor stuff — he was on his knees begging me not to kill him.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "poison"
+    ],
+    "phonetic": "/ˈpɔɪzn/",
+    "english_synonyms": [
+      "contaminate",
+      "taint"
+    ],
+    "english_explanations": [
+      "a substance that can kill or harm if taken into the body"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "毒杀；使中毒",
+        "english": "to harm or kill with a harmful substance",
+        "example": "\"The one in the cell — remind your men to keep a close eye on him. Don't let him poison himself like last time!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "punish"
+    ],
+    "phonetic": "/ˈpʌnɪʃ/",
+    "english_synonyms": [
+      "penalize",
+      "discipline"
+    ],
+    "english_explanations": [
+      "to make someone suffer for a fault or crime"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惩罚",
+        "english": "to make someone suffer for a fault or crime",
+        "example": "\"That assassins slipped into the castle is my failure. I ask to be punished.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "pun",
+        "meaning": "罚"
+      },
+      {
+        "root": "ish",
+        "meaning": "使…"
+      }
+    ]
+  },
+  {
+    "word": [
+      "refine"
+    ],
+    "phonetic": "/rɪˈfaɪn/",
+    "english_synonyms": [
+      "improve",
+      "polish",
+      "purify"
+    ],
+    "english_explanations": [
+      "to make something better or purer by small changes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "改进；提炼",
+        "english": "to make something better or purer by small changes",
+        "example": "A swordsman drills techniques refined over hundreds of years and holds them for truth."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "再；反复"
+      },
+      {
+        "root": "fine",
+        "meaning": "精细"
+      }
+    ]
+  },
+  {
+    "word": [
+      "refuse"
+    ],
+    "phonetic": "/rɪˈfjuːz/",
+    "english_synonyms": [
+      "decline",
+      "turn down",
+      "reject"
+    ],
+    "english_explanations": [
+      "to say no to an offer or request"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拒绝",
+        "english": "to say no to an offer or request",
+        "example": "To his surprise, this time she did not refuse outright."
+      }
+    ]
+  },
+  {
+    "word": [
+      "remind"
+    ],
+    "phonetic": "/rɪˈmaɪnd/",
+    "english_synonyms": [
+      "prompt",
+      "jog one's memory"
+    ],
+    "english_explanations": [
+      "to make someone remember something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "提醒",
+        "english": "to make someone remember something",
+        "example": "\"The one in the cell — remind your men to keep a close eye on him. Don't let him poison himself like last time!\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "再"
+      },
+      {
+        "root": "mind",
+        "meaning": "心；想起"
+      }
+    ]
+  },
+  {
+    "word": [
+      "resist"
+    ],
+    "phonetic": "/rɪˈzɪst/",
+    "english_synonyms": [
+      "withstand",
+      "oppose",
+      "fight back"
+    ],
+    "english_explanations": [
+      "to use strength against something; to refuse to give in"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抵抗；还手",
+        "english": "to use strength against something; to refuse to give in",
+        "example": "\"They all appeared to have been killed by the same person — and without any chance to resist.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "回；对抗"
+      },
+      {
+        "root": "sist",
+        "meaning": "站立"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sales pitch"
+    ],
+    "english_synonyms": [
+      "promotional talk",
+      "spiel"
+    ],
+    "english_explanations": [
+      "a talk meant to persuade someone to buy or accept something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "推销辞令；游说话术",
+        "english": "a talk meant to persuade someone to buy or accept something",
+        "example": "Roland launched into his sales pitch once more."
+      }
+    ]
+  },
+  {
+    "word": [
+      "settle"
+    ],
+    "phonetic": "/ˈsetl/",
+    "english_synonyms": [
+      "take up residence"
+    ],
+    "english_explanations": [
+      "to make a home in a place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "定居；安顿",
+        "english": "to make a home in a place",
+        "example": "Why not simply settle here?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sibling"
+    ],
+    "phonetic": "/ˈsɪblɪŋ/",
+    "english_synonyms": [
+      "brother or sister"
+    ],
+    "english_explanations": [
+      "one of two or more children of the same parents"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "兄弟姐妹",
+        "english": "one of two or more children of the same parents",
+        "example": "The third princess, or one of his other siblings?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "sib",
+        "meaning": "亲属"
+      },
+      {
+        "root": "ling",
+        "meaning": "…者；小"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sigh"
+    ],
+    "phonetic": "/saɪ/",
+    "english_synonyms": [
+      "breathe out wearily"
+    ],
+    "english_explanations": [
+      "to let out a long deep breath showing sadness or tiredness"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "叹气",
+        "english": "to let out a long deep breath showing sadness or tiredness",
+        "example": "The prince sighed. Nightingale had woken him at midnight, and one look at the scene had nearly brought his supper up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sip"
+    ],
+    "phonetic": "/sɪp/",
+    "english_synonyms": [
+      "mouthful",
+      "small drink"
+    ],
+    "english_explanations": [
+      "a very small amount of drink taken into the mouth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一小口",
+        "english": "a very small amount of drink taken into the mouth",
+        "example": "Nightingale picked up Roland's cup, helped herself to a sip without a second thought, and went on."
+      }
+    ]
+  },
+  {
+    "word": [
+      "slip"
+    ],
+    "phonetic": "/slɪp/",
+    "english_synonyms": [
+      "sneak",
+      "glide",
+      "creep"
+    ],
+    "english_explanations": [
+      "to move somewhere quietly and quickly without being noticed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "溜进",
+        "english": "to move somewhere quietly and quickly without being noticed",
+        "example": "\"That assassins slipped into the castle is my failure. I ask to be punished.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "sloppy"
+    ],
+    "phonetic": "/ˈslɒpi/",
+    "english_synonyms": [
+      "careless",
+      "slapdash",
+      "messy"
+    ],
+    "english_explanations": [
+      "done in a careless, untidy way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "马虎的；粗糙的",
+        "english": "done in a careless, untidy way",
+        "example": "\"Too sloppy. One operation, many men, yet the crew fell to infighting."
+      }
+    ]
+  },
+  {
+    "word": [
+      "smuggle"
+    ],
+    "phonetic": "/ˈsmʌɡl/",
+    "english_synonyms": [
+      "sneak",
+      "spirit away"
+    ],
+    "english_explanations": [
+      "to take someone or something somewhere secretly and illegally"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "走私；偷偷携带",
+        "english": "to take someone or something somewhere secretly and illegally",
+        "example": "She gave him a brief account of what had happened, and he ordered her to smuggle Nana out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sooner or later"
+    ],
+    "english_synonyms": [
+      "eventually",
+      "one day"
+    ],
+    "english_explanations": [
+      "at some future time, however long it takes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "迟早；终有一天",
+        "english": "at some future time, however long it takes",
+        "example": "Behind her stood the Witch Cooperation Association, and sooner or later she would leave."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stare"
+    ],
+    "phonetic": "/steə/",
+    "english_synonyms": [
+      "gaze",
+      "gape",
+      "gawk"
+    ],
+    "english_explanations": [
+      "to look fixedly with wide-open eyes for a long time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "凝视",
+        "english": "to look fixedly with wide-open eyes for a long time",
+        "example": "\"Our\" Friend Roland sat at his desk, staring at nothing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "storm"
+    ],
+    "phonetic": "/stɔːm/",
+    "english_synonyms": [
+      "assault",
+      "charge",
+      "raid"
+    ],
+    "english_explanations": [
+      "to attack a fortified place with sudden force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛攻；强攻",
+        "english": "to attack a fortified place with sudden force",
+        "example": "He had never imagined anyone would truly dare to storm the castle itself; if Nightingale hadn't discovered them in time, he might already be lying there butchered."
+      }
+    ]
+  },
+  {
+    "word": [
+      "storeroom"
+    ],
+    "phonetic": "/ˈstɔːruːm/",
+    "english_synonyms": [
+      "stockroom",
+      "storage room"
+    ],
+    "english_explanations": [
+      "a room for storing goods"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "储藏室",
+        "english": "a room for storing goods",
+        "example": "\"They all fell inside one small storeroom."
+      }
+    ],
+    "roots": [
+      {
+        "root": "store",
+        "meaning": "储藏"
+      },
+      {
+        "root": "room",
+        "meaning": "房间"
+      }
+    ]
+  },
+  {
+    "word": [
+      "succeed"
+    ],
+    "phonetic": "/səkˈsiːd/",
+    "english_synonyms": [
+      "triumph",
+      "make it",
+      "be successful"
+    ],
+    "english_explanations": [
+      "to manage to do what one planned"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "成功",
+        "english": "to manage to do what one planned",
+        "example": "I'd say even without me there, this assassination never had a chance of succeeding..."
+      }
+    ]
+  },
+  {
+    "word": [
+      "supper"
+    ],
+    "phonetic": "/ˈsʌpə/",
+    "english_synonyms": [
+      "evening meal",
+      "dinner"
+    ],
+    "english_explanations": [
+      "the main or last meal of the evening"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "晚饭；夜宵",
+        "english": "the main or last meal of the evening",
+        "example": "Nightingale had woken him at midnight, and one look at the scene had nearly brought his supper up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "surround"
+    ],
+    "phonetic": "/səˈraʊnd/",
+    "english_synonyms": [
+      "encircle",
+      "enclose",
+      "besiege"
+    ],
+    "english_explanations": [
+      "to gather around someone or something on every side"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "包围",
+        "english": "to gather around someone or something on every side",
+        "example": "In theory, anyone surrounded fell into a grave disadvantage — real combat was never like the movies, where a ring of enemies still meant one attacker at a time."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sur",
+        "meaning": "上；外"
+      },
+      {
+        "root": "round",
+        "meaning": "环绕"
+      }
+    ]
+  },
+  {
+    "word": [
+      "surroundings"
+    ],
+    "phonetic": "/səˈraʊndɪŋz/",
+    "english_synonyms": [
+      "environment",
+      "setting",
+      "vicinity"
+    ],
+    "english_explanations": [
+      "everything around a place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "周围环境",
+        "english": "everything around a place",
+        "example": "Against many opponents, the correct play was to use the terrain and surroundings to keep every enemy in front of you."
+      }
+    ]
+  },
+  {
+    "word": [
+      "swallow"
+    ],
+    "phonetic": "/ˈswɒləʊ/",
+    "english_synonyms": [
+      "gulp"
+    ],
+    "english_explanations": [
+      "to make food or drink go down the throat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吞咽",
+        "english": "to make food or drink go down the throat",
+        "example": "The knight swallowed. \"They all appeared to have been killed by the same person — and without any chance to resist.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "swordsman"
+    ],
+    "phonetic": "/ˈsɔːdzmən/",
+    "english_synonyms": [
+      "fencer",
+      "blade fighter"
+    ],
+    "english_explanations": [
+      "a man who fights with a blade"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "剑士；剑客",
+        "english": "a man who fights with a blade",
+        "example": "A swordsman drills techniques refined over hundreds of years and holds them for truth."
+      }
+    ],
+    "roots": [
+      {
+        "root": "swords",
+        "meaning": "剑"
+      },
+      {
+        "root": "man",
+        "meaning": "人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "terrain"
+    ],
+    "phonetic": "/təˈreɪn/",
+    "english_synonyms": [
+      "ground",
+      "landscape",
+      "topography"
+    ],
+    "english_explanations": [
+      "an area of land of a particular kind, as for fighting or travel"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "地形",
+        "english": "an area of land of a particular kind, as for fighting or travel",
+        "example": "Against many opponents, the correct play was to use the terrain and surroundings to keep every enemy in front of you."
+      }
+    ],
+    "roots": [
+      {
+        "root": "terr",
+        "meaning": "土地"
+      },
+      {
+        "root": "ain",
+        "meaning": "场地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "the dead"
+    ],
+    "english_synonyms": [
+      "those killed",
+      "casualties"
+    ],
+    "english_explanations": [
+      "people who have been killed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "死者",
+        "english": "people who have been killed",
+        "example": "\"Your Highness, we have identified the dead. Seven of the eight bodies were members of the old patrol team; the last is unidentified. Of the two who are still alive, one was treated by the witch — no, by Miss Pine — and has yet to wake. The other has been thrown into the dungeon and is under close watch.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "the enemy of my enemy is our friend"
+    ],
+    "english_synonyms": [
+      "my rival's rival is my ally"
+    ],
+    "english_explanations": [
+      "the opponent of your opponent can become your ally"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "敌人的敌人就是朋友",
+        "english": "the opponent of your opponent can become your ally",
+        "example": "\"I'd say you owe him proper thanks. If he hadn't held up the others all by himself, I would never have noticed so quickly that rats had slipped into the basement. Why he did it, I can't say — but the enemy of my enemy is our friend, no?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "the small hours"
+    ],
+    "english_synonyms": [
+      "the dead of night",
+      "the middle of the night"
+    ],
+    "english_explanations": [
+      "the very early morning, between midnight and dawn"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "凌晨时分",
+        "english": "the very early morning, between midnight and dawn",
+        "example": "Being dragged out of bed by Nightingale in the small hours had left his head muddled."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thug"
+    ],
+    "phonetic": "/θʌɡ/",
+    "english_synonyms": [
+      "gangster",
+      "hoodlum",
+      "brute"
+    ],
+    "english_explanations": [
+      "a violent criminal, especially one hired to beat people up"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "暴徒；打手",
+        "english": "a violent criminal, especially one hired to beat people up",
+        "example": "And their conduct at the time was utterly unprofessional, no better than street thugs."
+      }
+    ]
+  },
+  {
+    "word": [
+      "through gritted teeth"
+    ],
+    "english_synonyms": [
+      "in barely controlled anger"
+    ],
+    "english_explanations": [
+      "said while holding the jaw tightly shut in anger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "咬着牙；压着火",
+        "english": "said while holding the jaw tightly shut in anger",
+        "example": "He had known that band, raised by the old lord, could not be trusted, Roland thought through gritted teeth."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tilt"
+    ],
+    "phonetic": "/tɪlt/",
+    "english_synonyms": [
+      "tip",
+      "lean",
+      "slant"
+    ],
+    "english_explanations": [
+      "to lean or make something lean to one side"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "歪（头）；倾斜",
+        "english": "to lean or make something lean to one side",
+        "example": "Nightingale tilted her head."
+      }
+    ]
+  },
+  {
+    "word": [
+      "traitor"
+    ],
+    "phonetic": "/ˈtreɪtə/",
+    "english_synonyms": [
+      "betrayer",
+      "turncoat",
+      "defector"
+    ],
+    "english_explanations": [
+      "a person who betrays their country, group or friends"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "叛徒",
+        "english": "a person who betrays their country, group or friends",
+        "example": "Eight of its ten members had turned traitor."
+      }
+    ]
+  },
+  {
+    "word": [
+      "under close watch"
+    ],
+    "english_synonyms": [
+      "under guard",
+      "under surveillance"
+    ],
+    "english_explanations": [
+      "being guarded and observed with great care"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "受到严密监视",
+        "english": "being guarded and observed with great care",
+        "example": "\"Your Highness, we have identified the dead. Seven of the eight bodies were members of the old patrol team; the last is unidentified. Of the two who are still alive, one was treated by the witch — no, by Miss Pine — and has yet to wake. The other has been thrown into the dungeon and is under close watch.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "utterly"
+    ],
+    "phonetic": "/ˈʌtəli/",
+    "english_synonyms": [
+      "completely",
+      "totally",
+      "entirely"
+    ],
+    "english_explanations": [
+      "completely; to the fullest degree"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "完全地；十足地",
+        "english": "completely; to the fullest degree",
+        "example": "And their conduct at the time was utterly unprofessional, no better than street thugs."
+      }
+    ],
+    "roots": [
+      {
+        "root": "utter",
+        "meaning": "完全的"
+      },
+      {
+        "root": "ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "vary"
+    ],
+    "phonetic": "/ˈveəri/",
+    "english_synonyms": [
+      "differ",
+      "range"
+    ],
+    "english_explanations": [
+      "to be different in different cases or people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "各不相同",
+        "english": "to be different in different cases or people",
+        "example": "\"If the sides had been evenly matched, the scene would not be so clean, and the wounds would vary,\" Carter said quietly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wager"
+    ],
+    "phonetic": "/ˈweɪdʒə/",
+    "english_synonyms": [
+      "bet",
+      "stake",
+      "gamble"
+    ],
+    "english_explanations": [
+      "to risk money on a result; used to say one is confident of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "打赌；敢说",
+        "english": "to risk money on a result; used to say one is confident of something",
+        "example": "\"Either way, your knight has gone down to the dungeon for the man's confession, and I'd wager he has the truth soon enough. Compared to the pieces your sister plants, that fellow is poor stuff — he was on his knees begging me not to kill him.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "withdraw"
+    ],
+    "phonetic": "/wɪðˈdrɔː/",
+    "english_synonyms": [
+      "retire",
+      "retreat",
+      "leave"
+    ],
+    "english_explanations": [
+      "to go away or move back from a place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "退下；退出",
+        "english": "to go away or move back from a place",
+        "example": "Carter withdrew, disappointment written across his face."
+      }
+    ],
+    "roots": [
+      {
+        "root": "with",
+        "meaning": "向后"
+      },
+      {
+        "root": "draw",
+        "meaning": "拉"
+      }
+    ]
+  },
+  {
+    "word": [
+      "without a second thought"
+    ],
+    "english_synonyms": [
+      "immediately",
+      "unhesitatingly"
+    ],
+    "english_explanations": [
+      "immediately, not stopping to consider"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "毫不犹豫地",
+        "english": "immediately, not stopping to consider",
+        "example": "Nightingale picked up Roland's cup, helped herself to a sip without a second thought, and went on."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wound"
+    ],
+    "phonetic": "/wuːnd/",
+    "english_synonyms": [
+      "injury",
+      "lesion"
+    ],
+    "english_explanations": [
+      "an injury in which skin or flesh is torn",
+      "hurt by a weapon or in an attack"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "伤口",
+        "english": "an injury in which skin or flesh is torn",
+        "example": "\"If the sides had been evenly matched, the scene would not be so clean, and the wounds would vary,\" Carter said quietly."
+      },
+      {
+        "pos": "adj.",
+        "meaning": "受伤的",
+        "english": "hurt by a weapon or in an attack",
+        "example": "\"The badly wounded patrol captain... I believe I granted him an audience once.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [
+      "title of royalty",
+      "form of royal address"
+    ],
+    "english_explanations": [
+      "a respectful way of addressing a prince or princess"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下",
+        "english": "a respectful way of addressing a prince or princess",
+        "example": "\"Yes, Your Highness.\" Carter did not leave at once."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tear"
+    ],
+    "phonetic": "/tɪə/",
+    "english_synonyms": [
+      "drop of grief"
+    ],
+    "english_explanations": [
+      "a drop of salty liquid that flows from the eye"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "眼泪",
+        "english": "a drop of salty liquid that flows from the eye",
+        "example": "After all the commotion, she had finally healed the captain of the patrol team, face streaked with tears."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grave"
+    ],
+    "phonetic": "/ɡreɪv/",
+    "english_synonyms": [
+      "serious",
+      "solemn",
+      "somber"
+    ],
+    "english_explanations": [
+      "(of a situation or problem) very serious and worrying"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "严重的",
+        "english": "(of a situation or problem) very serious and worrying",
+        "example": "In theory, anyone surrounded fell into a grave disadvantage — real combat was never like the movies, where a ring of enemies still meant one attacker at a time."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress",
+      "hag"
+    ],
+    "english_explanations": [
+      "a woman with magic powers, especially evil ones"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫",
+        "english": "a woman with magic powers, especially evil ones",
+        "example": "Unlike the other two witches, she was not his."
+      }
+    ]
+  },
+  {
+    "word": [
+      "streak"
+    ],
+    "phonetic": "/striːk/",
+    "english_synonyms": [
+      "stripe",
+      "mark with lines"
+    ],
+    "english_explanations": [
+      "to cover with long thin lines or marks"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "划满（泪痕等）条纹",
+        "english": "to cover with long thin lines or marks",
+        "example": "After all the commotion, she had finally healed the captain of the patrol team, face streaked with tears."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unidentified"
+    ],
+    "phonetic": "/ˌʌnaɪˈdentɪfaɪd/",
+    "english_synonyms": [
+      "unnamed",
+      "unknown"
+    ],
+    "english_explanations": [
+      "not yet recognized or named"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "身份未明的",
+        "english": "not yet recognized or named",
+        "example": "Seven of the eight bodies were members of the old patrol team; the last is unidentified."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "未"
+      },
+      {
+        "root": "identified",
+        "meaning": "查明身份的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unprofessional"
+    ],
+    "phonetic": "/ˌʌnprəˈfeʃənl/",
+    "english_synonyms": [
+      "amateurish",
+      "unskilled"
+    ],
+    "english_explanations": [
+      "not showing the skill or standards expected of a trained person"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不专业的",
+        "english": "not showing the skill or standards expected of a trained person",
+        "example": "And their conduct at the time was utterly unprofessional, no better than street thugs."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "不"
+      },
+      {
+        "root": "professional",
+        "meaning": "专业的"
+      }
+    ]
+  }
+]

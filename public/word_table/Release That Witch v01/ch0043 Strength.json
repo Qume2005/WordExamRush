@@ -1,0 +1,2805 @@
+[
+  {
+    "word": [
+      "entrance"
+    ],
+    "phonetic": "/ˈentrəns/",
+    "english_synonyms": [
+      "entry",
+      "doorway",
+      "gateway"
+    ],
+    "english_explanations": [
+      "a door or opening by which you enter a place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "入口；大门",
+        "english": "a door or opening by which you enter a place",
+        "example": "\"In the entrance hall.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "visible"
+    ],
+    "phonetic": "/ˈvɪzəbl/",
+    "english_synonyms": [
+      "able to be seen",
+      "noticeable"
+    ],
+    "english_explanations": [
+      "that can be seen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "看得见的；可见的",
+        "english": "that can be seen",
+        "example": "Then the wound began to change: the scalded skin sloughed away without pause, and new skin grew at a speed visible to the naked eye."
+      }
+    ],
+    "roots": [
+      {
+        "root": "vis",
+        "meaning": "看"
+      },
+      {
+        "root": "-ible",
+        "meaning": "可…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "belong"
+    ],
+    "phonetic": "/bɪˈlɒŋ/",
+    "english_synonyms": [
+      "be owned by",
+      "be a member of"
+    ],
+    "english_explanations": [
+      "to be owned by someone; to be part of a group or place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "属于；为…所有",
+        "english": "to be owned by someone; to be part of a group or place",
+        "example": "It belongs to the witch alone,\" Roland said, lifting the curtain as he came back in, coughing twice to steer the talk elsewhere."
+      }
+    ]
+  },
+  {
+    "word": [
+      "remind"
+    ],
+    "phonetic": "/rɪˈmaɪnd/",
+    "english_synonyms": [
+      "prompt",
+      "call to attention"
+    ],
+    "english_explanations": [
+      "to make someone think of something again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "提醒；使想起",
+        "english": "to make someone think of something again",
+        "example": "She wanted nothing more than to bolt from the room, but a voice kept reminding her in her heart: \"Be strong.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "再；又"
+      },
+      {
+        "root": "mind",
+        "meaning": "心智"
+      }
+    ]
+  },
+  {
+    "word": [
+      "strip"
+    ],
+    "phonetic": "/strɪp/",
+    "english_synonyms": [
+      "long narrow piece",
+      "band"
+    ],
+    "english_explanations": [
+      "a long narrow piece of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "长条；条状物",
+        "english": "a long narrow piece of something",
+        "example": "The man's features had melted into a blur; the skin that should have been red had turned a desiccated dead white, hanging off his face in strips like tattered cloth."
+      }
+    ]
+  },
+  {
+    "word": [
+      "exit"
+    ],
+    "phonetic": "/ˈeksɪt/",
+    "english_synonyms": [
+      "way out",
+      "door out"
+    ],
+    "english_explanations": [
+      "a way out of a building or place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "出口；出去的门",
+        "english": "a way out of a building or place",
+        "example": "With that, Roland headed for the exit."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "向外"
+      },
+      {
+        "root": "it",
+        "meaning": "走"
+      }
+    ]
+  },
+  {
+    "word": [
+      "steady"
+    ],
+    "phonetic": "/ˈstedi/",
+    "english_synonyms": [
+      "calm",
+      "stabilize"
+    ],
+    "english_explanations": [
+      "to make or become balanced, calm or unchanging"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使平稳；使镇定",
+        "english": "to make or become balanced, calm or unchanging",
+        "example": "Nana steadied her breathing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bow"
+    ],
+    "phonetic": "/baʊ/",
+    "english_synonyms": [
+      "bend forward",
+      "salaam"
+    ],
+    "english_explanations": [
+      "to bend your head or body forward to show respect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "低头；鞠躬",
+        "english": "to bend your head or body forward to show respect",
+        "example": "Iron Head bowed his head low at once."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "phonetic": "/biːst/",
+    "english_synonyms": [
+      "creature",
+      "monster"
+    ],
+    "english_explanations": [
+      "a wild animal, especially a large or frightening one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；猛兽",
+        "english": "a wild animal, especially a large or frightening one",
+        "example": "Building the wall, training soldiers, guarding the town against the demonic beasts: that was his work as well, wasn't it?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "announce"
+    ],
+    "phonetic": "/əˈnaʊns/",
+    "english_synonyms": [
+      "declare",
+      "make known"
+    ],
+    "english_explanations": [
+      "to tell people something publicly or officially"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "宣布；声明",
+        "english": "to tell people something publicly or officially",
+        "example": "Was it right to announce she was a witch so bluntly?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "an-",
+        "meaning": "向；对"
+      },
+      {
+        "root": "nounce",
+        "meaning": "说出；报告"
+      }
+    ]
+  },
+  {
+    "word": [
+      "powder"
+    ],
+    "phonetic": "/ˈpaʊdə/",
+    "english_synonyms": [
+      "fine dust",
+      "grains"
+    ],
+    "english_explanations": [
+      "a dry substance made of very small loose grains"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "粉末；粉",
+        "english": "a dry substance made of very small loose grains",
+        "example": "\"You mean burning that gray mud powder?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "forgive"
+    ],
+    "phonetic": "/fəˈɡɪv/",
+    "english_synonyms": [
+      "pardon",
+      "excuse"
+    ],
+    "english_explanations": [
+      "to stop being angry at someone for something wrong they did"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "原谅；宽恕",
+        "english": "to stop being angry at someone for something wrong they did",
+        "example": "Forgive my rudeness.\" Iron Head bowed his head low at once."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wound"
+    ],
+    "phonetic": "/wuːnd/",
+    "english_synonyms": [
+      "injury",
+      "lesion"
+    ],
+    "english_explanations": [
+      "an injury to the body caused by a cut, hit or burn"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "创伤；伤口",
+        "english": "an injury to the body caused by a cut, hit or burn",
+        "example": "It wasn't that she didn't want to heal the wounded."
+      }
+    ]
+  },
+  {
+    "word": [
+      "healing"
+    ],
+    "phonetic": "/ˈhiːlɪŋ/",
+    "english_synonyms": [
+      "cure",
+      "recovery"
+    ],
+    "english_explanations": [
+      "the power or process of making sick or wounded people healthy again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "治愈；治疗",
+        "english": "the power or process of making sick or wounded people healthy again",
+        "example": "\"It was the young lady of House Pine who saved you. She is a witch, with the power of healing.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "heal",
+        "meaning": "治愈"
+      },
+      {
+        "root": "-ing",
+        "meaning": "行为；过程"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fluid"
+    ],
+    "phonetic": "/ˈfluːɪd/",
+    "english_synonyms": [
+      "liquid"
+    ],
+    "english_explanations": [
+      "a substance that flows freely and takes the shape of its container"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "液体；流质",
+        "english": "a substance that flows freely and takes the shape of its container",
+        "example": "His neck was covered in blisters big as bowls, some already burst, the seeping fluid streaked with blood soaking a whole patch of the pillow."
+      }
+    ],
+    "roots": [
+      {
+        "root": "flu",
+        "meaning": "流动"
+      },
+      {
+        "root": "-id",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "gradually"
+    ],
+    "phonetic": "/ˈɡrædʒuəli/",
+    "english_synonyms": [
+      "slowly",
+      "step by step"
+    ],
+    "english_explanations": [
+      "slowly, over a period of time, in small steps"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "逐渐地；渐渐地",
+        "english": "slowly, over a period of time, in small steps",
+        "example": "The man's moans of pain gradually died away."
+      }
+    ],
+    "roots": [
+      {
+        "root": "gradual",
+        "meaning": "逐渐的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "nonsense"
+    ],
+    "phonetic": "/ˈnɒnsns/",
+    "english_synonyms": [
+      "rubbish",
+      "drivel"
+    ],
+    "english_explanations": [
+      "talk or ideas that have no meaning or make no sense"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "胡说；废话",
+        "english": "talk or ideas that have no meaning or make no sense",
+        "example": "\"What nonsense are you spouting!\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "non-",
+        "meaning": "无；没有"
+      },
+      {
+        "root": "sense",
+        "meaning": "意义"
+      }
+    ]
+  },
+  {
+    "word": [
+      "patch"
+    ],
+    "phonetic": "/pætʃ/",
+    "english_synonyms": [
+      "small area",
+      "spot"
+    ],
+    "english_explanations": [
+      "a small area or piece of something, different from the area around it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一小块；补片",
+        "english": "a small area or piece of something, different from the area around it",
+        "example": "His neck was covered in blisters big as bowls, some already burst, the seeping fluid streaked with blood soaking a whole patch of the pillow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nightmare"
+    ],
+    "phonetic": "/ˈnaɪtmeə/",
+    "english_synonyms": [
+      "bad dream",
+      "horror"
+    ],
+    "english_explanations": [
+      "a very frightening or unpleasant dream"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "噩梦；梦魇",
+        "english": "a very frightening or unpleasant dream",
+        "example": "In the flickering light of the stove, he looked more terrifying than the demons in a nightmare."
+      }
+    ],
+    "roots": [
+      {
+        "root": "night",
+        "meaning": "夜"
+      },
+      {
+        "root": "mare",
+        "meaning": "梦魇"
+      }
+    ]
+  },
+  {
+    "word": [
+      "marvel"
+    ],
+    "phonetic": "/ˈmɑːvl/",
+    "english_synonyms": [
+      "wonder",
+      "admire"
+    ],
+    "english_explanations": [
+      "to feel or show great surprise and admiration"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惊叹；感到惊奇",
+        "english": "to feel or show great surprise and admiration",
+        "example": "It's the first time I've laid eyes on it,\" Tigu Pine marveled."
+      }
+    ]
+  },
+  {
+    "word": [
+      "burst"
+    ],
+    "phonetic": "/bɜːst/",
+    "english_synonyms": [
+      "pop",
+      "break open"
+    ],
+    "english_explanations": [
+      "to break open suddenly, especially from pressure inside"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "破裂；爆开",
+        "english": "to break open suddenly, especially from pressure inside",
+        "example": "His neck was covered in blisters big as bowls, some already burst, the seeping fluid streaked with blood soaking a whole patch of the pillow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scream"
+    ],
+    "phonetic": "/skriːm/",
+    "english_synonyms": [
+      "shriek",
+      "yell"
+    ],
+    "english_explanations": [
+      "to make a loud high cry from pain, fear or excitement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "尖叫；呐喊",
+        "english": "to make a loud high cry from pain, fear or excitement",
+        "example": "Two guards were busy lifting a man who screamed without pause onto a bed, and beside them stood a small man, anxiety written all over his face."
+      }
+    ]
+  },
+  {
+    "word": [
+      "heal"
+    ],
+    "phonetic": "/hiːl/",
+    "english_synonyms": [
+      "cure",
+      "make well"
+    ],
+    "english_explanations": [
+      "to make a wound or a sick person healthy again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "治愈；使康复",
+        "english": "to make a wound or a sick person healthy again",
+        "example": "\"Nearly healed,\" Brian said, excited."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress"
+    ],
+    "english_explanations": [
+      "a woman thought to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫；巫师",
+        "english": "a woman thought to have magic powers",
+        "example": "\"It was the young lady of House Pine who saved you. She is a witch, with the power of healing.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "pale"
+    ],
+    "phonetic": "/peɪl/",
+    "english_synonyms": [
+      "wan",
+      "colorless"
+    ],
+    "english_explanations": [
+      "having less color than usual; light in color"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "苍白的；浅色的",
+        "english": "having less color than usual; light in color",
+        "example": "She saw a thread of pale green luminescence flow out and drip onto the wounded man's face."
+      }
+    ]
+  },
+  {
+    "word": [
+      "console"
+    ],
+    "phonetic": "/kənˈsəʊl/",
+    "english_synonyms": [
+      "comfort",
+      "soothe"
+    ],
+    "english_explanations": [
+      "to make someone feel less sad after something bad has happened"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "安慰；抚慰",
+        "english": "to make someone feel less sad after something bad has happened",
+        "example": "Pine,\" the prince consoled him."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con-",
+        "meaning": "加强"
+      },
+      {
+        "root": "sole",
+        "meaning": "安慰"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demon"
+    ],
+    "phonetic": "/ˈdiːmən/",
+    "english_synonyms": [
+      "devil",
+      "evil spirit"
+    ],
+    "english_explanations": [
+      "an evil spirit or cruel, frightening creature"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恶魔；魔鬼",
+        "english": "an evil spirit or cruel, frightening creature",
+        "example": "In the flickering light of the stove, he looked more terrifying than the demons in a nightmare."
+      }
+    ]
+  },
+  {
+    "word": [
+      "streak"
+    ],
+    "phonetic": "/striːk/",
+    "english_synonyms": [
+      "mark with lines",
+      "stripe"
+    ],
+    "english_explanations": [
+      "to cover or mark something with long thin lines or traces"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "布满条纹；留下痕迹",
+        "english": "to cover or mark something with long thin lines or traces",
+        "example": "His neck was covered in blisters big as bowls, some already burst, the seeping fluid streaked with blood soaking a whole patch of the pillow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bolt"
+    ],
+    "phonetic": "/bəʊlt/",
+    "english_synonyms": [
+      "dash off",
+      "run away"
+    ],
+    "english_explanations": [
+      "to run away very fast, especially to escape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "飞奔；逃跑",
+        "english": "to run away very fast, especially to escape",
+        "example": "She wanted nothing more than to bolt from the room, but a voice kept reminding her in her heart: \"Be strong.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "cloth"
+    ],
+    "phonetic": "/klɒθ/",
+    "english_synonyms": [
+      "fabric",
+      "textile"
+    ],
+    "english_explanations": [
+      "woven material such as cotton or wool, used for garments and coverings"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "布；布料",
+        "english": "woven material such as cotton or wool, used for garments and coverings",
+        "example": "The man's features had melted into a blur; the skin that should have been red had turned a desiccated dead white, hanging off his face in strips like tattered cloth."
+      }
+    ]
+  },
+  {
+    "word": [
+      "utterly"
+    ],
+    "phonetic": "/ˈʌtəli/",
+    "english_synonyms": [
+      "completely",
+      "totally"
+    ],
+    "english_explanations": [
+      "completely and without any doubt; absolutely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "完全地；彻底地",
+        "english": "completely and without any doubt; absolutely",
+        "example": "Utterly humiliating. Nana lifted her head and sneaked a glance at Roland, only to find him slumped in his chair, snoring away."
+      }
+    ],
+    "roots": [
+      {
+        "root": "utter",
+        "meaning": "完全的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "humiliating"
+    ],
+    "phonetic": "/hjuːˈmɪlieɪtɪŋ/",
+    "english_synonyms": [
+      "shameful",
+      "mortifying"
+    ],
+    "english_explanations": [
+      "making someone feel ashamed or stupid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "丢脸的；耻辱的",
+        "english": "making someone feel ashamed or stupid",
+        "example": "Utterly humiliating. Nana lifted her head and sneaked a glance at Roland, only to find him slumped in his chair, snoring away."
+      }
+    ]
+  },
+  {
+    "word": [
+      "disappointment"
+    ],
+    "phonetic": "/ˌdɪsəˈpɔɪntmənt/",
+    "english_synonyms": [
+      "letdown",
+      "dashed hope"
+    ],
+    "english_explanations": [
+      "the sad feeling when hopes or wishes fail to happen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "失望；扫兴",
+        "english": "the sad feeling when hopes or wishes fail to happen",
+        "example": "At the thudding of footsteps on the stairs, Nana hurried to the door and peeked out, only to find, to her disappointment, that the one coming was His Highness the Prince."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis-",
+        "meaning": "不；相反"
+      },
+      {
+        "root": "appoint",
+        "meaning": "指定；安排"
+      },
+      {
+        "root": "-ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pause"
+    ],
+    "phonetic": "/pɔːz/",
+    "english_synonyms": [
+      "break",
+      "halt"
+    ],
+    "english_explanations": [
+      "a short time when someone stops doing something before starting again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "停顿；暂停",
+        "english": "a short time when someone stops doing something before starting again",
+        "example": "Then the wound began to change: the scalded skin sloughed away without pause, and new skin grew at a speed visible to the naked eye."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sneak"
+    ],
+    "phonetic": "/sniːk/",
+    "english_synonyms": [
+      "steal",
+      "slip"
+    ],
+    "english_explanations": [
+      "to take or do something quietly and secretly, so as not to be noticed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "偷偷地做；溜进",
+        "english": "to take or do something quietly and secretly, so as not to be noticed",
+        "example": "Nana lifted her head and sneaked a glance at Roland, only to find him slumped in his chair, snoring away."
+      }
+    ]
+  },
+  {
+    "word": [
+      "expose"
+    ],
+    "phonetic": "/ɪkˈspəʊz/",
+    "english_synonyms": [
+      "reveal",
+      "uncover"
+    ],
+    "english_explanations": [
+      "to show something hidden, or put someone at risk of harm"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "暴露；揭穿",
+        "english": "to show something hidden, or put someone at risk of harm",
+        "example": "\"Only by using this window to break the deadlock does Nana have any hope of real freedom in the years to come. Otherwise, as she grows older, the day will come when she is exposed, and from then on I fear she could only live cut off from the world.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "向外"
+      },
+      {
+        "root": "pose",
+        "meaning": "放置"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grasp"
+    ],
+    "phonetic": "/ɡrɑːsp/",
+    "english_synonyms": [
+      "understand",
+      "comprehend"
+    ],
+    "english_explanations": [
+      "to understand something; to hold something firmly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "理解；领会",
+        "english": "to understand something; to hold something firmly",
+        "example": "Nana could not quite grasp what the words meant, but whenever she closed her eyes, Anna's face rose in her mind: those deep blue eyes like lake water, slowly closing around her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pillow"
+    ],
+    "phonetic": "/ˈpɪləʊ/",
+    "english_synonyms": [
+      "cushion"
+    ],
+    "english_explanations": [
+      "a soft bag that supports your head while you sleep"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "枕头",
+        "english": "a soft bag that supports your head while you sleep",
+        "example": "His neck was covered in blisters big as bowls, some already burst, the seeping fluid streaked with blood soaking a whole patch of the pillow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "puzzled"
+    ],
+    "phonetic": "/ˈpʌzld/",
+    "english_synonyms": [
+      "confused",
+      "perplexed"
+    ],
+    "english_explanations": [
+      "confused because you cannot understand something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "困惑的；不解的",
+        "english": "confused because you cannot understand something",
+        "example": "Tigu asked, puzzled. \"Why was I never told?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "cough"
+    ],
+    "phonetic": "/kɒf/",
+    "english_synonyms": [
+      "clear the throat"
+    ],
+    "english_explanations": [
+      "to push air out of your throat suddenly with a loud sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "咳嗽；清嗓",
+        "english": "to push air out of your throat suddenly with a loud sound",
+        "example": "It belongs to the witch alone,\" Roland said, lifting the curtain as he came back in, coughing twice to steer the talk elsewhere."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bored"
+    ],
+    "phonetic": "/bɔːd/",
+    "english_synonyms": [
+      "uninterested",
+      "weary"
+    ],
+    "english_explanations": [
+      "tired and impatient because something is not interesting"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无聊的；感到厌烦的",
+        "english": "tired and impatient because something is not interesting",
+        "example": "\"What's this, bored now that Anna isn't here?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "lend"
+    ],
+    "phonetic": "/lend/",
+    "english_synonyms": [
+      "give out",
+      "offer"
+    ],
+    "english_explanations": [
+      "to give something to someone for a time, expecting it back; to give help"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "借出；提供（帮助）",
+        "english": "to give something to someone for a time, expecting it back; to give help",
+        "example": "\"When I was wounded, it was Miss Nana who lent her hand then too, wasn't it? My deepest thanks to you.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "glance"
+    ],
+    "phonetic": "/ɡlɑːns/",
+    "english_synonyms": [
+      "peek",
+      "quick look"
+    ],
+    "english_explanations": [
+      "to have a quick short look at something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "瞥一眼；匆匆一看",
+        "english": "to have a quick short look at something",
+        "example": "The prince walked over and glanced once."
+      }
+    ]
+  },
+  {
+    "word": [
+      "glow"
+    ],
+    "phonetic": "/ɡləʊ/",
+    "english_synonyms": [
+      "shine",
+      "radiance"
+    ],
+    "english_explanations": [
+      "a soft steady light; to give off such light"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "微光；光辉",
+        "english": "a soft steady light; to give off such light",
+        "example": "However plain the glow was to see, everyone else looked straight through it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "curtain"
+    ],
+    "phonetic": "/ˈkɜːtn/",
+    "english_synonyms": [
+      "drape",
+      "hanging"
+    ],
+    "english_explanations": [
+      "a piece of cloth hung to cover a window or divide a space"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "帘子；窗帘",
+        "english": "a piece of cloth hung to cover a window or divide a space",
+        "example": "It belongs to the witch alone,\" Roland said, lifting the curtain as he came back in, coughing twice to steer the talk elsewhere."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spit"
+    ],
+    "phonetic": "/spɪt/",
+    "english_synonyms": [
+      "gob",
+      "spew"
+    ],
+    "english_explanations": [
+      "to force liquid or food out of the mouth; to send small amounts out"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吐出；喷出",
+        "english": "to force liquid or food out of the mouth; to send small amounts out",
+        "example": "The man had looked soaked in blood from head to toe, rust-colored clots crusted on his chest, his mouth opening and shutting like a dried-out fish, spitting up froth of red and white."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hesitate"
+    ],
+    "phonetic": "/ˈhezɪteɪt/",
+    "english_synonyms": [
+      "waver",
+      "hold back"
+    ],
+    "english_explanations": [
+      "to stop for a moment before doing something because you are not sure"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "犹豫；迟疑",
+        "english": "to stop for a moment before doing something because you are not sure",
+        "example": "When he had asked her to come here, she had hesitated a long while, yet she had not turned him down after all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "faint"
+    ],
+    "phonetic": "/feɪnt/",
+    "english_synonyms": [
+      "pass out",
+      "black out"
+    ],
+    "english_explanations": [
+      "to become unconscious suddenly for a short time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "昏倒；晕过去",
+        "english": "to become unconscious suddenly for a short time",
+        "example": "And then... she had fainted."
+      }
+    ]
+  },
+  {
+    "word": [
+      "prop"
+    ],
+    "phonetic": "/prɒp/",
+    "english_synonyms": [
+      "support",
+      "rest"
+    ],
+    "english_explanations": [
+      "to support something by leaning it against something else"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "支撑；把…靠在",
+        "english": "to support something by leaning it against something else",
+        "example": "Nana propped her chin on her hands and admitted it honestly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nod"
+    ],
+    "phonetic": "/nɒd/",
+    "english_synonyms": [
+      "signal agreement",
+      "gesture assent"
+    ],
+    "english_explanations": [
+      "to bend your head down and up again, usually to show agreement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "点头（示意）",
+        "english": "to bend your head down and up again, usually to show agreement",
+        "example": "\"So long as he isn't killed on the spot, his life is no trouble to keep,\" the prince said, and nodded for Brian to wake the man."
+      }
+    ]
+  },
+  {
+    "word": [
+      "steer"
+    ],
+    "phonetic": "/stɪə/",
+    "english_synonyms": [
+      "guide",
+      "direct"
+    ],
+    "english_explanations": [
+      "to control the direction of something moving, such as a car or a talk"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "引导；操控方向",
+        "english": "to control the direction of something moving, such as a car or a talk",
+        "example": "It belongs to the witch alone,\" Roland said, lifting the curtain as he came back in, coughing twice to steer the talk elsewhere."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stove"
+    ],
+    "phonetic": "/stəʊv/",
+    "english_synonyms": [
+      "heater",
+      "range"
+    ],
+    "english_explanations": [
+      "a device that burns fuel or heats up to provide warmth or cook food"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "炉子；火炉",
+        "english": "a device that burns fuel or heats up to provide warmth or cook food",
+        "example": "In the flickering light of the stove, he looked more terrifying than the demons in a nightmare."
+      }
+    ]
+  },
+  {
+    "word": [
+      "peek"
+    ],
+    "phonetic": "/piːk/",
+    "english_synonyms": [
+      "peer",
+      "take a quick look"
+    ],
+    "english_explanations": [
+      "to look quickly and secretly at something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "偷看；窥视",
+        "english": "to look quickly and secretly at something",
+        "example": "At the thudding of footsteps on the stairs, Nana hurried to the door and peeked out, only to find, to her disappointment, that the one coming was His Highness the Prince."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crust"
+    ],
+    "phonetic": "/krʌst/",
+    "english_synonyms": [
+      "hard outer layer",
+      "shell"
+    ],
+    "english_explanations": [
+      "a hard outer layer that forms over something soft"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "结硬壳；结痂",
+        "english": "to cover with a hard outer layer",
+        "example": "The man had looked soaked in blood from head to toe, rust-colored clots crusted on his chest, his mouth opening and shutting like a dried-out fish, spitting up froth of red and white."
+      }
+    ]
+  },
+  {
+    "word": [
+      "footstep"
+    ],
+    "phonetic": "/ˈfʊtstep/",
+    "english_synonyms": [
+      "step",
+      "tread"
+    ],
+    "english_explanations": [
+      "the sound or mark made each time a person's foot touches the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "脚步；脚步声",
+        "english": "the sound or mark made each time a person's foot touches the ground",
+        "example": "Footsteps sounded on the stairs again, and Nana jumped down from her chair."
+      }
+    ],
+    "roots": [
+      {
+        "root": "foot",
+        "meaning": "脚"
+      },
+      {
+        "root": "step",
+        "meaning": "踏；步"
+      }
+    ]
+  },
+  {
+    "word": [
+      "partition"
+    ],
+    "phonetic": "/pɑːˈtɪʃn/",
+    "english_synonyms": [
+      "divider",
+      "screen"
+    ],
+    "english_explanations": [
+      "a wall or screen that divides one space into parts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "隔板；隔断",
+        "english": "a wall or screen that divides one space into parts",
+        "example": "Brian stepped forward and tied the patient's hands and feet to the bedframe, brisk and practiced; the guards then walked the small man out of the room and pulled shut the cloth curtain that served as a partition."
+      }
+    ],
+    "roots": [
+      {
+        "root": "part",
+        "meaning": "部分"
+      },
+      {
+        "root": "-ition",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "soak"
+    ],
+    "phonetic": "/səʊk/",
+    "english_synonyms": [
+      "drench",
+      "saturate"
+    ],
+    "english_explanations": [
+      "to make something very wet by leaving it in liquid; to become completely wet"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "浸湿；浸透",
+        "english": "to make something very wet by leaving it in liquid; to become completely wet",
+        "example": "His neck was covered in blisters big as bowls, some already burst, the seeping fluid streaked with blood soaking a whole patch of the pillow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unseen"
+    ],
+    "phonetic": "/ʌnˈsiːn/",
+    "english_synonyms": [
+      "invisible",
+      "unnoticeable"
+    ],
+    "english_explanations": [
+      "not seen or noticed; hidden from view"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "看不见的；无形的",
+        "english": "not seen or noticed; hidden from view",
+        "example": "She was about to see whether this time it was Anna come back when an unseen hand stopped her."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不"
+      },
+      {
+        "root": "seen",
+        "meaning": "被看见"
+      }
+    ]
+  },
+  {
+    "word": [
+      "drip"
+    ],
+    "phonetic": "/drɪp/",
+    "english_synonyms": [
+      "trickle",
+      "dribble"
+    ],
+    "english_explanations": [
+      "to fall in small drops; to let drops fall"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "滴下；滴落",
+        "english": "to fall in small drops; to let drops fall",
+        "example": "She saw a thread of pale green luminescence flow out and drip onto the wounded man's face."
+      }
+    ]
+  },
+  {
+    "word": [
+      "blur"
+    ],
+    "phonetic": "/blɜː/",
+    "english_synonyms": [
+      "haze",
+      "smudge"
+    ],
+    "english_explanations": [
+      "a shape or thing that cannot be seen clearly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "模糊不清的一片",
+        "english": "a shape or thing that cannot be seen clearly",
+        "example": "The man's features had melted into a blur; the skin that should have been red had turned a desiccated dead white, hanging off his face in strips like tattered cloth."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fireplace"
+    ],
+    "phonetic": "/ˈfaɪəpleɪs/",
+    "english_synonyms": [
+      "hearth"
+    ],
+    "english_explanations": [
+      "a place built in a wall for a fire to warm a room"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "壁炉",
+        "english": "a place built in a wall for a fire to warm a room",
+        "example": "Roland smiled, pulled out a chair, and sat down by the fireplace."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fire",
+        "meaning": "火"
+      },
+      {
+        "root": "place",
+        "meaning": "场所"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tighten"
+    ],
+    "phonetic": "/ˈtaɪtn/",
+    "english_synonyms": [
+      "stiffen",
+      "clench"
+    ],
+    "english_explanations": [
+      "to become or make something tight or tighter"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "绷紧；收紧",
+        "english": "to become or make something tight or tighter",
+        "example": "Nana's chest tightened. Was it right to announce she was a witch so bluntly?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "tight",
+        "meaning": "紧的"
+      },
+      {
+        "root": "-en",
+        "meaning": "使；变得"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tumble"
+    ],
+    "phonetic": "/ˈtʌmbl/",
+    "english_synonyms": [
+      "topple",
+      "fall over"
+    ],
+    "english_explanations": [
+      "to fall suddenly, rolling or moving without control"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "跌倒；滚落",
+        "english": "to fall suddenly, rolling or moving without control",
+        "example": "As if waking all at once, the man tumbled off the bed and knelt on the floor."
+      }
+    ]
+  },
+  {
+    "word": [
+      "moan"
+    ],
+    "phonetic": "/məʊn/",
+    "english_synonyms": [
+      "groan",
+      "wail"
+    ],
+    "english_explanations": [
+      "a low sound of pain, grief or complaint"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "呻吟（声）；抱怨",
+        "english": "a low sound of pain, grief or complaint",
+        "example": "The man's moans of pain gradually died away."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wretched"
+    ],
+    "phonetic": "/ˈretʃɪd/",
+    "english_synonyms": [
+      "miserable",
+      "distressed"
+    ],
+    "english_explanations": [
+      "very unhappy or uncomfortable; of very bad quality"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "难受的；可怜的",
+        "english": "very unhappy or uncomfortable; of very bad quality",
+        "example": "Nana suddenly felt wretched, and she did not know why."
+      }
+    ],
+    "roots": [
+      {
+        "root": "wretch",
+        "meaning": "不幸的人"
+      },
+      {
+        "root": "-ed",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "slump"
+    ],
+    "phonetic": "/slʌmp/",
+    "english_synonyms": [
+      "flop",
+      "droop"
+    ],
+    "english_explanations": [
+      "to sit or fall down heavily, losing an upright position"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "瘫坐；倒下",
+        "english": "to sit or fall down heavily, losing an upright position",
+        "example": "Nana lifted her head and sneaked a glance at Roland, only to find him slumped in his chair, snoring away."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bedside"
+    ],
+    "phonetic": "/ˈbedsaɪd/",
+    "english_synonyms": [
+      "sickbed area"
+    ],
+    "english_explanations": [
+      "the area next to a bed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "床边；床旁",
+        "english": "the area next to a bed",
+        "example": "Calling to mind what Roland had told her, \"Just treat the wounded the way you'd treat a small animal,\" she walked back to the bedside and held out her hands."
+      }
+    ],
+    "roots": [
+      {
+        "root": "bed",
+        "meaning": "床"
+      },
+      {
+        "root": "side",
+        "meaning": "边"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": [
+      "devilish",
+      "fiendish"
+    ],
+    "english_explanations": [
+      "like a devil or evil spirit; frightening and cruel"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的；凶恶的",
+        "english": "like a devil or evil spirit; frightening and cruel",
+        "example": "Building the wall, training soldiers, guarding the town against the demonic beasts: that was his work as well, wasn't it?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "demon",
+        "meaning": "恶魔"
+      },
+      {
+        "root": "-ic",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "kneel"
+    ],
+    "phonetic": "/niːl/",
+    "english_synonyms": [
+      "get down on knees",
+      "genuflect"
+    ],
+    "english_explanations": [
+      "to go down onto your knees"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "跪下；跪着",
+        "english": "to go down onto your knees",
+        "example": "As if waking all at once, the man tumbled off the bed and knelt on the floor."
+      }
+    ]
+  },
+  {
+    "word": [
+      "brisk"
+    ],
+    "phonetic": "/brɪsk/",
+    "english_synonyms": [
+      "quick",
+      "energetic"
+    ],
+    "english_explanations": [
+      "quick, active and no-nonsense in manner"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "利落的；麻利的",
+        "english": "quick, active and no-nonsense in manner",
+        "example": "Brian stepped forward and tied the patient's hands and feet to the bedframe, brisk and practiced; the guards then walked the small man out of the room and pulled shut the cloth curtain that served as a partition."
+      }
+    ]
+  },
+  {
+    "word": [
+      "clot"
+    ],
+    "phonetic": "/klɒt/",
+    "english_synonyms": [
+      "coagulated lump",
+      "clump"
+    ],
+    "english_explanations": [
+      "a thick lump formed from liquid, especially blood"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "凝块；（血）块",
+        "english": "a thick lump formed from liquid, especially blood",
+        "example": "The man had looked soaked in blood from head to toe, rust-colored clots crusted on his chest, his mouth opening and shutting like a dried-out fish, spitting up froth of red and white."
+      }
+    ]
+  },
+  {
+    "word": [
+      "smuggle"
+    ],
+    "phonetic": "/ˈsmʌɡl/",
+    "english_synonyms": [
+      "sneak",
+      "traffic"
+    ],
+    "english_explanations": [
+      "to take something or someone secretly and illegally from one place to another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "走私；偷偷带出",
+        "english": "to take something or someone secretly and illegally from one place to another",
+        "example": "Doesn't he know that back then it was Sister Nightingale who smuggled me out?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "spout"
+    ],
+    "phonetic": "/spaʊt/",
+    "english_synonyms": [
+      "spew",
+      "gush"
+    ],
+    "english_explanations": [
+      "to send out liquid or words in a fast, continuous stream"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "喷出；喋喋不休地说",
+        "english": "to send out liquid or words in a fast, continuous stream",
+        "example": "\"What nonsense are you spouting!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "flicker"
+    ],
+    "phonetic": "/ˈflɪkə/",
+    "english_synonyms": [
+      "flutter",
+      "waver"
+    ],
+    "english_explanations": [
+      "to shine with an unsteady light that grows stronger and weaker"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "闪烁；摇曳",
+        "english": "to shine with an unsteady light that grows stronger and weaker",
+        "example": "In the flickering light of the stove, he looked more terrifying than the demons in a nightmare."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bluntly"
+    ],
+    "phonetic": "/ˈblʌntli/",
+    "english_synonyms": [
+      "frankly",
+      "point-blank"
+    ],
+    "english_explanations": [
+      "in a very direct way, without trying to be polite"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "直言不讳地；直截了当地",
+        "english": "in a very direct way, without trying to be polite",
+        "example": "Was it right to announce she was a witch so bluntly?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "blunt",
+        "meaning": "直率的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "slough"
+    ],
+    "phonetic": "/slʌf/",
+    "english_synonyms": [
+      "shed",
+      "peel off"
+    ],
+    "english_explanations": [
+      "(of skin) to come off or be shed from the body"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "脱落；蜕去",
+        "english": "(of skin) to come off or be shed from the body",
+        "example": "Then the wound began to change: the scalded skin sloughed away without pause, and new skin grew at a speed visible to the naked eye."
+      }
+    ]
+  },
+  {
+    "word": [
+      "blister"
+    ],
+    "phonetic": "/ˈblɪstə/",
+    "english_synonyms": [
+      "skin swelling",
+      "bleb"
+    ],
+    "english_explanations": [
+      "a swelling on the skin filled with liquid, caused by rubbing or burning"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "水疱；起疱",
+        "english": "a swelling on the skin filled with liquid, caused by rubbing or burning",
+        "example": "His neck was covered in blisters big as bowls, some already burst, the seeping fluid streaked with blood soaking a whole patch of the pillow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "deadlock"
+    ],
+    "phonetic": "/ˈdedlɒk/",
+    "english_synonyms": [
+      "stalemate",
+      "impasse"
+    ],
+    "english_explanations": [
+      "a situation in which no progress can be made because each side will not give in"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "僵局；僵持",
+        "english": "a situation in which no progress can be made because each side will not give in",
+        "example": "\"Only by using this window to break the deadlock does Nana have any hope of real freedom in the years to come. Otherwise, as she grows older, the day will come when she is exposed, and from then on I fear she could only live cut off from the world.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "dead",
+        "meaning": "死；僵"
+      },
+      {
+        "root": "lock",
+        "meaning": "锁"
+      }
+    ]
+  },
+  {
+    "word": [
+      "rudeness"
+    ],
+    "phonetic": "/ˈruːdnəs/",
+    "english_synonyms": [
+      "impoliteness",
+      "discourtesy"
+    ],
+    "english_explanations": [
+      "behavior that is not polite or respectful"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "无礼；失礼",
+        "english": "behavior that is not polite or respectful",
+        "example": "Forgive my rudeness.\" Iron Head bowed his head low at once."
+      }
+    ],
+    "roots": [
+      {
+        "root": "rude",
+        "meaning": "粗鲁的"
+      },
+      {
+        "root": "-ness",
+        "meaning": "性质；状态"
+      }
+    ]
+  },
+  {
+    "word": [
+      "thud"
+    ],
+    "phonetic": "/θʌd/",
+    "english_synonyms": [
+      "thump",
+      "boom"
+    ],
+    "english_explanations": [
+      "a low heavy dull sound, like something heavy hitting a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "砰的一声；沉闷的响声",
+        "english": "a low heavy dull sound, like something heavy hitting a surface",
+        "example": "At the thudding of footsteps on the stairs, Nana hurried to the door and peeked out, only to find, to her disappointment, that the one coming was His Highness the Prince."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pout"
+    ],
+    "phonetic": "/paʊt/",
+    "english_synonyms": [
+      "sulk",
+      "moue"
+    ],
+    "english_explanations": [
+      "to push out your lips to show you are annoyed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "撅嘴；不高兴地噘嘴",
+        "english": "to push out your lips to show you are annoyed",
+        "example": "Nana went back to the table, pouting."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tattered"
+    ],
+    "phonetic": "/ˈtætəd/",
+    "english_synonyms": [
+      "ragged",
+      "shredded"
+    ],
+    "english_explanations": [
+      "old and torn; hanging in pieces"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "破烂的；撕碎的",
+        "english": "old and torn; hanging in pieces",
+        "example": "The man's features had melted into a blur; the skin that should have been red had turned a desiccated dead white, hanging off his face in strips like tattered cloth."
+      }
+    ],
+    "roots": [
+      {
+        "root": "tatter",
+        "meaning": "碎片；破布"
+      },
+      {
+        "root": "-ed",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "terrifying"
+    ],
+    "phonetic": "/ˈterɪfaɪɪŋ/",
+    "english_synonyms": [
+      "frightening",
+      "petrifying"
+    ],
+    "english_explanations": [
+      "very frightening; making someone extremely afraid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "可怕的；吓人的",
+        "english": "very frightening; making someone extremely afraid",
+        "example": "In the flickering light of the stove, he looked more terrifying than the demons in a nightmare."
+      }
+    ],
+    "roots": [
+      {
+        "root": "terr",
+        "meaning": "恐惧"
+      },
+      {
+        "root": "-ify",
+        "meaning": "使…"
+      },
+      {
+        "root": "-ing",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "seep"
+    ],
+    "phonetic": "/siːp/",
+    "english_synonyms": [
+      "ooze",
+      "leak"
+    ],
+    "english_explanations": [
+      "to flow slowly through small openings or pores"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "渗出；渗漏",
+        "english": "to flow slowly through small openings or pores",
+        "example": "His neck was covered in blisters big as bowls, some already burst, the seeping fluid streaked with blood soaking a whole patch of the pillow."
+      }
+    ]
+  },
+  {
+    "word": [
+      "snore"
+    ],
+    "phonetic": "/snɔː/",
+    "english_synonyms": [
+      "breathe noisily"
+    ],
+    "english_explanations": [
+      "to breathe noisily while sleeping"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "打鼾；打呼噜",
+        "english": "to breathe noisily while sleeping",
+        "example": "Nana lifted her head and sneaked a glance at Roland, only to find him slumped in his chair, snoring away."
+      }
+    ]
+  },
+  {
+    "word": [
+      "froth"
+    ],
+    "phonetic": "/frɒθ/",
+    "english_synonyms": [
+      "foam",
+      "bubbles"
+    ],
+    "english_explanations": [
+      "a mass of small bubbles on a liquid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "泡沫；白沫",
+        "english": "a mass of small bubbles on a liquid",
+        "example": "The man had looked soaked in blood from head to toe, rust-colored clots crusted on his chest, his mouth opening and shutting like a dried-out fish, spitting up froth of red and white."
+      }
+    ]
+  },
+  {
+    "word": [
+      "startle"
+    ],
+    "phonetic": "/ˈstɑːtl/",
+    "english_synonyms": [
+      "surprise",
+      "jump-scare"
+    ],
+    "english_explanations": [
+      "to make someone suddenly surprised or frightened"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吓了一跳；使惊吓",
+        "english": "to make someone suddenly surprised or frightened",
+        "example": "\"You startled me, Sister Nightingale,\" she said, aggrieved."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bewilderment"
+    ],
+    "phonetic": "/bɪˈwɪldəmənt/",
+    "english_synonyms": [
+      "confusion",
+      "perplexity"
+    ],
+    "english_explanations": [
+      "a feeling of being completely confused"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "迷茫；困惑",
+        "english": "a feeling of being completely confused",
+        "example": "The one called Iron Head sat up, bewilderment all over his face."
+      }
+    ],
+    "roots": [
+      {
+        "root": "bewilder",
+        "meaning": "使迷惑"
+      },
+      {
+        "root": "-ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "luminescence"
+    ],
+    "phonetic": "/ˌluːmɪˈnesns/",
+    "english_synonyms": [
+      "glow",
+      "cold light"
+    ],
+    "english_explanations": [
+      "light produced by a substance without heat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "冷光；发光",
+        "english": "light produced by a substance without heat",
+        "example": "She saw a thread of pale green luminescence flow out and drip onto the wounded man's face."
+      }
+    ],
+    "roots": [
+      {
+        "root": "lumi",
+        "meaning": "光"
+      },
+      {
+        "root": "nesc",
+        "meaning": "开始变成"
+      },
+      {
+        "root": "-ence",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "scald"
+    ],
+    "phonetic": "/skɔːld/",
+    "english_synonyms": [
+      "burn"
+    ],
+    "english_explanations": [
+      "to burn skin with very hot liquid or steam"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "烫伤",
+        "english": "to burn skin with very hot liquid or steam",
+        "example": "\"Miss Pine, please come down. Someone has been scalded.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "horrifying"
+    ],
+    "phonetic": "/həˈrɪfaɪɪŋ/",
+    "english_synonyms": [
+      "horrific",
+      "gruesome"
+    ],
+    "english_explanations": [
+      "shocking and very frightening; making you feel horror"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "令人恐惧的；骇人的",
+        "english": "shocking and very frightening; making you feel horror",
+        "example": "It was only... only, it was too horrifying."
+      }
+    ],
+    "roots": [
+      {
+        "root": "horr",
+        "meaning": "恐惧；战栗"
+      },
+      {
+        "root": "-ify",
+        "meaning": "使…"
+      },
+      {
+        "root": "-ing",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sidle"
+    ],
+    "phonetic": "/ˈsaɪdl/",
+    "english_synonyms": [
+      "edge",
+      "slip over"
+    ],
+    "english_explanations": [
+      "to move somewhere slowly and nervously, walking sideways"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "悄悄侧身挪近",
+        "english": "to move somewhere slowly and nervously, walking sideways",
+        "example": "Nana sidled slowly over to the bed and stole a look from the corner of her eye."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bedframe"
+    ],
+    "phonetic": "/ˈbedfreɪm/",
+    "english_synonyms": [
+      "bed base",
+      "bedstead"
+    ],
+    "english_explanations": [
+      "the rigid frame that a bed's mattress rests on"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "床架",
+        "english": "the rigid frame that a bed's mattress rests on",
+        "example": "Brian stepped forward and tied the patient's hands and feet to the bedframe, brisk and practiced; the guards then walked the small man out of the room and pulled shut the cloth curtain that served as a partition."
+      }
+    ],
+    "roots": [
+      {
+        "root": "bed",
+        "meaning": "床"
+      },
+      {
+        "root": "frame",
+        "meaning": "架子；框架"
+      }
+    ]
+  },
+  {
+    "word": [
+      "desiccated"
+    ],
+    "phonetic": "/ˈdesɪkeɪtɪd/",
+    "english_synonyms": [
+      "dried out",
+      "parched"
+    ],
+    "english_explanations": [
+      "dried completely; lacking all moisture"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "干枯的；干透的",
+        "english": "dried completely; lacking all moisture",
+        "example": "The man's features had melted into a blur; the skin that should have been red had turned a desiccated dead white, hanging off his face in strips like tattered cloth."
+      }
+    ]
+  },
+  {
+    "word": [
+      "aggrieved"
+    ],
+    "phonetic": "/əˈɡriːvd/",
+    "english_synonyms": [
+      "resentful",
+      "injured"
+    ],
+    "english_explanations": [
+      "feeling that you have been treated unfairly; hurt and upset"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "委屈的；愤愤不平的",
+        "english": "feeling that you have been treated unfairly; hurt and upset",
+        "example": "\"You startled me, Sister Nightingale,\" she said, aggrieved."
+      }
+    ]
+  },
+  {
+    "word": [
+      "well"
+    ],
+    "phonetic": "/wel/",
+    "english_synonyms": [
+      "surge",
+      "rise up"
+    ],
+    "english_explanations": [
+      "(of a feeling) to rise slowly to the surface and become strong"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "涌出；涌上心头",
+        "english": "(of a feeling) to rise slowly to the surface and become strong",
+        "example": "An incredible feeling welled up from inside her, gathering bit by bit in her palms."
+      }
+    ]
+  },
+  {
+    "word": [
+      "moved"
+    ],
+    "phonetic": "/muːvd/",
+    "english_synonyms": [
+      "touched",
+      "stirred"
+    ],
+    "english_explanations": [
+      "feeling sad and touched by something moving or kind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "感动的；动容的",
+        "english": "feeling sad and touched by something moving or kind",
+        "example": "\"It's the very power of the god,\" Brian said, no less moved."
+      }
+    ]
+  },
+  {
+    "word": [
+      "practiced"
+    ],
+    "phonetic": "/ˈpræktɪst/",
+    "english_synonyms": [
+      "skilled",
+      "adept"
+    ],
+    "english_explanations": [
+      "having skill gained from much experience"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "熟练的；娴熟的",
+        "english": "having skill gained from much experience",
+        "example": "Brian stepped forward and tied the patient's hands and feet to the bedframe, brisk and practiced; the guards then walked the small man out of the room and pulled shut the cloth curtain that served as a partition."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [
+      "royal form of address"
+    ],
+    "english_explanations": [
+      "a respectful way of speaking to a prince or princess"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（对王子、公主的尊称）",
+        "english": "a respectful way of speaking to a prince or princess",
+        "example": "\"Fourth Prince, Your Highness, was it you who saved me?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "His Highness"
+    ],
+    "english_synonyms": [
+      "royal form of address"
+    ],
+    "english_explanations": [
+      "a respectful way of speaking about a king or prince"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下；陛下",
+        "english": "a respectful way of speaking about a king or prince",
+        "example": "At the thudding of footsteps on the stairs, Nana hurried to the door and peeked out, only to find, to her disappointment, that the one coming was His Highness the Prince."
+      }
+    ]
+  },
+  {
+    "word": [
+      "naked eye"
+    ],
+    "english_synonyms": [
+      "unaided vision",
+      "eyes alone"
+    ],
+    "english_explanations": [
+      "seeing without a telescope, microscope or other instrument"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "肉眼",
+        "english": "seeing without a telescope, microscope or other instrument",
+        "example": "Then the wound began to change: the scalded skin sloughed away without pause, and new skin grew at a speed visible to the naked eye."
+      }
+    ]
+  },
+  {
+    "word": [
+      "without pause"
+    ],
+    "english_synonyms": [
+      "nonstop",
+      "unrelentingly"
+    ],
+    "english_explanations": [
+      "continuously, with no break or stop"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不停地；毫不间断地",
+        "english": "continuously, with no break or stop",
+        "example": "Two guards were busy lifting a man who screamed without pause onto a bed, and beside them stood a small man, anxiety written all over his face."
+      }
+    ]
+  },
+  {
+    "word": [
+      "on the spot"
+    ],
+    "english_synonyms": [
+      "immediately",
+      "there and then"
+    ],
+    "english_explanations": [
+      "at the very place, and at that very moment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "当场；立即",
+        "english": "at the very place, and at that very moment",
+        "example": "\"So long as he isn't killed on the spot, his life is no trouble to keep,\" the prince said, and nodded for Brian to wake the man."
+      }
+    ]
+  },
+  {
+    "word": [
+      "so long as"
+    ],
+    "english_synonyms": [
+      "provided that",
+      "if"
+    ],
+    "english_explanations": [
+      "only if; on the condition that"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "conj.",
+        "meaning": "只要；在…条件下",
+        "english": "only if; on the condition that",
+        "example": "\"So long as he isn't killed on the spot, his life is no trouble to keep,\" the prince said, and nodded for Brian to wake the man."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nothing to do with"
+    ],
+    "english_synonyms": [
+      "unrelated to",
+      "not connected with"
+    ],
+    "english_explanations": [
+      "used to say that something is not connected with or caused by someone or something else"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "与…毫无关系",
+        "english": "used to say that something is not connected with or caused by someone or something else",
+        "example": "\"My daughter has nothing to do with demons — she is the one who saved your life. Do you think a demon would reach out a hand to help you?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "live through"
+    ],
+    "english_synonyms": [
+      "survive",
+      "endure"
+    ],
+    "english_explanations": [
+      "to experience something difficult and remain alive or unhurt"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "熬过；经历并幸存",
+        "english": "to experience something difficult and remain alive or unhurt",
+        "example": "\"As if he had never been hurt at all! Your Highness, with Miss Nana's help, everyone will have a chance to live through the fighting in the Months of Demons!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "from head to toe"
+    ],
+    "english_synonyms": [
+      "all over the body"
+    ],
+    "english_explanations": [
+      "covering the whole body; everywhere on the body"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "从头到脚；全身",
+        "english": "covering the whole body; everywhere on the body",
+        "example": "The man had looked soaked in blood from head to toe, rust-colored clots crusted on his chest, his mouth opening and shutting like a dried-out fish, spitting up froth of red and white."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bit by bit"
+    ],
+    "english_synonyms": [
+      "little by little",
+      "gradually"
+    ],
+    "english_explanations": [
+      "a small amount at a time; step by step"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一点一点地；逐渐地",
+        "english": "a small amount at a time; step by step",
+        "example": "An incredible feeling welled up from inside her, gathering bit by bit in her palms."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in the years to come"
+    ],
+    "english_synonyms": [
+      "later on",
+      "in the future"
+    ],
+    "english_explanations": [
+      "during the time that follows; in the future"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "在未来的岁月里",
+        "english": "during the time that follows; in the future",
+        "example": "\"Only by using this window to break the deadlock does Nana have any hope of real freedom in the years to come. Otherwise, as she grows older, the day will come when she is exposed, and from then on I fear she could only live cut off from the world.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "cut off from the world"
+    ],
+    "english_synonyms": [
+      "isolated",
+      "secluded"
+    ],
+    "english_explanations": [
+      "having no contact with other people or with society"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "与世隔绝",
+        "english": "having no contact with other people or with society",
+        "example": "\"Only by using this window to break the deadlock does Nana have any hope of real freedom in the years to come. Otherwise, as she grows older, the day will come when she is exposed, and from then on I fear she could only live cut off from the world.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "the bright side"
+    ],
+    "english_synonyms": [
+      "silver lining",
+      "positive aspect"
+    ],
+    "english_explanations": [
+      "the good or hopeful aspect of a bad situation"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "光明的一面；好的一面",
+        "english": "the good or hopeful aspect of a bad situation",
+        "example": "\"Look at the bright side, Mr. Pine,\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "come true"
+    ],
+    "english_synonyms": [
+      "be realized",
+      "happen"
+    ],
+    "english_explanations": [
+      "(of a wish or prediction) to really happen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "（愿望等）实现；成真",
+        "english": "(of a wish or prediction) to really happen",
+        "example": "But if what His Highness said could come true, then Sister Anna, too, could walk out of the castle the way she did and return to Teacher Karl's academy, couldn't she?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "reach out"
+    ],
+    "english_synonyms": [
+      "stretch out",
+      "extend"
+    ],
+    "english_explanations": [
+      "to move your arm forward, especially to offer help or comfort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "伸出（手）；主动施助",
+        "english": "to move your arm forward, especially to offer help or comfort",
+        "example": "\"My daughter has nothing to do with demons — she is the one who saved your life. Do you think a demon would reach out a hand to help you?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "sure enough"
+    ],
+    "english_synonyms": [
+      "as expected",
+      "just as predicted"
+    ],
+    "english_explanations": [
+      "as was expected; what was predicted did happen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "果然；不出所料",
+        "english": "as was expected; what was predicted did happen",
+        "example": "And sure enough, the look the man turned on her changed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nothing more than"
+    ],
+    "english_synonyms": [
+      "simply",
+      "just"
+    ],
+    "english_explanations": [
+      "just this and no other thing; merely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "只不过；仅此而已",
+        "english": "just this and no other thing; merely",
+        "example": "She wanted nothing more than to bolt from the room, but a voice kept reminding her in her heart: \"Be strong.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "all at once"
+    ],
+    "english_synonyms": [
+      "suddenly",
+      "all together"
+    ],
+    "english_explanations": [
+      "suddenly and unexpectedly; all together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "突然；一下子",
+        "english": "suddenly and unexpectedly; all together",
+        "example": "As if waking all at once, the man tumbled off the bed and knelt on the floor."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hold on"
+    ],
+    "english_synonyms": [
+      "wait",
+      "hang on"
+    ],
+    "english_explanations": [
+      "used to ask someone to wait for a short moment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "等一下；稍等",
+        "english": "used to ask someone to wait for a short moment",
+        "example": "\"Hold on. It isn't just one person.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "from the look of"
+    ],
+    "english_synonyms": [
+      "apparently",
+      "to judge by appearances"
+    ],
+    "english_explanations": [
+      "judging by what can be seen; apparently"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "看样子；从外表判断",
+        "english": "judging by what can be seen; apparently",
+        "example": "\"Your Highness, a badly wounded man has been sent over from the North Slope Mine. From the look of him, he was scalded.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "come by"
+    ],
+    "english_synonyms": [
+      "drop in",
+      "visit"
+    ],
+    "english_explanations": [
+      "to make a short visit; to pass by a place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "过来一趟；顺便来访",
+        "english": "to make a short visit; to pass by a place",
+        "example": "\"She's still at her work. She'll probably come by later.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "only to find"
+    ],
+    "english_synonyms": [
+      "but then discover"
+    ],
+    "english_explanations": [
+      "used to say that the result was disappointing or surprising"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "却不料；结果却",
+        "english": "used to say that the result was disappointing or surprising",
+        "example": "At the thudding of footsteps on the stairs, Nana hurried to the door and peeked out, only to find, to her disappointment, that the one coming was His Highness the Prince."
+      }
+    ]
+  }
+]

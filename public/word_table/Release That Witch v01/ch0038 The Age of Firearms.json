@@ -1,0 +1,3094 @@
+[
+  {
+    "word": [
+      "entrance"
+    ],
+    "phonetic": "/ˈentrəns/",
+    "english_synonyms": [
+      "entry",
+      "doorway",
+      "gateway"
+    ],
+    "english_explanations": [
+      "a door or opening by which one enters a place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "入口；门口",
+        "english": "a door or opening by which one enters a place",
+        "example": "Out the window he could see a ring of stone walls, with guards posted at the entrance."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pan"
+    ],
+    "phonetic": "/pæn/",
+    "english_synonyms": [
+      "dish",
+      "tray",
+      "shallow container"
+    ],
+    "english_explanations": [
+      "a shallow, open metal container; on an early gun, the small dish holding the priming powder"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "盘子；（旧式火枪的）引药盘",
+        "english": "a shallow, open metal container; on an early gun, the small dish holding the priming powder",
+        "example": "Pour the gunpowder, the black powder that calls down heaven's punishing fire, into the barrel; seat a lead ball and ram it home; prime the flash pan at the back; aim at the target; pull the trigger."
+      }
+    ]
+  },
+  {
+    "word": [
+      "settle"
+    ],
+    "phonetic": "/ˈsetl/",
+    "english_synonyms": [
+      "get established",
+      "take up residence"
+    ],
+    "english_explanations": [
+      "to become comfortable in a new place or position"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "安顿下来；定居",
+        "english": "to become comfortable in a new place or position",
+        "example": "\"Well? Are you settling in at the new quarters all right?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "breast"
+    ],
+    "phonetic": "/brest/",
+    "english_synonyms": [
+      "chest"
+    ],
+    "english_explanations": [
+      "the front upper part of the torso"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "胸；胸部",
+        "english": "the front upper part of the torso",
+        "example": "The lead ball had gone cleanly through the thickest part of the breast."
+      }
+    ]
+  },
+  {
+    "word": [
+      "punishment"
+    ],
+    "phonetic": "/ˈpʌnɪʃmənt/",
+    "english_synonyms": [
+      "penalty",
+      "chastisement"
+    ],
+    "english_explanations": [
+      "a penalty imposed on someone for wrongdoing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "惩罚；处罚",
+        "english": "a penalty imposed on someone for wrongdoing",
+        "example": "The prince knew he carried half foreign blood, and had still let him witness the fire of divine punishment with his own eyes, and now meant to put him in charge of forming the hunter squad."
+      }
+    ],
+    "roots": [
+      {
+        "root": "punish",
+        "meaning": "惩罚"
+      },
+      {
+        "root": "ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "instant"
+    ],
+    "phonetic": "/ˈɪnstənt/",
+    "english_synonyms": [
+      "immediate",
+      "prompt"
+    ],
+    "english_explanations": [
+      "happening or produced at once, without delay"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "立即的；速成的",
+        "english": "happening or produced at once, without delay",
+        "example": "If such a weapon were easy to make, a few days of simple drill would produce batches of instant \"warriors\" marching with muskets."
+      }
+    ],
+    "roots": [
+      {
+        "root": "in",
+        "meaning": "就在；接近"
+      },
+      {
+        "root": "stant",
+        "meaning": "站立（st 站）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "blast"
+    ],
+    "phonetic": "/blɑːst/",
+    "english_synonyms": [
+      "explosion",
+      "detonation"
+    ],
+    "english_explanations": [
+      "an explosion or a destructive burst of force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "爆炸；爆破",
+        "english": "an explosion or a destructive burst of force",
+        "example": "Even now, the roar of that test blast still rang in Iron Axe's ears."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bow"
+    ],
+    "phonetic": "/baʊ/",
+    "english_synonyms": [
+      "stoop",
+      "bend forward"
+    ],
+    "english_explanations": [
+      "to bend the upper body forward to show respect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "鞠躬；低头致敬",
+        "english": "to bend the upper body forward to show respect",
+        "example": "The group bowed, one after another assuring him the new lodgings were very comfortable."
+      }
+    ]
+  },
+  {
+    "word": [
+      "relax"
+    ],
+    "phonetic": "/rɪˈlæks/",
+    "english_synonyms": [
+      "unwind",
+      "loosen up"
+    ],
+    "english_explanations": [
+      "to become less tense, stiff or worried"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "放松；松弛",
+        "english": "to become less tense, stiff or worried",
+        "example": "Iron Axe saw Carter visibly relax."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "向后；回复"
+      },
+      {
+        "root": "lax",
+        "meaning": "松弛"
+      }
+    ]
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "phonetic": "/biːst/",
+    "english_synonyms": [
+      "creature",
+      "brute"
+    ],
+    "english_explanations": [
+      "a large wild or dangerous animal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；凶兽",
+        "english": "a large wild or dangerous animal",
+        "example": "Its power would let him kill the biggest, thickest-skinned demonic beasts from the wall without effort."
+      }
+    ]
+  },
+  {
+    "word": [
+      "knight"
+    ],
+    "phonetic": "/naɪt/",
+    "english_synonyms": [
+      "mounted warrior",
+      "armored horseman"
+    ],
+    "english_explanations": [
+      "a soldier of noble rank who fought on horseback in armor"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士",
+        "english": "a soldier of noble rank who fought on horseback in armor",
+        "example": "No limit of age, of trade, or even of sex; even the frailest woman could then pose a deadly threat to a knight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "announce"
+    ],
+    "phonetic": "/əˈnaʊns/",
+    "english_synonyms": [
+      "declare",
+      "proclaim"
+    ],
+    "english_explanations": [
+      "to make something known publicly or officially"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "宣布；宣告",
+        "english": "to make something known publicly or officially",
+        "example": "But when the Fourth Prince announced that the next test would be a new weapon developed from gunpowder, Iron Axe cast those worries aside at once."
+      }
+    ],
+    "roots": [
+      {
+        "root": "an",
+        "meaning": "向；加强（ad- 变体）"
+      },
+      {
+        "root": "nounce",
+        "meaning": "说出；报告"
+      }
+    ]
+  },
+  {
+    "word": [
+      "trigger"
+    ],
+    "phonetic": "/ˈtrɪɡə/",
+    "english_synonyms": [
+      "release lever"
+    ],
+    "english_explanations": [
+      "the lever pressed by a finger to fire a gun"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "扳机；触发装置",
+        "english": "the lever pressed by a finger to fire a gun",
+        "example": "Following the method as the prince dictated it, Iron Axe and Carter leveled their pieces, took aim, and squeezed the triggers."
+      }
+    ]
+  },
+  {
+    "word": [
+      "arrangement"
+    ],
+    "phonetic": "/əˈreɪndʒmənt/",
+    "english_synonyms": [
+      "plan",
+      "setup"
+    ],
+    "english_explanations": [
+      "a plan or the way things are organized"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "安排；布置",
+        "english": "a plan or the way things are organized",
+        "example": "\"The current arrangement is for your safety. When the Months of Demons end, you can move back. Also, the first month's wages have already been paid into your families' hands, and at week's end you may see them once, under escort of the guards, of course.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "ar",
+        "meaning": "使（ad- 变体）"
+      },
+      {
+        "root": "range",
+        "meaning": "排列"
+      },
+      {
+        "root": "ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "powder"
+    ],
+    "phonetic": "/ˈpaʊdə/",
+    "english_synonyms": [
+      "dust",
+      "fine grains"
+    ],
+    "english_explanations": [
+      "a dry substance made of tiny loose grains; here, an explosive mix for guns"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "粉末；火药",
+        "english": "a dry substance made of tiny loose grains; here, an explosive mix for guns",
+        "example": "Pour the gunpowder, the black powder that calls down heaven's punishing fire, into the barrel; seat a lead ball and ram it home; prime the flash pan at the back; aim at the target; pull the trigger."
+      }
+    ]
+  },
+  {
+    "word": [
+      "divine"
+    ],
+    "phonetic": "/dɪˈvaɪn/",
+    "english_synonyms": [
+      "sacred",
+      "holy"
+    ],
+    "english_explanations": [
+      "of or coming from a god"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "神的；神圣的",
+        "english": "of or coming from a god",
+        "example": "The prince knew he carried half foreign blood, and had still let him witness the fire of divine punishment with his own eyes, and now meant to put him in charge of forming the hunter squad."
+      }
+    ],
+    "roots": [
+      {
+        "root": "div",
+        "meaning": "神"
+      },
+      {
+        "root": "ine",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "accuracy"
+    ],
+    "phonetic": "/ˈækjərəsi/",
+    "english_synonyms": [
+      "precision",
+      "exactness"
+    ],
+    "english_explanations": [
+      "the quality of being exact and without error"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "精确（性）；准确（性）",
+        "english": "the quality of being exact and without error",
+        "example": "Its loading speed matched the hand crossbow's, and as for accuracy... a target at thirty feet proved nothing either way."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ac",
+        "meaning": "趋向（ad- 变体）"
+      },
+      {
+        "root": "cur",
+        "meaning": "关心；照管"
+      },
+      {
+        "root": "acy",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "discipline"
+    ],
+    "phonetic": "/ˈdɪsəplɪn/",
+    "english_synonyms": [
+      "train",
+      "drill"
+    ],
+    "english_explanations": [
+      "to train someone to obey rules and behave well"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "训练；使守纪律",
+        "english": "to train someone to obey rules and behave well",
+        "example": "He had trained with the militia too, and knew His Highness liked his troops disciplined and squared away."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pole"
+    ],
+    "phonetic": "/pəʊl/",
+    "english_synonyms": [
+      "post",
+      "rod",
+      "stake"
+    ],
+    "english_explanations": [
+      "a long, slim, rounded stick of wood or metal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "杆；柱",
+        "english": "a long, slim, rounded stick of wood or metal",
+        "example": "The target had long been prepared: a half-plate armor propped upright on wooden poles, set by two other knights at a distance of about thirty feet."
+      }
+    ]
+  },
+  {
+    "word": [
+      "excitement"
+    ],
+    "phonetic": "/ɪkˈsaɪtmənt/",
+    "english_synonyms": [
+      "thrill",
+      "eagerness"
+    ],
+    "english_explanations": [
+      "the feeling of being eager, thrilled and stirred up"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "兴奋；激动",
+        "english": "the feeling of being eager, thrilled and stirred up",
+        "example": "At the thought of a chance to serve the future king, excitement churned in Iron Axe's heart."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex",
+        "meaning": "出来"
+      },
+      {
+        "root": "cite",
+        "meaning": "唤起"
+      },
+      {
+        "root": "ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ram"
+    ],
+    "phonetic": "/ræm/",
+    "english_synonyms": [
+      "force",
+      "cram"
+    ],
+    "english_explanations": [
+      "to push something into place with heavy blows or pressure"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "把…塞牢；用力压实",
+        "english": "to push something into place with heavy blows or pressure",
+        "example": "Pour the gunpowder, the black powder that calls down heaven's punishing fire, into the barrel; seat a lead ball and ram it home; prime the flash pan at the back; aim at the target; pull the trigger."
+      }
+    ]
+  },
+  {
+    "word": [
+      "examine"
+    ],
+    "phonetic": "/ɪɡˈzæmɪn/",
+    "english_synonyms": [
+      "inspect",
+      "scrutinize"
+    ],
+    "english_explanations": [
+      "to look at something closely and carefully"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "检查；细看",
+        "english": "to look at something closely and carefully",
+        "example": "Before shooting, Iron Axe had examined the armor closely."
+      }
+    ]
+  },
+  {
+    "word": [
+      "barrel"
+    ],
+    "phonetic": "/ˈbærəl/",
+    "english_synonyms": [
+      "tube",
+      "cylinder"
+    ],
+    "english_explanations": [
+      "the metal tube of a gun through which the shot travels"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "枪管；炮管",
+        "english": "the metal tube of a gun through which the shot travels",
+        "example": "Pour the gunpowder, the black powder that calls down heaven's punishing fire, into the barrel; seat a lead ball and ram it home; prime the flash pan at the back; aim at the target; pull the trigger."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hammer"
+    ],
+    "phonetic": "/ˈhæmə/",
+    "english_synonyms": [
+      "mallet"
+    ],
+    "english_explanations": [
+      "a tool with a heavy metal head, used for striking blows"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "锤子；铁锤",
+        "english": "a tool with a heavy metal head, used for striking blows",
+        "example": "For all that he believed he had a natural gift for killing, at home with sword, saber, hammer, axe, and spear alike, those were skills won through years of training and real combat."
+      }
+    ]
+  },
+  {
+    "word": [
+      "warrior"
+    ],
+    "phonetic": "/ˈwɒriə/",
+    "english_synonyms": [
+      "fighter",
+      "soldier"
+    ],
+    "english_explanations": [
+      "a man experienced in fighting and war"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "武士；勇士",
+        "english": "a man experienced in fighting and war",
+        "example": "If such a weapon were easy to make, a few days of simple drill would produce batches of instant \"warriors\" marching with muskets."
+      }
+    ]
+  },
+  {
+    "word": [
+      "deadly"
+    ],
+    "phonetic": "/ˈdedli/",
+    "english_synonyms": [
+      "lethal",
+      "fatal"
+    ],
+    "english_explanations": [
+      "able to cause death"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "致命的；致死的",
+        "english": "able to cause death",
+        "example": "No limit of age, of trade, or even of sex; even the frailest woman could then pose a deadly threat to a knight."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dead",
+        "meaning": "死"
+      },
+      {
+        "root": "ly",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "workshop"
+    ],
+    "phonetic": "/ˈwɜːkʃɒp/",
+    "english_synonyms": [
+      "shop",
+      "studio"
+    ],
+    "english_explanations": [
+      "a room or building where craft or repair work is done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "工场；作坊",
+        "english": "a room or building where craft or repair work is done",
+        "example": "It was plainly no shoddy work from some village workshop: the marks of hammer and anvil at the collar proved it standard-issue armor of the Graycastle Blacksmith Guild, half a finger thick at its foremost edge, enough to turn a hand crossbow's direct shot at close range."
+      }
+    ],
+    "roots": [
+      {
+        "root": "work",
+        "meaning": "工作"
+      },
+      {
+        "root": "shop",
+        "meaning": "工场；店铺"
+      }
+    ]
+  },
+  {
+    "word": [
+      "hurry"
+    ],
+    "phonetic": "/ˈhʌri/",
+    "english_synonyms": [
+      "rush",
+      "dash"
+    ],
+    "english_explanations": [
+      "to move or act faster than usual"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "匆忙；赶快",
+        "english": "to move or act faster than usual",
+        "example": "He sorted his dress at once and hurried downstairs, drawing up before Carter at attention."
+      }
+    ]
+  },
+  {
+    "word": [
+      "alike"
+    ],
+    "phonetic": "/əˈlaɪk/",
+    "english_synonyms": [
+      "similarly",
+      "equally"
+    ],
+    "english_explanations": [
+      "in the same way; used after a list to mean all of them"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "同样地；一样地",
+        "english": "in the same way; used after a list to mean all of them",
+        "example": "For all that he believed he had a natural gift for killing, at home with sword, saber, hammer, axe, and spear alike, those were skills won through years of training and real combat."
+      }
+    ]
+  },
+  {
+    "word": [
+      "throne"
+    ],
+    "phonetic": "/θrəʊn/",
+    "english_synonyms": [
+      "royal seat",
+      "kingship"
+    ],
+    "english_explanations": [
+      "the ceremonial chair of a ruler; royal power itself"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "王座；王位",
+        "english": "the ceremonial chair of a ruler; royal power itself",
+        "example": "A faint worry stirred in him: to contend for the throne, a man must be ruthless."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hybrid"
+    ],
+    "phonetic": "/ˈhaɪbrɪd/",
+    "english_synonyms": [
+      "crossbreed",
+      "mongrel"
+    ],
+    "english_explanations": [
+      "something from two different kinds mixed together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "混血儿；杂交种",
+        "english": "something from two different kinds mixed together",
+        "example": "If he had owned a musket back when he faced the hybrid, the ending might not have been so sorry a sight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "genuinely"
+    ],
+    "phonetic": "/ˈdʒenjuɪnli/",
+    "english_synonyms": [
+      "truly",
+      "sincerely"
+    ],
+    "english_explanations": [
+      "really; in an honest and real way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "真正地；由衷地",
+        "english": "really; in an honest and real way",
+        "example": "This genuinely surprised Iron Axe."
+      }
+    ],
+    "roots": [
+      {
+        "root": "genuine",
+        "meaning": "真正的"
+      },
+      {
+        "root": "ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pour"
+    ],
+    "phonetic": "/pɔː/",
+    "english_synonyms": [
+      "decant",
+      "tip"
+    ],
+    "english_explanations": [
+      "to make a substance flow from a container into something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "倒；灌入",
+        "english": "to make a substance flow from a container into something",
+        "example": "Pour the gunpowder, the black powder that calls down heaven's punishing fire, into the barrel; seat a lead ball and ram it home; prime the flash pan at the back; aim at the target; pull the trigger."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pose"
+    ],
+    "phonetic": "/pəʊz/",
+    "english_synonyms": [
+      "constitute",
+      "present"
+    ],
+    "english_explanations": [
+      "to create and set up a threat, problem or question"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "造成；构成（威胁）",
+        "english": "to create and set up a threat, problem or question",
+        "example": "No limit of age, of trade, or even of sex; even the frailest woman could then pose a deadly threat to a knight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drill"
+    ],
+    "phonetic": "/drɪl/",
+    "english_synonyms": [
+      "training",
+      "practice"
+    ],
+    "english_explanations": [
+      "repeated practice, especially of military movements"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "操练；训练",
+        "english": "repeated practice, especially of military movements",
+        "example": "If such a weapon were easy to make, a few days of simple drill would produce batches of instant \"warriors\" marching with muskets."
+      }
+    ]
+  },
+  {
+    "word": [
+      "realm"
+    ],
+    "phonetic": "/relm/",
+    "english_synonyms": [
+      "kingdom",
+      "domain"
+    ],
+    "english_explanations": [
+      "a kingdom, or an area of activity and knowledge"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "王国；领域",
+        "english": "a kingdom, or an area of activity and knowledge",
+        "example": "Yet the prince, by his own power alone, had stolen the authority of the Three Gods and gained strength like heaven's punishment — though still far short of the true thunderbolts of heaven, it was no longer a realm human hands could reach."
+      }
+    ]
+  },
+  {
+    "word": [
+      "assure"
+    ],
+    "phonetic": "/əˈʃʊə/",
+    "english_synonyms": [
+      "guarantee",
+      "convince"
+    ],
+    "english_explanations": [
+      "to tell someone firmly so that they have no doubt"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "保证；使确信",
+        "english": "to tell someone firmly so that they have no doubt",
+        "example": "The group bowed, one after another assuring him the new lodgings were very comfortable."
+      }
+    ],
+    "roots": [
+      {
+        "root": "as",
+        "meaning": "使（ad- 变体）"
+      },
+      {
+        "root": "sure",
+        "meaning": "确信"
+      }
+    ]
+  },
+  {
+    "word": [
+      "collar"
+    ],
+    "phonetic": "/ˈkɒlə/",
+    "english_synonyms": [
+      "neckband"
+    ],
+    "english_explanations": [
+      "the part around the neck of a garment or armor piece"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "衣领；（护甲的）护颈",
+        "english": "the part around the neck of a garment or armor piece",
+        "example": "It was plainly no shoddy work from some village workshop: the marks of hammer and anvil at the collar proved it standard-issue armor of the Graycastle Blacksmith Guild, half a finger thick at its foremost edge, enough to turn a hand crossbow's direct shot at close range."
+      }
+    ]
+  },
+  {
+    "word": [
+      "whip"
+    ],
+    "phonetic": "/wɪp/",
+    "english_synonyms": [
+      "lash"
+    ],
+    "english_explanations": [
+      "a strip of cord or leather used for striking"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "鞭子",
+        "english": "a strip of cord or leather used for striking",
+        "example": "Yet the might of heaven was not man's to measure; it was the will of Mother Earth or the sea god, the iron whip with which the gods chastised every living thing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "escort"
+    ],
+    "phonetic": "/ˈeskɔːt/",
+    "english_synonyms": [
+      "guard",
+      "convoy"
+    ],
+    "english_explanations": [
+      "a person or group going with someone to protect them"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "护卫；护送",
+        "english": "a person or group going with someone to protect them",
+        "example": "\"The current arrangement is for your safety. When the Months of Demons end, you can move back. Also, the first month's wages have already been paid into your families' hands, and at week's end you may see them once, under escort of the guards, of course.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "kindness"
+    ],
+    "phonetic": "/ˈkaɪndnəs/",
+    "english_synonyms": [
+      "goodwill",
+      "benevolence"
+    ],
+    "english_explanations": [
+      "the quality of being friendly, generous and caring"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "仁慈；好意",
+        "english": "the quality of being friendly, generous and caring",
+        "example": "\"Thank you for your kindness, Your Highness!\" the hunters said, delighted."
+      }
+    ],
+    "roots": [
+      {
+        "root": "kind",
+        "meaning": "仁慈的"
+      },
+      {
+        "root": "ness",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "straw"
+    ],
+    "phonetic": "/strɔː/",
+    "english_synonyms": [
+      "dried stalks",
+      "thatch"
+    ],
+    "english_explanations": [
+      "dried stems of grain plants, used for roofs or bedding"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "稻草；麦秆",
+        "english": "dried stems of grain plants, used for roofs or bedding",
+        "example": "At least the wind and rain stayed out, and the roof was not straw with light showing through, but tiles laid in neat rows."
+      }
+    ]
+  },
+  {
+    "word": [
+      "neat"
+    ],
+    "phonetic": "/niːt/",
+    "english_synonyms": [
+      "tidy",
+      "orderly"
+    ],
+    "english_explanations": [
+      "arranged with care; clean and orderly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "整洁的；整齐的",
+        "english": "arranged with care; clean and orderly",
+        "example": "At least the wind and rain stayed out, and the roof was not straw with light showing through, but tiles laid in neat rows."
+      }
+    ]
+  },
+  {
+    "word": [
+      "armor"
+    ],
+    "phonetic": "/ˈɑːmə/",
+    "english_synonyms": [
+      "plating",
+      "mail"
+    ],
+    "english_explanations": [
+      "protective metal covering worn in battle"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "盔甲；护甲",
+        "english": "protective metal covering worn in battle",
+        "example": "Before shooting, Iron Axe had examined the armor closely."
+      }
+    ],
+    "roots": [
+      {
+        "root": "arm",
+        "meaning": "手臂；武装"
+      },
+      {
+        "root": "or",
+        "meaning": "器物（名词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "delight"
+    ],
+    "phonetic": "/dɪˈlaɪt/",
+    "english_synonyms": [
+      "please",
+      "gladden"
+    ],
+    "english_explanations": [
+      "to give someone great pleasure"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使高兴；使欣喜",
+        "english": "to give someone great pleasure",
+        "example": "\"Thank you for your kindness, Your Highness!\" the hunters said, delighted."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stir"
+    ],
+    "phonetic": "/stɜː/",
+    "english_synonyms": [
+      "rouse",
+      "provoke"
+    ],
+    "english_explanations": [
+      "to make a feeling begin to rise"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "激起；唤起",
+        "english": "to make a feeling begin to rise",
+        "example": "A faint worry stirred in him: to contend for the throne, a man must be ruthless."
+      }
+    ]
+  },
+  {
+    "word": [
+      "punish"
+    ],
+    "phonetic": "/ˈpʌnɪʃ/",
+    "english_synonyms": [
+      "penalize",
+      "discipline"
+    ],
+    "english_explanations": [
+      "to make someone suffer for wrongdoing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惩罚；惩戒",
+        "english": "to make someone suffer for wrongdoing",
+        "example": "Though it fell short of the shock the punishing fire had given him, it remained a fine weapon, Iron Axe thought."
+      }
+    ],
+    "roots": [
+      {
+        "root": "pun",
+        "meaning": "惩罚（源自 poena 罚）"
+      },
+      {
+        "root": "ish",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "squeeze"
+    ],
+    "phonetic": "/skwiːz/",
+    "english_synonyms": [
+      "press",
+      "compress"
+    ],
+    "english_explanations": [
+      "to press something firmly from opposite sides"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "捏；握紧；挤压",
+        "english": "to press something firmly from opposite sides",
+        "example": "Following the method as the prince dictated it, Iron Axe and Carter leveled their pieces, took aim, and squeezed the triggers."
+      }
+    ]
+  },
+  {
+    "word": [
+      "firearms"
+    ],
+    "phonetic": "/ˈfaɪərɑːmz/",
+    "english_synonyms": [
+      "guns",
+      "small arms"
+    ],
+    "english_explanations": [
+      "portable guns carried and fired by hand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火器；枪械",
+        "english": "portable guns carried and fired by hand",
+        "example": "The Age of Firearms Iron Axe knew he had been placed under watch."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fire",
+        "meaning": "火"
+      },
+      {
+        "root": "arms",
+        "meaning": "武器"
+      }
+    ]
+  },
+  {
+    "word": [
+      "glance"
+    ],
+    "phonetic": "/ɡlɑːns/",
+    "english_synonyms": [
+      "glimpse",
+      "peek"
+    ],
+    "english_explanations": [
+      "a quick, short look"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一瞥；扫视",
+        "english": "a quick, short look",
+        "example": "A single glance was sacrilege."
+      }
+    ]
+  },
+  {
+    "word": [
+      "batch"
+    ],
+    "phonetic": "/bætʃ/",
+    "english_synonyms": [
+      "lot",
+      "group"
+    ],
+    "english_explanations": [
+      "a quantity of things made or dealt with at one time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一批；一组",
+        "english": "a quantity of things made or dealt with at one time",
+        "example": "If such a weapon were easy to make, a few days of simple drill would produce batches of instant \"warriors\" marching with muskets."
+      }
+    ]
+  },
+  {
+    "word": [
+      "militia"
+    ],
+    "phonetic": "/mɪˈlɪʃə/",
+    "english_synonyms": [
+      "citizen soldiers",
+      "reserves"
+    ],
+    "english_explanations": [
+      "ordinary citizens trained to fight, not regular soldiers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "民兵；民兵组织",
+        "english": "ordinary citizens trained to fight, not regular soldiers",
+        "example": "He had trained with the militia too, and knew His Highness liked his troops disciplined and squared away."
+      }
+    ],
+    "roots": [
+      {
+        "root": "milit",
+        "meaning": "当兵；作战"
+      },
+      {
+        "root": "ia",
+        "meaning": "集合名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "curtain"
+    ],
+    "phonetic": "/ˈkɜːtn/",
+    "english_synonyms": [
+      "drape"
+    ],
+    "english_explanations": [
+      "a hanging cloth drawn across a window or stage"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "幕；帘",
+        "english": "a hanging cloth drawn across a window or stage",
+        "example": "With his own hands, he had raised the curtain on the age of gunpowder war."
+      }
+    ]
+  },
+  {
+    "word": [
+      "decree"
+    ],
+    "phonetic": "/dɪˈkriː/",
+    "english_synonyms": [
+      "edict",
+      "mandate"
+    ],
+    "english_explanations": [
+      "an official order given by a ruler"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "法令；敕令",
+        "english": "an official order given by a ruler",
+        "example": "He had no doubt that with this new weapon, the one to win the Throne-Contest Decree would be His Highness Roland Wimbledon."
+      }
+    ],
+    "roots": [
+      {
+        "root": "de",
+        "meaning": "加强；向下"
+      },
+      {
+        "root": "cree",
+        "meaning": "判定；颁布"
+      }
+    ]
+  },
+  {
+    "word": [
+      "flee"
+    ],
+    "phonetic": "/fliː/",
+    "english_synonyms": [
+      "escape",
+      "run away"
+    ],
+    "english_explanations": [
+      "to leave a place quickly because of danger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "逃离；逃避",
+        "english": "to leave a place quickly because of danger",
+        "example": "He had fled to Graycastle's Southern Region, where his half Sandfolk, half mainlander blood earned him every kind of scorn."
+      }
+    ]
+  },
+  {
+    "word": [
+      "participant"
+    ],
+    "phonetic": "/pɑːˈtɪsɪpənt/",
+    "english_synonyms": [
+      "player",
+      "member"
+    ],
+    "english_explanations": [
+      "a person who takes part in an activity"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "参加者；参与者",
+        "english": "a person who takes part in an activity",
+        "example": "In Iron Sand City, if the participants were still of use, the usual course was to cut out their tongues."
+      }
+    ],
+    "roots": [
+      {
+        "root": "parti",
+        "meaning": "部分"
+      },
+      {
+        "root": "cip",
+        "meaning": "拿取"
+      },
+      {
+        "root": "ant",
+        "meaning": "…的人（名词后缀）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "faint"
+    ],
+    "phonetic": "/feɪnt/",
+    "english_synonyms": [
+      "dim",
+      "slight"
+    ],
+    "english_explanations": [
+      "not strong or clear; barely noticeable"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "微弱的；隐隐的",
+        "english": "not strong or clear; barely noticeable",
+        "example": "A faint worry stirred in him: to contend for the throne, a man must be ruthless."
+      }
+    ]
+  },
+  {
+    "word": [
+      "foremost"
+    ],
+    "phonetic": "/ˈfɔːməʊst/",
+    "english_synonyms": [
+      "leading",
+      "principal"
+    ],
+    "english_explanations": [
+      "first in position or most important"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "最前面的；最重要的",
+        "english": "first in position or most important",
+        "example": "It was plainly no shoddy work from some village workshop: the marks of hammer and anvil at the collar proved it standard-issue armor of the Graycastle Blacksmith Guild, half a finger thick at its foremost edge, enough to turn a hand crossbow's direct shot at close range."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fore",
+        "meaning": "前"
+      },
+      {
+        "root": "most",
+        "meaning": "最"
+      }
+    ]
+  },
+  {
+    "word": [
+      "prop"
+    ],
+    "phonetic": "/prɒp/",
+    "english_synonyms": [
+      "support",
+      "brace"
+    ],
+    "english_explanations": [
+      "to support something by resting it against something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "支撑；架设",
+        "english": "to support something by resting it against something",
+        "example": "The target had long been prepared: a half-plate armor propped upright on wooden poles, set by two other knights at a distance of about thirty feet."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nod"
+    ],
+    "phonetic": "/nɒd/",
+    "english_synonyms": [
+      "gesture of assent"
+    ],
+    "english_explanations": [
+      "a short bending of the head, as a signal or greeting"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "点头",
+        "english": "a short bending of the head, as a signal or greeting",
+        "example": "\"Good,\" Roland said with a nod."
+      }
+    ]
+  },
+  {
+    "word": [
+      "upright"
+    ],
+    "phonetic": "/ˈʌpraɪt/",
+    "english_synonyms": [
+      "vertical",
+      "erect"
+    ],
+    "english_explanations": [
+      "standing straight up in position"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "直立的；竖立的",
+        "english": "standing straight up in position",
+        "example": "The target had long been prepared: a half-plate armor propped upright on wooden poles, set by two other knights at a distance of about thirty feet."
+      }
+    ],
+    "roots": [
+      {
+        "root": "up",
+        "meaning": "向上"
+      },
+      {
+        "root": "right",
+        "meaning": "正；直"
+      }
+    ]
+  },
+  {
+    "word": [
+      "blink"
+    ],
+    "phonetic": "/blɪŋk/",
+    "english_synonyms": [
+      "wink"
+    ],
+    "english_explanations": [
+      "a quick shutting and opening of the eyes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "眨眼",
+        "english": "a quick shutting and opening of the eyes",
+        "example": "Without a single blink he watched the prince carry two strange iron bars before the group."
+      }
+    ]
+  },
+  {
+    "word": [
+      "downstairs"
+    ],
+    "phonetic": "/ˌdaʊnˈsteəz/",
+    "english_synonyms": [
+      "below",
+      "on a lower floor"
+    ],
+    "english_explanations": [
+      "to or on a lower floor of a building"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "在楼下；往楼下",
+        "english": "to or on a lower floor of a building",
+        "example": "He sorted his dress at once and hurried downstairs, drawing up before Carter at attention."
+      }
+    ],
+    "roots": [
+      {
+        "root": "down",
+        "meaning": "向下"
+      },
+      {
+        "root": "stairs",
+        "meaning": "楼梯"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tile"
+    ],
+    "phonetic": "/taɪl/",
+    "english_synonyms": [
+      "shingle",
+      "slab"
+    ],
+    "english_explanations": [
+      "a flat baked-clay square used for covering roofs"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "瓦片；瓷砖",
+        "english": "a flat baked-clay square used for covering roofs",
+        "example": "At least the wind and rain stayed out, and the roof was not straw with light showing through, but tiles laid in neat rows."
+      }
+    ]
+  },
+  {
+    "word": [
+      "roar"
+    ],
+    "phonetic": "/rɔː/",
+    "english_synonyms": [
+      "bellow",
+      "boom"
+    ],
+    "english_explanations": [
+      "a deep, loud, continuing sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "轰鸣；咆哮声",
+        "english": "a deep, loud, continuing sound",
+        "example": "Even now, the roar of that test blast still rang in Iron Axe's ears."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spear"
+    ],
+    "phonetic": "/spɪə/",
+    "english_synonyms": [
+      "lance",
+      "pike"
+    ],
+    "english_explanations": [
+      "a weapon with a long shaft and a pointed head"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "矛；长枪",
+        "english": "a weapon with a long shaft and a pointed head",
+        "example": "For all that he believed he had a natural gift for killing, at home with sword, saber, hammer, axe, and spear alike, those were skills won through years of training and real combat."
+      }
+    ]
+  },
+  {
+    "word": [
+      "troop"
+    ],
+    "phonetic": "/truːp/",
+    "english_synonyms": [
+      "soldiers",
+      "forces"
+    ],
+    "english_explanations": [
+      "a body of soldiers; armed forces collectively"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "部队；军队",
+        "english": "a body of soldiers; armed forces collectively",
+        "example": "He had trained with the militia too, and knew His Highness liked his troops disciplined and squared away."
+      }
+    ]
+  },
+  {
+    "word": [
+      "betrayal"
+    ],
+    "phonetic": "/bɪˈtreɪəl/",
+    "english_synonyms": [
+      "treachery",
+      "disloyalty"
+    ],
+    "english_explanations": [
+      "the act of being disloyal to someone who trusts you"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "背叛；出卖",
+        "english": "the act of being disloyal to someone who trusts you",
+        "example": "In Iron Sand City he had lived through betrayal and false accusation beyond counting."
+      }
+    ],
+    "roots": [
+      {
+        "root": "be",
+        "meaning": "加强"
+      },
+      {
+        "root": "tray",
+        "meaning": "交付；出卖"
+      },
+      {
+        "root": "al",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "govern"
+    ],
+    "phonetic": "/ˈɡʌvn/",
+    "english_synonyms": [
+      "rule",
+      "administer"
+    ],
+    "english_explanations": [
+      "to control and manage a country, army or people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "统治；管理",
+        "english": "to control and manage a country, army or people",
+        "example": "Even leaving the Sandfolk's iron laws aside, Graycastle's own army would never be governed so loosely."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ruthless"
+    ],
+    "phonetic": "/ˈruːθləs/",
+    "english_synonyms": [
+      "merciless",
+      "cruel"
+    ],
+    "english_explanations": [
+      "cruel and without pity"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无情的；冷酷的",
+        "english": "cruel and without pity",
+        "example": "A faint worry stirred in him: to contend for the throne, a man must be ruthless."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ruth",
+        "meaning": "怜悯"
+      },
+      {
+        "root": "less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "assemble"
+    ],
+    "phonetic": "/əˈsembl/",
+    "english_synonyms": [
+      "gather",
+      "convene"
+    ],
+    "english_explanations": [
+      "to come together in one place as a group"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "集合；聚集",
+        "english": "to come together in one place as a group",
+        "example": "\"Everyone, assemble downstairs!\" Iron Axe heard the voice and looked out to find the Fourth Prince's Chief Knight, Carter Lannis."
+      }
+    ],
+    "roots": [
+      {
+        "root": "as",
+        "meaning": "趋向（ad- 变体）"
+      },
+      {
+        "root": "semble",
+        "meaning": "一起"
+      }
+    ]
+  },
+  {
+    "word": [
+      "warden"
+    ],
+    "phonetic": "/ˈwɔːdn/",
+    "english_synonyms": [
+      "guardian",
+      "keeper"
+    ],
+    "english_explanations": [
+      "a person appointed to guard or supervise a place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "看守人；监管人",
+        "english": "a person appointed to guard or supervise a place",
+        "example": "He paid it no mind; if anything, he thought His Highness careless for posting only two personal guards as wardens."
+      }
+    ]
+  },
+  {
+    "word": [
+      "careless"
+    ],
+    "phonetic": "/ˈkeələs/",
+    "english_synonyms": [
+      "heedless",
+      "negligent"
+    ],
+    "english_explanations": [
+      "not giving enough care or thought to something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "粗心的；疏忽的",
+        "english": "not giving enough care or thought to something",
+        "example": "He paid it no mind; if anything, he thought His Highness careless for posting only two personal guards as wardens."
+      }
+    ],
+    "roots": [
+      {
+        "root": "care",
+        "meaning": "在意；小心"
+      },
+      {
+        "root": "less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "accusation"
+    ],
+    "phonetic": "/ˌækjuˈzeɪʃn/",
+    "english_synonyms": [
+      "charge",
+      "allegation"
+    ],
+    "english_explanations": [
+      "a claim that someone has done wrong"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "指控；罪名",
+        "english": "a claim that someone has done wrong",
+        "example": "In Iron Sand City he had lived through betrayal and false accusation beyond counting."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dictate"
+    ],
+    "phonetic": "/dɪkˈteɪt/",
+    "english_synonyms": [
+      "command",
+      "prescribe"
+    ],
+    "english_explanations": [
+      "to give orders or say words for others to write down"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "口授；指示",
+        "english": "to give orders or say words for others to write down",
+        "example": "Following the method as the prince dictated it, Iron Axe and Carter leveled their pieces, took aim, and squeezed the triggers."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dict",
+        "meaning": "说"
+      },
+      {
+        "root": "ate",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "contend"
+    ],
+    "phonetic": "/kənˈtend/",
+    "english_synonyms": [
+      "compete",
+      "vie"
+    ],
+    "english_explanations": [
+      "to struggle or compete against others for something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "争夺；角逐",
+        "english": "to struggle or compete against others for something",
+        "example": "A faint worry stirred in him: to contend for the throne, a man must be ruthless."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "共同"
+      },
+      {
+        "root": "tend",
+        "meaning": "伸展；追求"
+      }
+    ]
+  },
+  {
+    "word": [
+      "outsider"
+    ],
+    "phonetic": "/ˌaʊtˈsaɪdə/",
+    "english_synonyms": [
+      "stranger",
+      "nonmember"
+    ],
+    "english_explanations": [
+      "a person who does not belong to a group or place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "局外人；外人",
+        "english": "a person who does not belong to a group or place",
+        "example": "No outsider ever entered the core ranks of the Mojin."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lodging"
+    ],
+    "phonetic": "/ˈlɒdʒɪŋ/",
+    "english_synonyms": [
+      "accommodation",
+      "rooms"
+    ],
+    "english_explanations": [
+      "a place where one stays temporarily"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "住处；寄宿",
+        "english": "a place where one stays temporarily",
+        "example": "The group bowed, one after another assuring him the new lodgings were very comfortable."
+      }
+    ]
+  },
+  {
+    "word": [
+      "visibly"
+    ],
+    "phonetic": "/ˈvɪzəbli/",
+    "english_synonyms": [
+      "noticeably",
+      "markedly"
+    ],
+    "english_explanations": [
+      "in a way that can be clearly seen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "明显地；看得见地",
+        "english": "in a way that can be clearly seen",
+        "example": "Iron Axe saw Carter visibly relax."
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": [
+      "fiendish",
+      "diabolical"
+    ],
+    "english_explanations": [
+      "of or like an evil spirit"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的；凶残的",
+        "english": "of or like an evil spirit",
+        "example": "Its power would let him kill the biggest, thickest-skinned demonic beasts from the wall without effort."
+      }
+    ],
+    "roots": [
+      {
+        "root": "demon",
+        "meaning": "恶魔"
+      },
+      {
+        "root": "ic",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "frail"
+    ],
+    "phonetic": "/freɪl/",
+    "english_synonyms": [
+      "weak",
+      "fragile"
+    ],
+    "english_explanations": [
+      "physically weak and easily harmed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "虚弱的；脆弱的",
+        "english": "physically weak and easily harmed",
+        "example": "No limit of age, of trade, or even of sex; even the frailest woman could then pose a deadly threat to a knight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gunpowder"
+    ],
+    "phonetic": "/ˈɡʌnpaʊdə/",
+    "english_synonyms": [
+      "black powder"
+    ],
+    "english_explanations": [
+      "an explosive mix of saltpetre, charcoal and sulphur for firing guns"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火药",
+        "english": "an explosive mix of saltpetre, charcoal and sulphur for firing guns",
+        "example": "With his own hands, he had raised the curtain on the age of gunpowder war."
+      }
+    ],
+    "roots": [
+      {
+        "root": "gun",
+        "meaning": "枪"
+      },
+      {
+        "root": "powder",
+        "meaning": "粉末"
+      }
+    ]
+  },
+  {
+    "word": [
+      "saber"
+    ],
+    "phonetic": "/ˈseɪbə/",
+    "english_synonyms": [
+      "cutlass",
+      "cavalry sword"
+    ],
+    "english_explanations": [
+      "a curved, single-edged sword used on horseback"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "军刀；马刀",
+        "english": "a curved, single-edged sword used on horseback",
+        "example": "For all that he believed he had a natural gift for killing, at home with sword, saber, hammer, axe, and spear alike, those were skills won through years of training and real combat."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cordon"
+    ],
+    "phonetic": "/ˈkɔːdn/",
+    "english_synonyms": [
+      "barrier",
+      "perimeter"
+    ],
+    "english_explanations": [
+      "a line of guards or rope keeping people out of an area"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "警戒线；封锁线",
+        "english": "a line of guards or rope keeping people out of an area",
+        "example": "It was the site of the last test blast, though this time no warning cordon had been strung."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scorn"
+    ],
+    "phonetic": "/skɔːn/",
+    "english_synonyms": [
+      "contempt",
+      "derision"
+    ],
+    "english_explanations": [
+      "a feeling that someone or something deserves no respect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "轻蔑；鄙视",
+        "english": "a feeling that someone or something deserves no respect",
+        "example": "He had fled to Graycastle's Southern Region, where his half Sandfolk, half mainlander blood earned him every kind of scorn."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thunderbolt"
+    ],
+    "phonetic": "/ˈθʌndəbəʊlt/",
+    "english_synonyms": [
+      "lightning bolt"
+    ],
+    "english_explanations": [
+      "a flash of lightning striking down from the sky"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "雷电；霹雳",
+        "english": "a flash of lightning striking down from the sky",
+        "example": "Yet the prince, by his own power alone, had stolen the authority of the Three Gods and gained strength like heaven's punishment — though still far short of the true thunderbolts of heaven, it was no longer a realm human hands could reach."
+      }
+    ],
+    "roots": [
+      {
+        "root": "thunder",
+        "meaning": "雷"
+      },
+      {
+        "root": "bolt",
+        "meaning": "闪电；箭矢"
+      }
+    ]
+  },
+  {
+    "word": [
+      "churn"
+    ],
+    "phonetic": "/tʃɜːn/",
+    "english_synonyms": [
+      "swirl",
+      "toss"
+    ],
+    "english_explanations": [
+      "to move or shake about violently, like liquid being mixed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "翻腾；涌动",
+        "english": "to move or shake about violently, like liquid being mixed",
+        "example": "The trust sent hot blood churning through Iron Axe's chest."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crossbow"
+    ],
+    "phonetic": "/ˈkrɒsbəʊ/",
+    "english_synonyms": [
+      "mechanical bow",
+      "bolt-firing weapon"
+    ],
+    "english_explanations": [
+      "a short bow fixed crosswise on a stock, firing bolts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弩；弩弓",
+        "english": "a short bow fixed crosswise on a stock, firing bolts",
+        "example": "Compared like for like, a musket just as easy to handle beat the hand crossbow on power alone."
+      }
+    ],
+    "roots": [
+      {
+        "root": "cross",
+        "meaning": "交叉；十字"
+      },
+      {
+        "root": "bow",
+        "meaning": "弓"
+      }
+    ]
+  },
+  {
+    "word": [
+      "shoddy"
+    ],
+    "phonetic": "/ˈʃɒdi/",
+    "english_synonyms": [
+      "poor-quality",
+      "cheap"
+    ],
+    "english_explanations": [
+      "badly made, with low quality"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "劣质的；偷工减料的",
+        "english": "badly made, with low quality",
+        "example": "It was plainly no shoddy work from some village workshop: the marks of hammer and anvil at the collar proved it standard-issue armor of the Graycastle Blacksmith Guild, half a finger thick at its foremost edge, enough to turn a hand crossbow's direct shot at close range."
+      }
+    ]
+  },
+  {
+    "word": [
+      "anvil"
+    ],
+    "phonetic": "/ˈænvɪl/",
+    "english_synonyms": [
+      "smith's block"
+    ],
+    "english_explanations": [
+      "a heavy iron block on which hot metal is hammered"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "铁砧",
+        "english": "a heavy iron block on which hot metal is hammered",
+        "example": "It was plainly no shoddy work from some village workshop: the marks of hammer and anvil at the collar proved it standard-issue armor of the Graycastle Blacksmith Guild, half a finger thick at its foremost edge, enough to turn a hand crossbow's direct shot at close range."
+      }
+    ]
+  },
+  {
+    "word": [
+      "erupt"
+    ],
+    "phonetic": "/ɪˈrʌpt/",
+    "english_synonyms": [
+      "burst forth",
+      "explode"
+    ],
+    "english_explanations": [
+      "to burst out suddenly with force, fire or noise"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "喷发；爆发",
+        "english": "to burst out suddenly with force, fire or noise",
+        "example": "In the far south he had seen orange fire erupt from the ground and burn on for decades; at Endless Cape he had seen winds and giant waves that blotted out the sky."
+      }
+    ],
+    "roots": [
+      {
+        "root": "e",
+        "meaning": "出来（ex- 变体）"
+      },
+      {
+        "root": "rupt",
+        "meaning": "破裂"
+      }
+    ]
+  },
+  {
+    "word": [
+      "musket"
+    ],
+    "phonetic": "/ˈmʌskɪt/",
+    "english_synonyms": [
+      "firelock",
+      "shoulder gun"
+    ],
+    "english_explanations": [
+      "an old smoothbore gun carried on the shoulder"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火枪；滑膛枪",
+        "english": "an old smoothbore gun carried on the shoulder",
+        "example": "\"This thing is called a musket,\" Roland said."
+      }
+    ]
+  },
+  {
+    "word": [
+      "astonishment"
+    ],
+    "phonetic": "/əˈstɒnɪʃmənt/",
+    "english_synonyms": [
+      "amazement",
+      "surprise"
+    ],
+    "english_explanations": [
+      "the great surprise felt at something unexpected"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "惊讶；惊愕",
+        "english": "the great surprise felt at something unexpected",
+        "example": "The crash of the first shot made everyone present jump, Iron Axe included, but soon nothing was left on their faces but astonishment."
+      }
+    ],
+    "roots": [
+      {
+        "root": "astonish",
+        "meaning": "使震惊"
+      },
+      {
+        "root": "ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "leniency"
+    ],
+    "phonetic": "/ˈliːniənsi/",
+    "english_synonyms": [
+      "mercy",
+      "clemency"
+    ],
+    "english_explanations": [
+      "treatment that is milder than expected or deserved"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "宽大；仁慈",
+        "english": "treatment that is milder than expected or deserved",
+        "example": "Could it be the prince's personal leniency?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "leni",
+        "meaning": "温和"
+      },
+      {
+        "root": "ency",
+        "meaning": "名词后缀（-ent+cy）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "loath"
+    ],
+    "phonetic": "/ləʊθ/",
+    "english_synonyms": [
+      "unwilling",
+      "reluctant"
+    ],
+    "english_explanations": [
+      "not willing at all to do something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不愿意的；不情愿的",
+        "english": "not willing at all to do something",
+        "example": "The Chief Knight was no less taken with the novel weapon; once he had picked it up, he was loath to put it down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sacrilege"
+    ],
+    "phonetic": "/ˈsækrɪlɪdʒ/",
+    "english_synonyms": [
+      "blasphemy",
+      "desecration"
+    ],
+    "english_explanations": [
+      "the sin of treating sacred things with disrespect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "亵渎神圣；渎圣",
+        "english": "the sin of treating sacred things with disrespect",
+        "example": "A single glance was sacrilege."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sacri",
+        "meaning": "神圣"
+      },
+      {
+        "root": "lege",
+        "meaning": "拿取"
+      }
+    ]
+  },
+  {
+    "word": [
+      "chastise"
+    ],
+    "phonetic": "/tʃæˈstaɪz/",
+    "english_synonyms": [
+      "reprimand",
+      "punish"
+    ],
+    "english_explanations": [
+      "to punish or scold someone severely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惩戒；严惩",
+        "english": "to punish or scold someone severely",
+        "example": "Yet the might of heaven was not man's to measure; it was the will of Mother Earth or the sea god, the iron whip with which the gods chastised every living thing."
+      }
+    ],
+    "roots": [
+      {
+        "root": "chast",
+        "meaning": "惩戒"
+      },
+      {
+        "root": "ise",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "halberd"
+    ],
+    "phonetic": "/ˈhælbəd/",
+    "english_synonyms": [
+      "polearm"
+    ],
+    "english_explanations": [
+      "a long pole weapon combining an axe head and a spear point"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "戟",
+        "english": "a long pole weapon combining an axe head and a spear point",
+        "example": "Against men sheathed in such iron, the wise choices were a heavy crossbow, a war hammer, or a halberd."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sheathe"
+    ],
+    "phonetic": "/ʃiːð/",
+    "english_synonyms": [
+      "encase",
+      "cover"
+    ],
+    "english_explanations": [
+      "to enclose or cover closely, as in a case"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "包裹；覆盖（如入鞘）",
+        "english": "to enclose or cover closely, as in a case",
+        "example": "Against men sheathed in such iron, the wise choices were a heavy crossbow, a war hammer, or a halberd."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mainlander"
+    ],
+    "phonetic": "/ˈmeɪnlændə/",
+    "english_synonyms": [
+      "person from the mainland"
+    ],
+    "english_explanations": [
+      "a person who comes from the mainland"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "内地人；大陆人",
+        "english": "a person who comes from the mainland",
+        "example": "He had fled to Graycastle's Southern Region, where his half Sandfolk, half mainlander blood earned him every kind of scorn."
+      }
+    ],
+    "roots": [
+      {
+        "root": "main",
+        "meaning": "主要"
+      },
+      {
+        "root": "land",
+        "meaning": "陆地"
+      },
+      {
+        "root": "er",
+        "meaning": "…的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "might"
+    ],
+    "phonetic": "/maɪt/",
+    "english_synonyms": [
+      "strength",
+      "power"
+    ],
+    "english_explanations": [
+      "great strength or force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "威力；力量",
+        "english": "great strength or force",
+        "example": "Yet the might of heaven was not man's to measure; it was the will of Mother Earth or the sea god, the iron whip with which the gods chastised every living thing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "authority"
+    ],
+    "phonetic": "/ɔːˈθɒrəti/",
+    "english_synonyms": [
+      "power",
+      "command"
+    ],
+    "english_explanations": [
+      "the right or power to give orders and make decisions"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "权力；权威",
+        "english": "the right or power to give orders and make decisions",
+        "example": "Yet the prince, by his own power alone, had stolen the authority of the Three Gods and gained strength like heaven's punishment — though still far short of the true thunderbolts of heaven, it was no longer a realm human hands could reach."
+      }
+    ],
+    "roots": [
+      {
+        "root": "author",
+        "meaning": "创始者；权威者"
+      },
+      {
+        "root": "ity",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "witness"
+    ],
+    "phonetic": "/ˈwɪtnəs/",
+    "english_synonyms": [
+      "observe",
+      "see"
+    ],
+    "english_explanations": [
+      "to see an event happen with one's own eyes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "亲眼目睹；见证",
+        "english": "to see an event happen with one's own eyes",
+        "example": "The prince knew he carried half foreign blood, and had still let him witness the fire of divine punishment with his own eyes, and now meant to put him in charge of forming the hunter squad."
+      }
+    ],
+    "roots": [
+      {
+        "root": "wit",
+        "meaning": "知道；见识"
+      },
+      {
+        "root": "ness",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "squad"
+    ],
+    "phonetic": "/skwɒd/",
+    "english_synonyms": [
+      "unit",
+      "team"
+    ],
+    "english_explanations": [
+      "a small organized group of soldiers or workers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "小队；班",
+        "english": "a small organized group of soldiers or workers",
+        "example": "The prince knew he carried half foreign blood, and had still let him witness the fire of divine punishment with his own eyes, and now meant to put him in charge of forming the hunter squad."
+      }
+    ]
+  },
+  {
+    "word": [
+      "novel"
+    ],
+    "phonetic": "/ˈnɒvl/",
+    "english_synonyms": [
+      "new",
+      "original"
+    ],
+    "english_explanations": [
+      "new and different from anything done before"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "新颖的；新奇的",
+        "english": "new and different from anything done before",
+        "example": "The Chief Knight was no less taken with the novel weapon; once he had picked it up, he was loath to put it down."
+      }
+    ],
+    "roots": [
+      {
+        "root": "nov",
+        "meaning": "新"
+      },
+      {
+        "root": "el",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "output"
+    ],
+    "phonetic": "/ˈaʊtpʊt/",
+    "english_synonyms": [
+      "yield",
+      "production"
+    ],
+    "english_explanations": [
+      "the amount of something produced in a given time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "产量；输出",
+        "english": "the amount of something produced in a given time",
+        "example": "\"Your Highness, the output of this thing...\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "out",
+        "meaning": "出"
+      },
+      {
+        "root": "put",
+        "meaning": "放置；产出"
+      }
+    ]
+  },
+  {
+    "word": [
+      "prime"
+    ],
+    "phonetic": "/praɪm/",
+    "english_synonyms": [
+      "prepare",
+      "ready"
+    ],
+    "english_explanations": [
+      "to make a device ready to work or fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "装填引药；使备好",
+        "english": "to make a device ready to work or fire",
+        "example": "Pour the gunpowder, the black powder that calls down heaven's punishing fire, into the barrel; seat a lead ball and ram it home; prime the flash pan at the back; aim at the target; pull the trigger."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wage"
+    ],
+    "phonetic": "/weɪdʒ/",
+    "english_synonyms": [
+      "pay",
+      "salary"
+    ],
+    "english_explanations": [
+      "money paid for regular work, usually by the week"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "工资；工钱",
+        "english": "money paid for regular work, usually by the week",
+        "example": "\"The current arrangement is for your safety. When the Months of Demons end, you can move back. Also, the first month's wages have already been paid into your families' hands, and at week's end you may see them once, under escort of the guards, of course.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "present"
+    ],
+    "phonetic": "/ˈprez(ə)nt/",
+    "english_synonyms": [
+      "attending",
+      "on the spot"
+    ],
+    "english_explanations": [
+      "physically in the place being talked about"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "在场的；出席的",
+        "english": "physically in the place being talked about",
+        "example": "The crash of the first shot made everyone present jump, Iron Axe included, but soon nothing was left on their faces but astonishment."
+      }
+    ]
+  },
+  {
+    "word": [
+      "live"
+    ],
+    "phonetic": "/laɪv/",
+    "english_synonyms": [
+      "real",
+      "actual"
+    ],
+    "english_explanations": [
+      "fired with real ammunition, not for practice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "实弹的；真枪实弹的",
+        "english": "fired with real ammunition, not for practice",
+        "example": "After several dry runs, Roland had the two fire live shots to see the effect."
+      }
+    ]
+  },
+  {
+    "word": [
+      "quarters"
+    ],
+    "phonetic": "/ˈkwɔːtəz/",
+    "english_synonyms": [
+      "lodgings",
+      "rooms"
+    ],
+    "english_explanations": [
+      "rooms provided for people to stay or work in"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "住处；营房",
+        "english": "rooms provided for people to stay or work in",
+        "example": "In truth the new quarters were far better than their old houses, Iron Axe thought."
+      }
+    ]
+  },
+  {
+    "word": [
+      "watch"
+    ],
+    "phonetic": "/wɒtʃ/",
+    "english_synonyms": [
+      "surveillance",
+      "guard duty"
+    ],
+    "english_explanations": [
+      "the act of guarding and observing a person or place",
+      "a fixed period of duty, especially a guard's turn at night"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "监视；看守",
+        "english": "the act of guarding and observing a person or place",
+        "example": "The Age of Firearms Iron Axe knew he had been placed under watch."
+      },
+      {
+        "pos": "n.",
+        "meaning": "值更时段；一班岗",
+        "english": "a fixed period of duty, especially a guard's turn at night",
+        "example": "A weapon mastered within half a watch: only the hand crossbow compared."
+      }
+    ]
+  },
+  {
+    "word": [
+      "His Highness"
+    ],
+    "english_synonyms": [
+      "royal form of address",
+      "term for a prince"
+    ],
+    "english_explanations": [
+      "a respectful way of speaking about a prince"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（对亲王、王子的尊称）",
+        "english": "a respectful way of speaking about a prince",
+        "example": "He paid it no mind; if anything, he thought His Highness careless for posting only two personal guards as wardens."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [
+      "formal address to royalty",
+      "respectful royal greeting"
+    ],
+    "english_explanations": [
+      "a respectful way of speaking directly to a prince"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（当面尊称亲王、王子）",
+        "english": "a respectful way of speaking directly to a prince",
+        "example": "\"Thank you for your concern, Your Highness.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "Chief Knight"
+    ],
+    "english_synonyms": [
+      "captain of the guard",
+      "senior cavalry officer"
+    ],
+    "english_explanations": [
+      "the senior officer commanding a ruler's mounted guard"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "首席骑士；骑士长",
+        "english": "the senior officer commanding a ruler's mounted guard",
+        "example": "Iron Axe heard the voice and looked out to find the Fourth Prince's Chief Knight, Carter Lannis."
+      }
+    ]
+  },
+  {
+    "word": [
+      "at attention"
+    ],
+    "english_synonyms": [
+      "formal military stance",
+      "standing rigidly to order"
+    ],
+    "english_explanations": [
+      "standing straight with feet together in a formal military pose"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "立正；立正姿势",
+        "english": "standing straight with feet together in a formal military pose",
+        "example": "He sorted his dress at once and hurried downstairs, drawing up before Carter at attention."
+      }
+    ]
+  },
+  {
+    "word": [
+      "squared away"
+    ],
+    "english_synonyms": [
+      "orderly",
+      "shipshape"
+    ],
+    "english_explanations": [
+      "tidy, orderly and fully prepared"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "整顿好；井然有序",
+        "english": "tidy, orderly and fully prepared",
+        "example": "He had trained with the militia too, and knew His Highness liked his troops disciplined and squared away."
+      }
+    ]
+  },
+  {
+    "word": [
+      "on hand"
+    ],
+    "english_synonyms": [
+      "available",
+      "present"
+    ],
+    "english_explanations": [
+      "nearby and ready to be used or to help"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "在场；在手边",
+        "english": "nearby and ready to be used or to help",
+        "example": "Besides Roland, four knights were on hand, all Carter's men."
+      }
+    ]
+  },
+  {
+    "word": [
+      "one after another"
+    ],
+    "english_synonyms": [
+      "in succession",
+      "in turn"
+    ],
+    "english_explanations": [
+      "each person or thing follows the previous one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一个接一个地；接连地",
+        "english": "each person or thing follows the previous one",
+        "example": "The group bowed, one after another assuring him the new lodgings were very comfortable."
+      }
+    ]
+  },
+  {
+    "word": [
+      "inside and out"
+    ],
+    "english_synonyms": [
+      "thoroughly",
+      "completely"
+    ],
+    "english_explanations": [
+      "completely; knowing every part of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "里里外外；彻底地",
+        "english": "completely; knowing every part of something",
+        "example": "\"Now I will show you how to use it.\" * * * Iron Axe needed only half a watch to learn the new weapon inside and out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "for all that"
+    ],
+    "english_synonyms": [
+      "despite everything",
+      "even so"
+    ],
+    "english_explanations": [
+      "in spite of what has just been said"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "尽管如此；虽然如此",
+        "english": "in spite of what has just been said",
+        "example": "For all that he believed he had a natural gift for killing, at home with sword, saber, hammer, axe, and spear alike, those were skills won through years of training and real combat."
+      }
+    ]
+  },
+  {
+    "word": [
+      "like for like"
+    ],
+    "english_synonyms": [
+      "on equal terms",
+      "comparably"
+    ],
+    "english_explanations": [
+      "under equal conditions, with both sides measured the same way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "在同等条件下；对等比较",
+        "english": "under equal conditions, with both sides measured the same way",
+        "example": "Compared like for like, a musket just as easy to handle beat the hand crossbow on power alone."
+      }
+    ]
+  },
+  {
+    "word": [
+      "at close range"
+    ],
+    "english_synonyms": [
+      "point-blank",
+      "from nearby"
+    ],
+    "english_explanations": [
+      "from a short distance away"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "在近距离",
+        "english": "from a short distance away",
+        "example": "It was plainly no shoddy work from some village workshop: the marks of hammer and anvil at the collar proved it standard-issue armor of the Graycastle Blacksmith Guild, half a finger thick at its foremost edge, enough to turn a hand crossbow's direct shot at close range."
+      }
+    ]
+  },
+  {
+    "word": [
+      "taken with"
+    ],
+    "english_synonyms": [
+      "captivated by",
+      "charmed by"
+    ],
+    "english_explanations": [
+      "filled with liking or attraction for something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "被…迷住；对…着迷",
+        "english": "filled with liking or attraction for something",
+        "example": "The Chief Knight was no less taken with the novel weapon; once he had picked it up, he was loath to put it down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "live out"
+    ],
+    "english_synonyms": [
+      "spend",
+      "pass"
+    ],
+    "english_explanations": [
+      "to spend a period of one's life in a stated way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "度过（余生）；活过（某段时光）",
+        "english": "to spend a period of one's life in a stated way",
+        "example": "At last, his heart gone cold, he had come to Border Town meaning to live out his days by hunting."
+      }
+    ]
+  },
+  {
+    "word": [
+      "form ranks"
+    ],
+    "english_synonyms": [
+      "line up in order",
+      "fall in"
+    ],
+    "english_explanations": [
+      "to arrange soldiers into ordered lines"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "列队；整队",
+        "english": "to arrange soldiers into ordered lines",
+        "example": "The other hunters were far slower; it took the six of them half a quarter of an hour to form ranks."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flash pan"
+    ],
+    "english_synonyms": [
+      "priming dish"
+    ],
+    "english_explanations": [
+      "the small priming dish of an early gun, holding powder that carries the spark to the charge"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "引药盘；火药池",
+        "english": "the small priming dish of an early gun, holding powder that carries the spark to the charge",
+        "example": "Pour the gunpowder, the black powder that calls down heaven's punishing fire, into the barrel; seat a lead ball and ram it home; prime the flash pan at the back; aim at the target; pull the trigger."
+      }
+    ]
+  }
+]

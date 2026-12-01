@@ -1,0 +1,3336 @@
+[
+  {
+    "word": [
+      "refuse"
+    ],
+    "english_synonyms": [
+      "decline",
+      "reject"
+    ],
+    "english_explanations": [
+      "to say that you will not do or accept something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拒绝；不肯",
+        "english": "to say that you will not do or accept something",
+        "example": "He closed his eyes and drifted back to his childhood: leading his second brother and third sister through hide-and-seek in the royal garden, and when his third sister fell, the two of them refusing to let it go until each had taken a tumble of his own to keep her company."
+      }
+    ],
+    "phonetic": "/rɪˈfjuːz/",
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "回；相反"
+      },
+      {
+        "root": "fuse",
+        "meaning": "流；倒（拉丁 fundere）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fraud"
+    ],
+    "english_synonyms": [
+      "cheat",
+      "impostor",
+      "swindler"
+    ],
+    "english_explanations": [
+      "a person who pretends to be what they are not, in order to deceive others"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骗子；欺诈",
+        "english": "a person who pretends to be what they are not, in order to deceive others",
+        "example": "Yet however much he loathed these holy frauds, one thing Gorlon had to admit: if they were not helped to hold Hermes, every nation on the continent would face catastrophe."
+      }
+    ],
+    "phonetic": "/frɔːd/"
+  },
+  {
+    "word": [
+      "ought"
+    ],
+    "english_synonyms": [
+      "should"
+    ],
+    "english_explanations": [
+      "used to say that something is right or expected"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "应该；应当",
+        "english": "used to say that something is right or expected",
+        "example": "\"If it were summer, you really ought to come and see it with me. Their New Holy City is grander than anything in Graycastle. Remember the playhouse in the King's City? You and I went there to watch The Prince's Revenge, and you marveled at how cleverly the playhouse was shaped, and how spacious it was inside.\""
+      }
+    ],
+    "phonetic": "/ɔːt/"
+  },
+  {
+    "word": [
+      "stretch"
+    ],
+    "english_synonyms": [
+      "extend",
+      "reach out"
+    ],
+    "english_explanations": [
+      "to spread out or reach from one point to another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "伸展；延伸",
+        "english": "to spread out or reach from one point to another",
+        "example": "Eight things like the bones of some giant beast stretch out from the outer walls, and between the curved bones run many branches and hemp ropes, suspending the whole roof in midair like hanging booms."
+      }
+    ],
+    "phonetic": "/stretʃ/"
+  },
+  {
+    "word": [
+      "dozen"
+    ],
+    "english_synonyms": [
+      "twelve",
+      "lots of"
+    ],
+    "english_explanations": [
+      "a set of twelve; a large number of things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一打；几十",
+        "english": "a set of twelve; a large number of things",
+        "example": "Its top was flat and broad, wide enough for dozens to walk abreast; before it rose cliffs of glacier, and behind it lay flat highland."
+      }
+    ],
+    "phonetic": "/ˈdʌzn/"
+  },
+  {
+    "word": [
+      "swing"
+    ],
+    "english_synonyms": [
+      "wave",
+      "brandish"
+    ],
+    "english_explanations": [
+      "to move something repeatedly from side to side while holding it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "挥动；挥舞",
+        "english": "to move something repeatedly from side to side while holding it",
+        "example": "Strange, really: he could swing a fifteen-pound two-handed sword all day, yet a few lines of writing had tired him out."
+      }
+    ],
+    "phonetic": "/swɪŋ/"
+  },
+  {
+    "word": [
+      "arena"
+    ],
+    "english_synonyms": [
+      "stadium",
+      "amphitheatre"
+    ],
+    "english_explanations": [
+      "a large circular building or ground for public shows and sports"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "竞技场；圆形剧场",
+        "english": "a large circular building or ground for public shows and sports",
+        "example": "\"But if you saw the New Holy City's arena, you would find the playhouses of Graycastle count for nothing."
+      }
+    ],
+    "phonetic": "/əˈriːnə/"
+  },
+  {
+    "word": [
+      "boom"
+    ],
+    "english_synonyms": [
+      "spar",
+      "beam",
+      "pole"
+    ],
+    "english_explanations": [
+      "a long pole that hangs something or holds it out"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "吊杆；悬杆",
+        "english": "a long pole that hangs something or holds it out",
+        "example": "Eight things like the bones of some giant beast stretch out from the outer walls, and between the curved bones run many branches and hemp ropes, suspending the whole roof in midair like hanging booms."
+      }
+    ],
+    "phonetic": "/buːm/"
+  },
+  {
+    "word": [
+      "frozen"
+    ],
+    "english_synonyms": [
+      "freezing",
+      "icy",
+      "numbed"
+    ],
+    "english_explanations": [
+      "very cold and stiff with cold"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "冻僵的；冰封的",
+        "english": "very cold and stiff with cold",
+        "example": "Yet he felt cold all over, his toes above all, frozen nearly past feeling."
+      }
+    ],
+    "phonetic": "/ˈfrəʊzn/"
+  },
+  {
+    "word": [
+      "summit"
+    ],
+    "english_synonyms": [
+      "peak",
+      "crest"
+    ],
+    "english_explanations": [
+      "the highest point of a mountain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "顶点；山顶",
+        "english": "the highest point of a mountain",
+        "example": "Now they have not only carved out a road that carries carts to the summit, they have raised an entire fortress city on top of it.\""
+      }
+    ],
+    "phonetic": "/ˈsʌmɪt/"
+  },
+  {
+    "word": [
+      "seal"
+    ],
+    "english_synonyms": [
+      "close up",
+      "fasten"
+    ],
+    "english_explanations": [
+      "to close something completely so that nothing can get in or out"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "封上；密封",
+        "english": "to close something completely so that nothing can get in or out",
+        "example": "He folded the letter with care, slid it into its envelope, and sealed it with wax."
+      }
+    ],
+    "phonetic": "/siːl/"
+  },
+  {
+    "word": [
+      "shield"
+    ],
+    "english_synonyms": [
+      "buckler",
+      "guard"
+    ],
+    "english_explanations": [
+      "a piece of armour held in front of the body to block blows"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "盾；盾牌",
+        "english": "a piece of armour held in front of the body to block blows",
+        "example": "Four banners stood in the wind along the ramparts: the serpent scepter of Dawn, the crossed blade and shield of Wolfheart, the iceberg rose of Everwinter— and the tall tower and lance of Graycastle."
+      }
+    ],
+    "phonetic": "/ʃiːld/"
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "english_synonyms": [
+      "creature",
+      "monster"
+    ],
+    "english_explanations": [
+      "a large wild animal, especially a dangerous one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；巨兽",
+        "english": "a large wild animal, especially a dangerous one",
+        "example": "However vast a demonic beast may be, it is but a lackey of hell's demons."
+      }
+    ],
+    "phonetic": "/biːst/"
+  },
+  {
+    "word": [
+      "sole"
+    ],
+    "english_synonyms": [
+      "underside",
+      "bottom"
+    ],
+    "english_explanations": [
+      "the flat underside of a foot or a shoe"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "脚底；鞋底",
+        "english": "the flat underside of a foot or a shoe",
+        "example": "He pulled off his shoes, laid his bare soles out to roast over the flames, unrolled a sheet of paper, and went on with the unfinished letter."
+      }
+    ],
+    "phonetic": "/səʊl/"
+  },
+  {
+    "word": [
+      "revenge"
+    ],
+    "english_synonyms": [
+      "reprisal",
+      "vengeance"
+    ],
+    "english_explanations": [
+      "the act of hurting someone back for harm they did to you"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "复仇；报复",
+        "english": "the act of hurting someone back for harm they did to you",
+        "example": "\"If it were summer, you really ought to come and see it with me. Their New Holy City is grander than anything in Graycastle. Remember the playhouse in the King's City? You and I went there to watch The Prince's Revenge, and you marveled at how cleverly the playhouse was shaped, and how spacious it was inside.\""
+      }
+    ],
+    "phonetic": "/rɪˈvendʒ/",
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "回；反"
+      },
+      {
+        "root": "venge",
+        "meaning": "报仇（vengeance 的词根）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "judgment"
+    ],
+    "english_synonyms": [
+      "verdict",
+      "ruling"
+    ],
+    "english_explanations": [
+      "an official decision made by a court or a judge"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "判决；审判",
+        "english": "an official decision made by a court or a judge",
+        "example": "Before the God's Stone of Retaliation, no evil escapes the gods' judgment; demonic beast, witch, or the demons themselves, all end the same, scattered into ash.\""
+      }
+    ],
+    "phonetic": "/ˈdʒʌdʒmənt/",
+    "roots": [
+      {
+        "root": "judg",
+        "meaning": "判断；审判（judge 的词干，去 e 接 -ment）"
+      },
+      {
+        "root": "ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "slip"
+    ],
+    "english_synonyms": [
+      "sneak",
+      "steal away"
+    ],
+    "english_explanations": [
+      "to move somewhere quickly and quietly, so as not to be noticed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "溜走；悄悄移动",
+        "english": "to move somewhere quickly and quietly, so as not to be noticed",
+        "example": "\"After today's battle I will slip back to the King's City with my loyal fighting men."
+      }
+    ],
+    "phonetic": "/slɪp/"
+  },
+  {
+    "word": [
+      "pit"
+    ],
+    "english_synonyms": [
+      "hole",
+      "hollow"
+    ],
+    "english_explanations": [
+      "a large hole dug in the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "坑；坑洞",
+        "english": "a large hole dug in the ground",
+        "example": "Only after dragging the table over beside the fire pit did Gorlon feel halfway comfortable."
+      }
+    ],
+    "phonetic": "/pɪt/"
+  },
+  {
+    "word": [
+      "outer"
+    ],
+    "english_synonyms": [
+      "external",
+      "outside"
+    ],
+    "english_explanations": [
+      "on the outside or farther from the middle"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "外面的；外侧的",
+        "english": "on the outside or farther from the middle",
+        "example": "Eight things like the bones of some giant beast stretch out from the outer walls, and between the curved bones run many branches and hemp ropes, suspending the whole roof in midair like hanging booms."
+      }
+    ],
+    "phonetic": "/ˈaʊtə/",
+    "roots": [
+      {
+        "root": "out",
+        "meaning": "外"
+      },
+      {
+        "root": "er",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "shelter"
+    ],
+    "english_synonyms": [
+      "refuge",
+      "sanctuary"
+    ],
+    "english_explanations": [
+      "a place that protects you from danger, weather, or attack"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "躲避处；庇护",
+        "english": "a place that protects you from danger, weather, or attack",
+        "example": "That is no fault of his; even I would do nothing in such a place but shelter."
+      }
+    ],
+    "phonetic": "/ˈʃeltə/"
+  },
+  {
+    "word": [
+      "expense"
+    ],
+    "english_synonyms": [
+      "cost",
+      "outlay"
+    ],
+    "english_explanations": [
+      "money paid out; loss or cost borne by someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "费用；代价",
+        "english": "money paid out; loss or cost borne by someone",
+        "example": "He smiled at his own expense."
+      }
+    ],
+    "phonetic": "/ɪkˈspens/",
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "向外"
+      },
+      {
+        "root": "pense",
+        "meaning": "支付（spend 的名词化）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "patch"
+    ],
+    "english_synonyms": [
+      "plot",
+      "stretch of land"
+    ],
+    "english_explanations": [
+      "a small area of land, especially a poor or unproductive one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一小块地；（贫瘠的）地方",
+        "english": "a small area of land, especially a poor or unproductive one",
+        "example": "\"Speaking of demonic beasts, it occurs to me that my fourth brother was assigned to that poor patch of Border Town."
+      }
+    ],
+    "phonetic": "/pætʃ/"
+  },
+  {
+    "word": [
+      "loyal"
+    ],
+    "english_synonyms": [
+      "faithful",
+      "devoted"
+    ],
+    "english_explanations": [
+      "always supporting and true to a person, ruler, or cause"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "忠诚的",
+        "english": "always supporting and true to a person, ruler, or cause",
+        "example": "\"After today's battle I will slip back to the King's City with my loyal fighting men."
+      }
+    ],
+    "phonetic": "/ˈlɔɪəl/"
+  },
+  {
+    "word": [
+      "distant"
+    ],
+    "english_synonyms": [
+      "faraway",
+      "remote"
+    ],
+    "english_explanations": [
+      "far away in space or time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "遥远的",
+        "english": "far away in space or time",
+        "example": "A dull echo rolled through the distant mountains, on and on without end."
+      }
+    ],
+    "phonetic": "/ˈdɪstənt/",
+    "roots": [
+      {
+        "root": "di-",
+        "meaning": "分开（= dis-）"
+      },
+      {
+        "root": "stant",
+        "meaning": "站；立（拉丁 stare）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "confusion"
+    ],
+    "english_synonyms": [
+      "bewilderment",
+      "muddle"
+    ],
+    "english_explanations": [
+      "a state of being mixed up or unable to think clearly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "困惑；混乱",
+        "english": "a state of being mixed up or unable to think clearly",
+        "example": "These confusions would find their answer soon enough: after he sat upon the throne."
+      }
+    ],
+    "phonetic": "/kənˈfjuːʒn/",
+    "roots": [
+      {
+        "root": "con-",
+        "meaning": "共同"
+      },
+      {
+        "root": "fus",
+        "meaning": "流；倾注"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "blade"
+    ],
+    "english_synonyms": [
+      "sword",
+      "cutting edge"
+    ],
+    "english_explanations": [
+      "the flat cutting part of a sword or knife"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刀刃；剑身",
+        "english": "the flat cutting part of a sword or knife",
+        "example": "Four banners stood in the wind along the ramparts: the serpent scepter of Dawn, the crossed blade and shield of Wolfheart, the iceberg rose of Everwinter— and the tall tower and lance of Graycastle."
+      }
+    ],
+    "phonetic": "/bleɪd/"
+  },
+  {
+    "word": [
+      "bare"
+    ],
+    "english_synonyms": [
+      "exposed",
+      "uncovered"
+    ],
+    "english_explanations": [
+      "not covered by anything"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "赤裸的；光露的",
+        "english": "not covered by anything",
+        "example": "He pulled off his shoes, laid his bare soles out to roast over the flames, unrolled a sheet of paper, and went on with the unfinished letter."
+      }
+    ],
+    "phonetic": "/beə/"
+  },
+  {
+    "word": [
+      "piss"
+    ],
+    "english_synonyms": [
+      "urinate",
+      "pee"
+    ],
+    "english_explanations": [
+      "to pass urine from the body (a vulgar word)"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "撒尿（粗俗用语）",
+        "english": "to pass urine from the body (a vulgar word)",
+        "example": "\"Damn this place. It's cold enough to freeze a man's piss.\""
+      }
+    ],
+    "phonetic": "/pɪs/"
+  },
+  {
+    "word": [
+      "unfair"
+    ],
+    "english_synonyms": [
+      "unjust",
+      "biased"
+    ],
+    "english_explanations": [
+      "not fair or based on what is right"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不公平的",
+        "english": "not fair or based on what is right",
+        "example": "And from this you can see how unfair our father is: because my second brother showed himself unusually clever from childhood, the succession is his?"
+      }
+    ],
+    "phonetic": "/ˌʌnˈfeə/",
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不"
+      },
+      {
+        "root": "fair",
+        "meaning": "公平的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "marvel"
+    ],
+    "english_synonyms": [
+      "wonder",
+      "be amazed"
+    ],
+    "english_explanations": [
+      "to feel great surprise or admiration at something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惊叹；感到惊奇",
+        "english": "to feel great surprise or admiration at something",
+        "example": "\"If it were summer, you really ought to come and see it with me. Their New Holy City is grander than anything in Graycastle. Remember the playhouse in the King's City? You and I went there to watch The Prince's Revenge, and you marveled at how cleverly the playhouse was shaped, and how spacious it was inside.\""
+      }
+    ],
+    "phonetic": "/ˈmɑːvl/"
+  },
+  {
+    "word": [
+      "creature"
+    ],
+    "english_synonyms": [
+      "being",
+      "monster"
+    ],
+    "english_explanations": [
+      "any living being, especially one of a particular kind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "生物；动物",
+        "english": "any living being, especially one of a particular kind",
+        "example": "\"As for those bones: if they were taken from a demonic beast, I would wager the creature stood over a hundred feet tall."
+      }
+    ],
+    "phonetic": "/ˈkriːtʃə/",
+    "roots": [
+      {
+        "root": "creat",
+        "meaning": "创造（create 的词干）"
+      },
+      {
+        "root": "ure",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ash"
+    ],
+    "english_synonyms": [
+      "cinders",
+      "burnt remains"
+    ],
+    "english_explanations": [
+      "the grey powder that remains after something burns"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "灰烬",
+        "english": "the grey powder that remains after something burns",
+        "example": "Before the God's Stone of Retaliation, no evil escapes the gods' judgment; demonic beast, witch, or the demons themselves, all end the same, scattered into ash.\""
+      }
+    ],
+    "phonetic": "/æʃ/"
+  },
+  {
+    "word": [
+      "warrior"
+    ],
+    "english_synonyms": [
+      "fighter",
+      "soldier"
+    ],
+    "english_explanations": [
+      "a person experienced in fighting, especially in past times"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "武士；勇士",
+        "english": "a person experienced in fighting, especially in past times",
+        "example": "Coldwind Ridge is far poorer than Golden Grain City, but it lacks nothing in brave warriors."
+      }
+    ],
+    "phonetic": "/ˈwɒriə/"
+  },
+  {
+    "word": [
+      "stake"
+    ],
+    "english_synonyms": [
+      "risk",
+      "bet"
+    ],
+    "english_explanations": [
+      "to risk money, life, or everything on the result of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "押上；拿…冒险",
+        "english": "to risk money, life, or everything on the result of something",
+        "example": "That was why the Church had staked everything to build the New Holy City on the mountaintop."
+      }
+    ],
+    "phonetic": "/steɪk/"
+  },
+  {
+    "word": [
+      "horn"
+    ],
+    "english_synonyms": [
+      "bugle",
+      "trumpet"
+    ],
+    "english_explanations": [
+      "a curved metal instrument that makes a loud sound, used for signals"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "号角",
+        "english": "a curved metal instrument that makes a loud sound, used for signals",
+        "example": "Just then, the muffled sound of horns rose outside the tent."
+      }
+    ],
+    "phonetic": "/hɔːn/"
+  },
+  {
+    "word": [
+      "curved"
+    ],
+    "english_synonyms": [
+      "bent",
+      "arched"
+    ],
+    "english_explanations": [
+      "bent into a smooth rounded shape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "弯曲的",
+        "english": "bent into a smooth rounded shape",
+        "example": "Eight things like the bones of some giant beast stretch out from the outer walls, and between the curved bones run many branches and hemp ropes, suspending the whole roof in midair like hanging booms."
+      }
+    ],
+    "phonetic": "/kɜːvd/",
+    "roots": [
+      {
+        "root": "curv",
+        "meaning": "弯（拉丁 curvus）"
+      },
+      {
+        "root": "ed",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "banner"
+    ],
+    "english_synonyms": [
+      "flag",
+      "standard"
+    ],
+    "english_explanations": [
+      "a long piece of cloth bearing a sign or design, carried on a pole"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "旗帜；军旗",
+        "english": "a long piece of cloth bearing a sign or design, carried on a pole",
+        "example": "Running soldiers and banners merged into rushing currents, converging on the assigned battlefield."
+      }
+    ],
+    "phonetic": "/ˈbænə/"
+  },
+  {
+    "word": [
+      "rap"
+    ],
+    "english_synonyms": [
+      "knock",
+      "tap"
+    ],
+    "english_explanations": [
+      "to hit something quickly and sharply, making a knocking sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "敲；急敲",
+        "english": "to hit something quickly and sharply, making a knocking sound",
+        "example": "After checking it several times over, he rapped on the table, and a personal guard soon stepped into the tent."
+      }
+    ],
+    "phonetic": "/ræp/"
+  },
+  {
+    "word": [
+      "throne"
+    ],
+    "english_synonyms": [
+      "crown",
+      "royal seat"
+    ],
+    "english_explanations": [
+      "the seat of a king or queen; royal power itself"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "王位；王权",
+        "english": "the seat of a king or queen; royal power itself",
+        "example": "\"My dear, Scholar Ang is right: if I sit and do nothing, the throne will never be mine."
+      }
+    ],
+    "phonetic": "/θrəʊn/"
+  },
+  {
+    "word": [
+      "grip"
+    ],
+    "english_synonyms": [
+      "clutch",
+      "clasp"
+    ],
+    "english_explanations": [
+      "a very tight hold with the hand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "紧握；抓牢",
+        "english": "a very tight hold with the hand",
+        "example": "At the black dots appearing in the distant sky, Gorlon Wimbledon tightened his grip on his greatsword."
+      }
+    ],
+    "phonetic": "/ɡrɪp/"
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "english_synonyms": [
+      "sorceress"
+    ],
+    "english_explanations": [
+      "a woman believed to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫",
+        "english": "a woman believed to have magic powers",
+        "example": "Before the God's Stone of Retaliation, no evil escapes the gods' judgment; demonic beast, witch, or the demons themselves, all end the same, scattered into ash.\""
+      }
+    ],
+    "phonetic": "/wɪtʃ/"
+  },
+  {
+    "word": [
+      "ally"
+    ],
+    "english_synonyms": [
+      "partner",
+      "confederate"
+    ],
+    "english_explanations": [
+      "a person, group, or state that joins with another for a common purpose"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "盟友；盟国",
+        "english": "a person, group, or state that joins with another for a common purpose",
+        "example": "\"Thanks to the Covenant, the armies sent to watch the Church's every move have become their supporting allies."
+      }
+    ],
+    "phonetic": "/ˈælaɪ/"
+  },
+  {
+    "word": [
+      "cliff"
+    ],
+    "english_synonyms": [
+      "precipice",
+      "bluff"
+    ],
+    "english_explanations": [
+      "a high, very steep face of rock"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "悬崖；峭壁",
+        "english": "a high, very steep face of rock",
+        "example": "Its top was flat and broad, wide enough for dozens to walk abreast; before it rose cliffs of glacier, and behind it lay flat highland."
+      }
+    ],
+    "phonetic": "/klɪf/"
+  },
+  {
+    "word": [
+      "merchant"
+    ],
+    "english_synonyms": [
+      "trader",
+      "dealer"
+    ],
+    "english_explanations": [
+      "a person who buys and sells goods, especially in large amounts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "商人",
+        "english": "a person who buys and sells goods, especially in large amounts",
+        "example": "Dress as an ordinary traveler and ride the merchant caravans that run between the two places."
+      }
+    ],
+    "phonetic": "/ˈmɜːtʃənt/",
+    "roots": [
+      {
+        "root": "merch",
+        "meaning": "买卖；商业"
+      },
+      {
+        "root": "ant",
+        "meaning": "人；名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "flame"
+    ],
+    "english_synonyms": [
+      "fire",
+      "blaze"
+    ],
+    "english_explanations": [
+      "burning gas seen as bright light on a fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火焰",
+        "english": "burning gas seen as bright light on a fire",
+        "example": "He pulled off his shoes, laid his bare soles out to roast over the flames, unrolled a sheet of paper, and went on with the unfinished letter."
+      }
+    ],
+    "phonetic": "/fleɪm/"
+  },
+  {
+    "word": [
+      "continent"
+    ],
+    "english_synonyms": [
+      "landmass",
+      "mainland"
+    ],
+    "english_explanations": [
+      "one of the very large areas of land that make up the world's surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "大陆；洲",
+        "english": "one of the very large areas of land that make up the world's surface",
+        "example": "Yet however much he loathed these holy frauds, one thing Gorlon had to admit: if they were not helped to hold Hermes, every nation on the continent would face catastrophe."
+      }
+    ],
+    "phonetic": "/ˈkɒntɪnənt/",
+    "roots": [
+      {
+        "root": "con-",
+        "meaning": "共同"
+      },
+      {
+        "root": "tin",
+        "meaning": "持；握（= ten-）"
+      },
+      {
+        "root": "ent",
+        "meaning": "后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demon"
+    ],
+    "english_synonyms": [
+      "devil",
+      "evil spirit"
+    ],
+    "english_explanations": [
+      "an evil spirit or creature from hell"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恶魔",
+        "english": "an evil spirit or creature from hell",
+        "example": "However vast a demonic beast may be, it is but a lackey of hell's demons."
+      }
+    ],
+    "phonetic": "/ˈdiːmən/"
+  },
+  {
+    "word": [
+      "rope"
+    ],
+    "english_synonyms": [
+      "cord",
+      "line"
+    ],
+    "english_explanations": [
+      "thick strong cord made of twisted fibres"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "绳；缆",
+        "english": "thick strong cord made of twisted fibres",
+        "example": "Eight things like the bones of some giant beast stretch out from the outer walls, and between the curved bones run many branches and hemp ropes, suspending the whole roof in midair like hanging booms."
+      }
+    ],
+    "phonetic": "/rəʊp/"
+  },
+  {
+    "word": [
+      "dot"
+    ],
+    "english_synonyms": [
+      "spot",
+      "speck"
+    ],
+    "english_explanations": [
+      "a very small round mark or point"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "小圆点",
+        "english": "a very small round mark or point",
+        "example": "At the black dots appearing in the distant sky, Gorlon Wimbledon tightened his grip on his greatsword."
+      }
+    ],
+    "phonetic": "/dɒt/"
+  },
+  {
+    "word": [
+      "echo"
+    ],
+    "english_synonyms": [
+      "reverberation",
+      "repeated sound"
+    ],
+    "english_explanations": [
+      "a sound heard again when it bounces back off a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "回声；回响",
+        "english": "a sound heard again when it bounces back off a surface",
+        "example": "A dull echo rolled through the distant mountains, on and on without end."
+      }
+    ],
+    "phonetic": "/ˈekəʊ/"
+  },
+  {
+    "word": [
+      "orbit"
+    ],
+    "english_synonyms": [
+      "path",
+      "trajectory"
+    ],
+    "english_explanations": [
+      "the curved path one object follows around another in space"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "轨道",
+        "english": "the curved path one object follows around another in space",
+        "example": "He has read it in the stars. 'The Herald star is falling away from the Blazing Sun; in four months at most it will have fully fallen out of the sun's orbit.'"
+      }
+    ],
+    "phonetic": "/ˈɔːbɪt/",
+    "roots": [
+      {
+        "root": "orb",
+        "meaning": "圆；圈"
+      },
+      {
+        "root": "it",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sentiment"
+    ],
+    "english_synonyms": [
+      "tenderness",
+      "wistfulness"
+    ],
+    "english_explanations": [
+      "gentle feelings such as pity, love, or nostalgia"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "感伤；柔情",
+        "english": "gentle feelings such as pity, love, or nostalgia",
+        "example": "Sentiment was not for him, he thought."
+      }
+    ],
+    "phonetic": "/ˈsentɪmənt/",
+    "roots": [
+      {
+        "root": "senti",
+        "meaning": "感觉（拉丁 sentire）"
+      },
+      {
+        "root": "ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "timber"
+    ],
+    "english_synonyms": [
+      "wood",
+      "lumber"
+    ],
+    "english_explanations": [
+      "wood cut and prepared for building"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "木材；木料",
+        "english": "wood cut and prepared for building",
+        "example": "To haul so much stone and timber from the foot of the mountain to its peak and raise a city on Hermes in barely twenty years: the strength the Church had displayed was staggering."
+      }
+    ],
+    "phonetic": "/ˈtɪmbə/"
+  },
+  {
+    "word": [
+      "pause"
+    ],
+    "english_synonyms": [
+      "break",
+      "interval"
+    ],
+    "english_explanations": [
+      "a short time when something stops before continuing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "停顿；暂停",
+        "english": "a short time when something stops before continuing",
+        "example": "After a pause, he decided to write on."
+      }
+    ],
+    "phonetic": "/pɔːz/"
+  },
+  {
+    "word": [
+      "arrange"
+    ],
+    "english_synonyms": [
+      "organize",
+      "set up"
+    ],
+    "english_explanations": [
+      "to plan or prepare the details of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "安排；筹备",
+        "english": "to plan or prepare the details of something",
+        "example": "\"Scholar Ang has arranged everything for me. Livia, my love, wait for me a while longer. The day I become king is the day I take you as my queen. And if I fail... then do not return to the King's City. Live on in Coldwind Ridge, and live well.\""
+      }
+    ],
+    "phonetic": "/əˈreɪndʒ/",
+    "roots": [
+      {
+        "root": "ar-",
+        "meaning": "使（= ad-）"
+      },
+      {
+        "root": "range",
+        "meaning": "排列；行列"
+      }
+    ]
+  },
+  {
+    "word": [
+      "succession"
+    ],
+    "english_synonyms": [
+      "inheritance",
+      "right to succeed"
+    ],
+    "english_explanations": [
+      "the right or order in which a person takes over a rank or title from another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "继承（权）；接连",
+        "english": "the right or order in which a person takes over a rank or title from another",
+        "example": "And from this you can see how unfair our father is: because my second brother showed himself unusually clever from childhood, the succession is his?"
+      }
+    ],
+    "phonetic": "/səkˈseʃn/",
+    "roots": [
+      {
+        "root": "suc-",
+        "meaning": "在后（= sub-）"
+      },
+      {
+        "root": "cess",
+        "meaning": "走；行"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "scatter"
+    ],
+    "english_synonyms": [
+      "sprinkle",
+      "strew"
+    ],
+    "english_explanations": [
+      "to throw or spread things in different directions"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "撒；使散开",
+        "english": "to throw or spread things in different directions",
+        "example": "Scatter a few coins and promises, and they will pounce on my target like hungry wolves."
+      }
+    ],
+    "phonetic": "/ˈskætə/"
+  },
+  {
+    "word": [
+      "sweep"
+    ],
+    "english_synonyms": [
+      "brush off",
+      "clear away"
+    ],
+    "english_explanations": [
+      "to clear or remove with a quick arm movement, like a broom"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "扫除；拂去",
+        "english": "to clear or remove with a quick arm movement, like a broom",
+        "example": "Gorlon shook his head and swept the tangled thoughts away."
+      }
+    ],
+    "phonetic": "/swiːp/"
+  },
+  {
+    "word": [
+      "scholar"
+    ],
+    "english_synonyms": [
+      "academic",
+      "learned person"
+    ],
+    "english_explanations": [
+      "a person with deep knowledge of a subject, especially one who studies it seriously"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "学者",
+        "english": "a person with deep knowledge of a subject, especially one who studies it seriously",
+        "example": "\"My dear, Scholar Ang is right: if I sit and do nothing, the throne will never be mine."
+      }
+    ],
+    "phonetic": "/ˈskɒlə/",
+    "roots": [
+      {
+        "root": "schol",
+        "meaning": "学校；学派（希腊 scholē）"
+      },
+      {
+        "root": "ar",
+        "meaning": "人；名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "leap"
+    ],
+    "english_synonyms": [
+      "jump",
+      "spring"
+    ],
+    "english_explanations": [
+      "to jump high or a long way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "跳；跃",
+        "english": "to jump high or a long way",
+        "example": "He leapt off the table and thrust his feet into his shoes."
+      }
+    ],
+    "phonetic": "/liːp/"
+  },
+  {
+    "word": [
+      "dull"
+    ],
+    "english_synonyms": [
+      "muffled",
+      "deadened"
+    ],
+    "english_explanations": [
+      "not sharp, bright, or clear; low and unexciting"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "低沉的；沉闷的",
+        "english": "not sharp, bright, or clear; low and unexciting",
+        "example": "A dull echo rolled through the distant mountains, on and on without end."
+      }
+    ],
+    "phonetic": "/dʌl/"
+  },
+  {
+    "word": [
+      "lance"
+    ],
+    "english_synonyms": [
+      "spear",
+      "pike"
+    ],
+    "english_explanations": [
+      "a long weapon with a pointed end, once carried by riders on horseback"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "长矛；骑枪",
+        "english": "a long weapon with a pointed end, once carried by riders on horseback",
+        "example": "Four banners stood in the wind along the ramparts: the serpent scepter of Dawn, the crossed blade and shield of Wolfheart, the iceberg rose of Everwinter— and the tall tower and lance of Graycastle."
+      }
+    ],
+    "phonetic": "/lɑːns/"
+  },
+  {
+    "word": [
+      "battlefield"
+    ],
+    "english_synonyms": [
+      "combat zone",
+      "front line"
+    ],
+    "english_explanations": [
+      "the place where a battle is fought"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "战场",
+        "english": "the place where a battle is fought",
+        "example": "Running soldiers and banners merged into rushing currents, converging on the assigned battlefield."
+      }
+    ],
+    "phonetic": "/ˈbætlfiːld/",
+    "roots": [
+      {
+        "root": "battle",
+        "meaning": "战斗"
+      },
+      {
+        "root": "field",
+        "meaning": "场地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "wax"
+    ],
+    "english_synonyms": [
+      "bee product",
+      "paraffin"
+    ],
+    "english_explanations": [
+      "a soft solid substance that melts easily, used for candles and closures"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "蜡",
+        "english": "a soft solid substance that melts easily, used for candles and closures",
+        "example": "He folded the letter with care, slid it into its envelope, and sealed it with wax."
+      }
+    ],
+    "phonetic": "/wæks/"
+  },
+  {
+    "word": [
+      "haul"
+    ],
+    "english_synonyms": [
+      "drag",
+      "tow"
+    ],
+    "english_explanations": [
+      "to pull or carry something heavy with effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拖运；搬运",
+        "english": "to pull or carry something heavy with effort",
+        "example": "To haul so much stone and timber from the foot of the mountain to its peak and raise a city on Hermes in barely twenty years: the strength the Church had displayed was staggering."
+      }
+    ],
+    "phonetic": "/hɔːl/"
+  },
+  {
+    "word": [
+      "roast"
+    ],
+    "english_synonyms": [
+      "bake",
+      "grill"
+    ],
+    "english_explanations": [
+      "to cook or warm by dry heat, as in an oven or over a fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "烘烤；烤",
+        "english": "to cook or warm by dry heat, as in an oven or over a fire",
+        "example": "He pulled off his shoes, laid his bare soles out to roast over the flames, unrolled a sheet of paper, and went on with the unfinished letter."
+      }
+    ],
+    "phonetic": "/rəʊst/"
+  },
+  {
+    "word": [
+      "irony"
+    ],
+    "english_synonyms": [
+      "sarcasm",
+      "satirical twist"
+    ],
+    "english_explanations": [
+      "a situation that is strange or amusing because it is the opposite of what is expected"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "讽刺；令人啼笑皆非之事",
+        "english": "a situation that is strange or amusing because it is the opposite of what is expected",
+        "example": "A fine irony, is it not?"
+      }
+    ],
+    "phonetic": "/ˈaɪrəni/"
+  },
+  {
+    "word": [
+      "envelope"
+    ],
+    "english_synonyms": [
+      "paper cover",
+      "wrapper"
+    ],
+    "english_explanations": [
+      "a flat paper container for a letter"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "信封",
+        "english": "a flat paper container for a letter",
+        "example": "He folded the letter with care, slid it into its envelope, and sealed it with wax."
+      }
+    ],
+    "phonetic": "/ˈenvələʊp/"
+  },
+  {
+    "word": [
+      "thrust"
+    ],
+    "english_synonyms": [
+      "shove",
+      "jab"
+    ],
+    "english_explanations": [
+      "to push something somewhere suddenly and with force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛塞；猛插",
+        "english": "to push something somewhere suddenly and with force",
+        "example": "He leapt off the table and thrust his feet into his shoes."
+      }
+    ],
+    "phonetic": "/θrʌst/"
+  },
+  {
+    "word": [
+      "spit"
+    ],
+    "english_synonyms": [
+      "expectorate",
+      "spew"
+    ],
+    "english_explanations": [
+      "to force saliva out of the mouth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吐唾沫",
+        "english": "to force saliva out of the mouth",
+        "example": "He spat, rose to his feet, gripped both sides of the table, and heaved upward, veins bulging on the backs of his hands, until the solid wood table, six feet square, rose clean off the ground."
+      }
+    ],
+    "phonetic": "/spɪt/"
+  },
+  {
+    "word": [
+      "decree"
+    ],
+    "english_synonyms": [
+      "edict",
+      "order"
+    ],
+    "english_explanations": [
+      "an official order given by a ruler or government"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "法令；敕令",
+        "english": "an official order given by a ruler or government",
+        "example": "I only want to ask Father to his face: why did he issue a decree as childish as the Throne-Contest Decree, and what made him forget that I hold the first right of succession?\""
+      }
+    ],
+    "phonetic": "/dɪˈkriː/",
+    "roots": [
+      {
+        "root": "de-",
+        "meaning": "向下；作出"
+      },
+      {
+        "root": "cree",
+        "meaning": "判定（拉丁 cernere）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "drift"
+    ],
+    "english_synonyms": [
+      "wander",
+      "float"
+    ],
+    "english_explanations": [
+      "to move slowly without a clear purpose or direction"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "飘移；（思绪）飘回",
+        "english": "to move slowly without a clear purpose or direction",
+        "example": "He closed his eyes and drifted back to his childhood: leading his second brother and third sister through hide-and-seek in the royal garden, and when his third sister fell, the two of them refusing to let it go until each had taken a tumble of his own to keep her company."
+      }
+    ],
+    "phonetic": "/drɪft/"
+  },
+  {
+    "word": [
+      "hesitate"
+    ],
+    "english_synonyms": [
+      "waver",
+      "dither"
+    ],
+    "english_explanations": [
+      "to stop and wait because you are not sure what to do"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "犹豫；迟疑",
+        "english": "to stop and wait because you are not sure what to do",
+        "example": "What came next made Gorlon hesitate."
+      }
+    ],
+    "phonetic": "/ˈhezɪteɪt/"
+  },
+  {
+    "word": [
+      "vein"
+    ],
+    "english_synonyms": [
+      "blood vessel"
+    ],
+    "english_explanations": [
+      "a tube that carries blood back to the heart"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "静脉；血管",
+        "english": "a tube that carries blood back to the heart",
+        "example": "He spat, rose to his feet, gripped both sides of the table, and heaved upward, veins bulging on the backs of his hands, until the solid wood table, six feet square, rose clean off the ground."
+      }
+    ],
+    "phonetic": "/veɪn/"
+  },
+  {
+    "word": [
+      "fortress"
+    ],
+    "english_synonyms": [
+      "citadel",
+      "stronghold"
+    ],
+    "english_explanations": [
+      "a large fortified building or town that defends a place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "要塞；堡垒",
+        "english": "a large fortified building or town that defends a place",
+        "example": "Now they have not only carved out a road that carries carts to the summit, they have raised an entire fortress city on top of it.\""
+      }
+    ],
+    "phonetic": "/ˈfɔːtrəs/",
+    "roots": [
+      {
+        "root": "fort",
+        "meaning": "坚固（拉丁 fortis）"
+      },
+      {
+        "root": "ress",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "merge"
+    ],
+    "english_synonyms": [
+      "blend",
+      "fuse"
+    ],
+    "english_explanations": [
+      "to combine or mix together so that separate things become one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "融合；汇入",
+        "english": "to combine or mix together so that separate things become one",
+        "example": "Running soldiers and banners merged into rushing currents, converging on the assigned battlefield."
+      }
+    ],
+    "phonetic": "/mɜːdʒ/"
+  },
+  {
+    "word": [
+      "descend"
+    ],
+    "english_synonyms": [
+      "come down",
+      "fall"
+    ],
+    "english_explanations": [
+      "to come down from a higher place or level"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "降临；下来",
+        "english": "to come down from a higher place or level",
+        "example": "When the Months of Demons descended, the four kingdoms bordering Hermes were bound to send armies to the Church's aid and fight alongside its Judgement Army."
+      }
+    ],
+    "phonetic": "/dɪˈsend/",
+    "roots": [
+      {
+        "root": "de-",
+        "meaning": "向下"
+      },
+      {
+        "root": "scend",
+        "meaning": "爬（拉丁 scandere）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "covenant"
+    ],
+    "english_synonyms": [
+      "pact",
+      "treaty"
+    ],
+    "english_explanations": [
+      "a formal and solemn agreement between two sides"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "盟约；契约",
+        "english": "a formal and solemn agreement between two sides",
+        "example": "\"Thanks to the Covenant, the armies sent to watch the Church's every move have become their supporting allies."
+      }
+    ],
+    "phonetic": "/ˈkʌvənənt/"
+  },
+  {
+    "word": [
+      "childish"
+    ],
+    "english_synonyms": [
+      "immature",
+      "puerile"
+    ],
+    "english_explanations": [
+      "behaving like a child, in a silly or unthinking way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "幼稚的",
+        "english": "behaving like a child, in a silly or unthinking way",
+        "example": "I only want to ask Father to his face: why did he issue a decree as childish as the Throne-Contest Decree, and what made him forget that I hold the first right of succession?\""
+      }
+    ],
+    "phonetic": "/ˈtʃaɪldɪʃ/",
+    "roots": [
+      {
+        "root": "child",
+        "meaning": "孩子"
+      },
+      {
+        "root": "ish",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "highland"
+    ],
+    "english_synonyms": [
+      "uplands",
+      "elevated ground"
+    ],
+    "english_explanations": [
+      "land that is high above the surrounding country"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "高地",
+        "english": "land that is high above the surrounding country",
+        "example": "Its top was flat and broad, wide enough for dozens to walk abreast; before it rose cliffs of glacier, and behind it lay flat highland."
+      }
+    ],
+    "phonetic": "/ˈhaɪlənd/",
+    "roots": [
+      {
+        "root": "high",
+        "meaning": "高"
+      },
+      {
+        "root": "land",
+        "meaning": "地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "blaze"
+    ],
+    "english_synonyms": [
+      "burn",
+      "flare"
+    ],
+    "english_explanations": [
+      "to burn brightly and strongly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "熊熊燃烧",
+        "english": "to burn brightly and strongly",
+        "example": "A Letter Home The firewood blazed, but Gorlon Wimbledon could feel little of its heat."
+      }
+    ],
+    "phonetic": "/bleɪz/"
+  },
+  {
+    "word": [
+      "suspend"
+    ],
+    "english_synonyms": [
+      "hang",
+      "sling"
+    ],
+    "english_explanations": [
+      "to hang something freely from above"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "悬挂",
+        "english": "to hang something freely from above",
+        "example": "Eight things like the bones of some giant beast stretch out from the outer walls, and between the curved bones run many branches and hemp ropes, suspending the whole roof in midair like hanging booms."
+      }
+    ],
+    "phonetic": "/səˈspend/",
+    "roots": [
+      {
+        "root": "sus-",
+        "meaning": "在下面（= sub-）"
+      },
+      {
+        "root": "pend",
+        "meaning": "悬挂（拉丁 pendere）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "astonishing"
+    ],
+    "english_synonyms": [
+      "amazing",
+      "astounding"
+    ],
+    "english_explanations": [
+      "so surprising that it is hard to believe"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "令人震惊的",
+        "english": "so surprising that it is hard to believe",
+        "example": "Speaking of the Church, I must admit that everything they have done is astonishing."
+      }
+    ],
+    "phonetic": "/əˈstɒnɪʃɪŋ/"
+  },
+  {
+    "word": [
+      "assign"
+    ],
+    "english_synonyms": [
+      "allot",
+      "designate"
+    ],
+    "english_explanations": [
+      "to give someone a particular job, duty, or place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "指派；分配",
+        "english": "to give someone a particular job, duty, or place",
+        "example": "\"Speaking of demonic beasts, it occurs to me that my fourth brother was assigned to that poor patch of Border Town."
+      }
+    ],
+    "phonetic": "/əˈsaɪn/",
+    "roots": [
+      {
+        "root": "as-",
+        "meaning": "向（= ad-）"
+      },
+      {
+        "root": "sign",
+        "meaning": "标记"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stitch"
+    ],
+    "english_synonyms": [
+      "sew",
+      "seam"
+    ],
+    "english_explanations": [
+      "to join or make things using a needle and thread"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "缝制",
+        "english": "to join or make things using a needle and thread",
+        "example": "The great tent was stitched from oxhide and its bottom edge banked tight with earth; by rights there should have been no draft anywhere."
+      }
+    ],
+    "phonetic": "/stɪtʃ/"
+  },
+  {
+    "word": [
+      "pillar"
+    ],
+    "english_synonyms": [
+      "column"
+    ],
+    "english_explanations": [
+      "a tall solid upright post that supports a building"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "柱子",
+        "english": "a tall solid upright post that supports a building",
+        "example": "A space the size of five playhouses, with not one stone pillar holding it up."
+      }
+    ],
+    "phonetic": "/ˈpɪlə/"
+  },
+  {
+    "word": [
+      "caravan"
+    ],
+    "english_synonyms": [
+      "convoy",
+      "camel train"
+    ],
+    "english_explanations": [
+      "a group of travellers or merchants journeying together, often with pack animals"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "商队",
+        "english": "a group of travellers or merchants journeying together, often with pack animals",
+        "example": "Dress as an ordinary traveler and ride the merchant caravans that run between the two places."
+      }
+    ],
+    "phonetic": "/ˈkærəvæn/"
+  },
+  {
+    "word": [
+      "exquisite"
+    ],
+    "english_synonyms": [
+      "delicate",
+      "superb"
+    ],
+    "english_explanations": [
+      "extremely beautiful and made with great skill"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "精美的",
+        "english": "extremely beautiful and made with great skill",
+        "example": "To call it a building hardly seems right; to me it is more like a work of exquisite art."
+      }
+    ],
+    "phonetic": "/ɪkˈskwɪzɪt/",
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "出"
+      },
+      {
+        "root": "quisite",
+        "meaning": "挑选（拉丁 quaerere）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "glacier"
+    ],
+    "english_synonyms": [
+      "river of ice"
+    ],
+    "english_explanations": [
+      "a huge slow-moving mass of ice formed in high mountains"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "冰川",
+        "english": "a huge slow-moving mass of ice formed in high mountains",
+        "example": "Its top was flat and broad, wide enough for dozens to walk abreast; before it rose cliffs of glacier, and behind it lay flat highland."
+      }
+    ],
+    "phonetic": "/ˈɡlæsiə/",
+    "roots": [
+      {
+        "root": "glaci",
+        "meaning": "冰（拉丁 glacies）"
+      },
+      {
+        "root": "er",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "catastrophe"
+    ],
+    "english_synonyms": [
+      "disaster",
+      "calamity"
+    ],
+    "english_explanations": [
+      "a sudden terrible event causing great damage or suffering"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "大灾难",
+        "english": "a sudden terrible event causing great damage or suffering",
+        "example": "Yet however much he loathed these holy frauds, one thing Gorlon had to admit: if they were not helped to hold Hermes, every nation on the continent would face catastrophe."
+      }
+    ],
+    "phonetic": "/kəˈtæstrəfi/",
+    "roots": [
+      {
+        "root": "cata-",
+        "meaning": "向下"
+      },
+      {
+        "root": "strophe",
+        "meaning": "转（希腊 strephein）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tighten"
+    ],
+    "english_synonyms": [
+      "clench",
+      "constrict"
+    ],
+    "english_explanations": [
+      "to make something tighter, or become tighter"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "收紧；攥紧",
+        "english": "to make something tighter, or become tighter",
+        "example": "At the black dots appearing in the distant sky, Gorlon Wimbledon tightened his grip on his greatsword."
+      }
+    ],
+    "phonetic": "/ˈtaɪtn/",
+    "roots": [
+      {
+        "root": "tight",
+        "meaning": "紧"
+      },
+      {
+        "root": "en",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tangled"
+    ],
+    "english_synonyms": [
+      "twisted",
+      "jumbled"
+    ],
+    "english_explanations": [
+      "twisted together in an untidy mass"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "缠结的；乱糟糟的",
+        "english": "twisted together in an untidy mass",
+        "example": "Gorlon shook his head and swept the tangled thoughts away."
+      }
+    ],
+    "phonetic": "/ˈtæŋɡld/"
+  },
+  {
+    "word": [
+      "serpent"
+    ],
+    "english_synonyms": [
+      "snake"
+    ],
+    "english_explanations": [
+      "a large snake, especially in old stories"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "大蛇",
+        "english": "a large snake, especially in old stories",
+        "example": "Four banners stood in the wind along the ramparts: the serpent scepter of Dawn, the crossed blade and shield of Wolfheart, the iceberg rose of Everwinter— and the tall tower and lance of Graycastle."
+      }
+    ],
+    "phonetic": "/ˈsɜːpənt/",
+    "roots": [
+      {
+        "root": "serp",
+        "meaning": "爬（拉丁 serpere）"
+      },
+      {
+        "root": "ent",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "wager"
+    ],
+    "english_synonyms": [
+      "bet",
+      "gamble"
+    ],
+    "english_explanations": [
+      "to risk money on the result of something; to say you are almost certain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "打赌；敢断定",
+        "english": "to risk money on the result of something; to say you are almost certain",
+        "example": "\"As for those bones: if they were taken from a demonic beast, I would wager the creature stood over a hundred feet tall."
+      }
+    ],
+    "phonetic": "/ˈweɪdʒə/"
+  },
+  {
+    "word": [
+      "aching"
+    ],
+    "english_synonyms": [
+      "sore",
+      "painful"
+    ],
+    "english_explanations": [
+      "hurt with a dull continuous pain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "疼痛的",
+        "english": "hurt with a dull continuous pain",
+        "example": "Here Gorlon Wimbledon set down his pen and shook out his aching hand."
+      }
+    ],
+    "phonetic": "/ˈeɪkɪŋ/"
+  },
+  {
+    "word": [
+      "hemp"
+    ],
+    "english_synonyms": [
+      "plant fibre"
+    ],
+    "english_explanations": [
+      "a plant with tough fibres, used for making cord and cloth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "麻（纤维）",
+        "english": "a plant with tough fibres, used for making cord and cloth",
+        "example": "Eight things like the bones of some giant beast stretch out from the outer walls, and between the curved bones run many branches and hemp ropes, suspending the whole roof in midair like hanging booms."
+      }
+    ],
+    "phonetic": "/hemp/"
+  },
+  {
+    "word": [
+      "carve"
+    ],
+    "english_synonyms": [
+      "cut out",
+      "hew"
+    ],
+    "english_explanations": [
+      "to make or shape something by cutting, or to cut a path through"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "开辟；凿刻",
+        "english": "to make or shape something by cutting, or to cut a path through",
+        "example": "Now they have not only carved out a road that carries carts to the summit, they have raised an entire fortress city on top of it.\""
+      }
+    ],
+    "phonetic": "/kɑːv/"
+  },
+  {
+    "word": [
+      "spacious"
+    ],
+    "english_synonyms": [
+      "roomy",
+      "expansive"
+    ],
+    "english_explanations": [
+      "large inside, with a lot of empty space"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "宽敞的",
+        "english": "large inside, with a lot of empty space",
+        "example": "\"If it were summer, you really ought to come and see it with me. Their New Holy City is grander than anything in Graycastle. Remember the playhouse in the King's City? You and I went there to watch The Prince's Revenge, and you marveled at how cleverly the playhouse was shaped, and how spacious it was inside.\""
+      }
+    ],
+    "phonetic": "/ˈspeɪʃəs/",
+    "roots": [
+      {
+        "root": "spac",
+        "meaning": "空间"
+      },
+      {
+        "root": "ious",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tumble"
+    ],
+    "english_synonyms": [
+      "fall",
+      "roll"
+    ],
+    "english_explanations": [
+      "a sudden fall or rolling movement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "摔倒；翻滚",
+        "english": "a sudden fall or rolling movement",
+        "example": "He closed his eyes and drifted back to his childhood: leading his second brother and third sister through hide-and-seek in the royal garden, and when his third sister fell, the two of them refusing to let it go until each had taken a tumble of his own to keep her company."
+      }
+    ],
+    "phonetic": "/ˈtʌmbl/"
+  },
+  {
+    "word": [
+      "iceberg"
+    ],
+    "english_synonyms": [
+      "mass of floating ice"
+    ],
+    "english_explanations": [
+      "a huge floating mass of ice, with only a small part above the water"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "冰山",
+        "english": "a huge floating mass of ice, with only a small part above the water",
+        "example": "Four banners stood in the wind along the ramparts: the serpent scepter of Dawn, the crossed blade and shield of Wolfheart, the iceberg rose of Everwinter— and the tall tower and lance of Graycastle."
+      }
+    ],
+    "phonetic": "/ˈaɪsbɜːɡ/",
+    "roots": [
+      {
+        "root": "ice",
+        "meaning": "冰"
+      },
+      {
+        "root": "berg",
+        "meaning": "山（德语 Berg）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "english_synonyms": [
+      "devilish",
+      "fiendish"
+    ],
+    "english_explanations": [
+      "of or like a demon; evil and frightening"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的",
+        "english": "of or like a demon; evil and frightening",
+        "example": "The horns blared without pause: the demonic beasts were attacking."
+      }
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "roots": [
+      {
+        "root": "demon",
+        "meaning": "恶魔"
+      },
+      {
+        "root": "ic",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bulge"
+    ],
+    "english_synonyms": [
+      "swell",
+      "stick out"
+    ],
+    "english_explanations": [
+      "to swell out or stick out roundly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "鼓起；凸出",
+        "english": "to swell out or stick out roundly",
+        "example": "He spat, rose to his feet, gripped both sides of the table, and heaved upward, veins bulging on the backs of his hands, until the solid wood table, six feet square, rose clean off the ground."
+      }
+    ],
+    "phonetic": "/bʌldʒ/"
+  },
+  {
+    "word": [
+      "converge"
+    ],
+    "english_synonyms": [
+      "meet",
+      "gather"
+    ],
+    "english_explanations": [
+      "to come together from different directions at one point"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "汇聚；向一点集中",
+        "english": "to come together from different directions at one point",
+        "example": "Running soldiers and banners merged into rushing currents, converging on the assigned battlefield."
+      }
+    ],
+    "phonetic": "/kənˈvɜːdʒ/",
+    "roots": [
+      {
+        "root": "con-",
+        "meaning": "共同"
+      },
+      {
+        "root": "verge",
+        "meaning": "倾斜（拉丁 vergere）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grandeur"
+    ],
+    "english_synonyms": [
+      "magnificence",
+      "splendour"
+    ],
+    "english_explanations": [
+      "great beauty, size, or impressiveness"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "宏伟；壮丽",
+        "english": "great beauty, size, or impressiveness",
+        "example": "Only by standing on the Holy City's wall could a man feel its grandeur."
+      }
+    ],
+    "phonetic": "/ˈɡrændʒə/",
+    "roots": [
+      {
+        "root": "grand",
+        "meaning": "宏大"
+      },
+      {
+        "root": "eur",
+        "meaning": "名词后缀（法语）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "playhouse"
+    ],
+    "english_synonyms": [
+      "theatre"
+    ],
+    "english_explanations": [
+      "a building where plays are performed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "剧场；剧院",
+        "english": "a building where plays are performed",
+        "example": "A space the size of five playhouses, with not one stone pillar holding it up."
+      }
+    ],
+    "phonetic": "/ˈpleɪhaʊs/",
+    "roots": [
+      {
+        "root": "play",
+        "meaning": "戏剧"
+      },
+      {
+        "root": "house",
+        "meaning": "房子"
+      }
+    ]
+  },
+  {
+    "word": [
+      "trot"
+    ],
+    "english_synonyms": [
+      "jog",
+      "canter"
+    ],
+    "english_explanations": [
+      "to move faster than walking, like a horse between walking and galloping"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "小跑；疾走",
+        "english": "to move faster than walking, like a horse between walking and galloping",
+        "example": "He mounted the warhorse his guard led over and trotted toward the top of the wall."
+      }
+    ],
+    "phonetic": "/trɒt/"
+  },
+  {
+    "word": [
+      "loathe"
+    ],
+    "english_synonyms": [
+      "detest",
+      "abhor"
+    ],
+    "english_explanations": [
+      "to hate something or someone very much"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "憎恶；厌恶",
+        "english": "to hate something or someone very much",
+        "example": "Yet however much he loathed these holy frauds, one thing Gorlon had to admit: if they were not helped to hold Hermes, every nation on the continent would face catastrophe."
+      }
+    ],
+    "phonetic": "/ləʊð/"
+  },
+  {
+    "word": [
+      "insurmountable"
+    ],
+    "english_synonyms": [
+      "unconquerable",
+      "impassable"
+    ],
+    "english_explanations": [
+      "too great or difficult to be overcome"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无法逾越的",
+        "english": "too great or difficult to be overcome",
+        "example": "It was like an insurmountable chasm planted across the gap of the Impassable Mountain Range."
+      }
+    ],
+    "phonetic": "/ˌɪnsəˈmaʊntəbl/",
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "不"
+      },
+      {
+        "root": "sur",
+        "meaning": "越过（= super）"
+      },
+      {
+        "root": "mount",
+        "meaning": "登；山"
+      },
+      {
+        "root": "able",
+        "meaning": "可…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pounce"
+    ],
+    "english_synonyms": [
+      "spring",
+      "swoop"
+    ],
+    "english_explanations": [
+      "to jump suddenly at something in order to seize it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛扑",
+        "english": "to jump suddenly at something in order to seize it",
+        "example": "Scatter a few coins and promises, and they will pounce on my target like hungry wolves."
+      }
+    ],
+    "phonetic": "/paʊns/"
+  },
+  {
+    "word": [
+      "chasm"
+    ],
+    "english_synonyms": [
+      "gulf",
+      "abyss"
+    ],
+    "english_explanations": [
+      "a very deep crack or opening in the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "深渊；裂口",
+        "english": "a very deep crack or opening in the ground",
+        "example": "It was like an insurmountable chasm planted across the gap of the Impassable Mountain Range."
+      }
+    ],
+    "phonetic": "/ˈkæzəm/"
+  },
+  {
+    "word": [
+      "abreast"
+    ],
+    "english_synonyms": [
+      "side by side",
+      "in a row"
+    ],
+    "english_explanations": [
+      "next to each other and facing the same way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "并排；并肩",
+        "english": "next to each other and facing the same way",
+        "example": "Its top was flat and broad, wide enough for dozens to walk abreast; before it rose cliffs of glacier, and behind it lay flat highland."
+      }
+    ],
+    "phonetic": "/əˈbrest/",
+    "roots": [
+      {
+        "root": "a-",
+        "meaning": "处于"
+      },
+      {
+        "root": "breast",
+        "meaning": "胸；正面"
+      }
+    ]
+  },
+  {
+    "word": [
+      "heave"
+    ],
+    "english_synonyms": [
+      "haul",
+      "hoist"
+    ],
+    "english_explanations": [
+      "to lift or pull something very heavy with great effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "用力举起；拉起",
+        "english": "to lift or pull something very heavy with great effort",
+        "example": "He spat, rose to his feet, gripped both sides of the table, and heaved upward, veins bulging on the backs of his hands, until the solid wood table, six feet square, rose clean off the ground."
+      }
+    ],
+    "phonetic": "/hiːv/"
+  },
+  {
+    "word": [
+      "lackey"
+    ],
+    "english_synonyms": [
+      "servant",
+      "flunkey"
+    ],
+    "english_explanations": [
+      "a servant; someone who obeys a powerful person too eagerly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "走狗；仆从",
+        "english": "a servant; someone who obeys a powerful person too eagerly",
+        "example": "However vast a demonic beast may be, it is but a lackey of hell's demons."
+      }
+    ],
+    "phonetic": "/ˈlæki/"
+  },
+  {
+    "word": [
+      "staggering"
+    ],
+    "english_synonyms": [
+      "astonishing",
+      "astounding"
+    ],
+    "english_explanations": [
+      "so great or surprising that it is hard to believe"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "令人震惊的",
+        "english": "so great or surprising that it is hard to believe",
+        "example": "To haul so much stone and timber from the foot of the mountain to its peak and raise a city on Hermes in barely twenty years: the strength the Church had displayed was staggering."
+      }
+    ],
+    "phonetic": "/ˈstæɡərɪŋ/"
+  },
+  {
+    "word": [
+      "rampart"
+    ],
+    "english_synonyms": [
+      "bulwark",
+      "embankment"
+    ],
+    "english_explanations": [
+      "a wide bank of earth or stone built around a fort for defence"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "壁垒；防御土墙",
+        "english": "a wide bank of earth or stone built around a fort for defence",
+        "example": "Four banners stood in the wind along the ramparts: the serpent scepter of Dawn, the crossed blade and shield of Wolfheart, the iceberg rose of Everwinter— and the tall tower and lance of Graycastle."
+      }
+    ],
+    "phonetic": "/ˈræmpɑːt/"
+  },
+  {
+    "word": [
+      "scepter"
+    ],
+    "english_synonyms": [
+      "rod",
+      "royal staff"
+    ],
+    "english_explanations": [
+      "a decorated staff carried by a king or queen as a symbol of power"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "权杖",
+        "english": "a decorated staff carried by a king or queen as a symbol of power",
+        "example": "Four banners stood in the wind along the ramparts: the serpent scepter of Dawn, the crossed blade and shield of Wolfheart, the iceberg rose of Everwinter— and the tall tower and lance of Graycastle."
+      }
+    ],
+    "phonetic": "/ˈseptə/"
+  },
+  {
+    "word": [
+      "midair"
+    ],
+    "english_synonyms": [
+      "the open air"
+    ],
+    "english_explanations": [
+      "the middle of the air, well above the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "半空",
+        "english": "the middle of the air, well above the ground",
+        "example": "Eight things like the bones of some giant beast stretch out from the outer walls, and between the curved bones run many branches and hemp ropes, suspending the whole roof in midair like hanging booms."
+      }
+    ],
+    "phonetic": "/ˌmɪdˈeə/",
+    "roots": [
+      {
+        "root": "mid",
+        "meaning": "中间"
+      },
+      {
+        "root": "air",
+        "meaning": "空；空气"
+      }
+    ]
+  },
+  {
+    "word": [
+      "blare"
+    ],
+    "english_synonyms": [
+      "blast",
+      "boom out"
+    ],
+    "english_explanations": [
+      "to make a loud harsh sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "发出响亮刺耳的声音",
+        "english": "to make a loud harsh sound",
+        "example": "The horns blared without pause: the demonic beasts were attacking."
+      }
+    ],
+    "phonetic": "/bleə/"
+  },
+  {
+    "word": [
+      "slink"
+    ],
+    "english_synonyms": [
+      "sneak",
+      "creep"
+    ],
+    "english_explanations": [
+      "to move away quietly and guiltily, as if ashamed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "溜走；灰溜溜地走",
+        "english": "to move away quietly and guiltily, as if ashamed",
+        "example": "By now he has probably slunk off, tail between his legs, to Longsong Stronghold, though the beasts there are nothing beside the Hermes line."
+      }
+    ],
+    "phonetic": "/slɪŋk/"
+  },
+  {
+    "word": [
+      "muffled"
+    ],
+    "english_synonyms": [
+      "muted",
+      "dulled"
+    ],
+    "english_explanations": [
+      "(of a sound) quiet and unclear, as if covered"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "（声音）压低的；沉闷的",
+        "english": "(of a sound) quiet and unclear, as if covered",
+        "example": "Just then, the muffled sound of horns rose outside the tent."
+      }
+    ],
+    "phonetic": "/ˈmʌfld/"
+  },
+  {
+    "word": [
+      "bank"
+    ],
+    "english_synonyms": [
+      "pile up",
+      "mound"
+    ],
+    "english_explanations": [
+      "to pile earth or snow against the sides or bottom of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "堆土封堵",
+        "english": "to pile earth or snow against the sides or bottom of something",
+        "example": "The great tent was stitched from oxhide and its bottom edge banked tight with earth; by rights there should have been no draft anywhere."
+      }
+    ],
+    "phonetic": "/bæŋk/"
+  },
+  {
+    "word": [
+      "draft"
+    ],
+    "english_synonyms": [
+      "draught",
+      "current of air"
+    ],
+    "english_explanations": [
+      "a flow of cold air that comes through a crack or opening"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "穿堂风；气流",
+        "english": "a flow of cold air that comes through a crack or opening",
+        "example": "The great tent was stitched from oxhide and its bottom edge banked tight with earth; by rights there should have been no draft anywhere."
+      }
+    ],
+    "phonetic": "/drɑːft/"
+  },
+  {
+    "word": [
+      "broad"
+    ],
+    "english_synonyms": [
+      "wide",
+      "extensive"
+    ],
+    "english_explanations": [
+      "very wide, measured across"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "宽阔的",
+        "english": "very wide, measured across",
+        "example": "Its top was flat and broad, wide enough for dozens to walk abreast; before it rose cliffs of glacier, and behind it lay flat highland."
+      }
+    ],
+    "phonetic": "/brɔːd/"
+  },
+  {
+    "word": [
+      "barely"
+    ],
+    "english_synonyms": [
+      "hardly",
+      "scarcely"
+    ],
+    "english_explanations": [
+      "only just; almost not at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "仅仅；勉强",
+        "english": "only just; almost not at all",
+        "example": "To haul so much stone and timber from the foot of the mountain to its peak and raise a city on Hermes in barely twenty years: the strength the Church had displayed was staggering."
+      }
+    ],
+    "phonetic": "/ˈbeəli/",
+    "roots": [
+      {
+        "root": "bare",
+        "meaning": "赤裸的；仅仅"
+      },
+      {
+        "root": "ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "alongside"
+    ],
+    "english_synonyms": [
+      "beside",
+      "next to"
+    ],
+    "english_explanations": [
+      "close to the side of something; together with"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "在…旁边；与…并肩",
+        "english": "close to the side of something; together with",
+        "example": "When the Months of Demons descended, the four kingdoms bordering Hermes were bound to send armies to the Church's aid and fight alongside its Judgement Army."
+      }
+    ],
+    "phonetic": "/əˌlɒŋˈsaɪd/",
+    "roots": [
+      {
+        "root": "along",
+        "meaning": "沿着"
+      },
+      {
+        "root": "side",
+        "meaning": "边"
+      }
+    ]
+  },
+  {
+    "word": [
+      "mount"
+    ],
+    "english_synonyms": [
+      "get on",
+      "climb onto"
+    ],
+    "english_explanations": [
+      "to get up onto a horse, bicycle, or high place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "骑上；登上",
+        "english": "to get up onto a horse, bicycle, or high place",
+        "example": "He mounted the warhorse his guard led over and trotted toward the top of the wall."
+      }
+    ],
+    "phonetic": "/maʊnt/"
+  },
+  {
+    "word": [
+      "occur"
+    ],
+    "english_synonyms": [
+      "cross one's mind",
+      "come to mind"
+    ],
+    "english_explanations": [
+      "(of an idea or thought) to come into someone's mind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "（想法）浮现；被想起",
+        "english": "(of an idea or thought) to come into someone's mind",
+        "example": "\"Speaking of demonic beasts, it occurs to me that my fourth brother was assigned to that poor patch of Border Town."
+      }
+    ],
+    "phonetic": "/əˈkɜː/",
+    "roots": [
+      {
+        "root": "oc-",
+        "meaning": "朝（= ob-）"
+      },
+      {
+        "root": "cur",
+        "meaning": "跑（拉丁 currere）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bound"
+    ],
+    "english_synonyms": [
+      "certain",
+      "sure"
+    ],
+    "english_explanations": [
+      "certain or very likely to do or be something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "必定的；一定会…的",
+        "english": "certain or very likely to do or be something",
+        "example": "When the Months of Demons descended, the four kingdoms bordering Hermes were bound to send armies to the Church's aid and fight alongside its Judgement Army."
+      }
+    ],
+    "phonetic": "/baʊnd/"
+  },
+  {
+    "word": [
+      "company"
+    ],
+    "english_synonyms": [
+      "companionship",
+      "presence"
+    ],
+    "english_explanations": [
+      "the state of being with someone and not alone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "陪伴；同伴",
+        "english": "the state of being with someone and not alone",
+        "example": "He closed his eyes and drifted back to his childhood: leading his second brother and third sister through hide-and-seek in the royal garden, and when his third sister fell, the two of them refusing to let it go until each had taken a tumble of his own to keep her company."
+      }
+    ],
+    "phonetic": "/ˈkʌmpəni/",
+    "roots": [
+      {
+        "root": "com-",
+        "meaning": "共同"
+      },
+      {
+        "root": "pan",
+        "meaning": "面包（拉丁 panis）"
+      },
+      {
+        "root": "y",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "hide-and-seek"
+    ],
+    "english_synonyms": [
+      "playground game"
+    ],
+    "english_explanations": [
+      "a game in which one player tries to find the others, who have concealed themselves"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "捉迷藏",
+        "english": "a game in which one player tries to find the others, who have concealed themselves",
+        "example": "He closed his eyes and drifted back to his childhood: leading his second brother and third sister through hide-and-seek in the royal garden, and when his third sister fell, the two of them refusing to let it go until each had taken a tumble of his own to keep her company."
+      }
+    ],
+    "phonetic": "/ˌhaɪd ən ˈsiːk/"
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [
+      "royal title of address"
+    ],
+    "english_explanations": [
+      "a respectful way of speaking to a prince or princess"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（对王族的当面尊称）",
+        "english": "a respectful way of speaking to a prince or princess",
+        "example": "\"Yes, Your Highness!\" \"Good. Go.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "by rights"
+    ],
+    "english_synonyms": [
+      "in fairness",
+      "properly speaking"
+    ],
+    "english_explanations": [
+      "as should logically or justly be the case"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "按理说；照理",
+        "english": "as should logically or justly be the case",
+        "example": "The great tent was stitched from oxhide and its bottom edge banked tight with earth; by rights there should have been no draft anywhere."
+      }
+    ]
+  },
+  {
+    "word": [
+      "if not for"
+    ],
+    "english_synonyms": [
+      "but for"
+    ],
+    "english_explanations": [
+      "if something had not existed or happened"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "要不是；如果没有",
+        "english": "if something had not existed or happened",
+        "example": "\"It has been over a month since I arrived at Hermes, though the Church crowd prefers to call the place the New Holy City. If not for the Months of Demons Covenant, I would not want to stay a single moment here; I would go straight back to your little house and share a warm bed with you.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "thanks to"
+    ],
+    "english_synonyms": [
+      "because of",
+      "owing to"
+    ],
+    "english_explanations": [
+      "as a result of someone's help or of a particular situation"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "多亏；由于",
+        "english": "as a result of someone's help or of a particular situation",
+        "example": "\"Thanks to the Covenant, the armies sent to watch the Church's every move have become their supporting allies."
+      }
+    ]
+  },
+  {
+    "word": [
+      "all but"
+    ],
+    "english_synonyms": [
+      "almost",
+      "virtually"
+    ],
+    "english_explanations": [
+      "very nearly; almost completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "几乎；差不多",
+        "english": "very nearly; almost completely",
+        "example": "Working from that difference in ground, they had raised a line that was all but impossible to break."
+      }
+    ]
+  },
+  {
+    "word": [
+      "count for nothing"
+    ],
+    "english_synonyms": [
+      "be worthless",
+      "not matter at all"
+    ],
+    "english_explanations": [
+      "to be worth no more than zero; to have no importance at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "无足轻重；不值一提",
+        "english": "to be worth no more than zero; to have no importance at all",
+        "example": "\"But if you saw the New Holy City's arena, you would find the playhouses of Graycastle count for nothing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "without pause"
+    ],
+    "english_synonyms": [
+      "ceaselessly",
+      "nonstop"
+    ],
+    "english_explanations": [
+      "continuing all the time; never stopping, even briefly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不停地；不间断",
+        "english": "continuing all the time; never stopping, even briefly",
+        "example": "The horns blared without pause: the demonic beasts were attacking."
+      }
+    ]
+  },
+  {
+    "word": [
+      "speaking of"
+    ],
+    "english_synonyms": [
+      "on that subject",
+      "regarding"
+    ],
+    "english_explanations": [
+      "used to introduce a remark connected with what has just been mentioned"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "说到；谈及",
+        "english": "used to introduce a remark connected with what has just been mentioned",
+        "example": "Speaking of the Church, I must admit that everything they have done is astonishing."
+      }
+    ]
+  }
+]

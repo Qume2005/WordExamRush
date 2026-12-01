@@ -1,0 +1,1647 @@
+[
+  {
+    "word": ["grumble"],
+    "phonetic": "/ˈɡrʌmbl/",
+    "english_synonyms": ["complain", "grouse"],
+    "english_explanations": ["to complain quietly and repeatedly"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抱怨；嘟囔",
+        "english": "to complain quietly and repeatedly",
+        "example": "Grumble as he might in his heart, a dinner laid out before him was still there to be eaten."
+      }
+    ]
+  },
+  {
+    "word": ["amity"],
+    "phonetic": "/ˈæməti/",
+    "english_synonyms": ["friendship", "goodwill"],
+    "english_explanations": ["friendly, peaceful relations"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "和睦；友好",
+        "english": "friendly, peaceful relations",
+        "example": "The main course passed in reasonable amity."
+      }
+    ],
+    "roots": [
+      { "root": "am", "meaning": "爱" },
+      { "root": "-ity", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": ["venture"],
+    "phonetic": "/ˈventʃə/",
+    "english_synonyms": ["dare", "risk"],
+    "english_explanations": ["to dare to say or do something at the risk of objection"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "冒昧地说；大胆提出",
+        "english": "to dare to say or do something at the risk of objection",
+        "example": "When the prince told the maid to bring in the after-dinner sweets, Pero ventured carefully, \"Your Highness, by past custom today should be the day of ore delivery. Yet I saw no ore at the dock yard at all.\""
+      }
+    ],
+    "roots": [
+      { "root": "vent", "meaning": "来到；冒险" },
+      { "root": "-ure", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": ["maid"],
+    "phonetic": "/meɪd/",
+    "english_synonyms": ["servant"],
+    "english_explanations": ["a female servant"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女仆；侍女",
+        "english": "a female servant",
+        "example": "When the prince told the maid to bring in the after-dinner sweets, Pero ventured carefully, \"Your Highness, by past custom today should be the day of ore delivery. Yet I saw no ore at the dock yard at all.\""
+      }
+    ]
+  },
+  {
+    "word": ["custom"],
+    "phonetic": "/ˈkʌstəm/",
+    "english_synonyms": ["tradition", "practice"],
+    "english_explanations": ["an accepted way of doing things in a society or trade"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "惯例；习俗",
+        "english": "an accepted way of doing things in a society or trade",
+        "example": "Your Highness, by past custom today should be the day of ore delivery."
+      }
+    ]
+  },
+  {
+    "word": ["ore"],
+    "phonetic": "/ɔː/",
+    "english_synonyms": ["raw mineral rock"],
+    "english_explanations": ["rock that contains metal worth extracting"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "矿石",
+        "english": "rock that contains metal worth extracting",
+        "example": "Yet I saw no ore at the dock yard at all."
+      }
+    ]
+  },
+  {
+    "word": ["dock"],
+    "phonetic": "/dɒk/",
+    "english_synonyms": ["wharf", "quay"],
+    "english_explanations": ["a place where ships are loaded and unloaded"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "码头；船坞",
+        "english": "a place where ships are loaded and unloaded",
+        "example": "Yet I saw no ore at the dock yard at all."
+      }
+    ]
+  },
+  {
+    "word": ["cave-in"],
+    "phonetic": "/ˈkeɪvɪn/",
+    "english_synonyms": ["collapse", "rockfall"],
+    "english_explanations": ["the sudden falling in of a mine roof or similar structure"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "塌方；坍塌",
+        "english": "the sudden falling in of a mine roof or similar structure",
+        "example": "Unfortunately, the North Slope mine suffered a cave-in some time ago."
+      }
+    ]
+  },
+  {
+    "word": ["rubble"],
+    "phonetic": "/ˈrʌbl/",
+    "english_synonyms": ["debris", "broken stone"],
+    "english_explanations": ["broken stones and fragments left after something falls down"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "碎石；瓦砾",
+        "english": "broken stones and fragments left after something falls down",
+        "example": "My men have spent this past month trying to restore production, but the rubble at the collapse has yet to be cleared."
+      }
+    ]
+  },
+  {
+    "word": ["collapse"],
+    "phonetic": "/kəˈlæps/",
+    "english_synonyms": ["cave-in", "failure"],
+    "english_explanations": ["a sudden falling down of a structure"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "倒塌；崩塌",
+        "english": "a sudden falling down of a structure",
+        "example": "My men have spent this past month trying to restore production, but the rubble at the collapse has yet to be cleared."
+      }
+    ],
+    "roots": [
+      { "root": "col-", "meaning": "完全" },
+      { "root": "lapse", "meaning": "滑落" }
+    ]
+  },
+  {
+    "word": ["restore"],
+    "phonetic": "/rɪˈstɔː/",
+    "english_synonyms": ["rebuild", "renew"],
+    "english_explanations": ["to bring something back to its former state"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "恢复；修复",
+        "english": "to bring something back to its former state",
+        "example": "My men have spent this past month trying to restore production, but the rubble at the collapse has yet to be cleared."
+      }
+    ],
+    "roots": [
+      { "root": "re-", "meaning": "回；重新" },
+      { "root": "store", "meaning": "建立；储存" }
+    ]
+  },
+  {
+    "word": ["pace"],
+    "phonetic": "/peɪs/",
+    "english_synonyms": ["speed", "rate", "tempo"],
+    "english_explanations": ["the speed at which something happens or advances"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "速度；进度",
+        "english": "the speed at which something happens or advances",
+        "example": "At this pace, I fear the mine will not reopen until next year."
+      }
+    ]
+  },
+  {
+    "word": ["reopen"],
+    "phonetic": "/ˌriːˈəʊpən/",
+    "english_synonyms": ["open again"],
+    "english_explanations": ["to open again after being closed"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "重新开放；重新开工",
+        "english": "to open again after being closed",
+        "example": "At this pace, I fear the mine will not reopen until next year."
+      }
+    ],
+    "roots": [
+      { "root": "re-", "meaning": "再；又" },
+      { "root": "open", "meaning": "开" }
+    ]
+  },
+  {
+    "word": ["freeze"],
+    "phonetic": "/friːz/",
+    "english_synonyms": ["stop dead", "seize up"],
+    "english_explanations": ["to stop suddenly and be unable to move because of shock or fear"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惊呆；愣住",
+        "english": "to stop suddenly and be unable to move because of shock or fear",
+        "example": "Pero froze for a moment."
+      }
+    ]
+  },
+  {
+    "word": ["settle"],
+    "phonetic": "/ˈsetl/",
+    "english_synonyms": ["resolve", "clear up"],
+    "english_explanations": [
+      "to resolve or decide something",
+      "to do business or make payment in an agreed way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "解决；确定",
+        "english": "to resolve or decide something",
+        "example": "One trip to the North Slope would settle it, and a lie that obvious would only slap its teller in the face."
+      },
+      {
+        "pos": "v.",
+        "meaning": "结算；做交易",
+        "english": "to do business or make payment in an agreed way",
+        "example": "Settle by the old method and the lot would fetch barely two months' worth of wheat."
+      }
+    ]
+  },
+  {
+    "word": ["slap"],
+    "phonetic": "/slæp/",
+    "english_synonyms": ["smack"],
+    "english_explanations": ["to hit quickly with the flat part of the hand"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拍打；给……一记耳光",
+        "english": "to hit quickly with the flat part of the hand",
+        "example": "One trip to the North Slope would settle it, and a lie that obvious would only slap its teller in the face."
+      }
+    ]
+  },
+  {
+    "word": ["shipment"],
+    "phonetic": "/ˈʃɪpmənt/",
+    "english_synonyms": ["consignment", "delivery"],
+    "english_explanations": ["goods sent together as one load; the act of sending them"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "装运；一批货物",
+        "english": "goods sent together as one load; the act of sending them",
+        "example": "Then... the last two months' shipment?"
+      }
+    ],
+    "roots": [
+      { "root": "ship", "meaning": "运送" },
+      { "root": "-ment", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": ["handful"],
+    "phonetic": "/ˈhændfʊl/",
+    "english_synonyms": ["a few", "smattering"],
+    "english_explanations": ["a small number or amount"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一小撮；少量",
+        "english": "a small number or amount",
+        "example": "By the old custom, that handful of stones cannot feed my people."
+      }
+    ],
+    "roots": [
+      { "root": "hand", "meaning": "手" },
+      { "root": "-ful", "meaning": "满；一……之量" }
+    ]
+  },
+  {
+    "word": ["ambassador"],
+    "phonetic": "/æmˈbæsədə/",
+    "english_synonyms": ["envoy", "diplomat"],
+    "english_explanations": ["a senior official sent to represent one country's interests with another"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "大使；使节",
+        "english": "a senior official sent to represent one country's interests with another",
+        "example": "Mr. Ambassador, you will remember the Months of Demons two years back?"
+      }
+    ]
+  },
+  {
+    "word": ["deadly"],
+    "phonetic": "/ˈdedli/",
+    "english_synonyms": ["fatal", "lethal"],
+    "english_explanations": ["able to cause death; extreme"],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "致命的；极度的",
+        "english": "able to cause death; extreme",
+        "example": "Four straight months of deadly cold had starved close to a fifth of Border Town's people to death, all because the city administrator Ferroeno could never be satisfied."
+      }
+    ]
+  },
+  {
+    "word": ["starve"],
+    "phonetic": "/stɑːv/",
+    "english_synonyms": ["go hungry", "famish"],
+    "english_explanations": ["to suffer badly or die because of lack of food"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "挨饿；饿死",
+        "english": "to suffer badly or die because of lack of food",
+        "example": "Four straight months of deadly cold had starved close to a fifth of Border Town's people to death, all because the city administrator Ferroeno could never be satisfied."
+      }
+    ]
+  },
+  {
+    "word": ["administrator"],
+    "phonetic": "/ədˈmɪnɪstreɪtə/",
+    "english_synonyms": ["manager", "official"],
+    "english_explanations": ["a person whose job is to run an organisation, area, or business"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "管理者；行政官员",
+        "english": "a person whose job is to run an organisation, area, or business",
+        "example": "Four straight months of deadly cold had starved close to a fifth of Border Town's people to death, all because the city administrator Ferroeno could never be satisfied."
+      }
+    ]
+  },
+  {
+    "word": ["satisfy"],
+    "phonetic": "/ˈsætɪsfaɪ/",
+    "english_synonyms": ["fulfil", "please"],
+    "english_explanations": ["to meet a need or demand fully"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使满足；满足",
+        "english": "to meet a need or demand fully",
+        "example": "Four straight months of deadly cold had starved close to a fifth of Border Town's people to death, all because the city administrator Ferroeno could never be satisfied."
+      }
+    ]
+  },
+  {
+    "word": ["voice"],
+    "phonetic": "/vɔɪs/",
+    "english_synonyms": ["opinion", "comment"],
+    "english_explanations": ["an expressed opinion or attitude"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "呼声；意见",
+        "english": "an expressed opinion or attitude",
+        "example": "Voices against him had been raised even among the nobles; some had demanded he be punished once the winter was over."
+      }
+    ]
+  },
+  {
+    "word": ["noble"],
+    "phonetic": "/ˈnəʊbl/",
+    "english_synonyms": ["aristocrat", "peer"],
+    "english_explanations": ["a person of high social rank and title"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "贵族",
+        "english": "a person of high social rank and title",
+        "example": "You know as well as I how long it takes nobles to agree on anything."
+      }
+    ]
+  },
+  {
+    "word": ["punish"],
+    "phonetic": "/ˈpʌnɪʃ/",
+    "english_synonyms": ["discipline", "penalize"],
+    "english_explanations": ["to make someone suffer for wrongdoing"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惩罚；处罚",
+        "english": "to make someone suffer for wrongdoing",
+        "example": "Voices against him had been raised even among the nobles; some had demanded he be punished once the winter was over."
+      }
+    ]
+  },
+  {
+    "word": ["sigh"],
+    "phonetic": "/saɪ/",
+    "english_synonyms": ["deep breath"],
+    "english_explanations": ["an audible breath out, showing tiredness, relief, or sadness"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "叹气；叹息",
+        "english": "an audible breath out, showing tiredness, relief, or sadness",
+        "example": "This year is worse,\" Roland said with a sigh."
+      }
+    ]
+  },
+  {
+    "word": ["tragedy"],
+    "phonetic": "/ˈtrædʒədi/",
+    "english_synonyms": ["disaster", "calamity"],
+    "english_explanations": ["a very sad event causing great suffering"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "悲剧；惨事",
+        "english": "a very sad event causing great suffering",
+        "example": "This time the tragedy will never be repeated."
+      }
+    ]
+  },
+  {
+    "word": ["wheat"],
+    "phonetic": "/wiːt/",
+    "english_synonyms": ["cereal crop"],
+    "english_explanations": ["the crop ground into flour to make bread"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "小麦",
+        "english": "the crop ground into flour to make bread",
+        "example": "They are willing to pay gold dragons for stone, and they sell wheat, cheese, bread, honey at market price... whatever gold dragons can buy, they sell."
+      }
+    ]
+  },
+  {
+    "word": ["honey"],
+    "phonetic": "/ˈhʌni/",
+    "english_synonyms": ["nectar"],
+    "english_explanations": ["a sweet, sticky food made by bees from flower nectar"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "蜂蜜",
+        "english": "a sweet, sticky food made by bees from flower nectar",
+        "example": "They are willing to pay gold dragons for stone, and they sell wheat, cheese, bread, honey at market price... whatever gold dragons can buy, they sell."
+      }
+    ]
+  },
+  {
+    "word": ["lend"],
+    "phonetic": "/lend/",
+    "english_synonyms": ["loan"],
+    "english_explanations": ["to give something to someone for a period, expecting it back"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "借出；贷给",
+        "english": "to give something to someone for a period, expecting it back",
+        "example": "I will have all six houses lend you one month of grain, and your people may repay it slowly once production recovers next year."
+      }
+    ]
+  },
+  {
+    "word": ["grain"],
+    "phonetic": "/ɡreɪn/",
+    "english_synonyms": ["cereal", "food crop"],
+    "english_explanations": ["crops grown for food, such as wheat and rice"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "谷物；粮食",
+        "english": "crops grown for food, such as wheat and rice",
+        "example": "And even granting, Mr. Ambassador, that you would lend a month of grain, do you think the other five houses will endorse your decision?"
+      }
+    ]
+  },
+  {
+    "word": ["repay"],
+    "phonetic": "/rɪˈpeɪ/",
+    "english_synonyms": ["pay back", "refund"],
+    "english_explanations": ["to return money that was borrowed"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "偿还；回报",
+        "english": "to return money that was borrowed",
+        "example": "If I sell to Willow Town, there is no repaying anything slowly."
+      }
+    ],
+    "roots": [
+      { "root": "re-", "meaning": "回；还" },
+      { "root": "pay", "meaning": "支付" }
+    ]
+  },
+  {
+    "word": ["recover"],
+    "phonetic": "/rɪˈkʌvə/",
+    "english_synonyms": ["get better", "bounce back"],
+    "english_explanations": ["to return to a normal condition after trouble or illness"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "恢复；复原",
+        "english": "to return to a normal condition after trouble or illness",
+        "example": "I will have all six houses lend you one month of grain, and your people may repay it slowly once production recovers next year."
+      }
+    ],
+    "roots": [
+      { "root": "re-", "meaning": "重新" },
+      { "root": "cover", "meaning": "覆盖；获得" }
+    ]
+  },
+  {
+    "word": ["endorse"],
+    "phonetic": "/ɪnˈdɔːs/",
+    "english_synonyms": ["approve", "back"],
+    "english_explanations": ["to publicly express support or approval for something"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "赞同；支持",
+        "english": "to publicly express support or approval for something",
+        "example": "And even granting, Mr. Ambassador, that you would lend a month of grain, do you think the other five houses will endorse your decision?"
+      }
+    ],
+    "roots": [
+      { "root": "en-", "meaning": "在……上" },
+      { "root": "dorse", "meaning": "背" }
+    ]
+  },
+  {
+    "word": ["tongue"],
+    "phonetic": "/tʌŋ/",
+    "english_synonyms": ["speech organ"],
+    "english_explanations": ["the movable organ inside the mouth, used in speaking and tasting"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "舌头",
+        "english": "the movable organ inside the mouth, used in speaking and tasting",
+        "example": "Pero held his tongue."
+      }
+    ]
+  },
+  {
+    "word": ["persuade"],
+    "phonetic": "/pəˈsweɪd/",
+    "english_synonyms": ["convince", "win over"],
+    "english_explanations": ["to make someone agree to do something by giving good reasons"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "说服；使相信",
+        "english": "to make someone agree to do something by giving good reasons",
+        "example": "The Fourth Prince had it exactly right: not only the other five houses, he could not be sure of persuading even his own father."
+      }
+    ],
+    "roots": [
+      { "root": "per-", "meaning": "彻底" },
+      { "root": "suade", "meaning": "劝说" }
+    ]
+  },
+  {
+    "word": ["monopoly"],
+    "phonetic": "/məˈnɒpəli/",
+    "english_synonyms": ["exclusive control"],
+    "english_explanations": ["complete control of a trade or service by a single supplier"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "垄断；专营",
+        "english": "complete control of a trade or service by a single supplier",
+        "example": "Keeping the monopoly would mean rewriting the terms of trade, and he had no authority to hammer a deal home."
+      }
+    ],
+    "roots": [
+      { "root": "mono-", "meaning": "独；单一" },
+      { "root": "poly", "meaning": "卖" }
+    ]
+  },
+  {
+    "word": ["rewrite"],
+    "phonetic": "/ˌriːˈraɪt/",
+    "english_synonyms": ["revise", "redraft"],
+    "english_explanations": ["to write something again, changing it in the process"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "重写；改写",
+        "english": "to write something again, changing it in the process",
+        "example": "Keeping the monopoly would mean rewriting the terms of trade, and he had no authority to hammer a deal home."
+      }
+    ],
+    "roots": [
+      { "root": "re-", "meaning": "再；又" },
+      { "root": "write", "meaning": "写" }
+    ]
+  },
+  {
+    "word": ["hammer"],
+    "phonetic": "/ˈhæmə/",
+    "english_synonyms": ["force through", "drive home"],
+    "english_explanations": ["to push a deal or point through forcefully and repeatedly"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "硬性敲定；反复推动以达成",
+        "english": "to push a deal or point through forcefully and repeatedly",
+        "example": "Keeping the monopoly would mean rewriting the terms of trade, and he had no authority to hammer a deal home."
+      }
+    ]
+  },
+  {
+    "word": ["mouthpiece"],
+    "phonetic": "/ˈmaʊθpiːs/",
+    "english_synonyms": ["spokesman", "puppet"],
+    "english_explanations": ["a person who merely speaks for another, without deciding anything himself"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "传声筒；代言人",
+        "english": "a person who merely speaks for another, without deciding anything himself",
+        "example": "Ambassador was the title; in truth he was no more than a mouthpiece."
+      }
+    ],
+    "roots": [
+      { "root": "mouth", "meaning": "口；嘴" },
+      { "root": "piece", "meaning": "一部分" }
+    ]
+  },
+  {
+    "word": ["counterparty"],
+    "phonetic": "/ˈkaʊntəpɑːti/",
+    "english_synonyms": ["other side", "opposite number"],
+    "english_explanations": ["the other party to a deal or agreement"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "交易对方；缔约另一方",
+        "english": "the other party to a deal or agreement",
+        "example": "Perhaps the duke had never wanted anyone striking a private agreement with Border Town at all, whether the counterparty was the old lord or the Fourth Prince."
+      }
+    ],
+    "roots": [
+      { "root": "counter-", "meaning": "相对；相反" },
+      { "root": "party", "meaning": "当事一方" }
+    ]
+  },
+  {
+    "word": ["outcome"],
+    "phonetic": "/ˈaʊtkʌm/",
+    "english_synonyms": ["result", "consequence"],
+    "english_explanations": ["the final result of an action or process"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "结果；结局",
+        "english": "the final result of an action or process",
+        "example": "Whatever the outcome, he had to try."
+      }
+    ],
+    "roots": [
+      { "root": "out", "meaning": "外；超出" },
+      { "root": "come", "meaning": "来" }
+    ]
+  },
+  {
+    "word": ["bind"],
+    "phonetic": "/baɪnd/",
+    "english_synonyms": ["tie up", "obligate"],
+    "english_explanations": ["to place someone under a firm obligation"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "约束；使负有义务",
+        "english": "to place someone under a firm obligation",
+        "example": "But the same old question stands: do your words bind all six houses?"
+      }
+    ]
+  },
+  {
+    "word": ["regret"],
+    "phonetic": "/rɪˈɡret/",
+    "english_synonyms": ["lament", "be sorry about"],
+    "english_explanations": ["to feel sorry about a past action or situation"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "后悔；对……感到遗憾",
+        "english": "to feel sorry about a past action or situation",
+        "example": "Your Highness, I regret what has happened."
+      }
+    ]
+  },
+  {
+    "word": ["stall"],
+    "phonetic": "/stɔːl/",
+    "english_synonyms": ["delay", "play for time"],
+    "english_explanations": ["to delay deliberately in order to gain time"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拖延；拖延时间",
+        "english": "to delay deliberately in order to gain time",
+        "example": "He fell back on stalling."
+      }
+    ]
+  },
+  {
+    "word": ["depart"],
+    "phonetic": "/dɪˈpɑːt/",
+    "english_synonyms": ["leave", "set off"],
+    "english_explanations": ["to leave, especially to start a journey"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "出发；动身",
+        "english": "to leave, especially to start a journey",
+        "example": "I depart for Longsong Stronghold tomorrow."
+      }
+    ],
+    "roots": [
+      { "root": "de-", "meaning": "离开" },
+      { "root": "part", "meaning": "分开" }
+    ]
+  },
+  {
+    "word": ["fortress"],
+    "phonetic": "/ˈfɔːtrəs/",
+    "english_synonyms": ["stronghold", "citadel"],
+    "english_explanations": ["a large fortified place protecting a town or border"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "堡垒；要塞",
+        "english": "a large fortified place protecting a town or border",
+        "example": "And what was this about the fortress not needing so much ore?"
+      }
+    ],
+    "roots": [
+      { "root": "fort", "meaning": "强壮；堡垒" },
+      { "root": "-ress", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": ["shelter"],
+    "phonetic": "/ˈʃeltə/",
+    "english_synonyms": ["shield", "protect"],
+    "english_explanations": ["to protect someone or something from danger or bad weather"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "躲避；庇护",
+        "english": "to protect someone or something from danger or bad weather",
+        "example": "It is true one can shelter from the Months of Demons there,\" here Pero felt his throat going dry, \"but the road is prone to... trouble.\""
+      }
+    ]
+  },
+  {
+    "word": ["throat"],
+    "phonetic": "/θrəʊt/",
+    "english_synonyms": ["gullet"],
+    "english_explanations": ["the passage from the back of the mouth down the neck"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "咽喉；喉咙",
+        "english": "the passage from the back of the mouth down the neck",
+        "example": "It is true one can shelter from the Months of Demons there,\" here Pero felt his throat going dry, \"but the road is prone to... trouble.\""
+      }
+    ]
+  },
+  {
+    "word": ["prone"],
+    "phonetic": "/prəʊn/",
+    "english_synonyms": ["liable", "apt"],
+    "english_explanations": ["likely to suffer from something bad"],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "易于……的",
+        "english": "likely to suffer from something bad",
+        "example": "\"but the road is prone to... trouble.\""
+      }
+    ]
+  },
+  {
+    "word": ["slam"],
+    "phonetic": "/slæm/",
+    "english_synonyms": ["bang", "strike hard"],
+    "english_explanations": ["to hit or push against something with great force"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛击；砰地撞上",
+        "english": "to hit or push against something with great force",
+        "example": "His heart slammed against his chest."
+      }
+    ]
+  },
+  {
+    "word": ["threaten"],
+    "phonetic": "/ˈθretn/",
+    "english_synonyms": ["menace", "intimidate"],
+    "english_explanations": ["to say one will cause harm unless demands are met"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "威胁；恐吓",
+        "english": "to say one will cause harm unless demands are met",
+        "example": "Was he threatening a prince?"
+      }
+    ]
+  },
+  {
+    "word": ["expectation"],
+    "phonetic": "/ˌekspekˈteɪʃn/",
+    "english_synonyms": ["anticipation", "assumption"],
+    "english_explanations": ["a belief that something will happen"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "预料；期待",
+        "english": "a belief that something will happen",
+        "example": "Against all expectation, Roland did not fly into a rage; he burst out laughing."
+      }
+    ]
+  },
+  {
+    "word": ["rage"],
+    "phonetic": "/reɪdʒ/",
+    "english_synonyms": ["fury", "wrath"],
+    "english_explanations": ["extreme, violent anger"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "大怒；狂怒",
+        "english": "extreme, violent anger",
+        "example": "Against all expectation, Roland did not fly into a rage; he burst out laughing."
+      }
+    ]
+  },
+  {
+    "word": ["burst"],
+    "phonetic": "/bɜːst/",
+    "english_synonyms": ["erupt"],
+    "english_explanations": ["to start suddenly and with force"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "突然爆发",
+        "english": "to start suddenly and with force",
+        "example": "Against all expectation, Roland did not fly into a rage; he burst out laughing."
+      }
+    ]
+  },
+  {
+    "word": ["backwards"],
+    "phonetic": "/ˈbækwədz/",
+    "english_synonyms": ["in reverse", "the wrong way round"],
+    "english_explanations": ["in the opposite order or direction from what is correct"],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "弄反了；颠倒",
+        "english": "in the opposite order or direction from what is correct",
+        "example": "Mr. Ambassador, you seem to have something backwards."
+      }
+    ],
+    "roots": [
+      { "root": "back", "meaning": "后" },
+      { "root": "-wards", "meaning": "朝……方向" }
+    ]
+  },
+  {
+    "word": ["amusement"],
+    "phonetic": "/əˈmjuːzmənt/",
+    "english_synonyms": ["enjoyment", "delight"],
+    "english_explanations": ["the feeling of finding something funny or entertaining"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "兴味；乐趣",
+        "english": "the feeling of finding something funny or entertaining",
+        "example": "Of course, I've no plans to go to Longsong Stronghold either,\" Roland said, watching the ambassador with open amusement."
+      }
+    ],
+    "roots": [
+      { "root": "a-", "meaning": "加强意义" },
+      { "root": "muse", "meaning": "沉思" },
+      { "root": "-ment", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": ["mercifully"],
+    "phonetic": "/ˈmɜːsɪfəli/",
+    "english_synonyms": ["thankfully", "fortunately"],
+    "english_explanations": ["by good luck, sparing someone further suffering"],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "所幸；如蒙宽仁般地",
+        "english": "by good luck, sparing someone further suffering",
+        "example": "Mercifully the prince did not let that strange silence run on, and went on to explain."
+      }
+    ],
+    "roots": [
+      { "root": "merci", "meaning": "仁慈" },
+      { "root": "-ful", "meaning": "充满……的" },
+      { "root": "-ly", "meaning": "……地" }
+    ]
+  },
+  {
+    "word": ["astonish"],
+    "phonetic": "/əˈstɒnɪʃ/",
+    "english_synonyms": ["amaze", "astound"],
+    "english_explanations": ["to surprise someone very greatly"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使震惊；使惊愕",
+        "english": "to surprise someone very greatly",
+        "example": "No need to look so astonished, my friend."
+      }
+    ],
+    "roots": [
+      { "root": "a-", "meaning": "加强意义" },
+      { "root": "ston", "meaning": "雷" },
+      { "root": "-ish", "meaning": "动词后缀" }
+    ]
+  },
+  {
+    "word": ["rambling"],
+    "phonetic": "/ˈræmblɪŋ/",
+    "english_synonyms": ["wandering talk"],
+    "english_explanations": ["confused talk that drifts without a clear point"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "胡话；东拉西扯",
+        "english": "confused talk that drifts without a clear point",
+        "example": "This is no mad rambling."
+      }
+    ]
+  },
+  {
+    "word": ["freshly"],
+    "phonetic": "/ˈfreʃli/",
+    "english_synonyms": ["recently", "newly"],
+    "english_explanations": ["only just completed; not long done"],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "刚刚；新近",
+        "english": "only just completed; not long done",
+        "example": "Later I can take you to see the freshly raised wall, at the foot of North Slope Mountain."
+      }
+    ],
+    "roots": [
+      { "root": "fresh", "meaning": "新鲜" },
+      { "root": "-ly", "meaning": "……地" }
+    ]
+  },
+  {
+    "word": ["smash"],
+    "phonetic": "/smæʃ/",
+    "english_synonyms": ["shatter", "crush"],
+    "english_explanations": ["to break something into pieces with violent force"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "粉碎；击溃",
+        "english": "to break something into pieces with violent force",
+        "example": "With it, we can smash the demonic beasts here in Border Town."
+      }
+    ]
+  },
+  {
+    "word": ["demonic"],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": ["fiendish", "devilish"],
+    "english_explanations": ["of or like an evil spirit"],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的",
+        "english": "of or like an evil spirit",
+        "example": "With it, we can smash the demonic beasts here in Border Town."
+      }
+    ]
+  },
+  {
+    "word": ["beast"],
+    "phonetic": "/biːst/",
+    "english_synonyms": ["brute", "monster"],
+    "english_explanations": ["an animal, especially a large, dangerous, or frightening one"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；巨兽",
+        "english": "an animal, especially a large, dangerous, or frightening one",
+        "example": "With it, we can smash the demonic beasts here in Border Town."
+      }
+    ]
+  },
+  {
+    "word": ["divert"],
+    "phonetic": "/daɪˈvɜːt/",
+    "english_synonyms": ["redirect", "reroute"],
+    "english_explanations": ["to change the use or course of something"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "转移；挪用",
+        "english": "to change the use or course of something",
+        "example": "No, at that time the lord of Border Town had still been the fortress's own man; he would never have diverted such scarce hands to a project like that."
+      }
+    ],
+    "roots": [
+      { "root": "di-", "meaning": "分开" },
+      { "root": "vert", "meaning": "转" }
+    ]
+  },
+  {
+    "word": ["scarce"],
+    "phonetic": "/skeəs/",
+    "english_synonyms": ["rare", "in short supply"],
+    "english_explanations": ["not enough for what is needed"],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "稀缺的；不足的",
+        "english": "not enough for what is needed",
+        "example": "No, at that time the lord of Border Town had still been the fortress's own man; he would never have diverted such scarce hands to a project like that."
+      }
+    ]
+  },
+  {
+    "word": ["arithmetic"],
+    "phonetic": "/əˈrɪθmətɪk/",
+    "english_synonyms": ["calculation", "mathematics"],
+    "english_explanations": ["the branch of mathematics dealing with adding, subtracting, and so on"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "算术；计算",
+        "english": "the branch of mathematics dealing with adding, subtracting, and so on",
+        "example": "Pero did the arithmetic in his head."
+      }
+    ]
+  },
+  {
+    "word": ["stonemason"],
+    "phonetic": "/ˈstəʊnmeɪsn/",
+    "english_synonyms": ["stone cutter"],
+    "english_explanations": ["a worker who cuts and shapes stone for buildings"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "石匠",
+        "english": "a worker who cuts and shapes stone for buildings",
+        "example": "A wall of that size could not be finished in under several years, and to begin with the town had nowhere near enough stonemasons to cut and dress the stone!"
+      }
+    ],
+    "roots": [
+      { "root": "stone", "meaning": "石头" },
+      { "root": "mason", "meaning": "石匠；泥瓦匠" }
+    ]
+  },
+  {
+    "word": ["crude"],
+    "phonetic": "/kruːd/",
+    "english_synonyms": ["rough", "unrefined"],
+    "english_explanations": ["simple and rough, lacking skill or refinement"],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "粗糙的；粗陋的",
+        "english": "simple and rough, lacking skill or refinement",
+        "example": "Border Town was no Graycastle; most of the people living here knew nothing but crude labor."
+      }
+    ]
+  },
+  {
+    "word": ["digest"],
+    "phonetic": "/daɪˈdʒest/",
+    "english_synonyms": ["absorb", "take in"],
+    "english_explanations": ["to think over and fully absorb information"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "消化；领会",
+        "english": "to think over and fully absorb information",
+        "example": "Before he had digested this, Roland's next sentence stunned him no less."
+      }
+    ],
+    "roots": [
+      { "root": "di-", "meaning": "分开" },
+      { "root": "gest", "meaning": "运送" }
+    ]
+  },
+  {
+    "word": ["stun"],
+    "phonetic": "/stʌn/",
+    "english_synonyms": ["shock", "daze"],
+    "english_explanations": ["to shock someone so greatly that they cannot react for a moment"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使震惊；使目瞪口呆",
+        "english": "to shock someone so greatly that they cannot react for a moment",
+        "example": "Before he had digested this, Roland's next sentence stunned him no less."
+      }
+    ]
+  },
+  {
+    "word": ["margin"],
+    "phonetic": "/ˈmɑːdʒɪn/",
+    "english_synonyms": ["profit gap", "cushion"],
+    "english_explanations": ["the difference between cost and selling amount; room for profit"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "利润空间；差额",
+        "english": "the difference between cost and selling amount; room for profit",
+        "example": "Rather than raw ore with its thin margins, I expect you would prefer finished iron goods."
+      }
+    ]
+  },
+  {
+    "word": ["auction"],
+    "phonetic": "/ˈɔːkʃn/",
+    "english_synonyms": ["public sale"],
+    "english_explanations": ["a sale where goods go to whoever offers the most"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "拍卖",
+        "english": "a sale where goods go to whoever offers the most",
+        "example": "As for rough gemstones, they will be sold at auction to whichever merchant bids highest."
+      }
+    ],
+    "roots": [
+      { "root": "auct", "meaning": "增加" },
+      { "root": "-ion", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": ["merchant"],
+    "phonetic": "/ˈmɜːtʃənt/",
+    "english_synonyms": ["trader", "dealer"],
+    "english_explanations": ["a person who buys and sells goods in large quantities"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "商人",
+        "english": "a person who buys and sells goods in large quantities",
+        "example": "As for rough gemstones, they will be sold at auction to whichever merchant bids highest."
+      }
+    ]
+  },
+  {
+    "word": ["bid"],
+    "phonetic": "/bɪd/",
+    "english_synonyms": ["offer", "tender"],
+    "english_explanations": ["to offer to pay a certain amount for something at a sale"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "出价；竞买",
+        "english": "to offer to pay a certain amount for something at a sale",
+        "example": "As for rough gemstones, they will be sold at auction to whichever merchant bids highest."
+      }
+    ]
+  },
+  {
+    "word": ["gem"],
+    "phonetic": "/dʒem/",
+    "english_synonyms": ["jewel", "precious stone"],
+    "english_explanations": ["a stone cut and polished for jewellery"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "宝石",
+        "english": "a stone cut and polished for jewellery",
+        "example": "I would like nothing better than to hold the gems until they are cut and fetch a fine price, but Border Town, to my regret, has no such skill at present."
+      }
+    ]
+  },
+  {
+    "word": ["gemstone"],
+    "phonetic": "/ˈdʒemstəʊn/",
+    "english_synonyms": ["jewel", "precious stone"],
+    "english_explanations": ["a natural stone valuable enough to be cut for jewellery"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "宝石；玉石原石",
+        "english": "a natural stone valuable enough to be cut for jewellery",
+        "example": "The fortress will buy ore and rough gemstones at thirty percent below the market price."
+      }
+    ],
+    "roots": [
+      { "root": "gem", "meaning": "宝石" },
+      { "root": "stone", "meaning": "石" }
+    ]
+  },
+  {
+    "word": ["fetch"],
+    "phonetic": "/fetʃ/",
+    "english_synonyms": ["sell for", "go for"],
+    "english_explanations": ["to sell for a particular amount"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "售得；卖得（某价钱）",
+        "english": "to sell for a particular amount",
+        "example": "Settle by the old method and the lot would fetch barely two months' worth of wheat."
+      }
+    ]
+  },
+  {
+    "word": ["pause"],
+    "phonetic": "/pɔːz/",
+    "english_synonyms": ["stop briefly", "hesitate"],
+    "english_explanations": ["to stop for a short time before going on"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "停顿；暂停",
+        "english": "to stop for a short time before going on",
+        "example": "He paused here, as if waiting for Pero to catch the meaning between his words."
+      }
+    ]
+  },
+  {
+    "word": ["whichever"],
+    "phonetic": "/wɪtʃˈevə/",
+    "english_synonyms": ["any one that"],
+    "english_explanations": ["no matter which one"],
+    "chinese_translations": [
+      {
+        "pos": "pron.",
+        "meaning": "无论哪个；……中随便哪一个",
+        "english": "no matter which one",
+        "example": "As for rough gemstones, they will be sold at auction to whichever merchant bids highest."
+      }
+    ],
+    "roots": [
+      { "root": "which", "meaning": "哪一个" },
+      { "root": "-ever", "meaning": "无论" }
+    ]
+  },
+  {
+    "word": ["howl"],
+    "phonetic": "/haʊl/",
+    "english_synonyms": ["wail", "roar"],
+    "english_explanations": ["to cry out loudly in anger, pain, or wild feeling"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "咆哮；怒吼",
+        "english": "to cry out loudly in anger, pain, or wild feeling",
+        "example": "Oh, and you have the power to raise a wall in a few months, do you! Pero howled inside."
+      }
+    ]
+  },
+  {
+    "word": ["paltry"],
+    "phonetic": "/ˈpɔːltri/",
+    "english_synonyms": ["measly", "trifling"],
+    "english_explanations": ["ridiculously small in amount"],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "微不足道的；少得可怜的",
+        "english": "ridiculously small in amount",
+        "example": "The mine's output was a paltry thousand gold dragons a year; even if production rose, it could at most double!"
+      }
+    ]
+  },
+  {
+    "word": ["stomach"],
+    "phonetic": "/ˈstʌmək/",
+    "english_synonyms": ["tolerate", "bear"],
+    "english_explanations": ["to accept or endure something unpleasant"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "忍受；容忍",
+        "english": "to accept or endure something unpleasant",
+        "example": "Two thousand gold dragons, and the fortress could not stomach it?"
+      }
+    ]
+  },
+  {
+    "word": ["arrogance"],
+    "phonetic": "/ˈærəɡəns/",
+    "english_synonyms": ["haughtiness", "conceit"],
+    "english_explanations": ["behaviour showing an offensive sense of one's own importance"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "傲慢；自大",
+        "english": "behaviour showing an offensive sense of one's own importance",
+        "example": "The arrogance was past bearing!"
+      }
+    ],
+    "roots": [
+      { "root": "ar-", "meaning": "朝向" },
+      { "root": "rog", "meaning": "要求" },
+      { "root": "-ance", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": ["swallow"],
+    "phonetic": "/ˈswɒləʊ/",
+    "english_synonyms": ["gulp down", "force down"],
+    "english_explanations": ["to cause something to pass down the throat; to accept something unpleasant silently"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吞下；强忍住",
+        "english": "to cause something to pass down the throat; to accept something unpleasant silently",
+        "example": "He swallowed his resentment and held on to the last shreds of his manners."
+      }
+    ]
+  },
+  {
+    "word": ["resentment"],
+    "phonetic": "/rɪˈzentmənt/",
+    "english_synonyms": ["bitterness", "animosity"],
+    "english_explanations": ["a feeling of anger about something thought unfair"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "怨恨；愤恨",
+        "english": "a feeling of anger about something thought unfair",
+        "example": "He swallowed his resentment and held on to the last shreds of his manners."
+      }
+    ],
+    "roots": [
+      { "root": "re-", "meaning": "相反；回" },
+      { "root": "sent", "meaning": "感觉" },
+      { "root": "-ment", "meaning": "名词后缀" }
+    ]
+  },
+  {
+    "word": ["shred"],
+    "phonetic": "/ʃred/",
+    "english_synonyms": ["scrap", "fragment"],
+    "english_explanations": ["a small torn piece; the slightest amount"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "碎片；仅存的一丝",
+        "english": "a small torn piece; the slightest amount",
+        "example": "He swallowed his resentment and held on to the last shreds of his manners."
+      }
+    ]
+  },
+  {
+    "word": ["confer"],
+    "phonetic": "/kənˈfɜː/",
+    "english_synonyms": ["consult", "discuss"],
+    "english_explanations": ["to discuss with others in order to decide something"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "磋商；商议",
+        "english": "to discuss with others in order to decide something",
+        "example": "On my return I will confer with the six houses at once."
+      }
+    ],
+    "roots": [
+      { "root": "con-", "meaning": "共同" },
+      { "root": "fer", "meaning": "带；拿" }
+    ]
+  },
+  {
+    "word": ["hurry"],
+    "phonetic": "/ˈhʌri/",
+    "english_synonyms": ["haste", "rush"],
+    "english_explanations": ["too much speed; urgency"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "匆忙；急忙",
+        "english": "too much speed; urgency",
+        "example": "But no hurry. There is time enough to enjoy these King's City pastries before you set out, no, Mr. Ambassador?"
+      }
+    ]
+  },
+  {
+    "word": ["pastry"],
+    "phonetic": "/ˈpeɪstri/",
+    "english_synonyms": ["sweet baked good"],
+    "english_explanations": ["a small baked sweet food made of dough"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "糕点；酥点",
+        "english": "a small baked sweet food made of dough",
+        "example": "But no hurry. There is time enough to enjoy these King's City pastries before you set out, no, Mr. Ambassador?"
+      }
+    ]
+  },
+  {
+    "word": ["set out"],
+    "english_synonyms": ["depart", "begin a journey"],
+    "english_explanations": ["to leave a place to start a trip"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "出发；动身",
+        "english": "to leave a place to start a trip",
+        "example": "But no hurry. There is time enough to enjoy these King's City pastries before you set out, no, Mr. Ambassador?"
+      }
+    ]
+  },
+  {
+    "word": ["envoy"],
+    "phonetic": "/ˈenvɔɪ/",
+    "english_synonyms": ["emissary", "delegate"],
+    "english_explanations": ["a representative sent on a special mission"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "使者；使节",
+        "english": "a representative sent on a special mission",
+        "example": "The Envoy, Part II"
+      }
+    ],
+    "roots": [
+      { "root": "en-", "meaning": "使进入" },
+      { "root": "voy", "meaning": "道路" }
+    ]
+  },
+  {
+    "word": ["nowhere near"],
+    "english_synonyms": ["nothing like", "far from"],
+    "english_explanations": ["not at all close to; far short of"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "远远达不到；根本没有",
+        "english": "not at all close to; far short of",
+        "example": "A wall of that size could not be finished in under several years, and to begin with the town had nowhere near enough stonemasons to cut and dress the stone!"
+      }
+    ]
+  },
+  {
+    "word": ["live through"],
+    "english_synonyms": ["survive", "endure"],
+    "english_explanations": ["to survive a dangerous or difficult period"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "熬过；经受住",
+        "english": "to survive a dangerous or difficult period",
+        "example": "My people will not live through the winter, sir."
+      }
+    ]
+  },
+  {
+    "word": ["in truth"],
+    "english_synonyms": ["in fact", "actually"],
+    "english_explanations": ["really; in actual fact"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "实际上；说真的",
+        "english": "really; in actual fact",
+        "example": "Ambassador was the title; in truth he was no more than a mouthpiece."
+      }
+    ]
+  },
+  {
+    "word": ["at present"],
+    "english_synonyms": ["currently", "for now"],
+    "english_explanations": ["now; at this moment in time"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "目前；眼下",
+        "english": "now; at this moment in time",
+        "example": "I would like nothing better than to hold the gems until they are cut and fetch a fine price, but Border Town, to my regret, has no such skill at present."
+      }
+    ]
+  },
+  {
+    "word": ["market price"],
+    "english_synonyms": ["going rate", "standard cost"],
+    "english_explanations": ["the usual cost of goods, set by supply and demand"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "市场价格；市价",
+        "english": "the usual cost of goods, set by supply and demand",
+        "example": "The fortress will buy ore and rough gemstones at thirty percent below the market price."
+      }
+    ]
+  },
+  {
+    "word": ["even granting"],
+    "english_synonyms": ["assuming", "supposing"],
+    "english_explanations": ["used to concede a possibility before arguing the other side"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "就算；即便退一步说",
+        "english": "used to concede a possibility before arguing the other side",
+        "example": "And even granting, Mr. Ambassador, that you would lend a month of grain, do you think the other five houses will endorse your decision?"
+      }
+    ]
+  },
+  {
+    "word": ["Your Highness"],
+    "english_synonyms": ["a respectful way of addressing a prince"],
+    "english_explanations": ["a respectful title for speaking to a prince or other royal"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（对王子等王族的尊称）",
+        "english": "a respectful title for speaking to a prince or other royal",
+        "example": "Your Highness, working with the fortress is the better choice for you and your people."
+      }
+    ]
+  },
+  {
+    "word": ["His Highness"],
+    "english_synonyms": ["third-person royal title"],
+    "english_explanations": ["the title used when speaking about a royal to other people"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（对他人的尊称形式）",
+        "english": "the title used when speaking about a royal to other people",
+        "example": "Wait... what had His Highness just said?"
+      }
+    ]
+  },
+  {
+    "word": ["past bearing"],
+    "english_synonyms": ["unbearable", "intolerable"],
+    "english_explanations": ["too much to endure; impossible to tolerate"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "难以忍受；忍无可忍",
+        "english": "too much to endure; impossible to tolerate",
+        "example": "The arrogance was past bearing!"
+      }
+    ]
+  },
+  {
+    "word": ["fell back on"],
+    "english_synonyms": ["resort to", "turn to"],
+    "english_explanations": ["to turn to something reliable when other means fail"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "转而依靠；退而采用",
+        "english": "to turn to something reliable when other means fail",
+        "example": "He fell back on stalling."
+      }
+    ]
+  },
+  {
+    "word": ["fly into a rage"],
+    "english_synonyms": ["become furious", "lose one's temper"],
+    "english_explanations": ["to suddenly become violently angry"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "勃然大怒；大发雷霆",
+        "english": "to suddenly become violently angry",
+        "example": "Against all expectation, Roland did not fly into a rage; he burst out laughing."
+      }
+    ]
+  },
+  {
+    "word": ["burst out laughing"],
+    "english_synonyms": ["crack up", "start to laugh aloud"],
+    "english_explanations": ["to suddenly begin to laugh loudly and uncontrollably"],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "突然大笑起来",
+        "english": "to suddenly begin to laugh loudly and uncontrollably",
+        "example": "Against all expectation, Roland did not fly into a rage; he burst out laughing."
+      }
+    ]
+  },
+  {
+    "word": ["nod"],
+    "phonetic": "/nɒd/",
+    "english_synonyms": ["sign of assent"],
+    "english_explanations": ["to lower and raise the head slightly in agreement"],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "点头",
+        "english": "to lower and raise the head slightly in agreement",
+        "example": "Roland set down the little wooden sticks and nodded."
+      }
+    ]
+  },
+  {
+    "word": ["spade"],
+    "phonetic": "/speɪd/",
+    "english_synonyms": ["digging tool"],
+    "english_explanations": ["a tool with a flat blade for digging"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "铁锹；铲",
+        "english": "a tool with a flat blade for digging",
+        "example": "Spades, shovels, things of that sort."
+      }
+    ]
+  },
+  {
+    "word": ["shovel"],
+    "phonetic": "/ˈʃʌvl/",
+    "english_synonyms": ["spade", "scoop"],
+    "english_explanations": ["a tool with a broad curved blade for moving loose material"],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "铲；铲子",
+        "english": "a tool with a broad curved blade for moving loose material",
+        "example": "Spades, shovels, things of that sort."
+      }
+    ]
+  }
+]

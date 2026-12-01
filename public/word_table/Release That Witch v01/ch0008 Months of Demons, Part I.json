@@ -1,0 +1,2777 @@
+[
+  {
+    "word": [
+      "associate"
+    ],
+    "phonetic": "/əˈsəʊʃieɪt/",
+    "english_synonyms": [
+      "linked",
+      "connected"
+    ],
+    "english_explanations": [
+      "connected with or occurring together with something else"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "伴生的；相关的",
+        "english": "connected with or occurring together with something else",
+        "example": "That went entirely beyond the concept of associated minerals."
+      }
+    ]
+  },
+  {
+    "word": [
+      "resident"
+    ],
+    "phonetic": "/ˈrezɪdənt/",
+    "english_synonyms": [
+      "inhabitant",
+      "local"
+    ],
+    "english_explanations": [
+      "a person who lives in a particular place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "居民",
+        "english": "a person who lives in a particular place",
+        "example": "In other words, a full year of the town's mining output bought exactly one year of food for its two thousand residents."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hunter"
+    ],
+    "phonetic": "/ˈhʌntə/",
+    "english_synonyms": [
+      "huntsman"
+    ],
+    "english_explanations": [
+      "a person who tracks and kills wild animals"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "猎人",
+        "english": "a person who tracks and kills wild animals",
+        "example": "\"These two are Border Town's patrol captains; the beacon fires are lit by their hands every year. The hunter says he has fought a demonic beast and struck off one beast's head with his own hand.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "expand"
+    ],
+    "phonetic": "/ɪkˈspænd/",
+    "english_synonyms": [
+      "enlarge",
+      "extend",
+      "widen"
+    ],
+    "english_explanations": [
+      "to make or become larger in size or amount"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "扩大；扩展",
+        "english": "to make or become larger in size or amount",
+        "example": "Poor soil could be reclaimed; a small domain could be expanded."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "向外"
+      },
+      {
+        "root": "pand",
+        "meaning": "延展"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ought"
+    ],
+    "phonetic": "/ɔːt/",
+    "english_synonyms": [
+      "should",
+      "be supposed to"
+    ],
+    "english_explanations": [
+      "used to say what is right, proper, or expected"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "应当；应该",
+        "english": "used to say what is right, proper, or expected",
+        "example": "By rights, gems and the like ought to count as luxuries, yet after years of this trade Border Town had stored up little surplus grain, and its treasury was none too rich either."
+      }
+    ]
+  },
+  {
+    "word": [
+      "luxury"
+    ],
+    "phonetic": "/ˈlʌkʃəri/",
+    "english_synonyms": [
+      "extravagance",
+      "indulgence"
+    ],
+    "english_explanations": [
+      "an expensive and pleasant thing that is not necessary"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "奢侈品",
+        "english": "an expensive and pleasant thing that is not necessary",
+        "example": "By rights, gems and the like ought to count as luxuries, yet after years of this trade Border Town had stored up little surplus grain, and its treasury was none too rich either."
+      }
+    ]
+  },
+  {
+    "word": [
+      "column"
+    ],
+    "phonetic": "/ˈkɒləm/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "one of the vertical lines of facts in a table"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "列；栏",
+        "english": "one of the vertical lines of facts in a table",
+        "example": "Turning to the grain column, Roland frowned."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shake"
+    ],
+    "phonetic": "/ʃeɪk/",
+    "english_synonyms": [
+      "jolt",
+      "tremble"
+    ],
+    "english_explanations": [
+      "to move quickly from side to side or up and down"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摇动；摇晃",
+        "english": "to move quickly from side to side or up and down",
+        "example": "\"Since you came as a pair, let your partner answer,\" Roland said, shaking his head behind his hand."
+      }
+    ]
+  },
+  {
+    "word": [
+      "knee"
+    ],
+    "phonetic": "/niː/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the joint in the middle of the leg where it bends"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "膝盖",
+        "english": "the joint in the middle of the leg where it bends",
+        "example": "Thankfully, the moment he stepped forward he dropped to one knee."
+      }
+    ]
+  },
+  {
+    "word": [
+      "trap"
+    ],
+    "phonetic": "/træp/",
+    "english_synonyms": [
+      "snare",
+      "pitfall"
+    ],
+    "english_explanations": [
+      "a device for catching animals that snaps shut when touched"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "陷阱；夹子",
+        "english": "a device for catching animals that snaps shut when touched",
+        "example": "A wolf-kind is cleverer; its running speed is terrifying, and to kill one you must lay traps in advance.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "underground"
+    ],
+    "phonetic": "/ˌʌndəˈɡraʊnd/",
+    "english_synonyms": [
+      "subterranean"
+    ],
+    "english_explanations": [
+      "beneath the surface of the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "地下的",
+        "english": "beneath the surface of the ground",
+        "example": "He also recalled what Anna had once said: rumor had it the North Slope mine was once the lair of an unknown monster underground, and even now no one had fully charted how many branching tunnels lay in the mine's lowest levels."
+      }
+    ],
+    "roots": [
+      {
+        "root": "under",
+        "meaning": "在…下方"
+      },
+      {
+        "root": "ground",
+        "meaning": "地面"
+      }
+    ]
+  },
+  {
+    "word": [
+      "domain"
+    ],
+    "phonetic": "/dəˈmeɪn/",
+    "english_synonyms": [
+      "territory",
+      "realm"
+    ],
+    "english_explanations": [
+      "land under the rule or control of one owner"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "领地；领域",
+        "english": "land under the rule or control of one owner",
+        "example": "Poor soil could be reclaimed; a small domain could be expanded."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bow"
+    ],
+    "phonetic": "/baʊ/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "to bend the upper body forward to show respect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "鞠躬；欠身",
+        "english": "to bend the upper body forward to show respect",
+        "example": "The three of them bowed together."
+      }
+    ]
+  },
+  {
+    "word": [
+      "toy"
+    ],
+    "phonetic": "/tɔɪ/",
+    "english_synonyms": [
+      "play with",
+      "fiddle with"
+    ],
+    "english_explanations": [
+      "to treat a person or thing carelessly, as if for amusement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "玩弄；戏耍",
+        "english": "to treat a person or thing carelessly, as if for amusement",
+        "example": "It was toying with its prey.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "phonetic": "/biːst/",
+    "english_synonyms": [
+      "creature",
+      "brute"
+    ],
+    "english_explanations": [
+      "a wild animal, especially a large or frightening one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；凶兽",
+        "english": "a wild animal, especially a large or frightening one",
+        "example": "\"You say you have killed a demonic beast?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "fool"
+    ],
+    "phonetic": "/fuːl/",
+    "english_synonyms": [
+      "idiot",
+      "simpleton"
+    ],
+    "english_explanations": [
+      "a person who acts in a silly or senseless way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "傻瓜；蠢人",
+        "english": "a person who acts in a silly or senseless way",
+        "example": "A fool who had cut himself off from the people, plain and simple."
+      }
+    ]
+  },
+  {
+    "word": [
+      "knight"
+    ],
+    "phonetic": "/naɪt/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a soldier of noble rank serving a king or lord"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士",
+        "english": "a soldier of noble rank serving a king or lord",
+        "example": "The knight took his leave, and Roland rubbed his forehead and went back to the compiled files."
+      }
+    ]
+  },
+  {
+    "word": [
+      "copper"
+    ],
+    "phonetic": "/ˈkɒpə/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a soft reddish metal dug from the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "铜",
+        "english": "a soft reddish metal dug from the ground",
+        "example": "The mines yielded every kind of ore: iron, copper, sulfur, crystal, ruby, sapphire."
+      }
+    ]
+  },
+  {
+    "word": [
+      "enormous"
+    ],
+    "phonetic": "/ɪˈnɔːməs/",
+    "english_synonyms": [
+      "huge",
+      "immense",
+      "vast"
+    ],
+    "english_explanations": [
+      "extremely large in size or amount"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "巨大的",
+        "english": "extremely large in size or amount",
+        "example": "It had the strong limbs of a beast of prey, and on its back a pair of enormous wings that let it fly short distances."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tunnel"
+    ],
+    "phonetic": "/ˈtʌnl/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a passage dug beneath the surface, as through a hill"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "隧道；坑道",
+        "english": "a passage dug beneath the surface, as through a hill",
+        "example": "He also recalled what Anna had once said: rumor had it the North Slope mine was once the lair of an unknown monster underground, and even now no one had fully charted how many branching tunnels lay in the mine's lowest levels."
+      }
+    ]
+  },
+  {
+    "word": [
+      "treasury"
+    ],
+    "phonetic": "/ˈtreʒəri/",
+    "english_synonyms": [
+      "exchequer"
+    ],
+    "english_explanations": [
+      "the store of money belonging to a state or ruler"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "国库；金库",
+        "english": "the store of money belonging to a state or ruler",
+        "example": "By rights, gems and the like ought to count as luxuries, yet after years of this trade Border Town had stored up little surplus grain, and its treasury was none too rich either."
+      }
+    ]
+  },
+  {
+    "word": [
+      "folk"
+    ],
+    "phonetic": "/fəʊk/",
+    "english_synonyms": [
+      "people"
+    ],
+    "english_explanations": [
+      "people in general, especially ordinary people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "人们；民众",
+        "english": "people in general, especially ordinary people",
+        "example": "If Longsong Stronghold had treated these border folk warm as a spring breeze, keeping them here himself would have been hard; but it seemed the crowd cowering behind the walls were no better."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sink"
+    ],
+    "phonetic": "/sɪŋk/",
+    "english_synonyms": [
+      "invest"
+    ],
+    "english_explanations": [
+      "to put money into something, hoping to profit from it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "投入（资金）",
+        "english": "to put money into something, hoping to profit from it",
+        "example": "If a territory might be abandoned at any moment, who would ever sink money into land there, who would produce in peace?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "branch"
+    ],
+    "phonetic": "/brɑːntʃ/",
+    "english_synonyms": [
+      "tributary",
+      "offshoot"
+    ],
+    "english_explanations": [
+      "a part that grows or runs out from a main stem, stream, or line"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "支流；分支",
+        "english": "a part that grows or runs out from a main stem, stream, or line",
+        "example": "Branches of the Redwater River ran through nearly the whole kingdom; the transport routes were hardly cut off."
+      }
+    ]
+  },
+  {
+    "word": [
+      "clever"
+    ],
+    "phonetic": "/ˈklevə/",
+    "english_synonyms": [
+      "smart",
+      "intelligent"
+    ],
+    "english_explanations": [
+      "quick to learn, understand, or think of ideas"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "聪明的；机敏的",
+        "english": "quick to learn, understand, or think of ideas",
+        "example": "A wolf-kind is cleverer; its running speed is terrifying, and to kill one you must lay traps in advance.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "bulk"
+    ],
+    "phonetic": "/bʌlk/",
+    "english_synonyms": [
+      "majority",
+      "mass"
+    ],
+    "english_explanations": [
+      "the main or largest part of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "大宗；大部分",
+        "english": "the main or largest part of something",
+        "example": "Border Town's main output was ore and animal pelts; its bulk import was grain, and every bit of transport went down the Redwater River, straight to Longsong Stronghold or Willow Town."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grain"
+    ],
+    "phonetic": "/ɡreɪn/",
+    "english_synonyms": [
+      "cereal"
+    ],
+    "english_explanations": [
+      "seeds of food crops such as wheat or rice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "谷物；粮食",
+        "english": "seeds of food crops such as wheat or rice",
+        "example": "Now that he was here, ore could no longer be paid for in grain."
+      }
+    ]
+  },
+  {
+    "word": [
+      "monster"
+    ],
+    "phonetic": "/ˈmɒnstə/",
+    "english_synonyms": [
+      "fiend",
+      "ogre"
+    ],
+    "english_explanations": [
+      "a large, frightening creature, whether real or imagined"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "怪物",
+        "english": "a large, frightening creature, whether real or imagined",
+        "example": "\"Monsters like that actually exist...\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "yield"
+    ],
+    "phonetic": "/jiːld/",
+    "english_synonyms": [
+      "produce",
+      "bear"
+    ],
+    "english_explanations": [
+      "to produce or supply, as a mine or field does"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "出产；产出",
+        "english": "to produce or supply, as a mine or field does",
+        "example": "The mines yielded every kind of ore: iron, copper, sulfur, crystal, ruby, sapphire."
+      }
+    ]
+  },
+  {
+    "word": [
+      "farmer"
+    ],
+    "phonetic": "/ˈfɑːmə/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a person who grows crops or raises animals on land"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "农民",
+        "english": "a person who grows crops or raises animals on land",
+        "example": "\"Take your men and find me some local guardsmen, hunters, or farmers. They must have lived here five years or more and lived through the Months of Demons. Anyone who has fought a demonic beast is best of all.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "patrol"
+    ],
+    "phonetic": "/pəˈtrəʊl/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "the action of going around an area to guard it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "巡逻；巡逻队",
+        "english": "the action of going around an area to guard it",
+        "example": "\"These two are Border Town's patrol captains; the beacon fires are lit by their hands every year. The hunter says he has fought a demonic beast and struck off one beast's head with his own hand.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "consciousness"
+    ],
+    "phonetic": "/ˈkɒnʃəsnəs/",
+    "english_synonyms": [
+      "awareness"
+    ],
+    "english_explanations": [
+      "the state of being awake and able to notice things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "知觉；意识",
+        "english": "the state of being awake and able to notice things",
+        "example": "\"I leapt into the Redwater River before I lost consciousness, and that is why I lived.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "hybrid"
+    ],
+    "phonetic": "/ˈhaɪbrɪd/",
+    "english_synonyms": [
+      "crossbreed",
+      "mongrel"
+    ],
+    "english_explanations": [
+      "a creature from parents of two different kinds"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "杂种；混血产物",
+        "english": "a creature from parents of two different kinds",
+        "example": "\"The most terrible is the hybrid.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "ore"
+    ],
+    "phonetic": "/ɔː/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "rock dug from the ground that holds metal in it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "矿石",
+        "english": "rock dug from the ground that holds metal in it",
+        "example": "Most of the ore was sold to Longsong Stronghold, but the Stronghold did not pay in kingdom gold dragons; it paid in grain instead."
+      }
+    ]
+  },
+  {
+    "word": [
+      "import"
+    ],
+    "phonetic": "/ˈɪmpɔːt/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "goods brought in from elsewhere for sale or use"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "进口；输入",
+        "english": "goods brought in from elsewhere for sale or use",
+        "example": "Border Town's main output was ore and animal pelts; its bulk import was grain, and every bit of transport went down the Redwater River, straight to Longsong Stronghold or Willow Town."
+      }
+    ]
+  },
+  {
+    "word": [
+      "belly"
+    ],
+    "phonetic": "/ˈbeli/",
+    "english_synonyms": [
+      "stomach"
+    ],
+    "english_explanations": [
+      "the part of the body below the chest"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "腹部；肚子",
+        "english": "the part of the body below the chest",
+        "example": "The hunter lifted his shirt, and a great scar could be seen running from his belly up to his chest."
+      }
+    ]
+  },
+  {
+    "word": [
+      "demon"
+    ],
+    "phonetic": "/ˈdiːmən/",
+    "english_synonyms": [
+      "devil",
+      "fiend"
+    ],
+    "english_explanations": [
+      "an evil spirit or cruel supernatural being"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恶魔",
+        "english": "an evil spirit or cruel supernatural being",
+        "example": "\"They are the very incarnation of the demons; only Hell could create such horrifying beasts."
+      }
+    ]
+  },
+  {
+    "word": [
+      "withdraw"
+    ],
+    "phonetic": "/wɪðˈdrɔː/",
+    "english_synonyms": [
+      "retreat",
+      "retire"
+    ],
+    "english_explanations": [
+      "to move back or leave a place, especially from a duty or position"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "撤离；退下",
+        "english": "to move back or leave a place, especially from a duty or position",
+        "example": "When the assistant minister withdrew, Roland summoned Carter Lannis, his Chief Knight."
+      }
+    ],
+    "roots": [
+      {
+        "root": "with-",
+        "meaning": "向后"
+      },
+      {
+        "root": "draw",
+        "meaning": "拉"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bolt"
+    ],
+    "phonetic": "/bəʊlt/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a short, heavy arrow shot from a crossbow"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弩箭；矢",
+        "english": "a short, heavy arrow shot from a crossbow",
+        "example": "A boar-kind, for instance, carries hide on its back so hard that even a crossbow bolt at fifty meters can barely pierce it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mineral"
+    ],
+    "phonetic": "/ˈmɪnərəl/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a natural substance dug from the ground, such as a metal or gem"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "矿物",
+        "english": "a natural substance dug from the ground, such as a metal or gem",
+        "example": "That went entirely beyond the concept of associated minerals."
+      }
+    ]
+  },
+  {
+    "word": [
+      "abandon"
+    ],
+    "phonetic": "/əˈbændən/",
+    "english_synonyms": [
+      "desert",
+      "forsake"
+    ],
+    "english_explanations": [
+      "to leave a place or thing completely and for good"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抛弃；离弃",
+        "english": "to leave a place or thing completely and for good",
+        "example": "If a territory might be abandoned at any moment, who would ever sink money into land there, who would produce in peace?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "disposal"
+    ],
+    "phonetic": "/dɪˈspəʊzl/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "availability for someone to use as they wish"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "支配；使用权",
+        "english": "availability for someone to use as they wish",
+        "example": "With that artery at his disposal, even if Longsong Stronghold stopped supplying grain, he could buy it elsewhere."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis-",
+        "meaning": "分开"
+      },
+      {
+        "root": "pos",
+        "meaning": "放置"
+      },
+      {
+        "root": "-al",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "prey"
+    ],
+    "phonetic": "/preɪ/",
+    "english_synonyms": [
+      "quarry"
+    ],
+    "english_explanations": [
+      "an animal hunted and killed by another for food"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "猎物",
+        "english": "an animal hunted and killed by another for food",
+        "example": "It had the strong limbs of a beast of prey, and on its back a pair of enormous wings that let it fly short distances."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ruby"
+    ],
+    "phonetic": "/ˈruːbi/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a deep red precious stone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "红宝石",
+        "english": "a deep red precious stone",
+        "example": "The mines yielded every kind of ore: iron, copper, sulfur, crystal, ruby, sapphire."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rub"
+    ],
+    "phonetic": "/rʌb/",
+    "english_synonyms": [
+      "wipe",
+      "graze"
+    ],
+    "english_explanations": [
+      "to press and move your hand or fingers over a surface again and again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "揉；摩擦",
+        "english": "to press and move your hand or fingers over a surface again and again",
+        "example": "The knight took his leave, and Roland rubbed his forehead and went back to the compiled files."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sweep"
+    ],
+    "phonetic": "/swiːp/",
+    "english_synonyms": [
+      "clear",
+      "brush"
+    ],
+    "english_explanations": [
+      "to pass through an area and clear it completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "扫荡；清扫",
+        "english": "to pass through an area and clear it completely",
+        "example": "\"Your Highness, they can be. To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down. Every year, once the Months of Demons pass, Longsong Stronghold sends out cavalry to sweep the land route clean of the beasts that remain.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "melt"
+    ],
+    "phonetic": "/melt/",
+    "english_synonyms": [
+      "thaw"
+    ],
+    "english_explanations": [
+      "to turn from solid into liquid, as ice or snow does in warmth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "融化",
+        "english": "to turn from solid into liquid, as ice or snow does in warmth",
+        "example": "\"The Months of Demons only end when the snow melts?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "puzzle"
+    ],
+    "phonetic": "/ˈpʌzl/",
+    "english_synonyms": [
+      "confuse",
+      "perplex"
+    ],
+    "english_explanations": [
+      "to confuse someone because something is hard to explain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使困惑",
+        "english": "to confuse someone because something is hard to explain",
+        "example": "Roland asked, puzzled. \"Yes,\" the guard explained."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tense"
+    ],
+    "phonetic": "/tens/",
+    "english_synonyms": [
+      "nervous",
+      "anxious"
+    ],
+    "english_explanations": [
+      "unable to relax because of worry or strain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "紧张的",
+        "english": "unable to relax because of worry or strain",
+        "example": "The other guard was tense too, but at least he did not stammer."
+      }
+    ]
+  },
+  {
+    "word": [
+      "leap"
+    ],
+    "phonetic": "/liːp/",
+    "english_synonyms": [
+      "jump",
+      "spring"
+    ],
+    "english_explanations": [
+      "to jump a long way or from a height"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "跳；跃",
+        "english": "to jump a long way or from a height",
+        "example": "\"I leapt into the Redwater River before I lost consciousness, and that is why I lived.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "pierce"
+    ],
+    "phonetic": "/pɪəs/",
+    "english_synonyms": [
+      "penetrate",
+      "puncture"
+    ],
+    "english_explanations": [
+      "to push a sharp point through something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "刺穿；穿透",
+        "english": "to push a sharp point through something",
+        "example": "A boar-kind, for instance, carries hide on its back so hard that even a crossbow bolt at fifty meters can barely pierce it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fierce"
+    ],
+    "phonetic": "/fɪəs/",
+    "english_synonyms": [
+      "savage",
+      "ferocious"
+    ],
+    "english_explanations": [
+      "violent and aggressive; ready to attack"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "凶猛的",
+        "english": "violent and aggressive; ready to attack",
+        "example": "The fiercer the animal before it mutates, the harder it is to deal with after, and the mutation magnifies whatever strength the body already had, many times over."
+      }
+    ]
+  },
+  {
+    "word": [
+      "batch"
+    ],
+    "phonetic": "/bætʃ/",
+    "english_synonyms": [
+      "lot",
+      "group"
+    ],
+    "english_explanations": [
+      "a number of things made or dealt with at one time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一批",
+        "english": "a number of things made or dealt with at one time",
+        "example": "But the magistrate in charge of supplies at the time, Ferroeno, ruled that the ore we produced in autumn would only buy three months of grain; the fourth month's share would be issued when the next batch of ore arrived."
+      }
+    ]
+  },
+  {
+    "word": [
+      "forehead"
+    ],
+    "phonetic": "/ˈfɒrɪd/",
+    "english_synonyms": [
+      "brow"
+    ],
+    "english_explanations": [
+      "the part of the face above the eyes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "前额",
+        "english": "the part of the face above the eyes",
+        "example": "The knight took his leave, and Roland rubbed his forehead and went back to the compiled files."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gem"
+    ],
+    "phonetic": "/dʒem/",
+    "english_synonyms": [
+      "jewel"
+    ],
+    "english_explanations": [
+      "a precious stone cut and polished to be worn"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "宝石",
+        "english": "a precious stone cut and polished to be worn",
+        "example": "By rights, gems and the like ought to count as luxuries, yet after years of this trade Border Town had stored up little surplus grain, and its treasury was none too rich either."
+      }
+    ]
+  },
+  {
+    "word": [
+      "surplus"
+    ],
+    "phonetic": "/ˈsɜːpləs/",
+    "english_synonyms": [
+      "excess",
+      "extra"
+    ],
+    "english_explanations": [
+      "an amount left over after needs are met"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "盈余；剩余",
+        "english": "an amount left over after needs are met",
+        "example": "By rights, gems and the like ought to count as luxuries, yet after years of this trade Border Town had stored up little surplus grain, and its treasury was none too rich either."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sur-",
+        "meaning": "超过"
+      },
+      {
+        "root": "plus",
+        "meaning": "多"
+      }
+    ]
+  },
+  {
+    "word": [
+      "swallow"
+    ],
+    "phonetic": "/ˈswɒləʊ/",
+    "english_synonyms": [
+      "gulp"
+    ],
+    "english_explanations": [
+      "to make food or drink pass down the throat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吞咽",
+        "english": "to make food or drink pass down the throat",
+        "example": "None of them is the most terrible enemy,\" the hunter said, swallowing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "breeze"
+    ],
+    "phonetic": "/briːz/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a light, gentle wind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "微风",
+        "english": "a light, gentle wind",
+        "example": "If Longsong Stronghold had treated these border folk warm as a spring breeze, keeping them here himself would have been hard; but it seemed the crowd cowering behind the walls were no better."
+      }
+    ]
+  },
+  {
+    "word": [
+      "levy"
+    ],
+    "phonetic": "/ˈlevi/",
+    "english_synonyms": [
+      "impose"
+    ],
+    "english_explanations": [
+      "to demand and collect a payment or tax by authority"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "征收",
+        "english": "to demand and collect a payment or tax by authority",
+        "example": "Border Town levied no tax on this trade, since there was no way to supervise it at all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "vicious"
+    ],
+    "phonetic": "/ˈvɪʃəs/",
+    "english_synonyms": [
+      "savage",
+      "brutal"
+    ],
+    "english_explanations": [
+      "cruel and violent; ready to harm"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "凶残的；恶毒的",
+        "english": "cruel and violent; ready to harm",
+        "example": "To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cavalry"
+    ],
+    "phonetic": "/ˈkævəlri/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "soldiers fighting on horseback"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑兵",
+        "english": "soldiers fighting on horseback",
+        "example": "\"Your Highness, they can be. To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down. Every year, once the Months of Demons pass, Longsong Stronghold sends out cavalry to sweep the land route clean of the beasts that remain.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "flush"
+    ],
+    "phonetic": "/flʌʃ/",
+    "english_synonyms": [
+      "drive out"
+    ],
+    "english_explanations": [
+      "to force a person or an animal out of hiding"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惊出；赶出（藏匿者）",
+        "english": "to force a person or an animal out of hiding",
+        "example": "And it seemed to know where I was: no matter how I hid, it flushed me out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scar"
+    ],
+    "phonetic": "/skɑː/",
+    "english_synonyms": [
+      "blemish",
+      "mark"
+    ],
+    "english_explanations": [
+      "a permanent mark left on the skin by a healed wound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "伤疤；伤痕",
+        "english": "a permanent mark left on the skin by a healed wound",
+        "example": "The hunter lifted his shirt, and a great scar could be seen running from his belly up to his chest."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beacon"
+    ],
+    "phonetic": "/ˈbiːkən/",
+    "english_synonyms": [
+      "signal fire"
+    ],
+    "english_explanations": [
+      "a fire lit on a high place as a signal or warning"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "烽火；信标",
+        "english": "a fire lit on a high place as a signal or warning",
+        "example": "Misty Forest, we light... light the beacon, fall back along the... the small trails, and board a fast boat kept ready be... beforehand.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "nod"
+    ],
+    "phonetic": "/nɒd/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "to move your head down and up again to show agreement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "点头",
+        "english": "to move your head down and up again to show agreement",
+        "example": "Roland nodded, had them step aside for the moment, and called them forward one at a time."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rumor"
+    ],
+    "phonetic": "/ˈruːmə/",
+    "english_synonyms": [
+      "hearsay",
+      "gossip"
+    ],
+    "english_explanations": [
+      "information passed from person to person that may not be true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "谣传；传闻",
+        "english": "information passed from person to person that may not be true",
+        "example": "He also recalled what Anna had once said: rumor had it the North Slope mine was once the lair of an unknown monster underground, and even now no one had fully charted how many branching tunnels lay in the mine's lowest levels."
+      }
+    ]
+  },
+  {
+    "word": [
+      "regain"
+    ],
+    "phonetic": "/rɪˈɡeɪn/",
+    "english_synonyms": [
+      "recover"
+    ],
+    "english_explanations": [
+      "to get something valuable back after losing it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "重新获得；恢复",
+        "english": "to get something valuable back after losing it",
+        "example": "\"You have been here too briefly to know it, Your Highness. Once snow begins to fall on Border Town, it does not stop. Only when the sun regains its radiance does the snow melt.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "重新；再"
+      },
+      {
+        "root": "gain",
+        "meaning": "获得"
+      }
+    ]
+  },
+  {
+    "word": [
+      "magistrate"
+    ],
+    "phonetic": "/ˈmædʒɪstrət/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a civil officer who governs a region or hears cases in court"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "行政长官；地方法官",
+        "english": "a civil officer who governs a region or hears cases in court",
+        "example": "But the magistrate in charge of supplies at the time, Ferroeno, ruled that the ore we produced in autumn would only buy three months of grain; the fourth month's share would be issued when the next batch of ore arrived."
+      }
+    ]
+  },
+  {
+    "word": [
+      "limb"
+    ],
+    "phonetic": "/lɪm/",
+    "english_synonyms": [
+      "appendage"
+    ],
+    "english_explanations": [
+      "an arm or leg of a person or animal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "肢；四肢",
+        "english": "an arm or leg of a person or animal",
+        "example": "It had the strong limbs of a beast of prey, and on its back a pair of enormous wings that let it fly short distances."
+      }
+    ]
+  },
+  {
+    "word": [
+      "artery"
+    ],
+    "phonetic": "/ˈɑːtəri/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a blood vessel that carries blood from the heart",
+      "a main route that carries traffic or supplies"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "动脉；交通干线",
+        "english": "a blood vessel that carries blood from the heart; also a main route for traffic",
+        "example": "With that artery at his disposal, even if Longsong Stronghold stopped supplying grain, he could buy it elsewhere."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mutation"
+    ],
+    "phonetic": "/mjuːˈteɪʃn/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a sudden change in the form or qualities of a living thing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "变异；突变",
+        "english": "a sudden change in the form or qualities of a living thing",
+        "example": "The fiercer the animal before it mutates, the harder it is to deal with after, and the mutation magnifies whatever strength the body already had, many times over."
+      }
+    ],
+    "roots": [
+      {
+        "root": "mut",
+        "meaning": "改变"
+      },
+      {
+        "root": "-ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "beforehand"
+    ],
+    "phonetic": "/bɪˈfɔːhænd/",
+    "english_synonyms": [
+      "in advance"
+    ],
+    "english_explanations": [
+      "earlier than the time when something happens"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "事先；预先",
+        "english": "earlier than the time when something happens",
+        "example": "Misty Forest, we light... light the beacon, fall back along the... the small trails, and board a fast boat kept ready be... beforehand.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "before",
+        "meaning": "在先"
+      },
+      {
+        "root": "hand",
+        "meaning": "手"
+      }
+    ]
+  },
+  {
+    "word": [
+      "summon"
+    ],
+    "phonetic": "/ˈsʌmən/",
+    "english_synonyms": [
+      "send for",
+      "call"
+    ],
+    "english_explanations": [
+      "to order someone to appear before you"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "召见；召集",
+        "english": "to order someone to appear before you",
+        "example": "When the assistant minister withdrew, Roland summoned Carter Lannis, his Chief Knight."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sum-",
+        "meaning": "=sub-，向下"
+      },
+      {
+        "root": "mon",
+        "meaning": "提醒；告诫"
+      }
+    ]
+  },
+  {
+    "word": [
+      "aura"
+    ],
+    "phonetic": "/ˈɔːrə/",
+    "english_synonyms": [
+      "atmosphere",
+      "ambience"
+    ],
+    "english_explanations": [
+      "a feeling or quality that surrounds a person or place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "气息；气场",
+        "english": "a feeling or quality that surrounds a person or place",
+        "example": "To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "reclaim"
+    ],
+    "phonetic": "/rɪˈkleɪm/",
+    "english_synonyms": [
+      "recover",
+      "restore"
+    ],
+    "english_explanations": [
+      "to make useless land fit for use again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "开垦；改造",
+        "english": "to make useless land fit for use again",
+        "example": "Poor soil could be reclaimed; a small domain could be expanded."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "重新；回"
+      },
+      {
+        "root": "claim",
+        "meaning": "呼喊；索要"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sapphire"
+    ],
+    "phonetic": "/ˈsæfaɪə/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a bright blue precious stone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "蓝宝石",
+        "english": "a bright blue precious stone",
+        "example": "The mines yielded every kind of ore: iron, copper, sulfur, crystal, ruby, sapphire."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sulfur"
+    ],
+    "phonetic": "/ˈsʌlfə/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a pale yellow substance that burns with a strong smell"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "硫磺",
+        "english": "a pale yellow substance that burns with a strong smell",
+        "example": "The mines yielded every kind of ore: iron, copper, sulfur, crystal, ruby, sapphire."
+      }
+    ]
+  },
+  {
+    "word": [
+      "incarnation"
+    ],
+    "phonetic": "/ˌɪnkɑːˈneɪʃn/",
+    "english_synonyms": [
+      "embodiment",
+      "personification"
+    ],
+    "english_explanations": [
+      "a person or thing that gives visible form to a quality or being"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "化身",
+        "english": "a person or thing that gives visible form to a quality or being",
+        "example": "\"They are the very incarnation of the demons; only Hell could create such horrifying beasts."
+      }
+    ],
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "使；进入"
+      },
+      {
+        "root": "carn",
+        "meaning": "肉"
+      },
+      {
+        "root": "-ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "compile"
+    ],
+    "phonetic": "/kəmˈpaɪl/",
+    "english_synonyms": [
+      "assemble"
+    ],
+    "english_explanations": [
+      "to gather material from several sources and arrange it into one work"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "汇编；编纂",
+        "english": "to gather material from several sources and arrange it into one work",
+        "example": "The knight took his leave, and Roland rubbed his forehead and went back to the compiled files."
+      }
+    ],
+    "roots": [
+      {
+        "root": "com-",
+        "meaning": "共同"
+      },
+      {
+        "root": "pile",
+        "meaning": "堆"
+      }
+    ]
+  },
+  {
+    "word": [
+      "infect"
+    ],
+    "phonetic": "/ɪnˈfekt/",
+    "english_synonyms": [
+      "contaminate"
+    ],
+    "english_explanations": [
+      "to pass a harmful thing into a living body and sicken it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "感染；侵染",
+        "english": "to pass a harmful thing into a living body and sicken it",
+        "example": "To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down."
+      }
+    ],
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "进入"
+      },
+      {
+        "root": "fect",
+        "meaning": "做；作用"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": [
+      "fiendish",
+      "devilish"
+    ],
+    "english_explanations": [
+      "of or like an evil spirit; fearsome"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的；魔化的",
+        "english": "of or like an evil spirit; fearsome",
+        "example": "\"What do the demonic beasts look like? Can they be killed?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "supervise"
+    ],
+    "phonetic": "/ˈsuːpəvaɪz/",
+    "english_synonyms": [
+      "oversee"
+    ],
+    "english_explanations": [
+      "to watch a task or people to make sure work is done properly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "监督；监管",
+        "english": "to watch a task or people to make sure work is done properly",
+        "example": "Border Town levied no tax on this trade, since there was no way to supervise it at all."
+      }
+    ],
+    "roots": [
+      {
+        "root": "super-",
+        "meaning": "在上面"
+      },
+      {
+        "root": "vise",
+        "meaning": "看"
+      }
+    ]
+  },
+  {
+    "word": [
+      "straighten"
+    ],
+    "phonetic": "/ˈstreɪtn/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "to become or make something upright and unbent"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "挺直；站直",
+        "english": "to become or make something upright and unbent",
+        "example": "The third man was powerfully built, standing nearly six feet tall when he straightened, which put Roland under real pressure."
+      }
+    ],
+    "roots": [
+      {
+        "root": "straight",
+        "meaning": "直"
+      },
+      {
+        "root": "-en",
+        "meaning": "使"
+      }
+    ]
+  },
+  {
+    "word": [
+      "frown"
+    ],
+    "phonetic": "/fraʊn/",
+    "english_synonyms": [
+      "scowl"
+    ],
+    "english_explanations": [
+      "to draw the eyebrows together to show annoyance or thought"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "皱眉",
+        "english": "to draw the eyebrows together to show annoyance or thought",
+        "example": "Turning to the grain column, Roland frowned."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lair"
+    ],
+    "phonetic": "/leə/",
+    "english_synonyms": [
+      "den",
+      "burrow"
+    ],
+    "english_explanations": [
+      "the resting place of a wild animal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "兽穴；巢穴",
+        "english": "the resting place of a wild animal",
+        "example": "He also recalled what Anna had once said: rumor had it the North Slope mine was once the lair of an unknown monster underground, and even now no one had fully charted how many branching tunnels lay in the mine's lowest levels."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crossbow"
+    ],
+    "phonetic": "/ˈkrɒsbəʊ/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a weapon like a bow fixed on a stock that shoots short, heavy arrows"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弩",
+        "english": "a weapon like a bow fixed on a stock that shoots short, heavy arrows",
+        "example": "A boar-kind, for instance, carries hide on its back so hard that even a crossbow bolt at fifty meters can barely pierce it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "radiance"
+    ],
+    "phonetic": "/ˈreɪdiəns/",
+    "english_synonyms": [
+      "brilliance",
+      "glow"
+    ],
+    "english_explanations": [
+      "the quality of shining brightly; glowing light"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "光辉；光焰",
+        "english": "the quality of shining brightly; glowing light",
+        "example": "\"You have been here too briefly to know it, Your Highness. Once snow begins to fall on Border Town, it does not stop. Only when the sun regains its radiance does the snow melt.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "radi",
+        "meaning": "光线"
+      },
+      {
+        "root": "-ance",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fantastical"
+    ],
+    "phonetic": "/fænˈtæstɪkl/",
+    "english_synonyms": [
+      "surreal",
+      "unreal"
+    ],
+    "english_explanations": [
+      "strange and unreal, as if from a dream or story"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "奇幻的；怪诞的",
+        "english": "strange and unreal, as if from a dream or story",
+        "example": "The world was getting more fantastical by the day, Roland thought."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pelt"
+    ],
+    "phonetic": "/pelt/",
+    "english_synonyms": [
+      "hide",
+      "skin"
+    ],
+    "english_explanations": [
+      "the skin and fur of an animal, removed together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "兽皮；毛皮",
+        "english": "the skin and fur of an animal, removed together",
+        "example": "Border Town's main output was ore and animal pelts; its bulk import was grain, and every bit of transport went down the Redwater River, straight to Longsong Stronghold or Willow Town."
+      }
+    ]
+  },
+  {
+    "word": [
+      "darken"
+    ],
+    "phonetic": "/ˈdɑːkən/",
+    "english_synonyms": [
+      "blacken",
+      "cloud"
+    ],
+    "english_explanations": [
+      "(of a face) to show displeasure; to become darker"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "变暗；（脸色）沉下来",
+        "english": "(of a face) to show displeasure; to become darker",
+        "example": "Brian's face darkened. \"They do."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dark",
+        "meaning": "黑暗"
+      },
+      {
+        "root": "-en",
+        "meaning": "使"
+      }
+    ]
+  },
+  {
+    "word": [
+      "frenzied"
+    ],
+    "phonetic": "/ˈfrenzid/",
+    "english_synonyms": [
+      "frantic",
+      "wild"
+    ],
+    "english_explanations": [
+      "wild and uncontrolled, as if driven mad"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "狂乱的；发狂的",
+        "english": "wild and uncontrolled, as if driven mad",
+        "example": "To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "terrify"
+    ],
+    "phonetic": "/ˈterɪfaɪ/",
+    "english_synonyms": [
+      "frighten",
+      "scare"
+    ],
+    "english_explanations": [
+      "to fill someone with extreme fear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使惊恐；吓坏",
+        "english": "to fill someone with extreme fear",
+        "example": "A wolf-kind is cleverer; its running speed is terrifying, and to kill one you must lay traps in advance.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "terr",
+        "meaning": "恐吓"
+      },
+      {
+        "root": "-ify",
+        "meaning": "使"
+      }
+    ]
+  },
+  {
+    "word": [
+      "magnify"
+    ],
+    "phonetic": "/ˈmæɡnɪfaɪ/",
+    "english_synonyms": [
+      "amplify",
+      "enlarge"
+    ],
+    "english_explanations": [
+      "to make something appear larger or increase its strength or effect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "放大；增强",
+        "english": "to make something appear larger or increase its strength or effect",
+        "example": "The fiercer the animal before it mutates, the harder it is to deal with after, and the mutation magnifies whatever strength the body already had, many times over."
+      }
+    ],
+    "roots": [
+      {
+        "root": "magn",
+        "meaning": "大"
+      },
+      {
+        "root": "-ify",
+        "meaning": "使"
+      }
+    ]
+  },
+  {
+    "word": [
+      "comprehensible"
+    ],
+    "phonetic": "/ˌkɒmprɪˈhensəbl/",
+    "english_synonyms": [
+      "understandable"
+    ],
+    "english_explanations": [
+      "able to be understood; making sense"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "可理解的；易懂的",
+        "english": "able to be understood; making sense",
+        "example": "Considering that before a prince dropped in from nowhere, the local lord had himself been of Longsong's ducal line, selling to your own house and buying it back was at least comprehensible."
+      }
+    ],
+    "roots": [
+      {
+        "root": "com-",
+        "meaning": "完全"
+      },
+      {
+        "root": "prehens",
+        "meaning": "抓住；领会"
+      },
+      {
+        "root": "-ible",
+        "meaning": "可…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "mutate"
+    ],
+    "phonetic": "/mjuːˈteɪt/",
+    "english_synonyms": [
+      "transform"
+    ],
+    "english_explanations": [
+      "to change in form or nature, often suddenly and abnormally"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "变异；突变",
+        "english": "to change in form or nature, often suddenly and abnormally",
+        "example": "The fiercer the animal before it mutates, the harder it is to deal with after, and the mutation magnifies whatever strength the body already had, many times over."
+      }
+    ],
+    "roots": [
+      {
+        "root": "mut",
+        "meaning": "改变"
+      },
+      {
+        "root": "-ate",
+        "meaning": "动词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "gravelly"
+    ],
+    "phonetic": "/ˈɡrævəli/",
+    "english_synonyms": [
+      "husky",
+      "rasping"
+    ],
+    "english_explanations": [
+      "of a voice, low and rough in sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "沙哑粗砺的；低沉的",
+        "english": "of a voice, low and rough in sound",
+        "example": "His voice was low and gravelly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "guardsman"
+    ],
+    "phonetic": "/ˈɡɑːdzmən/",
+    "english_synonyms": [
+      "guard",
+      "sentry"
+    ],
+    "english_explanations": [
+      "a soldier employed to protect a ruler or important place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "卫兵",
+        "english": "a soldier employed to protect a ruler or important place",
+        "example": "\"Take your men and find me some local guardsmen, hunters, or farmers. They must have lived here five years or more and lived through the Months of Demons. Anyone who has fought a demonic beast is best of all.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "cower"
+    ],
+    "phonetic": "/ˈkaʊə/",
+    "english_synonyms": [
+      "cringe"
+    ],
+    "english_explanations": [
+      "to bend low and shrink in fear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "畏缩；瑟缩",
+        "english": "to bend low and shrink in fear",
+        "example": "If Longsong Stronghold had treated these border folk warm as a spring breeze, keeping them here himself would have been hard; but it seemed the crowd cowering behind the walls were no better."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stammer"
+    ],
+    "phonetic": "/ˈstæmə/",
+    "english_synonyms": [
+      "stutter"
+    ],
+    "english_explanations": [
+      "to speak with difficulty, repeating sounds or pausing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "结结巴巴地说；口吃",
+        "english": "to speak with difficulty, repeating sounds or pausing",
+        "example": "The other guard was tense too, but at least he did not stammer."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ducal"
+    ],
+    "phonetic": "/ˈdjuːkl/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "belonging to or relating to a duke"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "公爵的",
+        "english": "belonging to or relating to a duke",
+        "example": "Considering that before a prince dropped in from nowhere, the local lord had himself been of Longsong's ducal line, selling to your own house and buying it back was at least comprehensible."
+      }
+    ]
+  },
+  {
+    "word": [
+      "expressionless"
+    ],
+    "phonetic": "/ɪkˈspreʃənləs/",
+    "english_synonyms": [
+      "blank",
+      "deadpan"
+    ],
+    "english_explanations": [
+      "showing no emotion on the face"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "面无表情的",
+        "english": "showing no emotion on the face",
+        "example": "Expressionless, Roland waved the last man up to answer, and quietly filed the name away."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex-",
+        "meaning": "向外"
+      },
+      {
+        "root": "press",
+        "meaning": "压"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      },
+      {
+        "root": "-less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "horrify"
+    ],
+    "phonetic": "/ˈhɒrɪfaɪ/",
+    "english_synonyms": [
+      "appal",
+      "shock"
+    ],
+    "english_explanations": [
+      "to shock someone deeply with something dreadful"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使惊骇；使恐惧",
+        "english": "to shock someone deeply with something dreadful",
+        "example": "\"They are the very incarnation of the demons; only Hell could create such horrifying beasts."
+      }
+    ],
+    "roots": [
+      {
+        "root": "horr",
+        "meaning": "战栗；发抖"
+      },
+      {
+        "root": "-ify",
+        "meaning": "使"
+      }
+    ]
+  },
+  {
+    "word": [
+      "barely"
+    ],
+    "phonetic": "/ˈbeəli/",
+    "english_synonyms": [
+      "hardly",
+      "scarcely"
+    ],
+    "english_explanations": [
+      "only just; almost not"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "勉强；几乎不",
+        "english": "only just; almost not",
+        "example": "Highness,\" the first guard called up was so nervous he could barely get the words out, \"Brian and I are... are both local men, er... after the snow falls, we... we head for the beacon... beacon tower at the North Slope mine."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hide"
+    ],
+    "phonetic": "/haɪd/",
+    "english_synonyms": [
+      "skin",
+      "pelt"
+    ],
+    "english_explanations": [
+      "the strong skin of an animal used for leather"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "兽皮",
+        "english": "the strong skin of an animal used for leather",
+        "example": "A boar-kind, for instance, carries hide on its back so hard that even a crossbow bolt at fifty meters can barely pierce it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "boar"
+    ],
+    "phonetic": "/bɔː/",
+    "english_synonyms": [],
+    "english_explanations": [
+      "a wild pig with tusks"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野猪",
+        "english": "a wild pig with tusks",
+        "example": "A boar-kind, for instance, carries hide on its back so hard that even a crossbow bolt at fifty meters can barely pierce it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "issue"
+    ],
+    "phonetic": "/ˈɪʃuː/",
+    "english_synonyms": [
+      "distribute"
+    ],
+    "english_explanations": [
+      "to give out something officially or in supplies"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "发放；分发",
+        "english": "to give out something officially or in supplies",
+        "example": "But the magistrate in charge of supplies at the time, Ferroeno, ruled that the ore we produced in autumn would only buy three months of grain; the fourth month's share would be issued when the next batch of ore arrived."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [],
+    "english_explanations": [
+      "a respectful title for speaking to a prince or other royal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（对王族成员的尊称）",
+        "english": "a respectful title for speaking to a prince or other royal",
+        "example": "\"Yes, Your Highness.\" His voice was low and gravelly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Chief Knight"
+    ],
+    "english_synonyms": [
+      "commander"
+    ],
+    "english_explanations": [
+      "a title for the officer commanding a ruler's cavalry and guards"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "首席骑士",
+        "english": "a title for the officer commanding a ruler's cavalry and guards",
+        "example": "When the assistant minister withdrew, Roland summoned Carter Lannis, his Chief Knight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic beast"
+    ],
+    "english_synonyms": [
+      "monster",
+      "fiend"
+    ],
+    "english_explanations": [
+      "a wild animal twisted by evil power into a horrifying creature"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "魔兽；魔化野兽",
+        "english": "a wild animal twisted by evil power into a horrifying creature",
+        "example": "\"Take your men and find me some local guardsmen, hunters, or farmers. They must have lived here five years or more and lived through the Months of Demons. Anyone who has fought a demonic beast is best of all.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "put down roots"
+    ],
+    "english_synonyms": [
+      "settle",
+      "take root"
+    ],
+    "english_explanations": [
+      "to settle somewhere and make it your permanent home"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "定居；扎根",
+        "english": "to settle somewhere and make it your permanent home",
+        "example": "Months of Demons, Part I To develop this place properly, he had to put down roots here."
+      }
+    ]
+  },
+  {
+    "word": [
+      "empty talk"
+    ],
+    "english_synonyms": [
+      "hot air",
+      "lip service"
+    ],
+    "english_explanations": [
+      "words or promises that will never be acted on or come true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "空谈；空话",
+        "english": "words or promises that will never be acted on or come true",
+        "example": "But if the people left, everything else was empty talk."
+      }
+    ]
+  },
+  {
+    "word": [
+      "by rights"
+    ],
+    "english_synonyms": [],
+    "english_explanations": [
+      "if the situation were treated fairly or correctly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "按理说；照理",
+        "english": "if the situation were treated fairly or correctly",
+        "example": "By rights, gems and the like ought to count as luxuries, yet after years of this trade Border Town had stored up little surplus grain, and its treasury was none too rich either."
+      }
+    ]
+  },
+  {
+    "word": [
+      "and the like"
+    ],
+    "english_synonyms": [
+      "and so on"
+    ],
+    "english_explanations": [
+      "and things of the same kind; and similar things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "等等；诸如此类",
+        "english": "and things of the same kind; and similar things",
+        "example": "By rights, gems and the like ought to count as luxuries, yet after years of this trade Border Town had stored up little surplus grain, and its treasury was none too rich either."
+      }
+    ]
+  },
+  {
+    "word": [
+      "none too"
+    ],
+    "english_synonyms": [
+      "not at all"
+    ],
+    "english_explanations": [
+      "not very; used before an adjective to stress a lack"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一点也不；并不很",
+        "english": "not very; used before an adjective to stress a lack",
+        "example": "By rights, gems and the like ought to count as luxuries, yet after years of this trade Border Town had stored up little surplus grain, and its treasury was none too rich either."
+      }
+    ]
+  },
+  {
+    "word": [
+      "to begin with"
+    ],
+    "english_synonyms": [
+      "first of all"
+    ],
+    "english_explanations": [
+      "as the first point; at the start"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "首先；第一点",
+        "english": "as the first point; at the start",
+        "example": "To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nothing but"
+    ],
+    "english_synonyms": [
+      "only",
+      "merely"
+    ],
+    "english_explanations": [
+      "no more than; only"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "只不过；仅仅是",
+        "english": "no more than; only",
+        "example": "To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "for instance"
+    ],
+    "english_synonyms": [
+      "for example"
+    ],
+    "english_explanations": [
+      "used before a particular case that explains a general statement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "例如；比如说",
+        "english": "used before a particular case that explains a general statement",
+        "example": "A boar-kind, for instance, carries hide on its back so hard that even a crossbow bolt at fifty meters can barely pierce it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in advance"
+    ],
+    "english_synonyms": [
+      "beforehand"
+    ],
+    "english_explanations": [
+      "before the time when something happens"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "预先；提前",
+        "english": "before the time when something happens",
+        "example": "A wolf-kind is cleverer; its running speed is terrifying, and to kill one you must lay traps in advance.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "in charge of"
+    ],
+    "english_synonyms": [
+      "responsible for"
+    ],
+    "english_explanations": [
+      "having control over or the duty of looking after something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "负责；掌管",
+        "english": "having control over or the duty of looking after something",
+        "example": "But the magistrate in charge of supplies at the time, Ferroeno, ruled that the ore we produced in autumn would only buy three months of grain; the fourth month's share would be issued when the next batch of ore arrived."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in reserve"
+    ],
+    "english_synonyms": [
+      "set aside"
+    ],
+    "english_explanations": [
+      "kept back to be used later if needed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "留作储备",
+        "english": "kept back to be used later if needed",
+        "example": "\"Why? Does Longsong Stronghold not keep even one extra month of grain in reserve?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "end up"
+    ],
+    "english_synonyms": [
+      "wind up"
+    ],
+    "english_explanations": [
+      "to finally be or do something after a process"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "到头来；最终落得",
+        "english": "to finally be or do something after a process",
+        "example": "In their eyes, any grain stored here would only end up feeding the demonic beasts anyway."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fall back"
+    ],
+    "english_synonyms": [
+      "retreat",
+      "withdraw"
+    ],
+    "english_explanations": [
+      "to move away from danger or an enemy"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "后撤；退却",
+        "english": "to move away from danger or an enemy",
+        "example": "Misty Forest, we light... light the beacon, fall back along the... the small trails, and board a fast boat kept ready be... beforehand.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "make it through"
+    ],
+    "english_synonyms": [
+      "survive",
+      "endure"
+    ],
+    "english_explanations": [
+      "to manage to survive or finish something difficult"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "熬过去；挺过来",
+        "english": "to manage to survive or finish something difficult",
+        "example": "\"Precisely. The longest Months of Demons I have lived through was two years ago; it lasted nearly four months, and many people did not make it through.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "no matter how"
+    ],
+    "english_synonyms": [
+      "whatever"
+    ],
+    "english_explanations": [
+      "in any way or degree; regardless of the amount or method"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "无论怎样；不管多",
+        "english": "in any way or degree; regardless of the amount or method",
+        "example": "And it seemed to know where I was: no matter how I hid, it flushed me out."
+      }
+    ]
+  },
+  {
+    "word": [
+      "by the day"
+    ],
+    "english_synonyms": [
+      "day by day"
+    ],
+    "english_explanations": [
+      "slightly more with each day that passes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一天天地；日益",
+        "english": "slightly more with each day that passes",
+        "example": "The world was getting more fantastical by the day, Roland thought."
+      }
+    ]
+  },
+  {
+    "word": [
+      "plain and simple"
+    ],
+    "english_synonyms": [
+      "quite simply"
+    ],
+    "english_explanations": [
+      "used to emphasize that something is just what it seems, nothing more"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不折不扣；彻头彻尾",
+        "english": "used to emphasize that something is just what it seems, nothing more",
+        "example": "A fool who had cut himself off from the people, plain and simple."
+      }
+    ]
+  },
+  {
+    "word": [
+      "put down"
+    ],
+    "english_synonyms": [
+      "destroy",
+      "kill"
+    ],
+    "english_explanations": [
+      "to kill an animal, especially to end its suffering"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "捕杀；消灭（野兽）",
+        "english": "to kill an animal, especially to end its suffering",
+        "example": "To begin with they are nothing but common animals of the forest; the aura from Hell infects them and turns them frenzied and vicious, but they can still be put down."
+      }
+    ]
+  }
+]

@@ -1,0 +1,3260 @@
+[
+  {
+    "word": [
+      "churn"
+    ],
+    "phonetic": "/tʃɜːn/",
+    "english_synonyms": [
+      "seethe",
+      "toss"
+    ],
+    "english_explanations": [
+      "to move about violently, as if stirred; to feel sick and upset in the stomach"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "翻腾；恶心翻搅",
+        "english": "to move about violently, as if stirred; to feel sick and upset in the stomach",
+        "example": "Her own stomach was churning too, but she had held it down."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pat"
+    ],
+    "phonetic": "/pæt/",
+    "english_synonyms": [
+      "tap",
+      "stroke"
+    ],
+    "english_explanations": [
+      "to touch someone or something gently and repeatedly with the flat of the hand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "轻拍；轻抚",
+        "english": "to touch someone or something gently and repeatedly with the flat of the hand",
+        "example": "Anna patted Nana's back."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wound"
+    ],
+    "phonetic": "/wuːnd/",
+    "english_synonyms": [
+      "injure",
+      "hurt"
+    ],
+    "english_explanations": [
+      "hurt by a weapon or an accident",
+      "to injure the body or hurt the feelings"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "受伤的",
+        "english": "hurt by a weapon or an accident",
+        "example": "The wounded man had still been in his right mind when they carried him in, repeating over and over, \"Save me, save me…\" The despair and pleading in his eyes were enough to wound anyone."
+      },
+      {
+        "pos": "v.",
+        "meaning": "使受伤；伤害（感情）",
+        "english": "to injure the body or hurt the feelings",
+        "example": "With Brian helping push the gut back in, Nana had reached out her hand and, eyes closed, healed the wound."
+      }
+    ]
+  },
+  {
+    "word": [
+      "despair"
+    ],
+    "phonetic": "/dɪˈspeə(r)/",
+    "english_synonyms": [
+      "hopelessness",
+      "desperation"
+    ],
+    "english_explanations": [
+      "the feeling of having lost all hope"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "绝望",
+        "english": "the feeling of having lost all hope",
+        "example": "The wounded man had still been in his right mind when they carried him in, repeating over and over, \"Save me, save me…\" The despair and pleading in his eyes were enough to wound anyone."
+      }
+    ],
+    "roots": [
+      {
+        "root": "de",
+        "meaning": "去掉；否定"
+      },
+      {
+        "root": "spair",
+        "meaning": "希望"
+      }
+    ]
+  },
+  {
+    "word": [
+      "plead"
+    ],
+    "phonetic": "/pliːd/",
+    "english_synonyms": [
+      "beg",
+      "implore"
+    ],
+    "english_explanations": [
+      "to ask for something in a strong, emotional way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "恳求；哀求",
+        "english": "to ask for something in a strong, emotional way",
+        "example": "The wounded man had still been in his right mind when they carried him in, repeating over and over, \"Save me, save me…\" The despair and pleading in his eyes were enough to wound anyone."
+      }
+    ]
+  },
+  {
+    "word": [
+      "at the sight of"
+    ],
+    "english_synonyms": [
+      "on seeing",
+      "upon seeing"
+    ],
+    "english_explanations": [
+      "as soon as someone sees something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一看见…就",
+        "english": "as soon as someone sees something",
+        "example": "At the sight of the length of gut hanging out of his belly, Nana had thrown up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gut"
+    ],
+    "phonetic": "/ɡʌt/",
+    "english_synonyms": [
+      "intestine",
+      "entrails"
+    ],
+    "english_explanations": [
+      "the long tube in the body through which food passes"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "肠子；内脏",
+        "english": "the long tube in the body through which food passes",
+        "example": "At the sight of the length of gut hanging out of his belly, Nana had thrown up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "belly"
+    ],
+    "phonetic": "/ˈbeli/",
+    "english_synonyms": [
+      "abdomen",
+      "tummy"
+    ],
+    "english_explanations": [
+      "the part of the body below the chest; the stomach area"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "肚子；腹部",
+        "english": "the part of the body below the chest; the stomach area",
+        "example": "At the sight of the length of gut hanging out of his belly, Nana had thrown up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thrown up"
+    ],
+    "english_synonyms": [
+      "vomited",
+      "was sick"
+    ],
+    "english_explanations": [
+      "brought food or liquid up from the stomach through the mouth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "呕吐；吐了出来",
+        "english": "brought food or liquid up from the stomach through the mouth",
+        "example": "At the sight of the length of gut hanging out of his belly, Nana had thrown up."
+      }
+    ]
+  },
+  {
+    "word": [
+      "insist"
+    ],
+    "phonetic": "/ɪnˈsɪst/",
+    "english_synonyms": [
+      "demand",
+      "maintain"
+    ],
+    "english_explanations": [
+      "to demand something firmly and refuse to change"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "坚持；坚决要求",
+        "english": "to demand something firmly and refuse to change",
+        "example": "Even so, she had insisted on finishing the healing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "healing"
+    ],
+    "phonetic": "/ˈhiːlɪŋ/",
+    "english_synonyms": [
+      "recovery",
+      "cure"
+    ],
+    "english_explanations": [
+      "the process of making a wound healthy again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "治愈；治疗",
+        "english": "the process of making a wound healthy again",
+        "example": "Even so, she had insisted on finishing the healing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "heal"
+    ],
+    "phonetic": "/hiːl/",
+    "english_synonyms": [
+      "cure",
+      "mend"
+    ],
+    "english_explanations": [
+      "to make a wound or injury healthy again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "治愈；使愈合",
+        "english": "to make a wound or injury healthy again",
+        "example": "With Brian helping push the gut back in, Nana had reached out her hand and, eyes closed, healed the wound."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drained"
+    ],
+    "phonetic": "/dreɪnd/",
+    "english_synonyms": [
+      "exhausted",
+      "worn out"
+    ],
+    "english_explanations": [
+      "very tired, with no energy left"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "精疲力竭的；被掏空的",
+        "english": "very tired, with no energy left",
+        "example": "\"Mm…\" The girl looked drained."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lean"
+    ],
+    "phonetic": "/liːn/",
+    "english_synonyms": [
+      "rest against",
+      "incline"
+    ],
+    "english_explanations": [
+      "to rest the body against something in a sloping position"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "倚靠；斜靠",
+        "english": "to rest the body against something in a sloping position",
+        "example": "She leaned against Anna and said softly, \"Today was the first time I've heard the horn blown."
+      }
+    ]
+  },
+  {
+    "word": [
+      "horn"
+    ],
+    "phonetic": "/hɔːn/",
+    "english_synonyms": [
+      "bugle",
+      "trumpet"
+    ],
+    "english_explanations": [
+      "a device or instrument that makes a loud warning or signal sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "号角；警报器",
+        "english": "a device or instrument that makes a loud warning or signal sound",
+        "example": "She leaned against Anna and said softly, \"Today was the first time I've heard the horn blown."
+      }
+    ]
+  },
+  {
+    "word": [
+      "trace"
+    ],
+    "phonetic": "/treɪs/",
+    "english_synonyms": [
+      "vestige",
+      "sign"
+    ],
+    "english_explanations": [
+      "a sign that shows someone or something has been present; a very small amount"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "痕迹；踪迹",
+        "english": "a sign that shows someone or something has been present; a very small amount",
+        "example": "Just now she rather envied Nightingale: the power to move without a sound or a trace was a handy thing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "envy"
+    ],
+    "phonetic": "/ˈenvi/",
+    "english_synonyms": [
+      "covet",
+      "resent"
+    ],
+    "english_explanations": [
+      "to wish that you had something that another person has"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "羡慕；嫉妒",
+        "english": "to wish that you had something that another person has",
+        "example": "Just now she rather envied Nightingale: the power to move without a sound or a trace was a handy thing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "handy"
+    ],
+    "phonetic": "/ˈhændi/",
+    "english_synonyms": [
+      "useful",
+      "convenient"
+    ],
+    "english_explanations": [
+      "useful and easy to use or to have"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "方便的；有用的",
+        "english": "useful and easy to use or to have",
+        "example": "Just now she rather envied Nightingale: the power to move without a sound or a trace was a handy thing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dull"
+    ],
+    "phonetic": "/dʌl/",
+    "english_synonyms": [
+      "muffled",
+      "muted"
+    ],
+    "english_explanations": [
+      "not sharp, loud, or bright"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "沉闷的；低沉的",
+        "english": "not sharp, loud, or bright",
+        "example": "At that moment a dull thud rolled over from the wall, and everyone felt a faint shudder."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thud"
+    ],
+    "phonetic": "/θʌd/",
+    "english_synonyms": [
+      "thump",
+      "dull bang"
+    ],
+    "english_explanations": [
+      "a low heavy sound made when something heavy hits a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "闷响；砰的一声",
+        "english": "a low heavy sound made when something heavy hits a surface",
+        "example": "At that moment a dull thud rolled over from the wall, and everyone felt a faint shudder."
+      }
+    ]
+  },
+  {
+    "word": [
+      "faint"
+    ],
+    "phonetic": "/feɪnt/",
+    "english_synonyms": [
+      "slight",
+      "weak"
+    ],
+    "english_explanations": [
+      "not strong or clear; barely noticeable"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "微弱的；模糊的",
+        "english": "not strong or clear; barely noticeable",
+        "example": "At that moment a dull thud rolled over from the wall, and everyone felt a faint shudder."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shudder"
+    ],
+    "phonetic": "/ˈʃʌdə(r)/",
+    "english_synonyms": [
+      "shiver",
+      "tremor"
+    ],
+    "english_explanations": [
+      "a small shaking movement of the body caused by fear or cold"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "战栗；发抖",
+        "english": "a small shaking movement of the body caused by fear or cold",
+        "example": "At that moment a dull thud rolled over from the wall, and everyone felt a faint shudder."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pace"
+    ],
+    "phonetic": "/peɪs/",
+    "english_synonyms": [
+      "stride",
+      "walk up and down"
+    ],
+    "english_explanations": [
+      "to walk backwards and forwards in a small area, especially because of worry"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "踱步；来回走动",
+        "english": "to walk backwards and forwards in a small area, especially because of worry",
+        "example": "Brian got to his feet and began pacing the room, restless."
+      }
+    ]
+  },
+  {
+    "word": [
+      "restless"
+    ],
+    "phonetic": "/ˈrestləs/",
+    "english_synonyms": [
+      "fidgety",
+      "uneasy"
+    ],
+    "english_explanations": [
+      "unable to stay still or relax, often from worry or boredom"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "焦躁不安的；坐立不安的",
+        "english": "unable to stay still or relax, often from worry or boredom",
+        "example": "Brian got to his feet and began pacing the room, restless."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lad"
+    ],
+    "phonetic": "/læd/",
+    "english_synonyms": [
+      "boy",
+      "youth"
+    ],
+    "english_explanations": [
+      "a boy or young man"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "少年；小伙子",
+        "english": "a boy or young man",
+        "example": "\"Easy, lad,\" said Baron Pine, polishing his longsword."
+      }
+    ]
+  },
+  {
+    "word": [
+      "longsword"
+    ],
+    "phonetic": "/ˈlɒŋsɔːd/",
+    "english_synonyms": [
+      "two-handed sword",
+      "greatsword"
+    ],
+    "english_explanations": [
+      "a long sword with a handle that can be held in both hands"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "长剑；双手剑",
+        "english": "a long sword with a handle that can be held in both hands",
+        "example": "\"Easy, lad,\" said Baron Pine, polishing his longsword."
+      }
+    ]
+  },
+  {
+    "word": [
+      "polish"
+    ],
+    "phonetic": "/ˈpɒlɪʃ/",
+    "english_synonyms": [
+      "shine",
+      "buff"
+    ],
+    "english_explanations": [
+      "to rub something to make it smooth and shiny"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "擦亮；磨光",
+        "english": "to rub something to make it smooth and shiny",
+        "example": "\"Easy, lad,\" said Baron Pine, polishing his longsword."
+      }
+    ]
+  },
+  {
+    "word": [
+      "outcome"
+    ],
+    "phonetic": "/ˈaʊtkʌm/",
+    "english_synonyms": [
+      "result",
+      "consequence"
+    ],
+    "english_explanations": [
+      "the final result of an activity or process"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "结果；结局",
+        "english": "the final result of an activity or process",
+        "example": "\"Losing your calm before the battle even starts will only make a bad outcome worse. And it is nowhere near bad yet.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "nowhere near"
+    ],
+    "english_synonyms": [
+      "far from",
+      "not remotely"
+    ],
+    "english_explanations": [
+      "not at all; a long way from being"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "远非；根本不是",
+        "english": "not at all; a long way from being",
+        "example": "\"Losing your calm before the battle even starts will only make a bad outcome worse. And it is nowhere near bad yet.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "beg"
+    ],
+    "phonetic": "/beɡ/",
+    "english_synonyms": [
+      "plead",
+      "implore"
+    ],
+    "english_explanations": [
+      "to ask for something in an anxious or humble way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "恳求；乞求",
+        "english": "to ask for something in an anxious or humble way",
+        "example": "\"Beg pardon, Your Excellency,\" Brian replied."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pardon"
+    ],
+    "phonetic": "/ˈpɑːdn/",
+    "english_synonyms": [
+      "forgive",
+      "excuse"
+    ],
+    "english_explanations": [
+      "to forgive someone for a fault or offence"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "原谅；宽恕",
+        "english": "to forgive someone for a fault or offence",
+        "example": "\"Beg pardon, Your Excellency,\" Brian replied."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Excellency"
+    ],
+    "english_synonyms": [
+      "Your Honor",
+      "Sir"
+    ],
+    "english_explanations": [
+      "a respectful way of addressing a governor or high official"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "阁下（对高官的尊称）",
+        "english": "a respectful way of addressing a governor or high official",
+        "example": "\"Beg pardon, Your Excellency,\" Brian replied."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ought"
+    ],
+    "phonetic": "/ɔːt/",
+    "english_synonyms": [
+      "should",
+      "had better"
+    ],
+    "english_explanations": [
+      "used to say what is right or expected; should"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "应当；应该",
+        "english": "used to say what is right or expected; should",
+        "example": "\"It's only that men are fighting for their lives on the wall while I sit here wasting time, and I can't sit easy with that. Guarding this town ought to be my duty.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "shrug"
+    ],
+    "phonetic": "/ʃrʌɡ/",
+    "english_synonyms": [
+      "hunch the shoulders"
+    ],
+    "english_explanations": [
+      "to raise the shoulders slightly to show not knowing or not caring"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "耸肩",
+        "english": "to raise the shoulders slightly to show not knowing or not caring",
+        "example": "\"Perhaps,\" the baron said with a shrug."
+      }
+    ]
+  },
+  {
+    "word": [
+      "knight"
+    ],
+    "phonetic": "/naɪt/",
+    "english_synonyms": [
+      "titled warrior",
+      "dub"
+    ],
+    "english_explanations": [
+      "a man of an honorable military rank given by a king in old times",
+      "to give someone this rank in a special ceremony"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士",
+        "english": "a man of an honorable military rank given by a king in old times",
+        "example": "Then all the more you should understand: a knight's first principle is fealty."
+      },
+      {
+        "pos": "v.",
+        "meaning": "封…为骑士",
+        "english": "to give someone this rank in a special ceremony",
+        "example": "Word is His Highness means to knight you when winter passes."
+      }
+    ]
+  },
+  {
+    "word": [
+      "principle"
+    ],
+    "phonetic": "/ˈprɪnsəpl/",
+    "english_synonyms": [
+      "rule",
+      "tenet"
+    ],
+    "english_explanations": [
+      "a basic rule or belief that guides how someone behaves"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "原则；信条",
+        "english": "a basic rule or belief that guides how someone behaves",
+        "example": "Then all the more you should understand: a knight's first principle is fealty."
+      }
+    ],
+    "roots": [
+      {
+        "root": "princip",
+        "meaning": "首要的"
+      },
+      {
+        "root": "le",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fealty"
+    ],
+    "phonetic": "/ˈfiːəlti/",
+    "english_synonyms": [
+      "loyalty",
+      "allegiance"
+    ],
+    "english_explanations": [
+      "the loyalty owed by a knight or servant to a lord"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "效忠；忠诚",
+        "english": "the loyalty owed by a knight or servant to a lord",
+        "example": "Then all the more you should understand: a knight's first principle is fealty."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hesitation"
+    ],
+    "phonetic": "/ˌhezɪˈteɪʃn/",
+    "english_synonyms": [
+      "pause",
+      "indecision"
+    ],
+    "english_explanations": [
+      "the act of pausing before doing something because one is unsure"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "犹豫；迟疑",
+        "english": "the act of pausing before doing something because one is unsure",
+        "example": "After a moment's hesitation, Brian sat back down."
+      }
+    ],
+    "roots": [
+      {
+        "root": "hesitat",
+        "meaning": "犹豫"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "blare"
+    ],
+    "phonetic": "/bleə(r)/",
+    "english_synonyms": [
+      "blast",
+      "loud noise"
+    ],
+    "english_explanations": [
+      "a loud unpleasant sound made by a horn or similar instrument"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "鸣响；响亮刺耳的声音",
+        "english": "a loud unpleasant sound made by a horn or similar instrument",
+        "example": "But soon came the second long blare of the horn — more urgent than the first, rolling over every heart there like a thunderclap."
+      }
+    ]
+  },
+  {
+    "word": [
+      "urgent"
+    ],
+    "phonetic": "/ˈɜːdʒənt/",
+    "english_synonyms": [
+      "pressing",
+      "critical"
+    ],
+    "english_explanations": [
+      "needing immediate attention"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "紧急的；急迫的",
+        "english": "needing immediate attention",
+        "example": "But soon came the second long blare of the horn — more urgent than the first, rolling over every heart there like a thunderclap."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thunderclap"
+    ],
+    "phonetic": "/ˈθʌndəklæp/",
+    "english_synonyms": [
+      "clap of thunder",
+      "crash of thunder"
+    ],
+    "english_explanations": [
+      "the very loud sound that comes with lightning; something sudden and shocking"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "雷声；晴天霹雳",
+        "english": "the very loud sound that comes with lightning; something sudden and shocking",
+        "example": "But soon came the second long blare of the horn — more urgent than the first, rolling over every heart there like a thunderclap."
+      }
+    ],
+    "roots": [
+      {
+        "root": "thunder",
+        "meaning": "雷"
+      },
+      {
+        "root": "clap",
+        "meaning": "拍击；轰响"
+      }
+    ]
+  },
+  {
+    "word": [
+      "brow"
+    ],
+    "phonetic": "/braʊ/",
+    "english_synonyms": [
+      "forehead"
+    ],
+    "english_explanations": [
+      "the forehead, or the line of hair above the eye"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "眉；额头",
+        "english": "the forehead, or the line of hair above the eye",
+        "example": "The baron's brow furrowed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "furrow"
+    ],
+    "phonetic": "/ˈfʌrəʊ/",
+    "english_synonyms": [
+      "wrinkle",
+      "crease"
+    ],
+    "english_explanations": [
+      "to form deep lines in the skin, as when worried"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "皱起；起皱纹",
+        "english": "to form deep lines in the skin, as when worried",
+        "example": "The baron's brow furrowed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress"
+    ],
+    "english_explanations": [
+      "a woman thought to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫；巫师",
+        "english": "a woman thought to have magic powers",
+        "example": "He turned his head: the witch was already walking for the door, and Brian hurried to plant himself in her way."
+      }
+    ]
+  },
+  {
+    "word": [
+      "defy"
+    ],
+    "phonetic": "/dɪˈfaɪ/",
+    "english_synonyms": [
+      "disobey",
+      "resist"
+    ],
+    "english_explanations": [
+      "to refuse to obey a person, rule, or order"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "违抗；公然反抗",
+        "english": "to refuse to obey a person, rule, or order",
+        "example": "\"Come with me, and you are not defying His Highness's order at all.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "His Highness"
+    ],
+    "english_synonyms": [
+      "His Lordship",
+      "the Prince"
+    ],
+    "english_explanations": [
+      "a respectful title used when speaking about a prince or royal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（对王子等的尊称）",
+        "english": "a respectful title used when speaking about a prince or royal",
+        "example": "\"Come with me, and you are not defying His Highness's order at all.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "freeze"
+    ],
+    "phonetic": "/friːz/",
+    "english_synonyms": [
+      "stop dead",
+      "stand still"
+    ],
+    "english_explanations": [
+      "to stop moving suddenly because of fear or shock"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "呆住；愣住",
+        "english": "to stop moving suddenly because of fear or shock",
+        "example": "Brian, sure enough, froze."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sure enough"
+    ],
+    "english_synonyms": [
+      "as expected",
+      "just so"
+    ],
+    "english_explanations": [
+      "as was expected; indeed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "果不其然；果然",
+        "english": "as was expected; indeed",
+        "example": "Brian, sure enough, froze."
+      }
+    ]
+  },
+  {
+    "word": [
+      "formidable"
+    ],
+    "phonetic": "/ˈfɔːmɪdəbl/",
+    "english_synonyms": [
+      "impressive",
+      "intimidating"
+    ],
+    "english_explanations": [
+      "causing fear or respect by being powerful or skilled"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "令人敬畏的；强大的",
+        "english": "causing fear or respect by being powerful or skilled",
+        "example": "A formidable girl, the baron thought."
+      }
+    ],
+    "roots": [
+      {
+        "root": "formid",
+        "meaning": "恐惧"
+      },
+      {
+        "root": "able",
+        "meaning": "可…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "in so many words"
+    ],
+    "english_synonyms": [
+      "explicitly",
+      "in plain terms"
+    ],
+    "english_explanations": [
+      "in clear and direct language"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "明确地；直截了当地",
+        "english": "in clear and direct language",
+        "example": "There was no fault to pick in that reasoning: His Highness had never ordered her kept inside the Medical Center in so many words."
+      }
+    ]
+  },
+  {
+    "word": [
+      "summon"
+    ],
+    "phonetic": "/ˈsʌmən/",
+    "english_synonyms": [
+      "call up",
+      "conjure"
+    ],
+    "english_explanations": [
+      "to call something into being, as if by magic"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "召唤；唤来",
+        "english": "to call something into being, as if by magic",
+        "example": "And by Nana's account she could summon flame."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flame"
+    ],
+    "phonetic": "/fleɪm/",
+    "english_synonyms": [
+      "blaze",
+      "fire"
+    ],
+    "english_explanations": [
+      "a hot bright stream of burning gas coming from a fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火焰；火舌",
+        "english": "a hot bright stream of burning gas coming from a fire",
+        "example": "And by Nana's account she could summon flame."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dire"
+    ],
+    "phonetic": "/ˈdaɪə(r)/",
+    "english_synonyms": [
+      "desperate",
+      "grave"
+    ],
+    "english_explanations": [
+      "extremely serious or terrible"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "危急的；极严重的",
+        "english": "extremely serious or terrible",
+        "example": "If the situation were truly dire, one witch thrown in might be what turned it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "battlefield"
+    ],
+    "phonetic": "/ˈbætlfiːld/",
+    "english_synonyms": [
+      "front line",
+      "war zone"
+    ],
+    "english_explanations": [
+      "the place where a battle is or was fought"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "战场",
+        "english": "the place where a battle is or was fought",
+        "example": "\"My battlefield is right here, my dear girl,\" the baron said with a smile."
+      }
+    ],
+    "roots": [
+      {
+        "root": "battle",
+        "meaning": "战斗"
+      },
+      {
+        "root": "field",
+        "meaning": "场地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": [
+      "devilish",
+      "fiendish"
+    ],
+    "english_explanations": [
+      "of or like a demon; evil"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔般的；凶残的",
+        "english": "of or like a demon; evil",
+        "example": "\"Demonic beast or demon alike, none of them will lay a hand on you.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic beast"
+    ],
+    "english_synonyms": [
+      "monstrous creature",
+      "hellish animal"
+    ],
+    "english_explanations": [
+      "a monstrous animal possessed by or resembling a demon"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "魔兽（恶魔化的野兽）",
+        "english": "a monstrous animal possessed by or resembling a demon",
+        "example": "\"Demonic beast or demon alike, none of them will lay a hand on you.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "demon"
+    ],
+    "phonetic": "/ˈdiːmən/",
+    "english_synonyms": [
+      "devil",
+      "fiend"
+    ],
+    "english_explanations": [
+      "an evil spirit, or a cruel and frightening creature"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恶魔；魔鬼",
+        "english": "an evil spirit, or a cruel and frightening creature",
+        "example": "Then the militia caught it as if by contagion: not one man shouted demon or she-devil."
+      }
+    ]
+  },
+  {
+    "word": [
+      "alike"
+    ],
+    "phonetic": "/əˈlaɪk/",
+    "english_synonyms": [
+      "equally",
+      "in the same way"
+    ],
+    "english_explanations": [
+      "used after two nouns to mean both of them equally"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "同样地；一样地",
+        "english": "used after two nouns to mean both of them equally",
+        "example": "\"Demonic beast or demon alike, none of them will lay a hand on you.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "lay a hand on"
+    ],
+    "english_synonyms": [
+      "touch",
+      "harm"
+    ],
+    "english_explanations": [
+      "to touch or harm someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "对…动手；伤害",
+        "english": "to touch or harm someone",
+        "example": "\"Demonic beast or demon alike, none of them will lay a hand on you.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "flagstone"
+    ],
+    "phonetic": "/ˈflæɡstəʊn/",
+    "english_synonyms": [
+      "paving stone",
+      "slab"
+    ],
+    "english_explanations": [
+      "a flat square stone used to make paths and floors"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "石板；铺路石",
+        "english": "a flat square stone used to make paths and floors",
+        "example": "Anna and Brian ran east along the flagstone path beside it, and by the time they reached the central lookout, they could see how badly things had gone."
+      }
+    ],
+    "roots": [
+      {
+        "root": "flag",
+        "meaning": "石板"
+      },
+      {
+        "root": "stone",
+        "meaning": "石头"
+      }
+    ]
+  },
+  {
+    "word": [
+      "lookout"
+    ],
+    "phonetic": "/ˈlʊkaʊt/",
+    "english_synonyms": [
+      "watchtower",
+      "vantage point"
+    ],
+    "english_explanations": [
+      "a high place from which someone watches for danger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "瞭望点；瞭望台",
+        "english": "a high place from which someone watches for danger",
+        "example": "Anna and Brian ran east along the flagstone path beside it, and by the time they reached the central lookout, they could see how badly things had gone."
+      }
+    ],
+    "roots": [
+      {
+        "root": "look",
+        "meaning": "看"
+      },
+      {
+        "root": "out",
+        "meaning": "向外"
+      }
+    ]
+  },
+  {
+    "word": [
+      "breach"
+    ],
+    "phonetic": "/briːtʃ/",
+    "english_synonyms": [
+      "gap",
+      "rupture"
+    ],
+    "english_explanations": [
+      "a broken opening in a wall or defensive line"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "缺口；突破口",
+        "english": "a broken opening in a wall or defensive line",
+        "example": "A huge breach had been torn in the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tear"
+    ],
+    "phonetic": "/teə(r)/",
+    "english_synonyms": [
+      "rip",
+      "split"
+    ],
+    "english_explanations": [
+      "to pull something apart or into pieces, sometimes leaving a hole"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "撕裂；撕破",
+        "english": "to pull something apart or into pieces, sometimes leaving a hole",
+        "example": "A huge breach had been torn in the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shield"
+    ],
+    "phonetic": "/ʃiːld/",
+    "english_synonyms": [
+      "buckler"
+    ],
+    "english_explanations": [
+      "a flat piece of metal or other hard material that soldiers hold to protect themselves from blows"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "盾；盾牌",
+        "english": "a flat piece of metal or other hard material that soldiers hold to protect themselves from blows",
+        "example": "Roland's guards were holding it shield to shield, yet several had been knocked down flat; one long-tusked beast shaped like a wild boar was all but unstoppable at the charge, and the guard before it had gone flying, shield and all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "boar"
+    ],
+    "phonetic": "/bɔː(r)/",
+    "english_synonyms": [
+      "wild pig",
+      "wild swine"
+    ],
+    "english_explanations": [
+      "a wild pig with tusks"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野猪",
+        "english": "a wild pig with tusks",
+        "example": "Roland's guards were holding it shield to shield, yet several had been knocked down flat; one long-tusked beast shaped like a wild boar was all but unstoppable at the charge, and the guard before it had gone flying, shield and all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unstoppable"
+    ],
+    "phonetic": "/ʌnˈstɒpəbl/",
+    "english_synonyms": [
+      "irresistible",
+      "relentless"
+    ],
+    "english_explanations": [
+      "too powerful or fast to be stopped"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无法阻挡的；不可阻挡的",
+        "english": "too powerful or fast to be stopped",
+        "example": "Roland's guards were holding it shield to shield, yet several had been knocked down flat; one long-tusked beast shaped like a wild boar was all but unstoppable at the charge, and the guard before it had gone flying, shield and all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "all but"
+    ],
+    "english_synonyms": [
+      "almost",
+      "virtually"
+    ],
+    "english_explanations": [
+      "very nearly; almost completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "几乎；差不多",
+        "english": "very nearly; almost completely",
+        "example": "Roland's guards were holding it shield to shield, yet several had been knocked down flat; one long-tusked beast shaped like a wild boar was all but unstoppable at the charge, and the guard before it had gone flying, shield and all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "garb"
+    ],
+    "phonetic": "/ɡɑːb/",
+    "english_synonyms": [
+      "attire",
+      "clothing"
+    ],
+    "english_explanations": [
+      "clothing of a particular or unusual style"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "装束；服装",
+        "english": "clothing of a particular or unusual style",
+        "example": "Get away, quick!\" someone called, seeing a girl in such strange garb."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dart"
+    ],
+    "phonetic": "/dɑːt/",
+    "english_synonyms": [
+      "dash",
+      "scoot"
+    ],
+    "english_explanations": [
+      "to move suddenly and quickly in a stated direction"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛冲；疾冲",
+        "english": "to move suddenly and quickly in a stated direction",
+        "example": "Brian darted in to take its flank, dropped low, and swung a level cut."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flank"
+    ],
+    "phonetic": "/flæŋk/",
+    "english_synonyms": [
+      "side"
+    ],
+    "english_explanations": [
+      "the side of an animal's or person's body between the ribs and the hip"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "侧翼；肋腹",
+        "english": "the side of an animal's or person's body between the ribs and the hip",
+        "example": "Brian darted in to take its flank, dropped low, and swung a level cut."
+      }
+    ]
+  },
+  {
+    "word": [
+      "swing"
+    ],
+    "phonetic": "/swɪŋ/",
+    "english_synonyms": [
+      "brandish",
+      "sweep"
+    ],
+    "english_explanations": [
+      "to move something with a wide curved movement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "挥动；挥砍",
+        "english": "to move something with a wide curved movement",
+        "example": "Brian darted in to take its flank, dropped low, and swung a level cut."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dodge"
+    ],
+    "phonetic": "/dɒdʒ/",
+    "english_synonyms": [
+      "evade",
+      "sidestep"
+    ],
+    "english_explanations": [
+      "to move quickly out of the way of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "躲闪；闪避",
+        "english": "to move quickly out of the way of something",
+        "example": "The crazed beast had no thought of dodging: its foreleg ran onto the blade, knocked the sword flying at once, and the momentum of its charge snapped the very leg bone the cut had gashed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crazed"
+    ],
+    "phonetic": "/kreɪzd/",
+    "english_synonyms": [
+      "maddened",
+      "frenzied"
+    ],
+    "english_explanations": [
+      "made wild or insane, as by pain or fear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "发狂的；疯狂的",
+        "english": "made wild or insane, as by pain or fear",
+        "example": "The crazed beast had no thought of dodging: its foreleg ran onto the blade, knocked the sword flying at once, and the momentum of its charge snapped the very leg bone the cut had gashed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "foreleg"
+    ],
+    "phonetic": "/ˈfɔːleɡ/",
+    "english_synonyms": [
+      "front leg"
+    ],
+    "english_explanations": [
+      "one of the two front legs of a four-legged animal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "前腿",
+        "english": "one of the two front legs of a four-legged animal",
+        "example": "The crazed beast had no thought of dodging: its foreleg ran onto the blade, knocked the sword flying at once, and the momentum of its charge snapped the very leg bone the cut had gashed."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fore",
+        "meaning": "前"
+      },
+      {
+        "root": "leg",
+        "meaning": "腿"
+      }
+    ]
+  },
+  {
+    "word": [
+      "blade"
+    ],
+    "phonetic": "/bleɪd/",
+    "english_synonyms": [
+      "edge",
+      "knife edge"
+    ],
+    "english_explanations": [
+      "the flat sharp cutting part of a knife, sword, or other tool"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刀刃；剑身",
+        "english": "the flat sharp cutting part of a knife, sword, or other tool",
+        "example": "The crazed beast had no thought of dodging: its foreleg ran onto the blade, knocked the sword flying at once, and the momentum of its charge snapped the very leg bone the cut had gashed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "momentum"
+    ],
+    "phonetic": "/məˈmentəm/",
+    "english_synonyms": [
+      "impetus",
+      "thrust"
+    ],
+    "english_explanations": [
+      "the force gained by a moving object that keeps it moving forward"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "冲力；动量",
+        "english": "the force gained by a moving object that keeps it moving forward",
+        "example": "The crazed beast had no thought of dodging: its foreleg ran onto the blade, knocked the sword flying at once, and the momentum of its charge snapped the very leg bone the cut had gashed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "snap"
+    ],
+    "phonetic": "/snæp/",
+    "english_synonyms": [
+      "break",
+      "crack"
+    ],
+    "english_explanations": [
+      "to break suddenly with a sharp sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "咔嚓折断；突然断裂",
+        "english": "to break suddenly with a sharp sound",
+        "example": "The crazed beast had no thought of dodging: its foreleg ran onto the blade, knocked the sword flying at once, and the momentum of its charge snapped the very leg bone the cut had gashed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gash"
+    ],
+    "phonetic": "/ɡæʃ/",
+    "english_synonyms": [
+      "slash",
+      "lacerate"
+    ],
+    "english_explanations": [
+      "to make a long deep cut in something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "划伤；划开深口",
+        "english": "to make a long deep cut in something",
+        "example": "The crazed beast had no thought of dodging: its foreleg ran onto the blade, knocked the sword flying at once, and the momentum of its charge snapped the very leg bone the cut had gashed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shriek"
+    ],
+    "phonetic": "/ʃriːk/",
+    "english_synonyms": [
+      "scream",
+      "screech"
+    ],
+    "english_explanations": [
+      "to make a very high loud cry, especially from pain or fear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "尖叫；发出尖利叫声",
+        "english": "to make a very high loud cry, especially from pain or fear",
+        "example": "It shrieked and toppled sideways, thrashing like a stranded fish, and for a moment none dared come near."
+      }
+    ]
+  },
+  {
+    "word": [
+      "topple"
+    ],
+    "phonetic": "/ˈtɒpl/",
+    "english_synonyms": [
+      "keel over",
+      "fall over"
+    ],
+    "english_explanations": [
+      "to fall over, or to make something fall over"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "倒下；翻倒",
+        "english": "to fall over, or to make something fall over",
+        "example": "It shrieked and toppled sideways, thrashing like a stranded fish, and for a moment none dared come near."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sideways"
+    ],
+    "phonetic": "/ˈsaɪdweɪz/",
+    "english_synonyms": [
+      "to one side",
+      "aslant"
+    ],
+    "english_explanations": [
+      "to or towards the side"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "向侧面；斜向一边",
+        "english": "to or towards the side",
+        "example": "It shrieked and toppled sideways, thrashing like a stranded fish, and for a moment none dared come near."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thrash"
+    ],
+    "phonetic": "/θræʃ/",
+    "english_synonyms": [
+      "flail",
+      "writhe"
+    ],
+    "english_explanations": [
+      "to move the arms or legs about wildly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛烈摆动；扑打",
+        "english": "to move the arms or legs about wildly",
+        "example": "It shrieked and toppled sideways, thrashing like a stranded fish, and for a moment none dared come near."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stranded"
+    ],
+    "phonetic": "/ˈstrændɪd/",
+    "english_synonyms": [
+      "stuck",
+      "helpless"
+    ],
+    "english_explanations": [
+      "left in a helpless position with no way to move or escape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "搁浅的；陷入困境的",
+        "english": "left in a helpless position with no way to move or escape",
+        "example": "It shrieked and toppled sideways, thrashing like a stranded fish, and for a moment none dared come near."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dare"
+    ],
+    "phonetic": "/deə(r)/",
+    "english_synonyms": [
+      "venture",
+      "risk"
+    ],
+    "english_explanations": [
+      "to be brave enough to do something difficult or dangerous"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "敢于；竟敢",
+        "english": "to be brave enough to do something difficult or dangerous",
+        "example": "It shrieked and toppled sideways, thrashing like a stranded fish, and for a moment none dared come near."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beneath"
+    ],
+    "phonetic": "/bɪˈniːθ/",
+    "english_synonyms": [
+      "under",
+      "underneath"
+    ],
+    "english_explanations": [
+      "in or to a lower position than; directly under"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "在…下方；在…之下",
+        "english": "in or to a lower position than; directly under",
+        "example": "Anna walked up beside the beast, pressed both hands to the ground, and flame burst up beneath it, roasting it to a charred mass."
+      }
+    ]
+  },
+  {
+    "word": [
+      "burst"
+    ],
+    "phonetic": "/bɜːst/",
+    "english_synonyms": [
+      "explosion",
+      "surge"
+    ],
+    "english_explanations": [
+      "to come out or break open suddenly and with force",
+      "a sudden strong flow of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "迸出；突然爆发",
+        "english": "to come out or break open suddenly and with force",
+        "example": "Anna walked up beside the beast, pressed both hands to the ground, and flame burst up beneath it, roasting it to a charred mass."
+      },
+      {
+        "pos": "n.",
+        "meaning": "迸发；突然一阵",
+        "english": "a sudden strong flow of something",
+        "example": "Roland saw the sudden burst of flame too; when he made out that it was Anna herself on the field, the cold sweat broke out on him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "roast"
+    ],
+    "phonetic": "/rəʊst/",
+    "english_synonyms": [
+      "bake",
+      "cook"
+    ],
+    "english_explanations": [
+      "to cook something by dry heat in an oven or over a fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "烘烤；烤",
+        "english": "to cook something by dry heat in an oven or over a fire",
+        "example": "Anna walked up beside the beast, pressed both hands to the ground, and flame burst up beneath it, roasting it to a charred mass."
+      }
+    ]
+  },
+  {
+    "word": [
+      "charred"
+    ],
+    "phonetic": "/tʃɑːd/",
+    "english_synonyms": [
+      "burnt",
+      "blackened"
+    ],
+    "english_explanations": [
+      "burnt so that the surface is black"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "烧焦的；焦黑的",
+        "english": "burnt so that the surface is black",
+        "example": "Anna walked up beside the beast, pressed both hands to the ground, and flame burst up beneath it, roasting it to a charred mass."
+      }
+    ]
+  },
+  {
+    "word": [
+      "made out"
+    ],
+    "english_synonyms": [
+      "discerned",
+      "recognized"
+    ],
+    "english_explanations": [
+      "managed to see or recognize something with difficulty"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "看清；辨认出",
+        "english": "managed to see or recognize something with difficulty",
+        "example": "Roland saw the sudden burst of flame too; when he made out that it was Anna herself on the field, the cold sweat broke out on him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cold sweat"
+    ],
+    "english_synonyms": [
+      "fear-induced perspiration"
+    ],
+    "english_explanations": [
+      "perspiration caused by fear or anxiety rather than heat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "冷汗",
+        "english": "perspiration caused by fear or anxiety rather than heat",
+        "example": "Roland saw the sudden burst of flame too; when he made out that it was Anna herself on the field, the cold sweat broke out on him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stood in for"
+    ],
+    "english_synonyms": [
+      "substituted",
+      "deputized"
+    ],
+    "english_explanations": [
+      "acted as a substitute for something or someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "代替；顶替",
+        "english": "acted as a substitute for something or someone",
+        "example": "Her fire stood in for key processes industry could not yet do without; an injury to her would be a loss beyond all reckoning."
+      }
+    ]
+  },
+  {
+    "word": [
+      "reckon"
+    ],
+    "phonetic": "/ˈrekən/",
+    "english_synonyms": [
+      "calculate",
+      "estimate"
+    ],
+    "english_explanations": [
+      "to calculate or estimate something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "计算；估算",
+        "english": "to calculate or estimate something",
+        "example": "Her fire stood in for key processes industry could not yet do without; an injury to her would be a loss beyond all reckoning."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grind"
+    ],
+    "phonetic": "/ɡraɪnd/",
+    "english_synonyms": [
+      "work at steadily",
+      "drudge"
+    ],
+    "english_explanations": [
+      "to work at something repeatedly in order to gain or earn something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "反复磨积；苦练积累",
+        "english": "to work at something repeatedly in order to gain or earn something",
+        "example": "The plan had been to let Nana grind goodwill with the militia first, and make Anna's existence public only once most of them had accepted witches."
+      }
+    ]
+  },
+  {
+    "word": [
+      "goodwill"
+    ],
+    "phonetic": "/ˌɡʊdˈwɪl/",
+    "english_synonyms": [
+      "favor",
+      "kindness"
+    ],
+    "english_explanations": [
+      "a friendly, helpful feeling towards someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "好感；善意",
+        "english": "a friendly, helpful feeling towards someone",
+        "example": "The plan had been to let Nana grind goodwill with the militia first, and make Anna's existence public only once most of them had accepted witches."
+      }
+    ],
+    "roots": [
+      {
+        "root": "good",
+        "meaning": "好"
+      },
+      {
+        "root": "will",
+        "meaning": "意愿"
+      }
+    ]
+  },
+  {
+    "word": [
+      "militia"
+    ],
+    "phonetic": "/mɪˈlɪʃə/",
+    "english_synonyms": [
+      "citizen army",
+      "reserves"
+    ],
+    "english_explanations": [
+      "a force of ordinary citizens trained as soldiers rather than professional troops"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "民兵；民兵组织",
+        "english": "a force of ordinary citizens trained as soldiers rather than professional troops",
+        "example": "The plan had been to let Nana grind goodwill with the militia first, and make Anna's existence public only once most of them had accepted witches."
+      }
+    ],
+    "roots": [
+      {
+        "root": "milit",
+        "meaning": "士兵；服役"
+      },
+      {
+        "root": "ia",
+        "meaning": "集合名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "scorch"
+    ],
+    "phonetic": "/skɔːtʃ/",
+    "english_synonyms": [
+      "burning heat",
+      "singe"
+    ],
+    "english_explanations": [
+      "a burning effect made by very great heat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "灼烤；烧灼感",
+        "english": "a burning effect made by very great heat",
+        "example": "The beasts felt the scorch too."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scatter"
+    ],
+    "phonetic": "/ˈskætə(r)/",
+    "english_synonyms": [
+      "disperse",
+      "spread out"
+    ],
+    "english_explanations": [
+      "to move quickly in many different directions"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "四散；散开",
+        "english": "to move quickly in many different directions",
+        "example": "They scattered to both sides; one or two headstrong ones bolted straight into the fire wall, and two steps later were dead in the flames."
+      }
+    ]
+  },
+  {
+    "word": [
+      "headstrong"
+    ],
+    "phonetic": "/ˈhedstrɒŋ/",
+    "english_synonyms": [
+      "stubborn",
+      "willful"
+    ],
+    "english_explanations": [
+      "determined to do what one wants without listening to others"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "固执的；任性的",
+        "english": "determined to do what one wants without listening to others",
+        "example": "They scattered to both sides; one or two headstrong ones bolted straight into the fire wall, and two steps later were dead in the flames."
+      }
+    ],
+    "roots": [
+      {
+        "root": "head",
+        "meaning": "头"
+      },
+      {
+        "root": "strong",
+        "meaning": "强硬"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bolt"
+    ],
+    "phonetic": "/bəʊlt/",
+    "english_synonyms": [
+      "dash",
+      "flee"
+    ],
+    "english_explanations": [
+      "to run away very fast, especially in fright"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "飞奔；狂奔逃跑",
+        "english": "to run away very fast, especially in fright",
+        "example": "They scattered to both sides; one or two headstrong ones bolted straight into the fire wall, and two steps later were dead in the flames."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spear"
+    ],
+    "phonetic": "/spɪə(r)/",
+    "english_synonyms": [
+      "lance",
+      "javelin"
+    ],
+    "english_explanations": [
+      "a weapon with a long shaft and a pointed metal tip"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "矛；长矛",
+        "english": "a weapon with a long shaft and a pointed metal tip",
+        "example": "\"Spear squads, reform your lines! Hunter squads, fire at will!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "at will"
+    ],
+    "english_synonyms": [
+      "freely",
+      "as one pleases"
+    ],
+    "english_explanations": [
+      "whenever and however someone wants"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "随意地；任意地",
+        "english": "whenever and however someone wants",
+        "example": "\"Spear squads, reform your lines! Hunter squads, fire at will!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "seize"
+    ],
+    "phonetic": "/siːz/",
+    "english_synonyms": [
+      "grab",
+      "grasp"
+    ],
+    "english_explanations": [
+      "to take hold of something quickly and firmly; to take an opportunity eagerly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抓住；把握",
+        "english": "to take hold of something quickly and firmly; to take an opportunity eagerly",
+        "example": "Roland seized the moment to shout."
+      }
+    ]
+  },
+  {
+    "word": [
+      "snatch"
+    ],
+    "phonetic": "/snætʃ/",
+    "english_synonyms": [
+      "grab",
+      "grasp"
+    ],
+    "english_explanations": [
+      "to take something quickly and suddenly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "一把抓住；夺下",
+        "english": "to take something quickly and suddenly",
+        "example": "Then he snatched Carter's musket, climbed to the wall-top, and fired on the trapped beasts with his own hands."
+      }
+    ]
+  },
+  {
+    "word": [
+      "musket"
+    ],
+    "phonetic": "/ˈmʌskɪt/",
+    "english_synonyms": [
+      "firearm",
+      "long gun"
+    ],
+    "english_explanations": [
+      "an old long gun that soldiers loaded through the muzzle"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火枪；滑膛枪",
+        "english": "an old long gun that soldiers loaded through the muzzle",
+        "example": "Then he snatched Carter's musket, climbed to the wall-top, and fired on the trapped beasts with his own hands."
+      }
+    ]
+  },
+  {
+    "word": [
+      "trap"
+    ],
+    "phonetic": "/træp/",
+    "english_synonyms": [
+      "corner",
+      "ensnare"
+    ],
+    "english_explanations": [
+      "to catch something or keep it in a place it cannot escape from"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "困住；使陷入",
+        "english": "to catch something or keep it in a place it cannot escape from",
+        "example": "Then he snatched Carter's musket, climbed to the wall-top, and fired on the trapped beasts with his own hands."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hearten"
+    ],
+    "phonetic": "/ˈhɑːtn/",
+    "english_synonyms": [
+      "encourage",
+      "cheer"
+    ],
+    "english_explanations": [
+      "to make someone feel more hopeful and confident"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "鼓舞；使振作",
+        "english": "to make someone feel more hopeful and confident",
+        "example": "The prince's act heartened everyone present at once."
+      }
+    ],
+    "roots": [
+      {
+        "root": "heart",
+        "meaning": "心；精神"
+      },
+      {
+        "root": "en",
+        "meaning": "使…"
+      }
+    ]
+  },
+  {
+    "word": [
+      "deed"
+    ],
+    "phonetic": "/diːd/",
+    "english_synonyms": [
+      "act",
+      "feat"
+    ],
+    "english_explanations": [
+      "an action, especially a notable one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "行为；事迹",
+        "english": "an action, especially a notable one",
+        "example": "It had to be said: in this age, deeds of nobles or royalty leading from the front were few and far between."
+      }
+    ]
+  },
+  {
+    "word": [
+      "noble"
+    ],
+    "phonetic": "/ˈnəʊbl/",
+    "english_synonyms": [
+      "aristocrat",
+      "peer"
+    ],
+    "english_explanations": [
+      "a person of high social rank, especially one with a title"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "贵族",
+        "english": "a person of high social rank, especially one with a title",
+        "example": "It had to be said: in this age, deeds of nobles or royalty leading from the front were few and far between."
+      }
+    ]
+  },
+  {
+    "word": [
+      "royalty"
+    ],
+    "phonetic": "/ˈrɔɪəlti/",
+    "english_synonyms": [
+      "monarchs",
+      "the crown"
+    ],
+    "english_explanations": [
+      "members of a royal family considered as a group"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "王室成员",
+        "english": "members of a royal family considered as a group",
+        "example": "It had to be said: in this age, deeds of nobles or royalty leading from the front were few and far between."
+      }
+    ]
+  },
+  {
+    "word": [
+      "few and far between"
+    ],
+    "english_synonyms": [
+      "rare",
+      "scarce"
+    ],
+    "english_explanations": [
+      "very rare; happening only occasionally"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "少之又少；凤毛麟角",
+        "english": "very rare; happening only occasionally",
+        "example": "It had to be said: in this age, deeds of nobles or royalty leading from the front were few and far between."
+      }
+    ]
+  },
+  {
+    "word": [
+      "took up arms"
+    ],
+    "english_synonyms": [
+      "readied weapons",
+      "prepared for battle"
+    ],
+    "english_explanations": [
+      "prepared to fight, especially by getting weapons"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "拿起武器；投入战斗",
+        "english": "prepared to fight, especially by getting weapons",
+        "example": "When Roland, Fourth Prince of the kingdom, took up arms beside a militia picked from the commons, the lift to morale was enormous."
+      }
+    ]
+  },
+  {
+    "word": [
+      "commons"
+    ],
+    "phonetic": "/ˈkɒmənz/",
+    "english_synonyms": [
+      "common people",
+      "the masses"
+    ],
+    "english_explanations": [
+      "ordinary people as a social class, without noble rank"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "平民；平民阶层",
+        "english": "ordinary people as a social class, without noble rank",
+        "example": "When Roland, Fourth Prince of the kingdom, took up arms beside a militia picked from the commons, the lift to morale was enormous."
+      }
+    ]
+  },
+  {
+    "word": [
+      "morale"
+    ],
+    "phonetic": "/məˈrɑːl/",
+    "english_synonyms": [
+      "spirit",
+      "confidence"
+    ],
+    "english_explanations": [
+      "the confidence and willingness of a person or group to keep going"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "士气",
+        "english": "the confidence and willingness of a person or group to keep going",
+        "example": "When Roland, Fourth Prince of the kingdom, took up arms beside a militia picked from the commons, the lift to morale was enormous."
+      }
+    ]
+  },
+  {
+    "word": [
+      "enormous"
+    ],
+    "phonetic": "/ɪˈnɔːməs/",
+    "english_synonyms": [
+      "huge",
+      "immense"
+    ],
+    "english_explanations": [
+      "extremely large in size or amount"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "巨大的；极大的",
+        "english": "extremely large in size or amount",
+        "example": "When Roland, Fourth Prince of the kingdom, took up arms beside a militia picked from the commons, the lift to morale was enormous."
+      }
+    ]
+  },
+  {
+    "word": [
+      "roar"
+    ],
+    "phonetic": "/rɔː(r)/",
+    "english_synonyms": [
+      "bellow",
+      "yell"
+    ],
+    "english_explanations": [
+      "to make a very loud deep sound, as a crowd or animal can"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "呼喊；吼叫",
+        "english": "to make a very loud deep sound, as a crowd or animal can",
+        "example": "Fight for His Highness!\" the men roared, keeping the line in the shape it had held before the wall was breached."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "phonetic": "/biːst/",
+    "english_synonyms": [
+      "creature",
+      "monster"
+    ],
+    "english_explanations": [
+      "an animal, especially a large, dangerous, or strange one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；巨兽",
+        "english": "an animal, especially a large, dangerous, or strange one",
+        "example": "At last no living beast remained before the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "glow"
+    ],
+    "phonetic": "/ɡləʊ/",
+    "english_synonyms": [
+      "gleam",
+      "radiance"
+    ],
+    "english_explanations": [
+      "a soft steady light"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "光辉；微光",
+        "english": "a soft steady light",
+        "example": "The fire's glow faded bit by bit."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bit by bit"
+    ],
+    "english_synonyms": [
+      "gradually",
+      "step by step"
+    ],
+    "english_explanations": [
+      "a small amount at a time; slowly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一点一点地；逐渐地",
+        "english": "a small amount at a time; slowly",
+        "example": "The fire's glow faded bit by bit."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wipe"
+    ],
+    "phonetic": "/waɪp/",
+    "english_synonyms": [
+      "rub away",
+      "clean off"
+    ],
+    "english_explanations": [
+      "to remove dirt or liquid from a surface by rubbing it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "擦；擦拭",
+        "english": "to remove dirt or liquid from a surface by rubbing it",
+        "example": "Anna wiped the sweat from her brow and walked out through the breach."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sweat"
+    ],
+    "phonetic": "/swet/",
+    "english_synonyms": [
+      "perspiration"
+    ],
+    "english_explanations": [
+      "the salty liquid that comes out through the skin when you are hot, ill, or afraid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "汗；汗水",
+        "english": "the salty liquid that comes out through the skin when you are hot, ill, or afraid",
+        "example": "Anna wiped the sweat from her brow and walked out through the breach."
+      }
+    ]
+  },
+  {
+    "word": [
+      "salute"
+    ],
+    "phonetic": "/səˈluːt/",
+    "english_synonyms": [
+      "greet",
+      "honor"
+    ],
+    "english_explanations": [
+      "to greet someone with respect, especially with a formal sign"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "敬礼；致敬",
+        "english": "to greet someone with respect, especially with a formal sign",
+        "example": "The guards saluted her, fists to their breasts, heads bowed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fist"
+    ],
+    "phonetic": "/fɪst/",
+    "english_synonyms": [
+      "clenched hand"
+    ],
+    "english_explanations": [
+      "a hand closed tightly with the fingers bent in"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "拳头",
+        "english": "a hand closed tightly with the fingers bent in",
+        "example": "The guards saluted her, fists to their breasts, heads bowed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "breast"
+    ],
+    "phonetic": "/brest/",
+    "english_synonyms": [
+      "chest",
+      "bosom"
+    ],
+    "english_explanations": [
+      "the front upper part of the body between the neck and the stomach"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "胸膛；胸",
+        "english": "the front upper part of the body between the neck and the stomach",
+        "example": "The guards saluted her, fists to their breasts, heads bowed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bow"
+    ],
+    "phonetic": "/baʊ/",
+    "english_synonyms": [
+      "bend",
+      "lower"
+    ],
+    "english_explanations": [
+      "to bend the head or body forward to show respect"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "低头；鞠躬",
+        "english": "to bend the head or body forward to show respect",
+        "example": "The guards saluted her, fists to their breasts, heads bowed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "contagion"
+    ],
+    "phonetic": "/kənˈteɪdʒən/",
+    "english_synonyms": [
+      "infection",
+      "transmission"
+    ],
+    "english_explanations": [
+      "the spread of a disease or of a feeling from one person to another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "传染；（情绪的）蔓延",
+        "english": "the spread of a disease or of a feeling from one person to another",
+        "example": "Then the militia caught it as if by contagion: not one man shouted demon or she-devil."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "共同"
+      },
+      {
+        "root": "tag",
+        "meaning": "接触"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "in silence"
+    ],
+    "english_synonyms": [
+      "without a word",
+      "quietly"
+    ],
+    "english_explanations": [
+      "without speaking"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "默不作声；一言不发地",
+        "english": "without speaking",
+        "example": "They only watched her in silence, and for a moment there was quiet along the battle-worn wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fearsome"
+    ],
+    "phonetic": "/ˈfɪəsəm/",
+    "english_synonyms": [
+      "terrifying",
+      "dreadful"
+    ],
+    "english_explanations": [
+      "very frightening or alarming"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "可怕的；令人生畏的",
+        "english": "very frightening or alarming",
+        "example": "A power never seen before was fearsome, yes."
+      }
+    ]
+  },
+  {
+    "word": [
+      "by degrees"
+    ],
+    "english_synonyms": [
+      "gradually",
+      "little by little"
+    ],
+    "english_explanations": [
+      "slowly, step by step"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "逐渐地；渐渐地",
+        "english": "slowly, step by step",
+        "example": "But when that power stood on your side and fought the evil enemy beside you, the fear faded by degrees, and trust and gratitude took its place."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fade"
+    ],
+    "phonetic": "/feɪd/",
+    "english_synonyms": [
+      "dim",
+      "wane"
+    ],
+    "english_explanations": [
+      "to become gradually less bright, strong, or clear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "逐渐消失；变淡",
+        "english": "to become gradually less bright, strong, or clear",
+        "example": "But when that power stood on your side and fought the evil enemy beside you, the fear faded by degrees, and trust and gratitude took its place."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gratitude"
+    ],
+    "phonetic": "/ˈɡrætɪtjuːd/",
+    "english_synonyms": [
+      "thankfulness",
+      "appreciation"
+    ],
+    "english_explanations": [
+      "the feeling of being thankful"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "感激；感恩",
+        "english": "the feeling of being thankful",
+        "example": "But when that power stood on your side and fought the evil enemy beside you, the fear faded by degrees, and trust and gratitude took its place."
+      }
+    ],
+    "roots": [
+      {
+        "root": "grat",
+        "meaning": "感激"
+      },
+      {
+        "root": "itude",
+        "meaning": "抽象名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stir"
+    ],
+    "phonetic": "/stɜː(r)/",
+    "english_synonyms": [
+      "commotion",
+      "turmoil"
+    ],
+    "english_explanations": [
+      "a feeling of excitement or unrest inside someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "激动；骚动",
+        "english": "a feeling of excitement or unrest inside someone",
+        "example": "Swallowing the stir inside him, Roland went to Anna and found her face bone-white, her steps unsteady, her body swaying."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unsteady"
+    ],
+    "phonetic": "/ʌnˈstedi/",
+    "english_synonyms": [
+      "shaky",
+      "wobbly"
+    ],
+    "english_explanations": [
+      "shaking and likely to fall; not firm"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不稳的；摇晃的",
+        "english": "shaking and likely to fall; not firm",
+        "example": "Swallowing the stir inside him, Roland went to Anna and found her face bone-white, her steps unsteady, her body swaying."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "不；相反"
+      },
+      {
+        "root": "steady",
+        "meaning": "稳固"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sway"
+    ],
+    "phonetic": "/sweɪ/",
+    "english_synonyms": [
+      "totter",
+      "waver"
+    ],
+    "english_explanations": [
+      "to move slowly from side to side, especially as if about to fall"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摇摆；摇晃",
+        "english": "to move slowly from side to side, especially as if about to fall",
+        "example": "Swallowing the stir inside him, Roland went to Anna and found her face bone-white, her steps unsteady, her body swaying."
+      }
+    ]
+  },
+  {
+    "word": [
+      "strained"
+    ],
+    "phonetic": "/streɪnd/",
+    "english_synonyms": [
+      "tense",
+      "forced"
+    ],
+    "english_explanations": [
+      "showing effort or tension; not relaxed or natural"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "勉强的；紧张的",
+        "english": "showing effort or tension; not relaxed or natural",
+        "example": "She gave the prince a strained smile, and then slumped headlong into his arms."
+      }
+    ]
+  },
+  {
+    "word": [
+      "slump"
+    ],
+    "phonetic": "/slʌmp/",
+    "english_synonyms": [
+      "collapse",
+      "crumple"
+    ],
+    "english_explanations": [
+      "to fall or lean heavily and suddenly, especially when weak or unconscious"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "瘫倒；沉沉倒下",
+        "english": "to fall or lean heavily and suddenly, especially when weak or unconscious",
+        "example": "She gave the prince a strained smile, and then slumped headlong into his arms."
+      }
+    ]
+  },
+  {
+    "word": [
+      "headlong"
+    ],
+    "phonetic": "/ˈhedlɒŋ/",
+    "english_synonyms": [
+      "headfirst"
+    ],
+    "english_explanations": [
+      "with the head first and the body stretched forward"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "头朝前地；一头栽倒地",
+        "english": "with the head first and the body stretched forward",
+        "example": "She gave the prince a strained smile, and then slumped headlong into his arms."
+      }
+    ],
+    "roots": [
+      {
+        "root": "head",
+        "meaning": "头"
+      },
+      {
+        "root": "long",
+        "meaning": "向前；纵深"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stretch"
+    ],
+    "phonetic": "/stretʃ/",
+    "english_synonyms": [
+      "extend",
+      "reach out"
+    ],
+    "english_explanations": [
+      "to make a limb or part of the body as long or as wide as possible"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "伸展；张开",
+        "english": "to make a limb or part of the body as long or as wide as possible",
+        "example": "She stood amid the shield wall and stretched her arms out level to either side."
+      }
+    ]
+  },
+  {
+    "word": [
+      "amid"
+    ],
+    "phonetic": "/əˈmɪd/",
+    "english_synonyms": [
+      "among",
+      "between"
+    ],
+    "english_explanations": [
+      "in the middle of, or surrounded by"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "在…之中",
+        "english": "in the middle of, or surrounded by",
+        "example": "She stood amid the shield wall and stretched her arms out level to either side."
+      }
+    ]
+  },
+  {
+    "word": [
+      "palm"
+    ],
+    "phonetic": "/pɑːm/",
+    "english_synonyms": [
+      "open hand"
+    ],
+    "english_explanations": [
+      "the flat inner surface of the hand between the wrist and the fingers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "手掌",
+        "english": "the flat inner surface of the hand between the wrist and the fingers",
+        "example": "Flame welled from her palms like a climbing vine, crawling up the broken face of the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "well"
+    ],
+    "phonetic": "/wel/",
+    "english_synonyms": [
+      "surge",
+      "gush"
+    ],
+    "english_explanations": [
+      "to rise up and flow out, as water or a feeling does"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "涌出；涌上",
+        "english": "to rise up and flow out, as water or a feeling does",
+        "example": "Flame welled from her palms like a climbing vine, crawling up the broken face of the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "vine"
+    ],
+    "phonetic": "/vaɪn/",
+    "english_synonyms": [
+      "creeper",
+      "climber"
+    ],
+    "english_explanations": [
+      "a plant with thin stems that climbs or trails along surfaces"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "藤；藤蔓",
+        "english": "a plant with thin stems that climbs or trails along surfaces",
+        "example": "Flame welled from her palms like a climbing vine, crawling up the broken face of the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crawl"
+    ],
+    "phonetic": "/krɔːl/",
+    "english_synonyms": [
+      "creep"
+    ],
+    "english_explanations": [
+      "to move slowly with the body close to the surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "爬行；缓慢蔓延",
+        "english": "to move slowly with the body close to the surface",
+        "example": "Flame welled from her palms like a climbing vine, crawling up the broken face of the wall."
+      }
+    ]
+  },
+  {
+    "word": [
+      "illusion"
+    ],
+    "phonetic": "/ɪˈluːʒn/",
+    "english_synonyms": [
+      "mirage",
+      "delusion"
+    ],
+    "english_explanations": [
+      "something that seems real but is not; a false idea or appearance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "幻觉；错觉",
+        "english": "something that seems real but is not; a false idea or appearance",
+        "example": "It was no illusion: the heat drove the guards at the gap back several paces, and the snow around it melted in a hurry, white mist rising in curls."
+      }
+    ],
+    "roots": [
+      {
+        "root": "il",
+        "meaning": "进入（in- 的变体）"
+      },
+      {
+        "root": "lus",
+        "meaning": "戏玩"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "mist"
+    ],
+    "phonetic": "/mɪst/",
+    "english_synonyms": [
+      "haze",
+      "fog"
+    ],
+    "english_explanations": [
+      "a thin fog made of very small drops of water in the air"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "薄雾；水汽",
+        "english": "a thin fog made of very small drops of water in the air",
+        "example": "It was no illusion: the heat drove the guards at the gap back several paces, and the snow around it melted in a hurry, white mist rising in curls."
+      }
+    ]
+  },
+  {
+    "word": [
+      "curl"
+    ],
+    "phonetic": "/kɜːl/",
+    "english_synonyms": [
+      "coil",
+      "twist"
+    ],
+    "english_explanations": [
+      "a curved shape or a lock of hair that curves round"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "卷曲；卷状物",
+        "english": "a curved shape or a lock of hair that curves round",
+        "example": "It was no illusion: the heat drove the guards at the gap back several paces, and the snow around it melted in a hurry, white mist rising in curls."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unbelievable"
+    ],
+    "phonetic": "/ˌʌnbɪˈliːvəbl/",
+    "english_synonyms": [
+      "incredible",
+      "astonishing"
+    ],
+    "english_explanations": [
+      "too strange or surprising to be believed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "难以置信的；不可思议的",
+        "english": "too strange or surprising to be believed",
+        "example": "Then Roland saw something unbelievable."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "不；相反"
+      },
+      {
+        "root": "believ",
+        "meaning": "相信"
+      },
+      {
+        "root": "able",
+        "meaning": "可…的"
+      }
+    ]
+  }
+]

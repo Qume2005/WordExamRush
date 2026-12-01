@@ -1,0 +1,3523 @@
+[
+  {
+    "word": [
+      "absurdly"
+    ],
+    "phonetic": "/əbˈsɜːdli/",
+    "english_synonyms": [
+      "ridiculously",
+      "unreasonably"
+    ],
+    "english_explanations": [
+      "to a degree that seems crazy or beyond reason"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "出奇地；荒诞至极",
+        "english": "to a degree that seems crazy or beyond reason",
+        "example": "By the firelight, Brian found he did not know this man at all — he was not tall, but his arms were absurdly long; left hanging, they would nearly reach his knees."
+      }
+    ],
+    "roots": [
+      {
+        "root": "absurd",
+        "meaning": "荒诞的"
+      },
+      {
+        "root": "ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "agony"
+    ],
+    "phonetic": "/ˈæɡəni/",
+    "english_synonyms": [
+      "anguish",
+      "torture",
+      "misery"
+    ],
+    "english_explanations": [
+      "very great pain of body or mind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "极度痛苦",
+        "english": "very great pain of body or mind",
+        "example": "Scar seized Brian by the hair and growled down at him, \"Believe me, you will die in agony.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "angle"
+    ],
+    "phonetic": "/ˈæŋɡl/",
+    "english_synonyms": [
+      "slant",
+      "direction",
+      "aspect"
+    ],
+    "english_explanations": [
+      "the direction or point of view from which something is taken"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "角度；（攻击）方向",
+        "english": "the direction from which an attack or action comes",
+        "example": "His angles of attack were devious and strange, his reach enormous, and for a while Brian was hard pressed, driven back step after step, with no opening for a counter of his own."
+      }
+    ]
+  },
+  {
+    "word": [
+      "avenge"
+    ],
+    "phonetic": "/əˈvendʒ/",
+    "english_synonyms": [
+      "take revenge for",
+      "retaliate for"
+    ],
+    "english_explanations": [
+      "to punish someone for a wrong done to you or to someone you love"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "为…报仇",
+        "english": "to punish someone for a wrong done to you or to someone you love",
+        "example": "He had meant to avenge Grey Dog with his own hands."
+      }
+    ]
+  },
+  {
+    "word": [
+      "backward"
+    ],
+    "phonetic": "/ˈbækwəd/",
+    "english_synonyms": [
+      "rearward",
+      "in reverse"
+    ],
+    "english_explanations": [
+      "toward the direction behind you"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "向后；倒退",
+        "english": "toward the direction behind you",
+        "example": "In his desperation he kicked off hard and threw himself backward, a stab of pain flowering in his chest all the same."
+      }
+    ],
+    "roots": [
+      {
+        "root": "back",
+        "meaning": "后；背"
+      },
+      {
+        "root": "ward",
+        "meaning": "朝…方向"
+      }
+    ]
+  },
+  {
+    "word": [
+      "barrel"
+    ],
+    "phonetic": "/ˈbærəl/",
+    "english_synonyms": [
+      "cask",
+      "drum"
+    ],
+    "english_explanations": [
+      "a round wooden container with curved sides"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "木桶",
+        "english": "a round wooden container with curved sides",
+        "example": "The woman hopped down from the barrel and bent to dust off her robe."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beneath"
+    ],
+    "phonetic": "/bɪˈniːθ/",
+    "english_synonyms": [
+      "under",
+      "below",
+      "underneath"
+    ],
+    "english_explanations": [
+      "in or to a lower place than"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "在…下方",
+        "english": "in or to a lower position than something",
+        "example": "The sneak thrust had only slit his coat and the skin beneath; nothing serious."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bitterly"
+    ],
+    "phonetic": "/ˈbɪtəli/",
+    "english_synonyms": [
+      "resentfully",
+      "acrimoniously"
+    ],
+    "english_explanations": [
+      "in an angry and hurt way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "愤愤地；痛苦地",
+        "english": "in an angry and hurt way",
+        "example": "A pack of thugs was closer to the truth, Brian thought bitterly."
+      }
+    ],
+    "roots": [
+      {
+        "root": "bitter",
+        "meaning": "苦的；怨愤的"
+      },
+      {
+        "root": "ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "blade"
+    ],
+    "phonetic": "/bleɪd/",
+    "english_synonyms": [
+      "edge",
+      "cutting steel"
+    ],
+    "english_explanations": [
+      "the flat cutting part of a sword, knife or similar weapon"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刀刃；剑身",
+        "english": "the flat cutting part of a sword, knife or similar weapon",
+        "example": "Around him came the scrape of blades leaving sheaths, and several harsh cries rang out at once: \"Who are you!?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "blink"
+    ],
+    "phonetic": "/blɪŋk/",
+    "english_synonyms": [
+      "wink"
+    ],
+    "english_explanations": [
+      "to shut and open the eyes quickly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "眨眼",
+        "english": "to shut and open the eyes quickly",
+        "example": "He blinked. Ahead, a woman sat on a crate."
+      }
+    ]
+  },
+  {
+    "word": [
+      "brawl"
+    ],
+    "phonetic": "/brɔːl/",
+    "english_synonyms": [
+      "scuffle",
+      "squabble",
+      "row"
+    ],
+    "english_explanations": [
+      "to fight noisily and messily, especially in public"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "斗殴；闹事",
+        "english": "to fight noisily and messily, especially in public",
+        "example": "You've brawled this loudly on someone else's ground, and now you mean to kill a man in front of me."
+      }
+    ]
+  },
+  {
+    "word": [
+      "burst"
+    ],
+    "phonetic": "/bɜːst/",
+    "english_synonyms": [
+      "rupture",
+      "explode",
+      "break open"
+    ],
+    "english_explanations": [
+      "to break open suddenly and violently"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "迸发；猛然炸开",
+        "english": "to break open suddenly and violently",
+        "example": "Unbearable pain burst open in his chest."
+      }
+    ]
+  },
+  {
+    "word": [
+      "careless"
+    ],
+    "phonetic": "/ˈkeələs/",
+    "english_synonyms": [
+      "unwary",
+      "negligent",
+      "heedless"
+    ],
+    "english_explanations": [
+      "not giving enough attention or thought; unwary"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "疏忽大意的",
+        "english": "not giving enough attention or thought; unwary",
+        "example": "Careless! Anxiety began to gnaw at Brian."
+      }
+    ],
+    "roots": [
+      {
+        "root": "care",
+        "meaning": "在意；小心"
+      },
+      {
+        "root": "less",
+        "meaning": "不…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "casual"
+    ],
+    "phonetic": "/ˈkæʒuəl/",
+    "english_synonyms": [
+      "offhand",
+      "unhurried",
+      "informal"
+    ],
+    "english_explanations": [
+      "done without much effort, concern or planning"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "漫不经心的；随意的",
+        "english": "done without much effort, concern or planning",
+        "example": "And now a woman had severed his whole arm with one casual stroke."
+      }
+    ]
+  },
+  {
+    "word": [
+      "chill"
+    ],
+    "phonetic": "/tʃɪl/",
+    "english_synonyms": [
+      "cold",
+      "biting",
+      "nippy"
+    ],
+    "english_explanations": [
+      "(of air or wind) unpleasantly cold"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "寒冷的；凛冽的",
+        "english": "(of air or wind) unpleasantly cold",
+        "example": "She flicked her hand, lightly, and Viper never saw her weapon at all; he only felt a chill wind pass over his body."
+      }
+    ]
+  },
+  {
+    "word": [
+      "chop"
+    ],
+    "phonetic": "/tʃɒp/",
+    "english_synonyms": [
+      "hack",
+      "cleave",
+      "cut"
+    ],
+    "english_explanations": [
+      "to cut something with repeated blows of an axe or blade"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "砍；剁",
+        "english": "to cut something with repeated blows of an axe or blade",
+        "example": "\"Viper, chop off his hands and feet. I want to watch his blood drain out slow!\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "clown"
+    ],
+    "phonetic": "/klaʊn/",
+    "english_synonyms": [
+      "buffoon",
+      "jester"
+    ],
+    "english_explanations": [
+      "a performer who amuses people, or someone ridiculously foolish"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "小丑；蠢人",
+        "english": "a performer who amuses people, or someone ridiculously foolish",
+        "example": "The men around her were, by comparison, a troupe of clumsy clowns."
+      }
+    ]
+  },
+  {
+    "word": [
+      "clumsy"
+    ],
+    "phonetic": "/ˈklʌmzi/",
+    "english_synonyms": [
+      "awkward",
+      "ungainly",
+      "maladroit"
+    ],
+    "english_explanations": [
+      "moving in an awkward way and often dropping or breaking things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "笨拙的",
+        "english": "moving in an awkward way and often dropping or breaking things",
+        "example": "The men around her were, by comparison, a troupe of clumsy clowns."
+      }
+    ]
+  },
+  {
+    "word": [
+      "column"
+    ],
+    "phonetic": "/ˈkɒləm/",
+    "english_synonyms": [
+      "file",
+      "procession",
+      "line"
+    ],
+    "english_explanations": [
+      "a line of people or vehicles moving one behind another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "纵队；队伍",
+        "english": "a line of people moving one behind another",
+        "example": "This fellow had plainly taken one of their places and slipped into the castle with the column."
+      }
+    ]
+  },
+  {
+    "word": [
+      "consciousness"
+    ],
+    "phonetic": "/ˈkɒnʃəsnəs/",
+    "english_synonyms": [
+      "awareness",
+      "wakefulness"
+    ],
+    "english_explanations": [
+      "the state of being awake and able to think and notice things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "意识；知觉",
+        "english": "the state of being awake and able to think and notice things",
+        "example": "That was the last sight Brian saw before consciousness left him."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "共同"
+      },
+      {
+        "root": "sci",
+        "meaning": "知道"
+      },
+      {
+        "root": "ous",
+        "meaning": "…的"
+      },
+      {
+        "root": "ness",
+        "meaning": "状态"
+      }
+    ]
+  },
+  {
+    "word": [
+      "counterattack"
+    ],
+    "phonetic": "/ˈkaʊntərətæk/",
+    "english_synonyms": [
+      "strike back",
+      "fight back"
+    ],
+    "english_explanations": [
+      "to make an attack in response to an attack"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "反击",
+        "english": "to make an attack in response to an attack",
+        "example": "They counterattacked in vain, and fell in vain... until she alone stood in the middle of the hall, proud and alone."
+      }
+    ],
+    "roots": [
+      {
+        "root": "counter",
+        "meaning": "反；逆"
+      },
+      {
+        "root": "attack",
+        "meaning": "攻击"
+      }
+    ]
+  },
+  {
+    "word": [
+      "crate"
+    ],
+    "phonetic": "/kreɪt/",
+    "english_synonyms": [
+      "packing case",
+      "box"
+    ],
+    "english_explanations": [
+      "a large wooden or plastic box used for moving or storing goods"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "板条箱；木箱",
+        "english": "a large wooden or plastic box used for moving or storing goods",
+        "example": "Ahead, a woman sat on a crate."
+      }
+    ]
+  },
+  {
+    "word": [
+      "creep"
+    ],
+    "phonetic": "/kriːp/",
+    "english_synonyms": [
+      "sneak",
+      "prowl",
+      "crawl"
+    ],
+    "english_explanations": [
+      "to move slowly and quietly, staying low"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "悄悄爬行；蹑手蹑脚地走",
+        "english": "to move slowly and quietly, staying low",
+        "example": "\"And you? Rats creeping up out of the gutter?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "crisp"
+    ],
+    "phonetic": "/krɪsp/",
+    "english_synonyms": [
+      "brisk",
+      "sharp",
+      "snappy"
+    ],
+    "english_explanations": [
+      "(of a voice or manner) clear, firm and quick"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "清脆利落的",
+        "english": "(of a voice or manner) clear, firm and quick",
+        "example": "Her voice was crisp and pleasant, with no feeling in it at all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crossbow"
+    ],
+    "phonetic": "/ˈkrɒsbəʊ/",
+    "english_synonyms": [
+      "mechanical bow",
+      "bolt-throwing weapon"
+    ],
+    "english_explanations": [
+      "a weapon like a bow fixed crosswise on a stock, shooting short bolts"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "弩",
+        "english": "a weapon like a bow fixed crosswise on a stock, shooting short bolts",
+        "example": "He held his sword low to dull his opponent's attention, and his other hand rose slightly, tripping the trigger of the hand crossbow hidden in his sleeve."
+      }
+    ],
+    "roots": [
+      {
+        "root": "cross",
+        "meaning": "交叉"
+      },
+      {
+        "root": "bow",
+        "meaning": "弓"
+      }
+    ]
+  },
+  {
+    "word": [
+      "cunning"
+    ],
+    "phonetic": "/ˈkʌnɪŋ/",
+    "english_synonyms": [
+      "crafty",
+      "sly",
+      "wily"
+    ],
+    "english_explanations": [
+      "clever at tricking people or getting what one wants secretly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "狡猾的",
+        "english": "clever at tricking people or getting what one wants secretly",
+        "example": "\"Ruthless in action, cunning and dangerous\": such was the Earl's judgment of the man."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dart"
+    ],
+    "phonetic": "/dɑːt/",
+    "english_synonyms": [
+      "small pointed missile",
+      "projectile"
+    ],
+    "english_explanations": [
+      "a small pointed object thrown or shot as a weapon"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "镖；飞镖",
+        "english": "a small pointed object thrown or shot as a weapon",
+        "example": "Brian heard only a light hum of the string, and the dart was already buried in his lung."
+      }
+    ]
+  },
+  {
+    "word": [
+      "doorstep"
+    ],
+    "phonetic": "/ˈdɔːstep/",
+    "english_synonyms": [
+      "threshold",
+      "entrance step"
+    ],
+    "english_explanations": [
+      "a step leading up to an outside door"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "门口台阶",
+        "english": "a step leading up to an outside door",
+        "example": "He had not gone far when a doorstep caught his foot; he staggered and crashed down hard."
+      }
+    ],
+    "roots": [
+      {
+        "root": "door",
+        "meaning": "门"
+      },
+      {
+        "root": "step",
+        "meaning": "台阶"
+      }
+    ]
+  },
+  {
+    "word": [
+      "desperation"
+    ],
+    "phonetic": "/ˌdespəˈreɪʃn/",
+    "english_synonyms": [
+      "hopelessness",
+      "urgency"
+    ],
+    "english_explanations": [
+      "the state of being desperate; readiness to risk anything"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "绝望；不顾一切",
+        "english": "the state of being desperate; readiness to risk anything",
+        "example": "In his desperation he kicked off hard and threw himself backward, a stab of pain flowering in his chest all the same."
+      }
+    ]
+  },
+  {
+    "word": [
+      "devious"
+    ],
+    "phonetic": "/ˈdiːviəs/",
+    "english_synonyms": [
+      "cunning",
+      "sly",
+      "underhand"
+    ],
+    "english_explanations": [
+      "tricky and dishonest; not straightforward"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "阴险刁钻的",
+        "english": "tricky and dishonest; not straightforward",
+        "example": "His angles of attack were devious and strange, his reach enormous, and for a while Brian was hard pressed, driven back step after step, with no opening for a counter of his own."
+      }
+    ],
+    "roots": [
+      {
+        "root": "de",
+        "meaning": "偏离"
+      },
+      {
+        "root": "vi",
+        "meaning": "道路"
+      },
+      {
+        "root": "ous",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "dim"
+    ],
+    "phonetic": "/dɪm/",
+    "english_synonyms": [
+      "faint",
+      "gloomy",
+      "poorly lit"
+    ],
+    "english_explanations": [
+      "not bright; dark and hard to see in"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "昏暗的",
+        "english": "not bright; dark and hard to see in",
+        "example": "The dim light made her features hard to see, but the shapely lines beneath made it certain: she was a woman."
+      }
+    ]
+  },
+  {
+    "word": [
+      "disarm"
+    ],
+    "phonetic": "/dɪsˈɑːm/",
+    "english_synonyms": [
+      "take a weapon from someone"
+    ],
+    "english_explanations": [
+      "to take a weapon out of someone's hands"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "缴械；解除武装",
+        "english": "to take a weapon out of someone's hands",
+        "example": "The man pushed past his disarmed teammate and came on, step by step."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis",
+        "meaning": "去除"
+      },
+      {
+        "root": "arm",
+        "meaning": "武装"
+      }
+    ]
+  },
+  {
+    "word": [
+      "disbelieve"
+    ],
+    "phonetic": "/ˌdɪsbɪˈliːv/",
+    "english_synonyms": [
+      "doubt",
+      "discount",
+      "question"
+    ],
+    "english_explanations": [
+      "to not accept that something is true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "不信；存疑",
+        "english": "to not accept that something is true",
+        "example": "Scar stared, disbelieving: Viper had rushed in and jerked back just as fast, and the place where his sword hand had been was simply empty."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis",
+        "meaning": "不"
+      },
+      {
+        "root": "believe",
+        "meaning": "相信"
+      }
+    ]
+  },
+  {
+    "word": [
+      "dodge"
+    ],
+    "phonetic": "/dɒdʒ/",
+    "english_synonyms": [
+      "evade",
+      "sidestep",
+      "duck"
+    ],
+    "english_explanations": [
+      "to move quickly out of the way of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "躲闪；闪避",
+        "english": "to move quickly out of the way of something",
+        "example": "You actually dodged.\" The man pushed past his disarmed teammate and came on, step by step."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dull"
+    ],
+    "phonetic": "/dʌl/",
+    "english_synonyms": [
+      "deaden",
+      "numb",
+      "boring"
+    ],
+    "english_explanations": [
+      "to make something less sharp, keen or strong",
+      "not exciting; sounding flat and soft"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使迟钝；减弱",
+        "english": "to make something less sharp, keen or strong",
+        "example": "He held his sword low to dull his opponent's attention, and his other hand rose slightly, tripping the trigger of the hand crossbow hidden in his sleeve."
+      },
+      {
+        "pos": "adj.",
+        "meaning": "沉闷的；单调的",
+        "english": "not exciting; sounding flat and soft",
+        "example": "He heard footsteps scuffling all around, weapons clashing, and then... the dull thud of bodies hitting the floor."
+      }
+    ]
+  },
+  {
+    "word": [
+      "earl"
+    ],
+    "phonetic": "/ɜːl/",
+    "english_synonyms": [
+      "count",
+      "nobleman"
+    ],
+    "english_explanations": [
+      "a British nobleman of high rank"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "伯爵",
+        "english": "a British nobleman of high rank",
+        "example": "\"My regrets, Mr. Hils, but I must first complete the Earl's commission.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "ease"
+    ],
+    "phonetic": "/iːz/",
+    "english_synonyms": [
+      "relieve",
+      "lessen",
+      "soothe"
+    ],
+    "english_explanations": [
+      "to make something less painful, tense or severe"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "减缓；缓和",
+        "english": "to make something less painful, tense or severe",
+        "example": "\"You seem to be waiting for something,\" Viper said, easing his attack without warning."
+      }
+    ]
+  },
+  {
+    "word": [
+      "emblem"
+    ],
+    "phonetic": "/ˈembləm/",
+    "english_synonyms": [
+      "symbol",
+      "insignia",
+      "badge"
+    ],
+    "english_explanations": [
+      "a design or object that represents a family, group or idea"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "徽记；标志",
+        "english": "a design or object that represents a family, group or idea",
+        "example": "In the murky firelight Brian saw the strange emblem stitched on it — three triangles set side by side, and a great eye mounted in their center."
+      }
+    ]
+  },
+  {
+    "word": [
+      "enormous"
+    ],
+    "phonetic": "/ɪˈnɔːməs/",
+    "english_synonyms": [
+      "huge",
+      "immense",
+      "vast"
+    ],
+    "english_explanations": [
+      "extremely large in size or degree"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "巨大的",
+        "english": "extremely large in size or degree",
+        "example": "His angles of attack were devious and strange, his reach enormous, and for a while Brian was hard pressed, driven back step after step, with no opening for a counter of his own."
+      }
+    ]
+  },
+  {
+    "word": [
+      "extort"
+    ],
+    "phonetic": "/ɪkˈstɔːt/",
+    "english_synonyms": [
+      "blackmail",
+      "wrest"
+    ],
+    "english_explanations": [
+      "to get money from someone by threats or force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "敲诈；勒索",
+        "english": "to get money from someone by threats or force",
+        "example": "What had this lot ever done but extort and shake down?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "ex",
+        "meaning": "向外"
+      },
+      {
+        "root": "tort",
+        "meaning": "扭曲"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fleck"
+    ],
+    "phonetic": "/flek/",
+    "english_synonyms": [
+      "speck",
+      "spot",
+      "particle"
+    ],
+    "english_explanations": [
+      "a very small piece, spot or mark"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "斑点；碎屑",
+        "english": "a very small piece, spot or mark",
+        "example": "Where the flame caught it, the eye's outline threw back flecks of gold."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flick"
+    ],
+    "phonetic": "/flɪk/",
+    "english_synonyms": [
+      "whip",
+      "snap",
+      "twitch"
+    ],
+    "english_explanations": [
+      "to move or hit something with a sudden light blow"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "轻弹；轻挥",
+        "english": "to move or hit something with a sudden light blow",
+        "example": "She flicked her hand, lightly, and Viper never saw her weapon at all; he only felt a chill wind pass over his body."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flank"
+    ],
+    "phonetic": "/flæŋk/",
+    "english_synonyms": [
+      "side",
+      "wing"
+    ],
+    "english_explanations": [
+      "the side of a person, formation or position"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "侧翼；侧面",
+        "english": "the side of a person, formation or position",
+        "example": "His face went grave; he circled slowly to her flank, and then his sword thrust out without warning."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flame"
+    ],
+    "phonetic": "/fleɪm/",
+    "english_synonyms": [
+      "blaze",
+      "fire"
+    ],
+    "english_explanations": [
+      "the bright, burning gas seen in a fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火焰",
+        "english": "the bright, burning gas seen in a fire",
+        "example": "Where the flame caught it, the eye's outline threw back flecks of gold."
+      }
+    ]
+  },
+  {
+    "word": [
+      "footstep"
+    ],
+    "phonetic": "/ˈfʊtstep/",
+    "english_synonyms": [
+      "footfall",
+      "tread"
+    ],
+    "english_explanations": [
+      "the sound of someone's step"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "脚步；脚步声",
+        "english": "the sound of someone's step",
+        "example": "He heard footsteps scuffling all around, weapons clashing, and then... the dull thud of bodies hitting the floor."
+      }
+    ],
+    "roots": [
+      {
+        "root": "foot",
+        "meaning": "脚"
+      },
+      {
+        "root": "step",
+        "meaning": "步"
+      }
+    ]
+  },
+  {
+    "word": [
+      "for an instant"
+    ],
+    "english_synonyms": [
+      "for a moment",
+      "briefly"
+    ],
+    "english_explanations": [
+      "for a very short moment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一瞬间；片刻",
+        "english": "for a very short moment",
+        "example": "The words hit Brian's thought dead center, and he went still for an instant."
+      }
+    ]
+  },
+  {
+    "word": [
+      "firelight"
+    ],
+    "phonetic": "/ˈfaɪəlaɪt/",
+    "english_synonyms": [
+      "fire glow",
+      "hearth light"
+    ],
+    "english_explanations": [
+      "the light given out by a fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火光",
+        "english": "the light given out by a fire",
+        "example": "By the firelight, Brian found he did not know this man at all — he was not tall, but his arms were absurdly long; left hanging, they would nearly reach his knees."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fire",
+        "meaning": "火"
+      },
+      {
+        "root": "light",
+        "meaning": "光"
+      }
+    ]
+  },
+  {
+    "word": [
+      "flood"
+    ],
+    "phonetic": "/flʌd/",
+    "english_synonyms": [
+      "deluge",
+      "inundate",
+      "pour in"
+    ],
+    "english_explanations": [
+      "to flow into somewhere in great quantity"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "大量涌入；淹没",
+        "english": "to flow into somewhere in great quantity",
+        "example": "But blood seeping from the lung soon flooded his windpipe and stole his breath."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grasp"
+    ],
+    "phonetic": "/ɡrɑːsp/",
+    "english_synonyms": [
+      "comprehend",
+      "realize",
+      "seize"
+    ],
+    "english_explanations": [
+      "to succeed in understanding; to hold firmly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "领会；抓住",
+        "english": "to succeed in understanding something",
+        "example": "Viper grasped it too."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grave"
+    ],
+    "phonetic": "/ɡreɪv/",
+    "english_synonyms": [
+      "serious",
+      "solemn",
+      "somber"
+    ],
+    "english_explanations": [
+      "(of a face or situation) serious and worrying"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "严肃的；沉重的",
+        "english": "(of a face or situation) serious and worrying",
+        "example": "His face went grave; he circled slowly to her flank, and then his sword thrust out without warning."
+      }
+    ]
+  },
+  {
+    "word": [
+      "good-for-nothing"
+    ],
+    "english_synonyms": [
+      "loafer",
+      "idler",
+      "ne'er-do-well"
+    ],
+    "english_explanations": [
+      "a lazy and useless person"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "无用的人；饭桶",
+        "english": "a lazy and useless person",
+        "example": "Yet it was precisely this pack of good-for-nothings, this refuse willing to ruin the town to curry favor with the stronghold, that had killed Grey Dog, by means too vile for words."
+      }
+    ],
+    "phonetic": "/ɡʊd fə ˈnʌθɪŋ/"
+  },
+  {
+    "word": [
+      "growl"
+    ],
+    "phonetic": "/ɡraʊl/",
+    "english_synonyms": [
+      "snarl",
+      "rumble"
+    ],
+    "english_explanations": [
+      "to make a low, angry sound in the throat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "低吼；咆哮",
+        "english": "to make a low, angry sound in the throat",
+        "example": "Scar seized Brian by the hair and growled down at him, \"Believe me, you will die in agony.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "gutter"
+    ],
+    "phonetic": "/ˈɡʌtə/",
+    "english_synonyms": [
+      "drain",
+      "channel",
+      "sewer"
+    ],
+    "english_explanations": [
+      "a channel at a roadside or under a roof edge that carries water away"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "排水沟；阴沟",
+        "english": "a channel at a roadside or under a roof edge that carries water away",
+        "example": "\"And you? Rats creeping up out of the gutter?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "hallucination"
+    ],
+    "phonetic": "/həˌluːsɪˈneɪʃn/",
+    "english_synonyms": [
+      "illusion",
+      "delusion",
+      "phantasm"
+    ],
+    "english_explanations": [
+      "the experience of seeing something that is not really there"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "幻觉",
+        "english": "the experience of seeing something that is not really there",
+        "example": "Damn it, was this a hallucination...?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "hard pressed"
+    ],
+    "english_synonyms": [
+      "under strain",
+      "beleaguered"
+    ],
+    "english_explanations": [
+      "struggling in a difficult situation, with little room to act"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "被步步紧逼；处境吃紧",
+        "english": "struggling in a difficult situation, with little room to act",
+        "example": "His angles of attack were devious and strange, his reach enormous, and for a while Brian was hard pressed, driven back step after step, with no opening for a counter of his own."
+      }
+    ]
+  },
+  {
+    "word": [
+      "harsh"
+    ],
+    "phonetic": "/hɑːʃ/",
+    "english_synonyms": [
+      "grating",
+      "jarring",
+      "severe"
+    ],
+    "english_explanations": [
+      "unpleasantly rough, loud or strict"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "刺耳的；严酷的",
+        "english": "unpleasantly rough, loud or strict",
+        "example": "Around him came the scrape of blades leaving sheaths, and several harsh cries rang out at once: \"Who are you!?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "haze"
+    ],
+    "phonetic": "/heɪz/",
+    "english_synonyms": [
+      "mistiness",
+      "fog",
+      "blur"
+    ],
+    "english_explanations": [
+      "thin fog, or a confused, unclear state of mind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "朦胧；恍惚",
+        "english": "thin fog, or a confused, unclear state of mind",
+        "example": "Wait, Brian thought through a gathering haze, could it be that what he was seeing was no phantom?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "His Highness"
+    ],
+    "english_synonyms": [
+      "title of a prince",
+      "princely address"
+    ],
+    "english_explanations": [
+      "a respectful way of speaking to or about a prince"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下",
+        "english": "a respectful way of speaking to or about a prince",
+        "example": "Now he asked only to last a little longer, until His Highness's personal knights came down and rounded up this pack of villains."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hug"
+    ],
+    "phonetic": "/hʌɡ/",
+    "english_synonyms": [
+      "clasp",
+      "hold tight"
+    ],
+    "english_explanations": [
+      "to put your arms around someone or something and hold them tightly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "紧抱；搂住",
+        "english": "to put your arms around someone or something and hold them tightly",
+        "example": "Viper shouted, hugging the stump."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hum"
+    ],
+    "phonetic": "/hʌm/",
+    "english_synonyms": [
+      "buzz",
+      "drone",
+      "whir"
+    ],
+    "english_explanations": [
+      "a low, continuous steady sound"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "嗡嗡声；低鸣",
+        "english": "a low, continuous steady sound",
+        "example": "Brian heard only a light hum of the string, and the dart was already buried in his lung."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hurl"
+    ],
+    "phonetic": "/hɜːl/",
+    "english_synonyms": [
+      "fling",
+      "throw",
+      "toss"
+    ],
+    "english_explanations": [
+      "to throw something with great force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛掷；奋力投出",
+        "english": "to throw something with great force",
+        "example": "Brian hurled his long sword at the onrushing Viper and turned to run."
+      }
+    ]
+  },
+  {
+    "word": [
+      "indifferent"
+    ],
+    "phonetic": "/ɪnˈdɪfrənt/",
+    "english_synonyms": [
+      "unconcerned",
+      "uninterested",
+      "detached"
+    ],
+    "english_explanations": [
+      "not interested in or worried about something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "漠然的；无动于衷的",
+        "english": "not interested in or worried about something",
+        "example": "He smiled, indifferent. \"You die in a few moments anyway.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "in",
+        "meaning": "不"
+      },
+      {
+        "root": "differ",
+        "meaning": "不同"
+      },
+      {
+        "root": "ent",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "in the blink of an eye"
+    ],
+    "english_synonyms": [
+      "instantly",
+      "in a flash"
+    ],
+    "english_explanations": [
+      "almost instantly; extremely quickly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "眨眼之间；转瞬",
+        "english": "almost instantly; extremely quickly",
+        "example": "He swung his sword at the terrified man's neck— Just then a dark figure struck out from beside his target, its point at Brian's heart in the blink of an eye."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in vain"
+    ],
+    "english_synonyms": [
+      "uselessly",
+      "for nothing"
+    ],
+    "english_explanations": [
+      "without success; producing no result"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "徒劳地",
+        "english": "without success; producing no result",
+        "example": "They counterattacked in vain, and fell in vain... until she alone stood in the middle of the hall, proud and alone."
+      }
+    ]
+  },
+  {
+    "word": [
+      "instant"
+    ],
+    "phonetic": "/ˈɪnstənt/",
+    "english_synonyms": [
+      "moment",
+      "second",
+      "flash"
+    ],
+    "english_explanations": [
+      "a very short moment in time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "瞬间；刹那",
+        "english": "a very short moment in time",
+        "example": "That instant was what Viper had waited for."
+      }
+    ]
+  },
+  {
+    "word": [
+      "jerk"
+    ],
+    "phonetic": "/dʒɜːk/",
+    "english_synonyms": [
+      "yank",
+      "pull sharply"
+    ],
+    "english_explanations": [
+      "to move with a short, sudden sharp pull"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "猛地一动；急拉",
+        "english": "to move with a short, sudden sharp pull",
+        "example": "Scar stared, disbelieving: Viper had rushed in and jerked back just as fast, and the place where his sword hand had been was simply empty."
+      }
+    ]
+  },
+  {
+    "word": [
+      "jolt"
+    ],
+    "phonetic": "/dʒəʊlt/",
+    "english_synonyms": [
+      "jerk",
+      "bump",
+      "shake"
+    ],
+    "english_explanations": [
+      "a sudden strong shake or bump"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "震摇；猛然一颤",
+        "english": "a sudden strong shake or bump",
+        "example": "Brian felt Scar's hand jolt and release his hair."
+      }
+    ]
+  },
+  {
+    "word": [
+      "judgment"
+    ],
+    "phonetic": "/ˈdʒʌdʒmənt/",
+    "english_synonyms": [
+      "assessment",
+      "verdict",
+      "opinion"
+    ],
+    "english_explanations": [
+      "an opinion or decision formed after judging someone or something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "判断；评价",
+        "english": "an opinion or decision formed after judging someone or something",
+        "example": "\"Ruthless in action, cunning and dangerous\": such was the Earl's judgment of the man."
+      }
+    ],
+    "roots": [
+      {
+        "root": "judg",
+        "meaning": "判断"
+      },
+      {
+        "root": "ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "knight"
+    ],
+    "phonetic": "/naɪt/",
+    "english_synonyms": [
+      "cavalier",
+      "armored warrior"
+    ],
+    "english_explanations": [
+      "a man of noble rank who served a lord as an armored warrior"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士",
+        "english": "a man of noble rank who served a lord as an armored warrior",
+        "example": "Now he asked only to last a little longer, until His Highness's personal knights came down and rounded up this pack of villains."
+      }
+    ]
+  },
+  {
+    "word": [
+      "knighthood"
+    ],
+    "phonetic": "/ˈnaɪthʊd/",
+    "english_synonyms": [
+      "rank of a knight"
+    ],
+    "english_explanations": [
+      "the rank or status of being made a knight"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士身份",
+        "english": "the rank or status of being made a knight",
+        "example": "Old regrets crowded up in him: the wife he had never met, the knighthood he would never win."
+      }
+    ],
+    "roots": [
+      {
+        "root": "knight",
+        "meaning": "骑士"
+      },
+      {
+        "root": "hood",
+        "meaning": "身份"
+      }
+    ]
+  },
+  {
+    "word": [
+      "lung"
+    ],
+    "phonetic": "/lʌŋ/",
+    "english_synonyms": [
+      "breathing organ in the chest"
+    ],
+    "english_explanations": [
+      "one of the two organs of breathing in the chest"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "肺",
+        "english": "one of the two organs of breathing in the chest",
+        "example": "Brian heard only a light hum of the string, and the dart was already buried in his lung."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mouthful"
+    ],
+    "phonetic": "/ˈmaʊθfʊl/",
+    "english_synonyms": [
+      "amount held in the mouth"
+    ],
+    "english_explanations": [
+      "an amount of food or drink that fills the mouth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一口（的量）",
+        "english": "an amount of food or drink that fills the mouth",
+        "example": "Brian would have liked to spit a mouthful of blood into that face, but his strength was draining away like water, and he knew he had not long to live."
+      }
+    ],
+    "roots": [
+      {
+        "root": "mouth",
+        "meaning": "口"
+      },
+      {
+        "root": "ful",
+        "meaning": "满…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "murky"
+    ],
+    "phonetic": "/ˈmɜːki/",
+    "english_synonyms": [
+      "gloomy",
+      "dim",
+      "cloudy"
+    ],
+    "english_explanations": [
+      "dark, cloudy and hard to see through"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "阴暗浑浊的",
+        "english": "dark, cloudy and hard to see through",
+        "example": "In the murky firelight Brian saw the strange emblem stitched on it — three triangles set side by side, and a great eye mounted in their center."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mist"
+    ],
+    "phonetic": "/mɪst/",
+    "english_synonyms": [
+      "fog",
+      "haze"
+    ],
+    "english_explanations": [
+      "thin fog made of tiny floating water drops"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "薄雾",
+        "english": "thin fog made of tiny floating water drops",
+        "example": "Out of the Mist The man who rotated in caught only two of Brian's blows before his weapon was knocked clean out of his hand."
+      }
+    ]
+  },
+  {
+    "word": [
+      "not so much as"
+    ],
+    "english_synonyms": [
+      "not even"
+    ],
+    "english_explanations": [
+      "used to stress that someone does not do something at all, not even the smallest act"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "甚至连…都没有",
+        "english": "used to stress that someone does not do something at all",
+        "example": "The woman did not so much as turn her head."
+      }
+    ]
+  },
+  {
+    "word": [
+      "onrushing"
+    ],
+    "phonetic": "/ɒnˈrʌʃɪŋ/",
+    "english_synonyms": [
+      "charging",
+      "bearing down"
+    ],
+    "english_explanations": [
+      "moving quickly and straight toward someone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "迎面冲来的",
+        "english": "moving quickly and straight toward someone",
+        "example": "Brian hurled his long sword at the onrushing Viper and turned to run."
+      }
+    ],
+    "roots": [
+      {
+        "root": "on",
+        "meaning": "向前"
+      },
+      {
+        "root": "rush",
+        "meaning": "冲"
+      },
+      {
+        "root": "ing",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "opponent"
+    ],
+    "phonetic": "/əˈpəʊnənt/",
+    "english_synonyms": [
+      "adversary",
+      "rival",
+      "foe"
+    ],
+    "english_explanations": [
+      "the person you fight or compete against"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "对手",
+        "english": "the person you fight or compete against",
+        "example": "He held his sword low to dull his opponent's attention, and his other hand rose slightly, tripping the trigger of the hand crossbow hidden in his sleeve."
+      }
+    ]
+  },
+  {
+    "word": [
+      "outline"
+    ],
+    "phonetic": "/ˈaʊtlaɪn/",
+    "english_synonyms": [
+      "contour",
+      "silhouette",
+      "profile"
+    ],
+    "english_explanations": [
+      "the line or shape marking the outer edge of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "轮廓",
+        "english": "the line or shape marking the outer edge of something",
+        "example": "Where the flame caught it, the eye's outline threw back flecks of gold."
+      }
+    ],
+    "roots": [
+      {
+        "root": "out",
+        "meaning": "外"
+      },
+      {
+        "root": "line",
+        "meaning": "线"
+      }
+    ]
+  },
+  {
+    "word": [
+      "parry"
+    ],
+    "phonetic": "/ˈpæri/",
+    "english_synonyms": [
+      "block",
+      "deflect",
+      "ward off"
+    ],
+    "english_explanations": [
+      "to block a blow and turn it aside"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "格挡；招架",
+        "english": "to block a blow and turn it aside",
+        "example": "The thrust was so well hidden that by the time he sensed it, parrying was no longer possible."
+      }
+    ]
+  },
+  {
+    "word": [
+      "patrol"
+    ],
+    "phonetic": "/pəˈtrəʊl/",
+    "english_synonyms": [
+      "guard squad",
+      "sentry detail"
+    ],
+    "english_explanations": [
+      "a small group that goes around an area to watch and guard it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "巡逻队",
+        "english": "a small group that goes around an area to watch and guard it",
+        "example": "\"You're not one of the patrol... Who are you?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "patrolman"
+    ],
+    "phonetic": "/pəˈtrəʊlmən/",
+    "english_synonyms": [
+      "beat officer",
+      "patrol unit member"
+    ],
+    "english_explanations": [
+      "a man whose duty is to walk around an area watching and guarding it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "巡逻队员",
+        "english": "a man whose duty is to walk around an area watching and guarding it",
+        "example": "Call them patrolmen? A pack of thugs was closer to the truth, Brian thought bitterly."
+      }
+    ],
+    "roots": [
+      {
+        "root": "patrol",
+        "meaning": "巡逻"
+      },
+      {
+        "root": "man",
+        "meaning": "人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "patrol captain"
+    ],
+    "english_synonyms": [
+      "head of the watch squad",
+      "leader of a guard detail"
+    ],
+    "english_explanations": [
+      "the officer leading a squad that circles and guards an area"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "巡逻队队长",
+        "english": "the officer leading a squad that circles and guards an area",
+        "example": "He strained his eyes forward— Then the patrol captain saw a picture he could not make sense of."
+      }
+    ]
+  },
+  {
+    "word": [
+      "phantom"
+    ],
+    "phonetic": "/ˈfæntəm/",
+    "english_synonyms": [
+      "ghost",
+      "apparition",
+      "specter"
+    ],
+    "english_explanations": [
+      "something seen that is not real; the figure of a dead person"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "幻影；鬼魅",
+        "english": "something seen that is not real",
+        "example": "Had the god in heaven heard his grumbling and conjured up a phantom to ease a dying man?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pity"
+    ],
+    "phonetic": "/ˈpɪti/",
+    "english_synonyms": [
+      "shame",
+      "sorrow"
+    ],
+    "english_explanations": [
+      "a thing that causes regret or sympathy"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "可惜；憾事",
+        "english": "a thing that causes regret or sympathy",
+        "example": "A pity this stone castle is not the taverns and inns you're used to."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pleasant"
+    ],
+    "phonetic": "/ˈpleznt/",
+    "english_synonyms": [
+      "agreeable",
+      "pleasing",
+      "enjoyable"
+    ],
+    "english_explanations": [
+      "giving a feeling of enjoyment or satisfaction"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "令人愉快的",
+        "english": "giving a feeling of enjoyment or satisfaction",
+        "example": "Her voice was crisp and pleasant, with no feeling in it at all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pierce"
+    ],
+    "phonetic": "/pɪəs/",
+    "english_synonyms": [
+      "penetrate",
+      "puncture",
+      "run through"
+    ],
+    "english_explanations": [
+      "to go sharply into or through something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "刺穿；刺入",
+        "english": "to go sharply into or through something",
+        "example": "Every strike pierced a vital point."
+      }
+    ]
+  },
+  {
+    "word": [
+      "precisely"
+    ],
+    "phonetic": "/prɪˈsaɪsli/",
+    "english_synonyms": [
+      "exactly",
+      "squarely"
+    ],
+    "english_explanations": [
+      "exactly; used to stress that something is just so"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "恰恰；正是",
+        "english": "exactly; used to stress that something is just so",
+        "example": "Yet it was precisely this pack of good-for-nothings, this refuse willing to ruin the town to curry favor with the stronghold, that had killed Grey Dog, by means too vile for words."
+      }
+    ],
+    "roots": [
+      {
+        "root": "precise",
+        "meaning": "精确的"
+      },
+      {
+        "root": "ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "rhythm"
+    ],
+    "phonetic": "/ˈrɪðəm/",
+    "english_synonyms": [
+      "beat",
+      "cadence",
+      "pulse"
+    ],
+    "english_explanations": [
+      "a regular repeated pattern of sound or movement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "节奏",
+        "english": "a regular repeated pattern of sound or movement",
+        "example": "Less a fight than a dance: never had he seen anyone swing killing weapons with such rhythm, blade shadows tumbling high and low, tracing path after impossible path."
+      }
+    ]
+  },
+  {
+    "word": [
+      "clash"
+    ],
+    "phonetic": "/klæʃ/",
+    "english_synonyms": [
+      "collide",
+      "clang together"
+    ],
+    "english_explanations": [
+      "to strike together with a loud metallic noise; to fight"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "撞响；交锋",
+        "english": "to strike together with a loud metallic noise; to fight",
+        "example": "He heard footsteps scuffling all around, weapons clashing, and then... the dull thud of bodies hitting the floor."
+      }
+    ]
+  },
+  {
+    "word": [
+      "swing"
+    ],
+    "phonetic": "/swɪŋ/",
+    "english_synonyms": [
+      "sweep",
+      "wave",
+      "brandish"
+    ],
+    "english_explanations": [
+      "to move with a broad, sweeping curve"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "挥动；挥舞",
+        "english": "to move with a broad, sweeping curve",
+        "example": "He swung his sword at the terrified man's neck— Just then a dark figure struck out from beside his target, its point at Brian's heart in the blink of an eye."
+      }
+    ]
+  },
+  {
+    "word": [
+      "slit"
+    ],
+    "phonetic": "/slɪt/",
+    "english_synonyms": [
+      "cut open",
+      "slice open"
+    ],
+    "english_explanations": [
+      "to make a long, narrow cut in"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "划开；割开",
+        "english": "to make a long, narrow cut in",
+        "example": "The sneak thrust had only slit his coat and the skin beneath; nothing serious."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thrust"
+    ],
+    "phonetic": "/θrʌst/",
+    "english_synonyms": [
+      "stab",
+      "lunge",
+      "jab"
+    ],
+    "english_explanations": [
+      "a sudden push with a pointed weapon",
+      "to push suddenly and forcefully"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刺；戳",
+        "english": "a sudden push with a pointed weapon",
+        "example": "The thrust was so well hidden that by the time he sensed it, parrying was no longer possible."
+      },
+      {
+        "pos": "v.",
+        "meaning": "猛然刺出",
+        "english": "to push suddenly and forcefully",
+        "example": "His face went grave; he circled slowly to her flank, and then his sword thrust out without warning."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gnaw"
+    ],
+    "phonetic": "/nɔː/",
+    "english_synonyms": [
+      "bite at",
+      "chew",
+      "worry"
+    ],
+    "english_explanations": [
+      "to keep biting at something; to trouble someone persistently"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "啃咬；折磨",
+        "english": "to keep biting at something; to trouble someone persistently",
+        "example": "Anxiety began to gnaw at Brian."
+      }
+    ]
+  },
+  {
+    "word": [
+      "venomously"
+    ],
+    "phonetic": "/ˈvenəməsli/",
+    "english_synonyms": [
+      "maliciously",
+      "spitefully"
+    ],
+    "english_explanations": [
+      "in a way that shows bitter hate"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "恶毒地；怀恨地",
+        "english": "in a way that shows bitter hate",
+        "example": "Scar said venomously. \"Viper, chop off his hands and feet."
+      }
+    ],
+    "roots": [
+      {
+        "root": "venom",
+        "meaning": "毒液"
+      },
+      {
+        "root": "ous",
+        "meaning": "…的"
+      },
+      {
+        "root": "ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "throat"
+    ],
+    "phonetic": "/θrəʊt/",
+    "english_synonyms": [
+      "gullet",
+      "windpipe"
+    ],
+    "english_explanations": [
+      "the front part of the neck; the passage for air and food"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "咽喉",
+        "english": "the front part of the neck; the passage for air and food",
+        "example": "Fear closed around Scar's throat at once."
+      }
+    ]
+  },
+  {
+    "word": [
+      "creak"
+    ],
+    "phonetic": "/kriːk/",
+    "english_synonyms": [
+      "squeak",
+      "groan"
+    ],
+    "english_explanations": [
+      "(of wood or a floor) to make a sharp sound when weight moves on it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "嘎吱作响",
+        "english": "(of wood or a floor) to make a sharp sound when weight moves on it",
+        "example": "In those places of wooden frames, the whole floor creaks whenever anyone is enjoying himself."
+      }
+    ]
+  },
+  {
+    "word": [
+      "grumble"
+    ],
+    "phonetic": "/ˈɡrʌmbl/",
+    "english_synonyms": [
+      "mutter",
+      "complain",
+      "whine"
+    ],
+    "english_explanations": [
+      "to complain in a quiet, repeated way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抱怨；嘟囔",
+        "english": "to complain in a quiet, repeated way",
+        "example": "Had the god in heaven heard his grumbling and conjured up a phantom to ease a dying man?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "vital"
+    ],
+    "phonetic": "/ˈvaɪtl/",
+    "english_synonyms": [
+      "critical",
+      "crucial",
+      "deadly"
+    ],
+    "english_explanations": [
+      "concerned with the parts of the body essential to life"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "要害的；致命的",
+        "english": "concerned with the parts of the body essential to life",
+        "example": "Every strike pierced a vital point."
+      }
+    ]
+  },
+  {
+    "word": [
+      "refuse"
+    ],
+    "phonetic": "/ˈrefjuːs/",
+    "english_synonyms": [
+      "garbage",
+      "rubbish",
+      "dregs"
+    ],
+    "english_explanations": [
+      "worthless things or people; waste matter"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "废物；渣滓",
+        "english": "worthless things or people; waste matter",
+        "example": "Yet it was precisely this pack of good-for-nothings, this refuse willing to ruin the town to curry favor with the stronghold, that had killed Grey Dog, by means too vile for words."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re",
+        "meaning": "回；反"
+      },
+      {
+        "root": "fuse",
+        "meaning": "流"
+      }
+    ]
+  },
+  {
+    "word": [
+      "regret"
+    ],
+    "phonetic": "/rɪˈɡret/",
+    "english_synonyms": [
+      "sorrow",
+      "remorse",
+      "penitence"
+    ],
+    "english_explanations": [
+      "a sad feeling about something one has done or failed to do"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "遗憾；懊悔",
+        "english": "a sad feeling about something one has done or failed to do",
+        "example": "But the deepest regret was... that he had not avenged Grey Dog."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rotate"
+    ],
+    "phonetic": "/rəʊˈteɪt/",
+    "english_synonyms": [
+      "alternate",
+      "take turns"
+    ],
+    "english_explanations": [
+      "to take turns in order; to move around a central point"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "轮换；旋转",
+        "english": "to take turns in order; to move around a central point",
+        "example": "Out of the Mist The man who rotated in caught only two of Brian's blows before his weapon was knocked clean out of his hand."
+      }
+    ],
+    "roots": [
+      {
+        "root": "rot",
+        "meaning": "旋转"
+      },
+      {
+        "root": "ate",
+        "meaning": "使…"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ruin"
+    ],
+    "phonetic": "/ˈruːɪn/",
+    "english_synonyms": [
+      "destroy",
+      "wreck",
+      "devastate"
+    ],
+    "english_explanations": [
+      "to spoil or destroy something completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "毁灭；毁掉",
+        "english": "to spoil or destroy something completely",
+        "example": "Yet it was precisely this pack of good-for-nothings, this refuse willing to ruin the town to curry favor with the stronghold, that had killed Grey Dog, by means too vile for words."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ruthless"
+    ],
+    "phonetic": "/ˈruːθləs/",
+    "english_synonyms": [
+      "merciless",
+      "pitiless",
+      "callous"
+    ],
+    "english_explanations": [
+      "cruel and showing no mercy"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "残忍无情的",
+        "english": "cruel and showing no mercy",
+        "example": "\"Ruthless in action, cunning and dangerous\": such was the Earl's judgment of the man."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ruth",
+        "meaning": "怜悯"
+      },
+      {
+        "root": "less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "scream"
+    ],
+    "phonetic": "/skriːm/",
+    "english_synonyms": [
+      "shriek",
+      "yell",
+      "howl"
+    ],
+    "english_explanations": [
+      "to give a loud, high cry because of fear or pain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "尖叫",
+        "english": "to give a loud, high cry because of fear or pain",
+        "example": "\"I'd guess you hope the Prince's men will come save you? A pity this stone castle is not the taverns and inns you're used to. In those places of wooden frames, the whole floor creaks whenever anyone is enjoying himself. Here, so long as the door is shut, you could scream your throat raw and nothing would reach above.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "scrape"
+    ],
+    "phonetic": "/skreɪp/",
+    "english_synonyms": [
+      "rasp",
+      "grating"
+    ],
+    "english_explanations": [
+      "a rough, harsh sound made by rubbing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刺耳的刮擦声",
+        "english": "a rough, harsh sound made by rubbing",
+        "example": "Around him came the scrape of blades leaving sheaths, and several harsh cries rang out at once: \"Who are you!?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "seep"
+    ],
+    "phonetic": "/siːp/",
+    "english_synonyms": [
+      "ooze",
+      "leak",
+      "percolate"
+    ],
+    "english_explanations": [
+      "to flow slowly through small openings"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "渗出；渗漏",
+        "english": "to flow slowly through small openings",
+        "example": "But blood seeping from the lung soon flooded his windpipe and stole his breath."
+      }
+    ]
+  },
+  {
+    "word": [
+      "seize"
+    ],
+    "phonetic": "/siːz/",
+    "english_synonyms": [
+      "grab",
+      "snatch",
+      "grip"
+    ],
+    "english_explanations": [
+      "to take hold of something suddenly and firmly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抓住",
+        "english": "to take hold of something suddenly and firmly",
+        "example": "Scar seized Brian by the hair and growled down at him, \"Believe me, you will die in agony.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "sever"
+    ],
+    "phonetic": "/ˈsevə/",
+    "english_synonyms": [
+      "cut off",
+      "separate",
+      "cleave"
+    ],
+    "english_explanations": [
+      "to cut something off completely, especially a limb or connection"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "切断；砍断",
+        "english": "to cut something off completely, especially a limb or connection",
+        "example": "And now a woman had severed his whole arm with one casual stroke."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sheath"
+    ],
+    "phonetic": "/ʃiːθ/",
+    "english_synonyms": [
+      "scabbard",
+      "cover"
+    ],
+    "english_explanations": [
+      "a close-fitting cover for the blade of a sword or knife"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "鞘；剑鞘",
+        "english": "a close-fitting cover for the blade of a sword or knife",
+        "example": "Around him came the scrape of blades leaving sheaths, and several harsh cries rang out at once: \"Who are you!?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "shapely"
+    ],
+    "phonetic": "/ˈʃeɪpli/",
+    "english_synonyms": [
+      "well-formed",
+      "curvaceous"
+    ],
+    "english_explanations": [
+      "having an attractive, well-proportioned shape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "线条优美的；匀称的",
+        "english": "having an attractive, well-proportioned shape",
+        "example": "The dim light made her features hard to see, but the shapely lines beneath made it certain: she was a woman."
+      }
+    ],
+    "roots": [
+      {
+        "root": "shape",
+        "meaning": "形状"
+      },
+      {
+        "root": "ly",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sleeve"
+    ],
+    "phonetic": "/sliːv/",
+    "english_synonyms": [
+      "arm covering of a garment"
+    ],
+    "english_explanations": [
+      "the part of a garment that covers the arm"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "袖子",
+        "english": "the part of a garment that covers the arm",
+        "example": "He held his sword low to dull his opponent's attention, and his other hand rose slightly, tripping the trigger of the hand crossbow hidden in his sleeve."
+      }
+    ]
+  },
+  {
+    "word": [
+      "slip"
+    ],
+    "phonetic": "/slɪp/",
+    "english_synonyms": [
+      "sneak",
+      "glide",
+      "creep"
+    ],
+    "english_explanations": [
+      "to move somewhere quietly and quickly without being noticed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "溜进；悄悄进入",
+        "english": "to move somewhere quietly and quickly without being noticed",
+        "example": "This fellow had plainly taken one of their places and slipped into the castle with the column."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sneak"
+    ],
+    "phonetic": "/sniːk/",
+    "english_synonyms": [
+      "stealthy",
+      "covert",
+      "furtive"
+    ],
+    "english_explanations": [
+      "done quietly and without warning, so it cannot be guarded against"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "偷偷的；突然的",
+        "english": "done quietly and without warning, so it cannot be guarded against",
+        "example": "The sneak thrust had only slit his coat and the skin beneath; nothing serious."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spit"
+    ],
+    "phonetic": "/spɪt/",
+    "english_synonyms": [
+      "spew",
+      "expel from the mouth"
+    ],
+    "english_explanations": [
+      "to force liquid out of the mouth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吐出",
+        "english": "to force liquid out of the mouth",
+        "example": "Brian would have liked to spit a mouthful of blood into that face, but his strength was draining away like water, and he knew he had not long to live."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stab"
+    ],
+    "phonetic": "/stæb/",
+    "english_synonyms": [
+      "twinge",
+      "thrust",
+      "jab"
+    ],
+    "english_explanations": [
+      "a sudden sharp feeling of pain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刺；刺痛",
+        "english": "a sudden sharp feeling of pain",
+        "example": "In his desperation he kicked off hard and threw himself backward, a stab of pain flowering in his chest all the same."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stagger"
+    ],
+    "phonetic": "/ˈstæɡə/",
+    "english_synonyms": [
+      "lurch",
+      "totter",
+      "sway"
+    ],
+    "english_explanations": [
+      "to walk or stand unsteadily, as if about to fall"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "踉跄",
+        "english": "to walk or stand unsteadily, as if about to fall",
+        "example": "He had not gone far when a doorstep caught his foot; he staggered and crashed down hard."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stare"
+    ],
+    "phonetic": "/steə/",
+    "english_synonyms": [
+      "gaze",
+      "gape",
+      "gawk"
+    ],
+    "english_explanations": [
+      "to look fixedly with wide-open eyes for a long time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "凝视",
+        "english": "to look fixedly with wide-open eyes for a long time",
+        "example": "Scar stared, disbelieving: Viper had rushed in and jerked back just as fast, and the place where his sword hand had been was simply empty."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stitch"
+    ],
+    "phonetic": "/stɪtʃ/",
+    "english_synonyms": [
+      "sew",
+      "embroider"
+    ],
+    "english_explanations": [
+      "to fasten cloth by passing thread in and out of it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "缝；绣",
+        "english": "to fasten cloth by passing thread in and out of it",
+        "example": "In the murky firelight Brian saw the strange emblem stitched on it — three triangles set side by side, and a great eye mounted in their center."
+      }
+    ]
+  },
+  {
+    "word": [
+      "strain"
+    ],
+    "phonetic": "/streɪn/",
+    "english_synonyms": [
+      "tax",
+      "exert",
+      "push"
+    ],
+    "english_explanations": [
+      "to force your body or senses to their utmost"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "尽力；绷紧",
+        "english": "to force your body or senses to their utmost",
+        "example": "He strained his eyes forward— Then the patrol captain saw a picture he could not make sense of."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stride"
+    ],
+    "phonetic": "/straɪd/",
+    "english_synonyms": [
+      "stalk",
+      "march",
+      "pace"
+    ],
+    "english_explanations": [
+      "to walk with long, quick, energetic steps"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "大步走",
+        "english": "to walk with long, quick, energetic steps",
+        "example": "Viper strode after him to finish the job, but Scar barred the way."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stroke"
+    ],
+    "phonetic": "/strəʊk/",
+    "english_synonyms": [
+      "blow",
+      "hit",
+      "strike"
+    ],
+    "english_explanations": [
+      "a single blow or movement of a weapon or hand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一击；一挥",
+        "english": "a single blow or movement of a weapon or hand",
+        "example": "And now a woman had severed his whole arm with one casual stroke."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stronghold"
+    ],
+    "phonetic": "/ˈstrɒŋhəʊld/",
+    "english_synonyms": [
+      "fortress",
+      "bastion",
+      "citadel"
+    ],
+    "english_explanations": [
+      "a fortified place where a group keeps power"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "据点；堡垒",
+        "english": "a fortified place where a group keeps power",
+        "example": "Yet it was precisely this pack of good-for-nothings, this refuse willing to ruin the town to curry favor with the stronghold, that had killed Grey Dog, by means too vile for words."
+      }
+    ],
+    "roots": [
+      {
+        "root": "strong",
+        "meaning": "坚固"
+      },
+      {
+        "root": "hold",
+        "meaning": "据点；握持"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stroll"
+    ],
+    "phonetic": "/strəʊl/",
+    "english_synonyms": [
+      "saunter",
+      "amble",
+      "wander"
+    ],
+    "english_explanations": [
+      "to walk in a slow, relaxed way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "漫步；悠然走动",
+        "english": "to walk in a slow, relaxed way",
+        "example": "The woman moved like a ghost, strolling through the ring of men, appearing and vanishing."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stump"
+    ],
+    "phonetic": "/stʌmp/",
+    "english_synonyms": [
+      "stub",
+      "remnant"
+    ],
+    "english_explanations": [
+      "the part left after the rest has been cut off"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "残端；残肢",
+        "english": "the part left after the rest has been cut off",
+        "example": "Viper shouted, hugging the stump."
+      }
+    ]
+  },
+  {
+    "word": [
+      "swordsmanship"
+    ],
+    "phonetic": "/ˈsɔːdzmənʃɪp/",
+    "english_synonyms": [
+      "fencing",
+      "blade skill"
+    ],
+    "english_explanations": [
+      "skill in fighting with a blade"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "剑术",
+        "english": "skill in fighting with a blade",
+        "example": "No one in the patrol, as far as he knew, had swordsmanship like that."
+      }
+    ],
+    "roots": [
+      {
+        "root": "swords",
+        "meaning": "剑"
+      },
+      {
+        "root": "man",
+        "meaning": "人"
+      },
+      {
+        "root": "ship",
+        "meaning": "技艺"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tavern"
+    ],
+    "phonetic": "/ˈtævən/",
+    "english_synonyms": [
+      "pub",
+      "alehouse",
+      "taproom"
+    ],
+    "english_explanations": [
+      "a place where people drink alcohol"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "酒馆",
+        "english": "a place where people drink alcohol",
+        "example": "A pity this stone castle is not the taverns and inns you're used to."
+      }
+    ]
+  },
+  {
+    "word": [
+      "teammate"
+    ],
+    "phonetic": "/ˈtiːmmeɪt/",
+    "english_synonyms": [
+      "partner",
+      "fellow member"
+    ],
+    "english_explanations": [
+      "a person on the same side in a game, squad or group"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "队友",
+        "english": "a person on the same side in a game, squad or group",
+        "example": "The man pushed past his disarmed teammate and came on, step by step."
+      }
+    ],
+    "roots": [
+      {
+        "root": "team",
+        "meaning": "队"
+      },
+      {
+        "root": "mate",
+        "meaning": "伙伴"
+      }
+    ]
+  },
+  {
+    "word": [
+      "terrify"
+    ],
+    "phonetic": "/ˈterɪfaɪ/",
+    "english_synonyms": [
+      "petrify",
+      "terrorize",
+      "panic"
+    ],
+    "english_explanations": [
+      "to fill someone with extreme fear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使惊恐",
+        "english": "to fill someone with extreme fear",
+        "example": "He swung his sword at the terrified man's neck— Just then a dark figure struck out from beside his target, its point at Brian's heart in the blink of an eye."
+      }
+    ],
+    "roots": [
+      {
+        "root": "terr",
+        "meaning": "恐惧"
+      },
+      {
+        "root": "ify",
+        "meaning": "使…"
+      }
+    ]
+  },
+  {
+    "word": [
+      "thud"
+    ],
+    "phonetic": "/θʌd/",
+    "english_synonyms": [
+      "thump",
+      "boom",
+      "crash"
+    ],
+    "english_explanations": [
+      "a low, heavy sound of something solid hitting a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "闷响；砰的一声",
+        "english": "a low, heavy sound of something solid hitting a surface",
+        "example": "He heard footsteps scuffling all around, weapons clashing, and then... the dull thud of bodies hitting the floor."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thug"
+    ],
+    "phonetic": "/θʌɡ/",
+    "english_synonyms": [
+      "gangster",
+      "hoodlum",
+      "brute"
+    ],
+    "english_explanations": [
+      "a violent criminal, especially one hired to beat people up"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "暴徒；打手",
+        "english": "a violent criminal, especially one hired to beat people up",
+        "example": "A pack of thugs was closer to the truth, Brian thought bitterly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "trace"
+    ],
+    "phonetic": "/treɪs/",
+    "english_synonyms": [
+      "draw",
+      "sketch",
+      "follow"
+    ],
+    "english_explanations": [
+      "to follow or mark out a line, course or path"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "勾画；描出",
+        "english": "to follow or mark out a line, course or path",
+        "example": "Less a fight than a dance: never had he seen anyone swing killing weapons with such rhythm, blade shadows tumbling high and low, tracing path after impossible path."
+      }
+    ]
+  },
+  {
+    "word": [
+      "triangle"
+    ],
+    "phonetic": "/ˈtraɪæŋɡl/",
+    "english_synonyms": [
+      "three-sided figure"
+    ],
+    "english_explanations": [
+      "a flat shape with three straight sides and three corners"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "三角形",
+        "english": "a flat shape with three straight sides and three corners",
+        "example": "In the murky firelight Brian saw the strange emblem stitched on it — three triangles set side by side, and a great eye mounted in their center."
+      }
+    ],
+    "roots": [
+      {
+        "root": "tri",
+        "meaning": "三"
+      },
+      {
+        "root": "angle",
+        "meaning": "角"
+      }
+    ]
+  },
+  {
+    "word": [
+      "trigger"
+    ],
+    "phonetic": "/ˈtrɪɡə/",
+    "english_synonyms": [
+      "firing lever",
+      "release"
+    ],
+    "english_explanations": [
+      "the lever pulled with a finger to fire a gun"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "扳机",
+        "english": "the lever pulled with a finger to fire a gun",
+        "example": "He held his sword low to dull his opponent's attention, and his other hand rose slightly, tripping the trigger of the hand crossbow hidden in his sleeve."
+      }
+    ]
+  },
+  {
+    "word": [
+      "troupe"
+    ],
+    "phonetic": "/truːp/",
+    "english_synonyms": [
+      "company",
+      "band of performers"
+    ],
+    "english_explanations": [
+      "a group of performers, such as dancers or acrobats"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "表演团；班子",
+        "english": "a group of performers, such as dancers or acrobats",
+        "example": "The men around her were, by comparison, a troupe of clumsy clowns."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tumble"
+    ],
+    "phonetic": "/ˈtʌmbl/",
+    "english_synonyms": [
+      "topple",
+      "roll",
+      "pitch"
+    ],
+    "english_explanations": [
+      "to fall or move with uncontrolled rolling movements"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "跌跌撞撞；翻滚",
+        "english": "to fall or move with uncontrolled rolling movements",
+        "example": "When he had tumbled into this room there had been no one inside."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unbearable"
+    ],
+    "phonetic": "/ʌnˈbeərəbl/",
+    "english_synonyms": [
+      "intolerable",
+      "insufferable",
+      "unendurable"
+    ],
+    "english_explanations": [
+      "too painful or unpleasant to bear"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "难以忍受的",
+        "english": "too painful or unpleasant to bear",
+        "example": "Unbearable pain burst open in his chest."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "不"
+      },
+      {
+        "root": "bear",
+        "meaning": "承受"
+      },
+      {
+        "root": "able",
+        "meaning": "可…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unforgivable"
+    ],
+    "phonetic": "/ˌʌnfəˈɡɪvəbl/",
+    "english_synonyms": [
+      "inexcusable",
+      "unpardonable"
+    ],
+    "english_explanations": [
+      "too bad to be pardoned"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不可饶恕的",
+        "english": "too bad to be pardoned",
+        "example": "Unforgivable! He swung his sword at the terrified man's neck— Just then a dark figure struck out from beside his target, its point at Brian's heart in the blink of an eye."
+      }
+    ]
+  },
+  {
+    "word": [
+      "vanish"
+    ],
+    "phonetic": "/ˈvænɪʃ/",
+    "english_synonyms": [
+      "disappear",
+      "fade away",
+      "evaporate"
+    ],
+    "english_explanations": [
+      "to disappear suddenly and completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "消失",
+        "english": "to disappear suddenly and completely",
+        "example": "The woman moved like a ghost, strolling through the ring of men, appearing and vanishing."
+      }
+    ],
+    "roots": [
+      {
+        "root": "van",
+        "meaning": "空无；消失"
+      },
+      {
+        "root": "ish",
+        "meaning": "使…"
+      }
+    ]
+  },
+  {
+    "word": [
+      "vile"
+    ],
+    "phonetic": "/vaɪl/",
+    "english_synonyms": [
+      "foul",
+      "wicked",
+      "despicable"
+    ],
+    "english_explanations": [
+      "extremely unpleasant or morally shameful"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "卑劣的；恶劣的",
+        "english": "extremely unpleasant or morally shameful",
+        "example": "Yet it was precisely this pack of good-for-nothings, this refuse willing to ruin the town to curry favor with the stronghold, that had killed Grey Dog, by means too vile for words."
+      }
+    ]
+  },
+  {
+    "word": [
+      "villain"
+    ],
+    "phonetic": "/ˈvɪlən/",
+    "english_synonyms": [
+      "scoundrel",
+      "evildoer",
+      "criminal"
+    ],
+    "english_explanations": [
+      "a person who does evil or breaks the law"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "恶棍",
+        "english": "a person who does evil or breaks the law",
+        "example": "Now he asked only to last a little longer, until His Highness's personal knights came down and rounded up this pack of villains."
+      }
+    ]
+  },
+  {
+    "word": [
+      "windpipe"
+    ],
+    "phonetic": "/ˈwɪndpaɪp/",
+    "english_synonyms": [
+      "trachea",
+      "air passage"
+    ],
+    "english_explanations": [
+      "the tube that carries air from the throat to the lungs"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "气管",
+        "english": "the tube that carries air from the throat to the lungs",
+        "example": "But blood seeping from the lung soon flooded his windpipe and stole his breath."
+      }
+    ],
+    "roots": [
+      {
+        "root": "wind",
+        "meaning": "气；风"
+      },
+      {
+        "root": "pipe",
+        "meaning": "管"
+      }
+    ]
+  },
+  {
+    "word": [
+      "to the letter"
+    ],
+    "english_synonyms": [
+      "exactly",
+      "precisely"
+    ],
+    "english_explanations": [
+      "following every detail exactly as written or ordered"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不折不扣地；严格照办",
+        "english": "following every detail exactly as written or ordered",
+        "example": "He and Grey Dog had carried out the lord's tasks to the letter, and for that they were the odd men of the squad."
+      }
+    ]
+  },
+  {
+    "word": [
+      "without warning"
+    ],
+    "english_synonyms": [
+      "abruptly",
+      "unannounced"
+    ],
+    "english_explanations": [
+      "suddenly, with no sign beforehand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "出其不意地；毫无预警",
+        "english": "suddenly, with no sign beforehand",
+        "example": "His face went grave; he circled slowly to her flank, and then his sword thrust out without warning."
+      }
+    ]
+  },
+  {
+    "word": [
+      "curry favor"
+    ],
+    "english_synonyms": [
+      "ingratiate oneself",
+      "court approval"
+    ],
+    "english_explanations": [
+      "to try to please someone powerful in order to gain an advantage"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "讨好；巴结",
+        "english": "to try to please someone powerful in order to gain an advantage",
+        "example": "Yet it was precisely this pack of good-for-nothings, this refuse willing to ruin the town to curry favor with the stronghold, that had killed Grey Dog, by means too vile for words."
+      }
+    ]
+  },
+  {
+    "word": [
+      "make sense"
+    ],
+    "english_synonyms": [
+      "add up",
+      "be logical"
+    ],
+    "english_explanations": [
+      "to be understandable or reasonable"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "讲得通；可理解",
+        "english": "to be understandable or reasonable",
+        "example": "He strained his eyes forward— Then the patrol captain saw a picture he could not make sense of."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shake down"
+    ],
+    "english_synonyms": [
+      "extort money from",
+      "bleed"
+    ],
+    "english_explanations": [
+      "to take money from someone by threats"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "敲诈；勒索",
+        "english": "to take money from someone by threats",
+        "example": "What had this lot ever done but extort and shake down?"
+      }
+    ]
+  }
+]

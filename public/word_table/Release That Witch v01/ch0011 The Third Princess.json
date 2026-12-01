@@ -1,0 +1,3239 @@
+[
+  {
+    "word": [
+      "regret"
+    ],
+    "phonetic": "/rɪˈɡret/",
+    "english_synonyms": [
+      "sorrow",
+      "remorse"
+    ],
+    "english_explanations": [
+      "a feeling of sadness about something lost or done wrong"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "遗憾；懊悔",
+        "english": "a feeling of sadness about something lost or done wrong",
+        "example": "Gazing out over the boundless water, Garcia Wimbledon smoothed back her wind-tangled hair and said it with mild regret."
+      }
+    ]
+  },
+  {
+    "word": [
+      "residence"
+    ],
+    "phonetic": "/ˈrezɪdəns/",
+    "english_synonyms": [
+      "home",
+      "dwelling"
+    ],
+    "english_explanations": [
+      "a place where one lives"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "住所；宅邸",
+        "english": "a place where one lives",
+        "example": "Her residence stood at the far southern end of Bluewater Port, above Salmon Bay."
+      }
+    ],
+    "roots": [
+      {
+        "root": "resid",
+        "meaning": "居住；坐落"
+      },
+      {
+        "root": "ence",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "logic"
+    ],
+    "phonetic": "/ˈlɒdʒɪk/",
+    "english_synonyms": [
+      "reasoning",
+      "sense"
+    ],
+    "english_explanations": [
+      "the science of reasoning; a sensible way of thinking"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "逻辑；道理",
+        "english": "the science of reasoning; a sensible way of thinking",
+        "example": "By the same logic, is the one who governs a city best assured of the Graycastle throne?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "rob"
+    ],
+    "phonetic": "/rɒb/",
+    "english_synonyms": [
+      "steal from",
+      "plunder"
+    ],
+    "english_explanations": [
+      "to take property from a person or place by force"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抢劫；盗取",
+        "english": "to take property from a person or place by force",
+        "example": "Once its trading runs were done, the Third Princess's ships would sail well clear of the port and hoist black sails, robbing the merchantmen of other cities and nations."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sum"
+    ],
+    "phonetic": "/sʌm/",
+    "english_synonyms": [
+      "amount",
+      "total"
+    ],
+    "english_explanations": [
+      "an amount of money; a total"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "金额；总数",
+        "english": "an amount of money; a total",
+        "example": "\"Gold dragons locked in a chest mean nothing. Left unspent, they are no different from stones. Only when you spend them do they show what they are worth. And the point is this: spending is not losing. Used well, the return will far outstrip the sum itself.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "fleet"
+    ],
+    "phonetic": "/fliːt/",
+    "english_synonyms": [
+      "navy",
+      "armada"
+    ],
+    "english_explanations": [
+      "all the ships of a nation or owner, especially warships"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "舰队；船队",
+        "english": "all the ships of a nation or owner, especially warships",
+        "example": "\"Our fleet cannot put to sea in winter; the currents would leave it crawling. So this voyage will likely be its last.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "genius"
+    ],
+    "phonetic": "/ˈdʒiːniəs/",
+    "english_synonyms": [
+      "mastermind",
+      "prodigy"
+    ],
+    "english_explanations": [
+      "exceptional natural ability; an exceptionally clever person"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "天才",
+        "english": "exceptional natural ability; an exceptionally clever person",
+        "example": "Unlike the pack of inbred fools in Graycastle, the Third Princess of the Wimbledon line was a true genius."
+      }
+    ],
+    "roots": [
+      {
+        "root": "gen",
+        "meaning": "出生；天生"
+      },
+      {
+        "root": "ius",
+        "meaning": "性质"
+      }
+    ]
+  },
+  {
+    "word": [
+      "cure"
+    ],
+    "phonetic": "/kjʊə/",
+    "english_synonyms": [
+      "remedy",
+      "treatment"
+    ],
+    "english_explanations": [
+      "a treatment that ends an illness; to make well again"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "治愈；疗法",
+        "english": "a treatment that ends an illness; to make well again",
+        "example": "Colorless and scentless, dissolving like water, certain death once swallowed, past any cure."
+      }
+    ]
+  },
+  {
+    "word": [
+      "summit"
+    ],
+    "phonetic": "/ˈsʌmɪt/",
+    "english_synonyms": [
+      "peak",
+      "top"
+    ],
+    "english_explanations": [
+      "the highest point or top of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "顶点；山顶",
+        "english": "the highest point or top of something",
+        "example": "The tower rose from the shore like a watcher posted to keep the coast, its summit a round open terrace with a clear view of the whole harbor and every merchant ship that called there."
+      }
+    ]
+  },
+  {
+    "word": [
+      "eligible"
+    ],
+    "phonetic": "/ˈelɪdʒəbl/",
+    "english_synonyms": [
+      "qualified",
+      "fit"
+    ],
+    "english_explanations": [
+      "qualified and allowed to do or receive something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "有资格的；合格的",
+        "english": "qualified and allowed to do or receive something",
+        "example": "\"Must Father declare me eligible before I am allowed to contend? By the same logic, is the one who governs a city best assured of the Graycastle throne? I thought you had understood as much when you saw the Blacksail plan.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "phonetic": "/biːst/",
+    "english_synonyms": [
+      "brute",
+      "savage animal"
+    ],
+    "english_explanations": [
+      "an animal, especially a large, dangerous, or wild one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；兽",
+        "english": "an animal, especially a large, dangerous, or wild one",
+        "example": "When the demonic beasts come, the stronghold will be in chaos for a good while."
+      }
+    ]
+  },
+  {
+    "word": [
+      "vessel"
+    ],
+    "phonetic": "/ˈvesl/",
+    "english_synonyms": [
+      "ship",
+      "boat"
+    ],
+    "english_explanations": [
+      "a ship or large boat; a container for liquid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "船舰；容器",
+        "english": "a ship or large boat; a container for liquid",
+        "example": "Five years of management had given the port's trade a firm shape; the shipyard put a three-masted vessel in the water every six months, and he had won her initial trust."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stroke"
+    ],
+    "phonetic": "/strəʊk/",
+    "english_synonyms": [
+      "blow",
+      "movement"
+    ],
+    "english_explanations": [
+      "a single blow or movement; one action of a series"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一击；一下子",
+        "english": "a single blow or movement; one action of a series",
+        "example": "It had split open the settled notions of years in a single stroke."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dawn"
+    ],
+    "phonetic": "/dɔːn/",
+    "english_synonyms": [
+      "become clear",
+      "sink in"
+    ],
+    "english_explanations": [
+      "to become clear to someone gradually, as an idea"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "渐渐被理解；使恍然大悟",
+        "english": "to become clear to someone gradually, as an idea",
+        "example": "Something dawned on Farion, and his mouth fell open."
+      }
+    ]
+  },
+  {
+    "word": [
+      "chaos"
+    ],
+    "phonetic": "/ˈkeɪɒs/",
+    "english_synonyms": [
+      "disorder",
+      "confusion"
+    ],
+    "english_explanations": [
+      "complete disorder and confusion"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "混乱；无序",
+        "english": "complete disorder and confusion",
+        "example": "When the demonic beasts come, the stronghold will be in chaos for a good while."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shelter"
+    ],
+    "phonetic": "/ˈʃeltə/",
+    "english_synonyms": [
+      "protect",
+      "house"
+    ],
+    "english_explanations": [
+      "to protect from danger or weather; a place giving protection"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "庇护；躲避",
+        "english": "to protect from danger or weather; a place giving protection",
+        "example": "Our dear prince will be sheltering at Longsong Stronghold, I expect?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "noble"
+    ],
+    "phonetic": "/ˈnəʊbl/",
+    "english_synonyms": [
+      "aristocrat",
+      "patrician"
+    ],
+    "english_explanations": [
+      "a member of the highest social class, often holding titles"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "贵族",
+        "english": "a member of the highest social class, often holding titles",
+        "example": "Compared with the royal nobles who spent their days counting how much their hoards had grown, this, Farion felt, was what a ruler was made of."
+      }
+    ]
+  },
+  {
+    "word": [
+      "handsome"
+    ],
+    "phonetic": "/ˈhænsəm/",
+    "english_synonyms": [
+      "good-looking",
+      "striking"
+    ],
+    "english_explanations": [
+      "attractive in appearance, especially of a man"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "英俊的；漂亮的",
+        "english": "attractive in appearance, especially of a man",
+        "example": "\"Because winter is coming,\" a handsome man behind her replied."
+      }
+    ],
+    "roots": [
+      {
+        "root": "hand",
+        "meaning": "手"
+      },
+      {
+        "root": "some",
+        "meaning": "像…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sink"
+    ],
+    "phonetic": "/sɪŋk/",
+    "english_synonyms": [
+      "invest",
+      "pour in"
+    ],
+    "english_explanations": [
+      "to put money or effort into something, hoping for a return"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "投入（资金）；砸进",
+        "english": "to put money or effort into something, hoping for a return",
+        "example": "To sink every coin of Bluewater Port's trade into building her fleet, and leave her own vault without a single one: the misers of the court could never match that."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beside"
+    ],
+    "phonetic": "/bɪˈsaɪd/",
+    "english_synonyms": [
+      "next to",
+      "compared with"
+    ],
+    "english_explanations": [
+      "at the side of; when compared with"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "在…旁边；与…相比",
+        "english": "at the side of; when compared with",
+        "example": "Even dukes and princes looked petty and shortsighted beside her."
+      }
+    ],
+    "roots": [
+      {
+        "root": "be",
+        "meaning": "使；在"
+      },
+      {
+        "root": "side",
+        "meaning": "边"
+      }
+    ]
+  },
+  {
+    "word": [
+      "coin"
+    ],
+    "phonetic": "/kɔɪn/",
+    "english_synonyms": [
+      "piece of money"
+    ],
+    "english_explanations": [
+      "a flat, round piece of metal used as money"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "硬币",
+        "english": "a flat, round piece of metal used as money",
+        "example": "To sink every coin of Bluewater Port's trade into building her fleet, and leave her own vault without a single one: the misers of the court could never match that."
+      }
+    ]
+  },
+  {
+    "word": [
+      "notion"
+    ],
+    "phonetic": "/ˈnəʊʃn/",
+    "english_synonyms": [
+      "idea",
+      "conception"
+    ],
+    "english_explanations": [
+      "an idea, belief, or opinion"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "观念；想法",
+        "english": "an idea, belief, or opinion",
+        "example": "It had split open the settled notions of years in a single stroke."
+      }
+    ],
+    "roots": [
+      {
+        "root": "not",
+        "meaning": "知道"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "marvel"
+    ],
+    "phonetic": "/ˈmɑːvl/",
+    "english_synonyms": [
+      "wonder",
+      "be amazed"
+    ],
+    "english_explanations": [
+      "to be filled with wonder or astonishment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惊叹；感到惊奇",
+        "english": "to be filled with wonder or astonishment",
+        "example": "Farion Coban watched the flamboyant woman before him and marveled."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shade"
+    ],
+    "phonetic": "/ʃeɪd/",
+    "english_synonyms": [
+      "shadow",
+      "darkness"
+    ],
+    "english_explanations": [
+      "comparative darkness made by blocking light"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "荫；阴暗处",
+        "english": "comparative darkness made by blocking light",
+        "example": "To his eye, the bearing she carried put any mere beauty in the shade."
+      }
+    ]
+  },
+  {
+    "word": [
+      "harbor"
+    ],
+    "phonetic": "/ˈhɑːbə/",
+    "english_synonyms": [
+      "port",
+      "haven"
+    ],
+    "english_explanations": [
+      "a sheltered place where ships can moor safely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "港口；海港",
+        "english": "a sheltered place where ships can moor safely",
+        "example": "The tower rose from the shore like a watcher posted to keep the coast, its summit a round open terrace with a clear view of the whole harbor and every merchant ship that called there."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mere"
+    ],
+    "phonetic": "/mɪə/",
+    "english_synonyms": [
+      "nothing more than",
+      "plain"
+    ],
+    "english_explanations": [
+      "nothing more than; only"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "仅仅的；只不过的",
+        "english": "nothing more than; only",
+        "example": "To his eye, the bearing she carried put any mere beauty in the shade."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bend"
+    ],
+    "phonetic": "/bend/",
+    "english_synonyms": [
+      "yield",
+      "submit"
+    ],
+    "english_explanations": [
+      "to lean or yield to something; to curve"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "弯折；屈从",
+        "english": "to lean or yield to something; to curve",
+        "example": "But he understood this much: even without Garcia, this place would have bent to her design and gone on in the direction she wished."
+      }
+    ]
+  },
+  {
+    "word": [
+      "throne"
+    ],
+    "phonetic": "/θrəʊn/",
+    "english_synonyms": [
+      "crown",
+      "seat of power"
+    ],
+    "english_explanations": [
+      "the royal seat; the position of king or queen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "王座；王位",
+        "english": "the royal seat; the position of king or queen",
+        "example": "The one who governs a city best wins the Graycastle throne?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "mild"
+    ],
+    "phonetic": "/maɪld/",
+    "english_synonyms": [
+      "gentle",
+      "slight"
+    ],
+    "english_explanations": [
+      "gentle and not severe"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "温和的；轻微的",
+        "english": "gentle and not severe",
+        "example": "Gazing out over the boundless water, Garcia Wimbledon smoothed back her wind-tangled hair and said it with mild regret."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress",
+      "hag"
+    ],
+    "english_explanations": [
+      "a woman believed to have evil magical powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫；巫婆",
+        "english": "a woman believed to have evil magical powers",
+        "example": "\"Do you take me for a witch? I have no talent for such conjurer's tricks.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "urge"
+    ],
+    "phonetic": "/ɜːdʒ/",
+    "english_synonyms": [
+      "press",
+      "spur"
+    ],
+    "english_explanations": [
+      "to strongly advise or push someone to act"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "敦促；力劝",
+        "english": "to strongly advise or push someone to act",
+        "example": "She urged her subjects to put out to sea and join the Blacksail plan too, promising that whatever they seized belonged to the ship's owner, and that Bluewater Port would never levy a tax on such gains."
+      }
+    ]
+  },
+  {
+    "word": [
+      "darling"
+    ],
+    "phonetic": "/ˈdɑːlɪŋ/",
+    "english_synonyms": [
+      "beloved",
+      "dear"
+    ],
+    "english_explanations": [
+      "dearly loved; a much-loved person"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "心爱的；宠爱的",
+        "english": "dearly loved; a much-loved person",
+        "example": "\"I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son. In truth, what does the decree have to do with anything I have done?\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "dar",
+        "meaning": "心爱"
+      },
+      {
+        "root": "ling",
+        "meaning": "小；亲昵"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pale"
+    ],
+    "phonetic": "/peɪl/",
+    "english_synonyms": [
+      "whitish",
+      "faded"
+    ],
+    "english_explanations": [
+      "light in color; lacking brightness"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "浅色的；苍白的",
+        "english": "light in color; lacking brightness",
+        "example": "Her long gray hair caught threads of silver in the autumn sun; her eyes were pale green, long at the corners, and when she fixed them on a person the pressure was hard to put into words."
+      }
+    ]
+  },
+  {
+    "word": [
+      "merchant"
+    ],
+    "phonetic": "/ˈmɜːtʃənt/",
+    "english_synonyms": [
+      "trader",
+      "dealer"
+    ],
+    "english_explanations": [
+      "a person or business that buys and sells goods in trade"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "商人；商贸的",
+        "english": "a person or business that buys and sells goods in trade",
+        "example": "The tower rose from the shore like a watcher posted to keep the coast, its summit a round open terrace with a clear view of the whole harbor and every merchant ship that called there."
+      }
+    ],
+    "roots": [
+      {
+        "root": "merch",
+        "meaning": "贸易"
+      },
+      {
+        "root": "ant",
+        "meaning": "做…的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "petty"
+    ],
+    "phonetic": "/ˈpeti/",
+    "english_synonyms": [
+      "small-minded",
+      "trivial"
+    ],
+    "english_explanations": [
+      "of little importance; small-minded"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "琐碎的；小气的",
+        "english": "of little importance; small-minded",
+        "example": "Even dukes and princes looked petty and shortsighted beside her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "assured"
+    ],
+    "phonetic": "/əˈʃʊəd/",
+    "english_synonyms": [
+      "certain",
+      "confident"
+    ],
+    "english_explanations": [
+      "certain to get or achieve something; confident"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "确信的；有保证的",
+        "english": "certain to get or achieve something; confident",
+        "example": "By the same logic, is the one who governs a city best assured of the Graycastle throne?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "as",
+        "meaning": "去；加强"
+      },
+      {
+        "root": "sure",
+        "meaning": "确信"
+      },
+      {
+        "root": "d",
+        "meaning": "过去分词"
+      }
+    ]
+  },
+  {
+    "word": [
+      "consequence"
+    ],
+    "phonetic": "/ˈkɒnsɪkwəns/",
+    "english_synonyms": [
+      "result",
+      "effect"
+    ],
+    "english_explanations": [
+      "a result or effect of an action"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "后果；结果",
+        "english": "a result or effect of an action",
+        "example": "Those were pieces dropped on the board in passing, of no consequence to the game, only something to while away the wait."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "共同"
+      },
+      {
+        "root": "sequ",
+        "meaning": "跟随"
+      },
+      {
+        "root": "ence",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "declare"
+    ],
+    "phonetic": "/dɪˈkleə/",
+    "english_synonyms": [
+      "announce",
+      "proclaim"
+    ],
+    "english_explanations": [
+      "to state or announce officially"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "宣布；声明",
+        "english": "to state or announce officially",
+        "example": "\"Must Father declare me eligible before I am allowed to contend? By the same logic, is the one who governs a city best assured of the Graycastle throne? I thought you had understood as much when you saw the Blacksail plan.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "de",
+        "meaning": "加强"
+      },
+      {
+        "root": "clare",
+        "meaning": "清楚；明白"
+      }
+    ]
+  },
+  {
+    "word": [
+      "withdraw"
+    ],
+    "phonetic": "/wɪðˈdrɔː/",
+    "english_synonyms": [
+      "pull back",
+      "retire"
+    ],
+    "english_explanations": [
+      "to pull back or move away from a place or activity"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "收回；退出",
+        "english": "to pull back or move away from a place or activity",
+        "example": "Just as Farion moved to withdraw, the Third Princess called him back."
+      }
+    ],
+    "roots": [
+      {
+        "root": "with",
+        "meaning": "向后"
+      },
+      {
+        "root": "draw",
+        "meaning": "拉"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pill"
+    ],
+    "phonetic": "/pɪl/",
+    "english_synonyms": [
+      "tablet",
+      "capsule"
+    ],
+    "english_explanations": [
+      "a small round piece of medicine to swallow"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "药丸；药片",
+        "english": "a small round piece of medicine to swallow",
+        "example": "\"Ah, one thing. If I remember rightly, that pill was bought from the master alchemist Enbis?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "eager"
+    ],
+    "phonetic": "/ˈiːɡə/",
+    "english_synonyms": [
+      "keen",
+      "avid"
+    ],
+    "english_explanations": [
+      "keen and excited to do or have something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "渴望的；热切的",
+        "english": "keen and excited to do or have something",
+        "example": "She had a noble's intelligence and pride, yet she did not cling to convention the way nobles did, and in this she was almost common-born: eager for anything that broke the tedium, and hungry for adventure."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sail"
+    ],
+    "phonetic": "/seɪl/",
+    "english_synonyms": [
+      "cruise",
+      "navigate"
+    ],
+    "english_explanations": [
+      "to travel on water in a ship or boat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "航行；启航",
+        "english": "to travel on water in a ship or boat",
+        "example": "Once its trading runs were done, the Third Princess's ships would sail well clear of the port and hoist black sails, robbing the merchantmen of other cities and nations."
+      }
+    ]
+  },
+  {
+    "word": [
+      "goddess"
+    ],
+    "phonetic": "/ˈɡɒdes/",
+    "english_synonyms": [
+      "female deity"
+    ],
+    "english_explanations": [
+      "a female god; a woman greatly admired"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女神",
+        "english": "a female god; a woman greatly admired",
+        "example": "I want to see whether the goddess of luck still stands at our fourth brother's side this time.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "god",
+        "meaning": "神"
+      },
+      {
+        "root": "dess",
+        "meaning": "女性"
+      }
+    ]
+  },
+  {
+    "word": [
+      "propose"
+    ],
+    "phonetic": "/prəˈpəʊz/",
+    "english_synonyms": [
+      "put forward",
+      "suggest"
+    ],
+    "english_explanations": [
+      "to put forward a plan or idea for consideration"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "提出；提议",
+        "english": "to put forward a plan or idea for consideration",
+        "example": "As early as five years ago, the people she had raised up had already worked their way into Bluewater Port to prepare the Black Sail fleet — and at that time, Wimbledon III had not yet proposed the Throne-Contest Decree."
+      }
+    ],
+    "roots": [
+      {
+        "root": "pro",
+        "meaning": "向前"
+      },
+      {
+        "root": "pose",
+        "meaning": "提出"
+      }
+    ]
+  },
+  {
+    "word": [
+      "triumph"
+    ],
+    "phonetic": "/ˈtraɪʌmf/",
+    "english_synonyms": [
+      "victory",
+      "masterpiece"
+    ],
+    "english_explanations": [
+      "a great victory or achievement; a masterpiece"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "胜利；杰作",
+        "english": "a great victory or achievement; a masterpiece",
+        "example": "\"And what were his claims at the time? Colorless and scentless, dissolving like water, certain death once swallowed, past any cure. His newest triumph of alchemy, was it?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "bargain"
+    ],
+    "phonetic": "/ˈbɑːɡən/",
+    "english_synonyms": [
+      "deal",
+      "agreement"
+    ],
+    "english_explanations": [
+      "an agreement to trade; something bought on good terms"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "交易；买卖",
+        "english": "an agreement to trade; something bought on good terms",
+        "example": "\"That part was a surprise, a bonus thrown in with a bargain,\" Garcia said with a shrug."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fierce"
+    ],
+    "phonetic": "/fɪəs/",
+    "english_synonyms": [
+      "savage",
+      "intense"
+    ],
+    "english_explanations": [
+      "violent and aggressive; intense"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "凶猛的；激烈的",
+        "english": "violent and aggressive; intense",
+        "example": "In these years she had gathered a host of seasoned sailors, fierce fighting men, and the devotion of the populace, for if she ever lost her hold on power, every cutthroat who had shared in the plunder would hang from a gallows."
+      }
+    ]
+  },
+  {
+    "word": [
+      "glance"
+    ],
+    "phonetic": "/ɡlɑːns/",
+    "english_synonyms": [
+      "peek",
+      "quick look"
+    ],
+    "english_explanations": [
+      "a quick look"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一瞥；匆匆一看",
+        "english": "a quick look",
+        "example": "So he had thrown in his lot with Garcia without a backward glance and followed her to Bluewater Port."
+      }
+    ]
+  },
+  {
+    "word": [
+      "vault"
+    ],
+    "phonetic": "/vɔːlt/",
+    "english_synonyms": [
+      "strongroom",
+      "cellar"
+    ],
+    "english_explanations": [
+      "a secure room, often underground, for storing valuables"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "金库；地窖",
+        "english": "a secure room, often underground, for storing valuables",
+        "example": "To sink every coin of Bluewater Port's trade into building her fleet, and leave her own vault without a single one: the misers of the court could never match that."
+      }
+    ]
+  },
+  {
+    "word": [
+      "heir"
+    ],
+    "phonetic": "/eə/",
+    "english_synonyms": [
+      "successor",
+      "inheritor"
+    ],
+    "english_explanations": [
+      "the person legally entitled to inherit property, rank, or a throne"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "继承人",
+        "english": "the person legally entitled to inherit property, rank, or a throne",
+        "example": "Everyone knew the Second Prince was the heir the king prized most, and the decree had been made for him; his fief of Golden Grain City said as much."
+      }
+    ]
+  },
+  {
+    "word": [
+      "voyage"
+    ],
+    "phonetic": "/ˈvɔɪɪdʒ/",
+    "english_synonyms": [
+      "journey",
+      "crossing"
+    ],
+    "english_explanations": [
+      "a long journey by sea or in space"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "航行；航程",
+        "english": "a long journey by sea or in space",
+        "example": "\"Our fleet cannot put to sea in winter; the currents would leave it crawling. So this voyage will likely be its last.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "voy",
+        "meaning": "路"
+      },
+      {
+        "root": "age",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "terrace"
+    ],
+    "phonetic": "/ˈterəs/",
+    "english_synonyms": [
+      "platform",
+      "balcony"
+    ],
+    "english_explanations": [
+      "a flat, open outdoor area next to or on a building"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "露台；平台",
+        "english": "a flat, open outdoor area next to or on a building",
+        "example": "The tower rose from the shore like a watcher posted to keep the coast, its summit a round open terrace with a clear view of the whole harbor and every merchant ship that called there."
+      }
+    ],
+    "roots": [
+      {
+        "root": "terr",
+        "meaning": "地"
+      },
+      {
+        "root": "ace",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "haul"
+    ],
+    "phonetic": "/hɔːl/",
+    "english_synonyms": [
+      "drag",
+      "tug"
+    ],
+    "english_explanations": [
+      "to pull or carry something heavy with effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拖；拉",
+        "english": "to pull or carry something heavy with effort",
+        "example": "Farion hauled his thoughts back and answered, \"Border Town is the only place that reported in, saying the pill had no effect."
+      }
+    ]
+  },
+  {
+    "word": [
+      "swallow"
+    ],
+    "phonetic": "/ˈswɒləʊ/",
+    "english_synonyms": [
+      "gulp down",
+      "ingest"
+    ],
+    "english_explanations": [
+      "to cause food or drink to go down the throat"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吞下；咽下",
+        "english": "to cause food or drink to go down the throat",
+        "example": "\"Kingfisher wrote in the secret letter that the pill truly was swallowed. Only...\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "levy"
+    ],
+    "phonetic": "/ˈlevi/",
+    "english_synonyms": [
+      "impose",
+      "collect"
+    ],
+    "english_explanations": [
+      "to officially collect a tax or fee"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "征收（税款）",
+        "english": "to officially collect a tax or fee",
+        "example": "She urged her subjects to put out to sea and join the Blacksail plan too, promising that whatever they seized belonged to the ship's owner, and that Bluewater Port would never levy a tax on such gains."
+      }
+    ],
+    "roots": [
+      {
+        "root": "lev",
+        "meaning": "举；升起"
+      },
+      {
+        "root": "y",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "ruler"
+    ],
+    "phonetic": "/ˈruːlə/",
+    "english_synonyms": [
+      "sovereign",
+      "monarch"
+    ],
+    "english_explanations": [
+      "a person who governs a country or territory"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "统治者",
+        "english": "a person who governs a country or territory",
+        "example": "Compared with the royal nobles who spent their days counting how much their hoards had grown, this, Farion felt, was what a ruler was made of."
+      }
+    ]
+  },
+  {
+    "word": [
+      "decree"
+    ],
+    "phonetic": "/dɪˈkriː/",
+    "english_synonyms": [
+      "edict",
+      "order"
+    ],
+    "english_explanations": [
+      "an official order given by a ruler or government"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "法令；政令",
+        "english": "an official order given by a ruler or government",
+        "example": "\"How is it you foresaw all this before the king ever issued the Throne-Contest Decree?\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "de",
+        "meaning": "加强"
+      },
+      {
+        "root": "cree",
+        "meaning": "判定；命令"
+      }
+    ]
+  },
+  {
+    "word": [
+      "rotten"
+    ],
+    "phonetic": "/ˈrɒtn/",
+    "english_synonyms": [
+      "decayed",
+      "corrupt"
+    ],
+    "english_explanations": [
+      "decayed and spoiled; very bad or corrupt"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "腐烂的；糟糕的",
+        "english": "decayed and spoiled; very bad or corrupt",
+        "example": "\"I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son. In truth, what does the decree have to do with anything I have done?\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "rot",
+        "meaning": "腐烂"
+      },
+      {
+        "root": "ten",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "seize"
+    ],
+    "phonetic": "/siːz/",
+    "english_synonyms": [
+      "grab",
+      "snatch"
+    ],
+    "english_explanations": [
+      "to grab or take hold of forcibly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "夺取；抓住",
+        "english": "to grab or take hold of forcibly",
+        "example": "She urged her subjects to put out to sea and join the Blacksail plan too, promising that whatever they seized belonged to the ship's owner, and that Bluewater Port would never levy a tax on such gains."
+      }
+    ]
+  },
+  {
+    "word": [
+      "crawl"
+    ],
+    "phonetic": "/krɔːl/",
+    "english_synonyms": [
+      "creep",
+      "inch along"
+    ],
+    "english_explanations": [
+      "to move slowly on hands and knees, or advance very slowly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "爬行；缓慢移动",
+        "english": "to move slowly on hands and knees, or advance very slowly",
+        "example": "\"Our fleet cannot put to sea in winter; the currents would leave it crawling. So this voyage will likely be its last.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "devotion"
+    ],
+    "phonetic": "/dɪˈvəʊʃn/",
+    "english_synonyms": [
+      "loyalty",
+      "dedication"
+    ],
+    "english_explanations": [
+      "great love, loyalty, and commitment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "忠诚；拥戴",
+        "english": "great love, loyalty, and commitment",
+        "example": "In these years she had gathered a host of seasoned sailors, fierce fighting men, and the devotion of the populace, for if she ever lost her hold on power, every cutthroat who had shared in the plunder would hang from a gallows."
+      }
+    ],
+    "roots": [
+      {
+        "root": "de",
+        "meaning": "加强"
+      },
+      {
+        "root": "vot",
+        "meaning": "发誓；献身"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tilt"
+    ],
+    "phonetic": "/tɪlt/",
+    "english_synonyms": [
+      "lean",
+      "tip"
+    ],
+    "english_explanations": [
+      "to lean or tip to one side"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "（使）倾斜",
+        "english": "to lean or tip to one side",
+        "example": "Garcia tilted her head as she said it."
+      }
+    ]
+  },
+  {
+    "word": [
+      "contend"
+    ],
+    "phonetic": "/kənˈtend/",
+    "english_synonyms": [
+      "compete",
+      "vie"
+    ],
+    "english_explanations": [
+      "to compete, as for a title or prize"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "竞争；争夺",
+        "english": "to compete, as for a title or prize",
+        "example": "\"Must Father declare me eligible before I am allowed to contend? By the same logic, is the one who governs a city best assured of the Graycastle throne? I thought you had understood as much when you saw the Blacksail plan.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "共同"
+      },
+      {
+        "root": "tend",
+        "meaning": "伸展；争夺"
+      }
+    ]
+  },
+  {
+    "word": [
+      "hesitation"
+    ],
+    "phonetic": "/ˌhezɪˈteɪʃn/",
+    "english_synonyms": [
+      "pause",
+      "indecision"
+    ],
+    "english_explanations": [
+      "a pause or delay caused by uncertainty"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "犹豫；迟疑",
+        "english": "a pause or delay caused by uncertainty",
+        "example": "\"Two months and four days,\" the man answered without hesitation."
+      }
+    ],
+    "roots": [
+      {
+        "root": "hesit",
+        "meaning": "犹豫"
+      },
+      {
+        "root": "ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "cling"
+    ],
+    "phonetic": "/klɪŋ/",
+    "english_synonyms": [
+      "hold fast",
+      "adhere"
+    ],
+    "english_explanations": [
+      "to hold on tightly; to refuse to give up"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "紧抓；固守",
+        "english": "to hold on tightly; to refuse to give up",
+        "example": "She had a noble's intelligence and pride, yet she did not cling to convention the way nobles did, and in this she was almost common-born: eager for anything that broke the tedium, and hungry for adventure."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dissolve"
+    ],
+    "phonetic": "/dɪˈzɒlv/",
+    "english_synonyms": [
+      "melt",
+      "liquefy"
+    ],
+    "english_explanations": [
+      "to mix into a liquid and become part of it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "溶解；消融",
+        "english": "to mix into a liquid and become part of it",
+        "example": "Colorless and scentless, dissolving like water, certain death once swallowed, past any cure."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis",
+        "meaning": "分开"
+      },
+      {
+        "root": "solve",
+        "meaning": "松开"
+      }
+    ]
+  },
+  {
+    "word": [
+      "barring"
+    ],
+    "phonetic": "/ˈbɑːrɪŋ/",
+    "english_synonyms": [
+      "except for",
+      "short of"
+    ],
+    "english_explanations": [
+      "unless something happens; except for"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "如果有…就除外；只要没有",
+        "english": "unless something happens; except for",
+        "example": "\"Barring accidents, they will reach Bluewater Port in three days.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "disbelief"
+    ],
+    "phonetic": "/ˌdɪsbɪˈliːf/",
+    "english_synonyms": [
+      "astonishment",
+      "incredulity"
+    ],
+    "english_explanations": [
+      "the feeling of not believing something; shock"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "不信；难以置信",
+        "english": "the feeling of not believing something; shock",
+        "example": "At the disbelief written across Farion Coban's face, Garcia smiled."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis",
+        "meaning": "不"
+      },
+      {
+        "root": "belief",
+        "meaning": "相信"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stronghold"
+    ],
+    "phonetic": "/ˈstrɒŋhəʊld/",
+    "english_synonyms": [
+      "fortress",
+      "bulwark"
+    ],
+    "english_explanations": [
+      "a fortified place; a center of support for a belief or group"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "要塞；堡垒",
+        "english": "a fortified place; a center of support for a belief or group",
+        "example": "When the demonic beasts come, the stronghold will be in chaos for a good while."
+      }
+    ],
+    "roots": [
+      {
+        "root": "strong",
+        "meaning": "坚固"
+      },
+      {
+        "root": "hold",
+        "meaning": "据守"
+      }
+    ]
+  },
+  {
+    "word": [
+      "coarse"
+    ],
+    "phonetic": "/kɔːs/",
+    "english_synonyms": [
+      "rough",
+      "harsh"
+    ],
+    "english_explanations": [
+      "rough in texture or finish; crude"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "粗糙的",
+        "english": "rough in texture or finish; crude",
+        "example": "Years by the sea had left her skin a little coarse, not as fair as the other women of the royal house, but Farion did not mind it in the least."
+      }
+    ]
+  },
+  {
+    "word": [
+      "populace"
+    ],
+    "phonetic": "/ˈpɒpjələs/",
+    "english_synonyms": [
+      "the public",
+      "common people"
+    ],
+    "english_explanations": [
+      "the ordinary people living in an area"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "民众；百姓",
+        "english": "the ordinary people living in an area",
+        "example": "In these years she had gathered a host of seasoned sailors, fierce fighting men, and the devotion of the populace, for if she ever lost her hold on power, every cutthroat who had shared in the plunder would hang from a gallows."
+      }
+    ],
+    "roots": [
+      {
+        "root": "popul",
+        "meaning": "人民"
+      },
+      {
+        "root": "ace",
+        "meaning": "集合名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": [
+      "devilish",
+      "fiendish"
+    ],
+    "english_explanations": [
+      "of or like an evil spirit"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔的；魔性的",
+        "english": "of or like an evil spirit",
+        "example": "When the demonic beasts come, the stronghold will be in chaos for a good while."
+      }
+    ],
+    "roots": [
+      {
+        "root": "demon",
+        "meaning": "恶魔"
+      },
+      {
+        "root": "ic",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "shrug"
+    ],
+    "phonetic": "/ʃrʌɡ/",
+    "english_synonyms": [
+      "hitch up the shoulders"
+    ],
+    "english_explanations": [
+      "to raise the shoulders to show doubt or indifference"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "耸肩",
+        "english": "to raise the shoulders to show doubt or indifference",
+        "example": "\"That part was a surprise, a bonus thrown in with a bargain,\" Garcia said with a shrug."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shipyard"
+    ],
+    "phonetic": "/ˈʃɪpjɑːd/",
+    "english_synonyms": [
+      "dockyard"
+    ],
+    "english_explanations": [
+      "a place where ships are built and repaired"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "船坞；造船厂",
+        "english": "a place where ships are built and repaired",
+        "example": "Five years of management had given the port's trade a firm shape; the shipyard put a three-masted vessel in the water every six months, and he had won her initial trust."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ship",
+        "meaning": "船"
+      },
+      {
+        "root": "yard",
+        "meaning": "场地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "howling"
+    ],
+    "phonetic": "/ˈhaʊlɪŋ/",
+    "english_synonyms": [
+      "wailing",
+      "blustering"
+    ],
+    "english_explanations": [
+      "making a long, loud crying sound, as wind or wolves do"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "呼啸的；嚎叫的",
+        "english": "making a long, loud crying sound, as wind or wolves do",
+        "example": "He shut the door and shut out the howling sea wind."
+      }
+    ]
+  },
+  {
+    "word": [
+      "hoard"
+    ],
+    "phonetic": "/hɔːd/",
+    "english_synonyms": [
+      "stash",
+      "stockpile"
+    ],
+    "english_explanations": [
+      "a hidden store of valuables or money"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "囤积的财物；贮藏",
+        "english": "a hidden store of valuables or money",
+        "example": "Compared with the royal nobles who spent their days counting how much their hoards had grown, this, Farion felt, was what a ruler was made of."
+      }
+    ]
+  },
+  {
+    "word": [
+      "overland"
+    ],
+    "phonetic": "/ˈəʊvəlænd/",
+    "english_synonyms": [
+      "cross-country"
+    ],
+    "english_explanations": [
+      "traveling or carried across land, not by sea"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "陆路的；经陆地的",
+        "english": "traveling or carried across land, not by sea",
+        "example": "Garcia did not pour the plundered wealth into the city or into overland trade; she sank it straight back into the shipyards, to build more great ships."
+      }
+    ],
+    "roots": [
+      {
+        "root": "over",
+        "meaning": "陆上"
+      },
+      {
+        "root": "land",
+        "meaning": "陆地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "alchemist"
+    ],
+    "phonetic": "/ˈælkəmɪst/",
+    "english_synonyms": [
+      "spell-maker"
+    ],
+    "english_explanations": [
+      "a person who practiced turning base metals into gold or seeking elixirs"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "炼金术士",
+        "english": "a person who practiced turning base metals into gold or seeking elixirs",
+        "example": "\"Ah, one thing. If I remember rightly, that pill was bought from the master alchemist Enbis?\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "al",
+        "meaning": "阿拉伯语定冠词"
+      },
+      {
+        "root": "chem",
+        "meaning": "炼金；浸液"
+      },
+      {
+        "root": "ist",
+        "meaning": "做…的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "yawn"
+    ],
+    "phonetic": "/jɔːn/",
+    "english_synonyms": [
+      "gape"
+    ],
+    "english_explanations": [
+      "to open the mouth wide and breathe in, as when tired or bored"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "打哈欠",
+        "english": "to open the mouth wide and breathe in, as when tired or bored",
+        "example": "Garcia yawned. \"Hang him.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "flamboyant"
+    ],
+    "phonetic": "/flæmˈbɔɪənt/",
+    "english_synonyms": [
+      "showy",
+      "striking"
+    ],
+    "english_explanations": [
+      "bold, showy, and drawing attention"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "张扬的；艳丽夺目的",
+        "english": "bold, showy, and drawing attention",
+        "example": "Farion Coban watched the flamboyant woman before him and marveled."
+      }
+    ],
+    "roots": [
+      {
+        "root": "flam",
+        "meaning": "火焰"
+      },
+      {
+        "root": "boy",
+        "meaning": "舞动发光"
+      },
+      {
+        "root": "ant",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "boundless"
+    ],
+    "phonetic": "/ˈbaʊndləs/",
+    "english_synonyms": [
+      "limitless",
+      "endless"
+    ],
+    "english_explanations": [
+      "without limits; endless"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无边无际的",
+        "english": "without limits; endless",
+        "example": "Gazing out over the boundless water, Garcia Wimbledon smoothed back her wind-tangled hair and said it with mild regret."
+      }
+    ],
+    "roots": [
+      {
+        "root": "bound",
+        "meaning": "边界"
+      },
+      {
+        "root": "less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "methodical"
+    ],
+    "phonetic": "/məˈθɒdɪkl/",
+    "english_synonyms": [
+      "orderly",
+      "systematic"
+    ],
+    "english_explanations": [
+      "done carefully and in an orderly, step-by-step way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "有条不紊的；一板一眼的",
+        "english": "done carefully and in an orderly, step-by-step way",
+        "example": "Around that core she had built the Blacksail plan and carried it out step by methodical step."
+      }
+    ],
+    "roots": [
+      {
+        "root": "method",
+        "meaning": "方法"
+      },
+      {
+        "root": "ical",
+        "meaning": "…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "colorless"
+    ],
+    "phonetic": "/ˈkʌlələs/",
+    "english_synonyms": [
+      "unpigmented",
+      "drab"
+    ],
+    "english_explanations": [
+      "without any pigment; lacking color"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无色的",
+        "english": "without any pigment; lacking color",
+        "example": "Colorless and scentless, dissolving like water, certain death once swallowed, past any cure."
+      }
+    ],
+    "roots": [
+      {
+        "root": "color",
+        "meaning": "颜色"
+      },
+      {
+        "root": "less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "murmur"
+    ],
+    "phonetic": "/ˈmɜːmə/",
+    "english_synonyms": [
+      "mutter",
+      "whisper"
+    ],
+    "english_explanations": [
+      "to say something in a soft, low voice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "低声说；咕哝",
+        "english": "to say something in a soft, low voice",
+        "example": "So that was it, Farion murmured to himself."
+      }
+    ]
+  },
+  {
+    "word": [
+      "inbred"
+    ],
+    "phonetic": "/ɪnˈbred/",
+    "english_synonyms": [
+      "innate",
+      "deep-rooted"
+    ],
+    "english_explanations": [
+      "bred from closely related parents; deep-rooted by nature"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "近亲繁殖的；与生俱来的",
+        "english": "bred from closely related parents; deep-rooted by nature",
+        "example": "Unlike the pack of inbred fools in Graycastle, the Third Princess of the Wimbledon line was a true genius."
+      }
+    ],
+    "roots": [
+      {
+        "root": "in",
+        "meaning": "内"
+      },
+      {
+        "root": "bred",
+        "meaning": "生育（breed的过去分词）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "cutthroat"
+    ],
+    "phonetic": "/ˈkʌtθrəʊt/",
+    "english_synonyms": [
+      "killer",
+      "ruthless person"
+    ],
+    "english_explanations": [
+      "a cruel, violent killer; a murderer"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "杀手；凶徒",
+        "english": "a cruel, violent killer; a murderer",
+        "example": "In these years she had gathered a host of seasoned sailors, fierce fighting men, and the devotion of the populace, for if she ever lost her hold on power, every cutthroat who had shared in the plunder would hang from a gallows."
+      }
+    ],
+    "roots": [
+      {
+        "root": "cut",
+        "meaning": "切"
+      },
+      {
+        "root": "throat",
+        "meaning": "喉咙"
+      }
+    ]
+  },
+  {
+    "word": [
+      "shortsighted"
+    ],
+    "phonetic": "/ˌʃɔːtˈsaɪtɪd/",
+    "english_synonyms": [
+      "myopic",
+      "narrow-minded"
+    ],
+    "english_explanations": [
+      "unable to see beyond the present; lacking foresight"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "目光短浅的；短视的",
+        "english": "unable to see beyond the present; lacking foresight",
+        "example": "Even dukes and princes looked petty and shortsighted beside her."
+      }
+    ],
+    "roots": [
+      {
+        "root": "short",
+        "meaning": "短"
+      },
+      {
+        "root": "sighted",
+        "meaning": "视力的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "miser"
+    ],
+    "phonetic": "/ˈmaɪzə/",
+    "english_synonyms": [
+      "penny-pincher"
+    ],
+    "english_explanations": [
+      "a person who hoards wealth and spends as little as possible"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "吝啬鬼；守财奴",
+        "english": "a person who hoards wealth and spends as little as possible",
+        "example": "To sink every coin of Bluewater Port's trade into building her fleet, and leave her own vault without a single one: the misers of the court could never match that."
+      }
+    ]
+  },
+  {
+    "word": [
+      "tedium"
+    ],
+    "phonetic": "/ˈtiːdiəm/",
+    "english_synonyms": [
+      "monotony",
+      "dullness"
+    ],
+    "english_explanations": [
+      "the state of being dull and monotonous"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "单调乏味；沉闷",
+        "english": "the state of being dull and monotonous",
+        "example": "She had a noble's intelligence and pride, yet she did not cling to convention the way nobles did, and in this she was almost common-born: eager for anything that broke the tedium, and hungry for adventure."
+      }
+    ],
+    "roots": [
+      {
+        "root": "ted",
+        "meaning": "厌倦；疲乏"
+      },
+      {
+        "root": "ium",
+        "meaning": "抽象名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "hesitantly"
+    ],
+    "phonetic": "/ˈhezɪtəntli/",
+    "english_synonyms": [
+      "tentatively",
+      "uncertainly"
+    ],
+    "english_explanations": [
+      "in an unsure, pausing way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "犹豫不决地",
+        "english": "in an unsure, pausing way",
+        "example": "Taking the Third Princess's good mood as his moment, Farion hesitantly brought out the question that had puzzled him most these past months."
+      }
+    ],
+    "roots": [
+      {
+        "root": "hesit",
+        "meaning": "犹豫"
+      },
+      {
+        "root": "ant",
+        "meaning": "…的"
+      },
+      {
+        "root": "ly",
+        "meaning": "…地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fief"
+    ],
+    "phonetic": "/fiːf/",
+    "english_synonyms": [
+      "land grant"
+    ],
+    "english_explanations": [
+      "land granted by a ruler to a noble in return for service"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "封地；采邑",
+        "english": "land granted by a ruler to a noble in return for service",
+        "example": "Everyone knew the Second Prince was the heir the king prized most, and the decree had been made for him; his fief of Golden Grain City said as much."
+      }
+    ]
+  },
+  {
+    "word": [
+      "outstrip"
+    ],
+    "phonetic": "/ˌaʊtˈstrɪp/",
+    "english_synonyms": [
+      "surpass",
+      "exceed"
+    ],
+    "english_explanations": [
+      "to go beyond or surpass; to do more than"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "超过；胜过",
+        "english": "to go beyond or surpass; to do more than",
+        "example": "\"Gold dragons locked in a chest mean nothing. Left unspent, they are no different from stones. Only when you spend them do they show what they are worth. And the point is this: spending is not losing. Used well, the return will far outstrip the sum itself.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "out",
+        "meaning": "超过"
+      },
+      {
+        "root": "strip",
+        "meaning": "疾驰"
+      }
+    ]
+  },
+  {
+    "word": [
+      "conjurer"
+    ],
+    "phonetic": "/ˈkʌndʒərə/",
+    "english_synonyms": [
+      "magician",
+      "illusionist"
+    ],
+    "english_explanations": [
+      "a performer of magic tricks"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "魔术师；术士",
+        "english": "a performer of magic tricks",
+        "example": "\"Do you take me for a witch? I have no talent for such conjurer's tricks.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "共同"
+      },
+      {
+        "root": "jur",
+        "meaning": "发誓；念咒"
+      },
+      {
+        "root": "er",
+        "meaning": "做…的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unspent"
+    ],
+    "phonetic": "/ʌnˈspent/",
+    "english_synonyms": [
+      "unused"
+    ],
+    "english_explanations": [
+      "not yet used or paid out"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "未使用的；未花掉的",
+        "english": "not yet used or paid out",
+        "example": "Left unspent, they are no different from stones."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "未"
+      },
+      {
+        "root": "spent",
+        "meaning": "花费（spend的过去分词）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "merchantmen"
+    ],
+    "phonetic": "/ˈmɜːtʃəntmən/",
+    "english_synonyms": [
+      "cargo ships",
+      "trading vessels"
+    ],
+    "english_explanations": [
+      "ships that carry goods for trade"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "商船",
+        "english": "ships that carry goods for trade",
+        "example": "Once its trading runs were done, the Third Princess's ships would sail well clear of the port and hoist black sails, robbing the merchantmen of other cities and nations."
+      }
+    ],
+    "roots": [
+      {
+        "root": "merchant",
+        "meaning": "商人"
+      },
+      {
+        "root": "men",
+        "meaning": "man的复数"
+      }
+    ]
+  },
+  {
+    "word": [
+      "scentless"
+    ],
+    "phonetic": "/ˈsentləs/",
+    "english_synonyms": [
+      "odorless"
+    ],
+    "english_explanations": [
+      "having no smell"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无气味的",
+        "english": "having no smell",
+        "example": "Colorless and scentless, dissolving like water, certain death once swallowed, past any cure."
+      }
+    ],
+    "roots": [
+      {
+        "root": "scent",
+        "meaning": "气味"
+      },
+      {
+        "root": "less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "plunder"
+    ],
+    "phonetic": "/ˈplʌndə/",
+    "english_synonyms": [
+      "pillage",
+      "sack"
+    ],
+    "english_explanations": [
+      "to steal goods by force, especially in war or at sea"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "掠夺；劫掠",
+        "english": "to steal goods by force, especially in war or at sea",
+        "example": "The policy brought her vast wealth, so this time she had simply ordered the Black Sail fleet due south, to plunder every vessel passing the Endless Cape, and the Sandfolk of the south besides."
+      }
+    ]
+  },
+  {
+    "word": [
+      "convention"
+    ],
+    "phonetic": "/kənˈvenʃn/",
+    "english_synonyms": [
+      "custom",
+      "norm"
+    ],
+    "english_explanations": [
+      "an accepted custom or usual way of doing things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "惯例；常规",
+        "english": "an accepted custom or usual way of doing things",
+        "example": "She had a noble's intelligence and pride, yet she did not cling to convention the way nobles did, and in this she was almost common-born: eager for anything that broke the tedium, and hungry for adventure."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con",
+        "meaning": "共同"
+      },
+      {
+        "root": "vent",
+        "meaning": "来到"
+      },
+      {
+        "root": "ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "subject"
+    ],
+    "phonetic": "/ˈsʌbdʒɪkt/",
+    "english_synonyms": [
+      "vassal",
+      "liege man"
+    ],
+    "english_explanations": [
+      "a person under the rule of a monarch"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "臣民；属下",
+        "english": "a person under the rule of a monarch",
+        "example": "She urged her subjects to put out to sea and join the Blacksail plan too, promising that whatever they seized belonged to the ship's owner, and that Bluewater Port would never levy a tax on such gains."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sub",
+        "meaning": "在…之下"
+      },
+      {
+        "root": "ject",
+        "meaning": "投掷"
+      }
+    ]
+  },
+  {
+    "word": [
+      "current"
+    ],
+    "phonetic": "/ˈkʌrənt/",
+    "english_synonyms": [
+      "flow",
+      "stream"
+    ],
+    "english_explanations": [
+      "a flowing movement of water, air, or electricity"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "水流；洋流",
+        "english": "a flowing movement of water, air, or electricity",
+        "example": "\"Our fleet cannot put to sea in winter; the currents would leave it crawling. So this voyage will likely be its last.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "curr",
+        "meaning": "跑；流"
+      },
+      {
+        "root": "ent",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "initial"
+    ],
+    "phonetic": "/ɪˈnɪʃl/",
+    "english_synonyms": [
+      "first",
+      "opening"
+    ],
+    "english_explanations": [
+      "happening at the beginning; first"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "最初的；开始的",
+        "english": "happening at the beginning; first",
+        "example": "Five years of management had given the port's trade a firm shape; the shipyard put a three-masted vessel in the water every six months, and he had won her initial trust."
+      }
+    ],
+    "roots": [
+      {
+        "root": "in",
+        "meaning": "进入"
+      },
+      {
+        "root": "it",
+        "meaning": "走"
+      },
+      {
+        "root": "ial",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "vast"
+    ],
+    "phonetic": "/vɑːst/",
+    "english_synonyms": [
+      "immense",
+      "huge"
+    ],
+    "english_explanations": [
+      "extremely large in area, size, or degree"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "巨大的；广阔的",
+        "english": "extremely large in area, size, or degree",
+        "example": "The policy brought her vast wealth, so this time she had simply ordered the Black Sail fleet due south, to plunder every vessel passing the Endless Cape, and the Sandfolk of the south besides."
+      }
+    ]
+  },
+  {
+    "word": [
+      "seasoned"
+    ],
+    "phonetic": "/ˈsiːznd/",
+    "english_synonyms": [
+      "experienced",
+      "veteran"
+    ],
+    "english_explanations": [
+      "having long experience; made expert by practice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "老练的；经验丰富的",
+        "english": "having long experience; made expert by practice",
+        "example": "In these years she had gathered a host of seasoned sailors, fierce fighting men, and the devotion of the populace, for if she ever lost her hold on power, every cutthroat who had shared in the plunder would hang from a gallows."
+      }
+    ],
+    "roots": [
+      {
+        "root": "season",
+        "meaning": "调味；历练"
+      },
+      {
+        "root": "ed",
+        "meaning": "过去分词"
+      }
+    ]
+  },
+  {
+    "word": [
+      "issue"
+    ],
+    "phonetic": "/ˈɪʃuː/",
+    "english_synonyms": [
+      "pronounce",
+      "release"
+    ],
+    "english_explanations": [
+      "to give out officially, as an order or statement"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "颁布；发布",
+        "english": "to give out officially, as an order or statement",
+        "example": "\"How is it you foresaw all this before the king ever issued the Throne-Contest Decree?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "scheme"
+    ],
+    "phonetic": "/skiːm/",
+    "english_synonyms": [
+      "plot",
+      "contrivance"
+    ],
+    "english_explanations": [
+      "a secret or clever plan, often dishonest"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "计划；阴谋",
+        "english": "a secret or clever plan, often dishonest",
+        "example": "\"I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son. In truth, what does the decree have to do with anything I have done?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "amused"
+    ],
+    "phonetic": "/əˈmjuːzd/",
+    "english_synonyms": [
+      "entertained",
+      "tickled"
+    ],
+    "english_explanations": [
+      "finding something funny or entertaining"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "被逗乐的；觉得有趣的",
+        "english": "finding something funny or entertaining",
+        "example": "An amused look came over her."
+      }
+    ],
+    "roots": [
+      {
+        "root": "a",
+        "meaning": "加强"
+      },
+      {
+        "root": "muse",
+        "meaning": "快乐；沉思"
+      },
+      {
+        "root": "d",
+        "meaning": "过去分词"
+      }
+    ]
+  },
+  {
+    "word": [
+      "hang"
+    ],
+    "phonetic": "/hæŋ/",
+    "english_synonyms": [
+      "execute",
+      "string up"
+    ],
+    "english_explanations": [
+      "to kill a person by suspending them from a rope around the neck"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "绞死；施以绞刑",
+        "english": "to kill a person by suspending them from a rope around the neck",
+        "example": "In these years she had gathered a host of seasoned sailors, fierce fighting men, and the devotion of the populace, for if she ever lost her hold on power, every cutthroat who had shared in the plunder would hang from a gallows."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "phonetic": "/ˌjɔː ˈhaɪnəs/",
+    "english_synonyms": [
+      "royal form of address",
+      "title for princes"
+    ],
+    "english_explanations": [
+      "the title used when speaking to or about a prince or princess"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（当面尊称）",
+        "english": "the title used when speaking to or about a prince or princess",
+        "example": "\"Your Highness, there is one thing I do not understand.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "while away"
+    ],
+    "english_synonyms": [
+      "pass time",
+      "dawdle"
+    ],
+    "english_explanations": [
+      "to spend time in a relaxed way, doing something unimportant"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "消磨（时间）",
+        "english": "to spend time in a relaxed way, doing something unimportant",
+        "example": "Those were pieces dropped on the board in passing, of no consequence to the game, only something to while away the wait."
+      }
+    ]
+  },
+  {
+    "word": [
+      "a host of"
+    ],
+    "english_synonyms": [
+      "lots of",
+      "a great number of"
+    ],
+    "english_explanations": [
+      "a large number or crowd of people or things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "大量的；一群",
+        "english": "a large number or crowd of people or things",
+        "example": "In these years she had gathered a host of seasoned sailors, fierce fighting men, and the devotion of the populace, for if she ever lost her hold on power, every cutthroat who had shared in the plunder would hang from a gallows."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dream up"
+    ],
+    "english_synonyms": [
+      "concoct",
+      "invent"
+    ],
+    "english_explanations": [
+      "to invent a plan or idea, often one strange or unexpected"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "凭空想出；虚构",
+        "english": "to invent a plan or idea, often one strange or unexpected",
+        "example": "\"I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son. In truth, what does the decree have to do with anything I have done?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "pave the way for"
+    ],
+    "english_synonyms": [
+      "prepare the ground for",
+      "open the door for"
+    ],
+    "english_explanations": [
+      "to prepare conditions that make something easier to happen or succeed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "为…铺平道路",
+        "english": "to prepare conditions that make something easier to happen or succeed",
+        "example": "\"I had no idea Father would dream up a rotten scheme like the decree to pave the way for his darling second son. In truth, what does the decree have to do with anything I have done?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "if i remember rightly"
+    ],
+    "english_synonyms": [
+      "if I recall correctly",
+      "as I recall"
+    ],
+    "english_explanations": [
+      "used to say you believe something is so, though you are not completely certain"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "如果我没记错的话",
+        "english": "used to say you believe something is so, though you are not completely certain",
+        "example": "\"Ah, one thing. If I remember rightly, that pill was bought from the master alchemist Enbis?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "without a backward glance"
+    ],
+    "english_synonyms": [
+      "never once looking back",
+      "leaving the past behind"
+    ],
+    "english_explanations": [
+      "never once looking back; leaving with no regret"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "头也不回地；毫无留恋地",
+        "english": "never once looking back; leaving with no regret",
+        "example": "So he had thrown in his lot with Garcia without a backward glance and followed her to Bluewater Port."
+      }
+    ]
+  },
+  {
+    "word": [
+      "put to sea"
+    ],
+    "english_synonyms": [
+      "set sail",
+      "leave port"
+    ],
+    "english_explanations": [
+      "to leave land in a ship and begin sailing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "出航；出海",
+        "english": "to leave land in a ship and begin sailing",
+        "example": "\"Our fleet cannot put to sea in winter; the currents would leave it crawling. So this voyage will likely be its last.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "done away with"
+    ],
+    "english_synonyms": [
+      "killed off",
+      "eliminated"
+    ],
+    "english_explanations": [
+      "killed or got rid of completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "被除掉；被消灭",
+        "english": "killed or got rid of completely",
+        "example": "\"No news means our dear brothers had done away with them. As expected. Those were pieces dropped on the board in passing, of no consequence to the game, only something to while away the wait. Still...\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "make the most of"
+    ],
+    "english_synonyms": [
+      "exploit fully",
+      "take full advantage of"
+    ],
+    "english_explanations": [
+      "to use something fully to get the greatest benefit possible"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "充分利用",
+        "english": "to use something fully to get the greatest benefit possible",
+        "example": "Tell her to make the most of the chance."
+      }
+    ]
+  },
+  {
+    "word": [
+      "scores of"
+    ],
+    "english_synonyms": [
+      "dozens of",
+      "lots of"
+    ],
+    "english_explanations": [
+      "a large number of people or things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "大量；几十个",
+        "english": "a large number of people or things",
+        "example": "Now Farion knew: the throne would go to Garcia Wimbledon, who held scores of ships and soldiers and could sail up the Three-Bend River to the very foot of Golden Grain City."
+      }
+    ]
+  },
+  {
+    "word": [
+      "due south"
+    ],
+    "english_synonyms": [
+      "directly opposite north",
+      "straight down the compass"
+    ],
+    "english_explanations": [
+      "exactly in the compass direction opposite to north"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "正南方",
+        "english": "exactly in the compass direction opposite to north",
+        "example": "The policy brought her vast wealth, so this time she had simply ordered the Black Sail fleet due south, to plunder every vessel passing the Endless Cape, and the Sandfolk of the south besides."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thrown in his lot with"
+    ],
+    "english_synonyms": [
+      "cast his lot with",
+      "joined forces with"
+    ],
+    "english_explanations": [
+      "decided to share someone's fate and join their cause completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "决意与…共命运",
+        "english": "decided to share someone's fate and join their cause completely",
+        "example": "So he had thrown in his lot with Garcia without a backward glance and followed her to Bluewater Port."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in the least"
+    ],
+    "english_synonyms": [
+      "not at all",
+      "by no means"
+    ],
+    "english_explanations": [
+      "not in any way; not at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一点也不；丝毫没有",
+        "english": "not in any way; not at all",
+        "example": "Years by the sea had left her skin a little coarse, not as fair as the other women of the royal house, but Farion did not mind it in the least."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gallows"
+    ],
+    "phonetic": "/ˈɡæləʊz/",
+    "english_synonyms": [
+      "hanging frame",
+      "scaffold"
+    ],
+    "english_explanations": [
+      "a wooden frame from which criminals are hanged by the neck"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "绞刑架",
+        "english": "a wooden frame from which criminals are hanged by the neck",
+        "example": "In these years she had gathered a host of seasoned sailors, fierce fighting men, and the devotion of the populace, for if she ever lost her hold on power, every cutthroat who had shared in the plunder would hang from a gallows."
+      }
+    ]
+  },
+  {
+    "word": [
+      "govern"
+    ],
+    "phonetic": "/ˈɡʌvn/",
+    "english_synonyms": [
+      "rule",
+      "administer"
+    ],
+    "english_explanations": [
+      "to rule or control a city, country, or people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "统治；治理",
+        "english": "to rule or control a city, country, or people",
+        "example": "The one who governs a city best wins the Graycastle throne?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "hoist"
+    ],
+    "phonetic": "/hɔɪst/",
+    "english_synonyms": [
+      "raise",
+      "lift"
+    ],
+    "english_explanations": [
+      "to raise something up, as a flag or sail"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "升起；扬起",
+        "english": "to raise something up, as a flag or sail",
+        "example": "Once its trading runs were done, the Third Princess's ships would sail well clear of the port and hoist black sails, robbing the merchantmen of other cities and nations."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unharmed"
+    ],
+    "phonetic": "/ʌnˈhɑːmd/",
+    "english_synonyms": [
+      "safe and sound",
+      "uninjured"
+    ],
+    "english_explanations": [
+      "not injured; safe and whole"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "安然无恙的",
+        "english": "not injured; safe and whole",
+        "example": "That even my fourth brother came through unharmed — that I did not expect."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un",
+        "meaning": "未；不"
+      },
+      {
+        "root": "harmed",
+        "meaning": "受伤害（harm的过去分词）"
+      }
+    ]
+  },
+  {
+    "word": [
+      "alchemy"
+    ],
+    "phonetic": "/ˈælkəmi/",
+    "english_synonyms": [
+      "medieval chemistry"
+    ],
+    "english_explanations": [
+      "the old practice of trying to turn base metals into gold"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "炼金术",
+        "english": "the old practice of trying to turn base metals into gold",
+        "example": "\"And what were his claims at the time? Colorless and scentless, dissolving like water, certain death once swallowed, past any cure. His newest triumph of alchemy, was it?\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "al",
+        "meaning": "阿拉伯语定冠词"
+      },
+      {
+        "root": "chem",
+        "meaning": "浸液；炼金"
+      },
+      {
+        "root": "y",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "foresee"
+    ],
+    "phonetic": "/fɔːˈsiː/",
+    "english_synonyms": [
+      "anticipate",
+      "predict"
+    ],
+    "english_explanations": [
+      "to know or expect something before it happens"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "预见；预知",
+        "english": "to know or expect something before it happens",
+        "example": "\"How is it you foresaw all this before the king ever issued the Throne-Contest Decree?\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "fore",
+        "meaning": "预先"
+      },
+      {
+        "root": "see",
+        "meaning": "看见"
+      }
+    ]
+  },
+  {
+    "word": [
+      "foresight"
+    ],
+    "phonetic": "/ˈfɔːsaɪt/",
+    "english_synonyms": [
+      "vision",
+      "prescience"
+    ],
+    "english_explanations": [
+      "the ability to see what will happen and plan for it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "远见；预见",
+        "english": "the ability to see what will happen and plan for it",
+        "example": "\"Foresight?\" An amused look came over her."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fore",
+        "meaning": "预先"
+      },
+      {
+        "root": "sight",
+        "meaning": "看见；视力"
+      }
+    ]
+  }
+]

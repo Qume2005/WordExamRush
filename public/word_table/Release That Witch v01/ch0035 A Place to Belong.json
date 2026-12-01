@@ -1,0 +1,2473 @@
+[
+  {
+    "word": [
+      "angle"
+    ],
+    "english_synonyms": [
+      "inclination",
+      "slant"
+    ],
+    "english_explanations": [
+      "the space between two lines or surfaces that meet"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "角度",
+        "english": "the space between two lines or surfaces that meet",
+        "example": "A wall that seemed one seamless piece would open, at the slightest shift of angle, into a passage that could never exist in the real world."
+      }
+    ],
+    "phonetic": "/ˈæŋɡl/"
+  },
+  {
+    "word": [
+      "pen"
+    ],
+    "english_synonyms": [
+      "confine",
+      "enclose"
+    ],
+    "english_explanations": [
+      "to shut someone or something into a small fenced space"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "把…关入栏圈，圈禁",
+        "english": "to shut someone or something into a small fenced space",
+        "example": "And once they discovered she had become a witch, she was penned like a cat or dog, a chain locked around her neck, forced to do their bidding."
+      }
+    ],
+    "phonetic": "/pen/"
+  },
+  {
+    "word": [
+      "merely"
+    ],
+    "english_synonyms": [
+      "only",
+      "simply"
+    ],
+    "english_explanations": [
+      "nothing more than; just"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "仅仅，只不过",
+        "english": "nothing more than; just",
+        "example": "If that much was merely hard to understand, the next part was beyond belief."
+      }
+    ],
+    "phonetic": "/ˈmɪəli/",
+    "roots": [
+      {
+        "root": "mere",
+        "meaning": "仅仅的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tear"
+    ],
+    "english_synonyms": [
+      "rip",
+      "split"
+    ],
+    "english_explanations": [
+      "to pull something apart, or pull a piece off"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "撕裂；扯破",
+        "english": "to pull something apart, or pull a piece off",
+        "example": "Later she could make flame dance on her fingertips with ease; even Roland stopped urging her to practice, and the shed in the garden was torn down and turned into a place for taking afternoon tea and sun."
+      }
+    ],
+    "phonetic": "/teə/"
+  },
+  {
+    "word": [
+      "stretch"
+    ],
+    "english_synonyms": [
+      "extend",
+      "draw out"
+    ],
+    "english_explanations": [
+      "to continue or last over a period of time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "延续，持续",
+        "english": "to continue or last over a period of time",
+        "example": "The silence stretched long, so long that Nightingale thought she would never speak again, and then she asked suddenly, \"Are you happier in the Association, or here?\""
+      }
+    ],
+    "phonetic": "/stretʃ/"
+  },
+  {
+    "word": [
+      "ease"
+    ],
+    "english_synonyms": [
+      "comfort",
+      "relaxation"
+    ],
+    "english_explanations": [
+      "the state of being relaxed and free from worry"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "自在，安逸",
+        "english": "the state of being relaxed and free from worry",
+        "example": "Later she could make flame dance on her fingertips with ease; even Roland stopped urging her to practice, and the shed in the garden was torn down and turned into a place for taking afternoon tea and sun."
+      }
+    ],
+    "phonetic": "/iːz/"
+  },
+  {
+    "word": [
+      "principle"
+    ],
+    "english_synonyms": [
+      "rule",
+      "tenet"
+    ],
+    "english_explanations": [
+      "a basic law, belief or standard of behavior"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "原则，准则",
+        "english": "a basic law, belief or standard of behavior",
+        "example": "He always had a never-ending supply of principles: even a meal came with rules — wash your hands before eating, don't eat too fast, don't pick food up off the floor and eat it... and for every one of them he could deliver a whole lecture."
+      }
+    ],
+    "phonetic": "/ˈprɪnsəpl/",
+    "roots": [
+      {
+        "root": "prin",
+        "meaning": "第一，首要"
+      },
+      {
+        "root": "cip",
+        "meaning": "取，拿"
+      },
+      {
+        "root": "-le",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "swing"
+    ],
+    "english_synonyms": [
+      "sweep",
+      "turn"
+    ],
+    "english_explanations": [
+      "to move with a smooth bending movement, or make something do this"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摆动，突然转向",
+        "english": "to move with a smooth bending movement, or make something do this",
+        "example": "The door swung open, and in burst Nana Pine."
+      }
+    ],
+    "phonetic": "/swɪŋ/"
+  },
+  {
+    "word": [
+      "shore"
+    ],
+    "english_synonyms": [
+      "coast",
+      "seaside"
+    ],
+    "english_explanations": [
+      "the land along the edge of the sea, a lake or a river"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "岸，滨",
+        "english": "the land along the edge of the sea, a lake or a river",
+        "example": "There was little left of her life, yet her soul would arrive at the far shore sooner than most witches ever would."
+      }
+    ],
+    "phonetic": "/ʃɔː/"
+  },
+  {
+    "word": [
+      "spare"
+    ],
+    "english_synonyms": [
+      "extra",
+      "reserve"
+    ],
+    "english_explanations": [
+      "kept as an extra in case it is needed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "备用的，额外的",
+        "english": "kept as an extra in case it is needed",
+        "example": "At the start Anna still fumbled and set her own clothes alight — in the shed in the back garden, a full bucket of spare clothes sat ready for her."
+      }
+    ],
+    "phonetic": "/speə/"
+  },
+  {
+    "word": [
+      "passage"
+    ],
+    "english_synonyms": [
+      "corridor",
+      "way through"
+    ],
+    "english_explanations": [
+      "a long narrow way connecting one place to another"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "通道，通路",
+        "english": "a long narrow way connecting one place to another",
+        "example": "A wall that seemed one seamless piece would open, at the slightest shift of angle, into a passage that could never exist in the real world."
+      }
+    ],
+    "phonetic": "/ˈpæsɪdʒ/",
+    "roots": [
+      {
+        "root": "pass",
+        "meaning": "通过"
+      },
+      {
+        "root": "-age",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "dawn"
+    ],
+    "english_synonyms": [
+      "daybreak",
+      "sunrise"
+    ],
+    "english_explanations": [
+      "the time of day when light first appears"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "黎明，破晓",
+        "english": "the time of day when light first appears",
+        "example": "Nightingale had rarely seen her smile; those eyes were like a lake holding the light of dawn, and for no reason she could name, they put a person at ease — even outside the Mist."
+      }
+    ],
+    "phonetic": "/dɔːn/"
+  },
+  {
+    "word": [
+      "gathering"
+    ],
+    "english_synonyms": [
+      "assembly",
+      "cluster"
+    ],
+    "english_explanations": [
+      "a group of things or people that have come together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "聚集（物），集合体",
+        "english": "a group of things or people that have come together",
+        "example": "Witches were not like ordinary people; they were gatherings of magic power."
+      }
+    ],
+    "phonetic": "/ˈɡæðərɪŋ/",
+    "roots": [
+      {
+        "root": "gather",
+        "meaning": "聚集"
+      },
+      {
+        "root": "-ing",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "shed"
+    ],
+    "english_synonyms": [
+      "hut",
+      "outbuilding"
+    ],
+    "english_explanations": [
+      "a small simple building for storing things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "棚子，小屋",
+        "english": "a small simple building for storing things",
+        "example": "At the start Anna still fumbled and set her own clothes alight — in the shed in the back garden, a full bucket of spare clothes sat ready for her."
+      }
+    ],
+    "phonetic": "/ʃed/"
+  },
+  {
+    "word": [
+      "slight"
+    ],
+    "english_synonyms": [
+      "small",
+      "minimal"
+    ],
+    "english_explanations": [
+      "very small in degree or importance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "轻微的，微小的",
+        "english": "very small in degree or importance",
+        "example": "A wall that seemed one seamless piece would open, at the slightest shift of angle, into a passage that could never exist in the real world."
+      }
+    ],
+    "phonetic": "/slaɪt/"
+  },
+  {
+    "word": [
+      "resist"
+    ],
+    "english_synonyms": [
+      "withstand",
+      "oppose"
+    ],
+    "english_explanations": [
+      "to fight against something, or refuse to give in to it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抵抗，反抗",
+        "english": "to fight against something, or refuse to give in to it",
+        "example": "That tearing agony, from the inside out, never grants its victim unconsciousness; the girl would suffer it again and again, without pause, until the moment she gave up resisting and accepted death."
+      }
+    ],
+    "phonetic": "/rɪˈzɪst/",
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "回，对抗"
+      },
+      {
+        "root": "sist",
+        "meaning": "站立"
+      }
+    ]
+  },
+  {
+    "word": [
+      "trace"
+    ],
+    "english_synonyms": [
+      "touch",
+      "bit"
+    ],
+    "english_explanations": [
+      "a very small amount of a feeling or quality"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一丝，微量",
+        "english": "a very small amount of a feeling or quality",
+        "example": "Somehow, jockeying with Anna, Nana, Roland, Carter, and the rest over the order at the washbasin, she had come to feel a trace of delight in it."
+      }
+    ],
+    "phonetic": "/treɪs/"
+  },
+  {
+    "word": [
+      "notion"
+    ],
+    "english_synonyms": [
+      "concept",
+      "idea"
+    ],
+    "english_explanations": [
+      "an idea or belief about something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "概念，观念",
+        "english": "an idea or belief about something",
+        "example": "In the Mist, up and down, before and behind were no longer fixed notions; they traded places, even folded into one another."
+      }
+    ],
+    "phonetic": "/ˈnəʊʃn/",
+    "roots": [
+      {
+        "root": "not",
+        "meaning": "知道，标记"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "urgent"
+    ],
+    "english_synonyms": [
+      "pressing",
+      "critical"
+    ],
+    "english_explanations": [
+      "needing immediate attention"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "急迫的，紧急的",
+        "english": "needing immediate attention",
+        "example": "Just then came the sound of urgent running outside the door."
+      }
+    ],
+    "phonetic": "/ˈɜːdʒənt/",
+    "roots": [
+      {
+        "root": "urg",
+        "meaning": "催逼"
+      },
+      {
+        "root": "-ent",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "burst"
+    ],
+    "english_synonyms": [
+      "dash",
+      "charge"
+    ],
+    "english_explanations": [
+      "to suddenly and forcefully enter a place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "突然闯入；爆裂",
+        "english": "to suddenly and forcefully enter a place",
+        "example": "The door swung open, and in burst Nana Pine."
+      }
+    ],
+    "phonetic": "/bɜːst/"
+  },
+  {
+    "word": [
+      "curve"
+    ],
+    "english_synonyms": [
+      "bend",
+      "arch"
+    ],
+    "english_explanations": [
+      "to bend into a smooth rounded shape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "弯曲，（使）成曲线",
+        "english": "to bend into a smooth rounded shape",
+        "example": "The lines that shaped things lost their definition; the borders between straight, bent, and curved blurred past telling, like a child's scribbles."
+      }
+    ],
+    "phonetic": "/kɜːv/"
+  },
+  {
+    "word": [
+      "lecture"
+    ],
+    "english_synonyms": [
+      "sermon",
+      "scolding"
+    ],
+    "english_explanations": [
+      "a long serious talk that tells people what to do"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "训诫，说教；讲课",
+        "english": "a long serious talk that tells people what to do",
+        "example": "He always had a never-ending supply of principles: even a meal came with rules — wash your hands before eating, don't eat too fast, don't pick food up off the floor and eat it... and for every one of them he could deliver a whole lecture."
+      }
+    ],
+    "phonetic": "/ˈlektʃə/",
+    "roots": [
+      {
+        "root": "lect",
+        "meaning": "讲，读"
+      },
+      {
+        "root": "-ure",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "boundary"
+    ],
+    "english_synonyms": [
+      "border",
+      "edge"
+    ],
+    "english_explanations": [
+      "a line marking the edge or limit of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "边界，分界线",
+        "english": "a line marking the edge or limit of something",
+        "example": "It was a feeling hard to put into words, and it had taken Nightingale a long time to learn how to tell the boundaries apart."
+      }
+    ],
+    "phonetic": "/ˈbaʊndri/",
+    "roots": [
+      {
+        "root": "bound",
+        "meaning": "边界"
+      },
+      {
+        "root": "-ary",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "english_synonyms": [
+      "sorceress"
+    ],
+    "english_explanations": [
+      "a woman believed to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫",
+        "english": "a woman believed to have magic powers",
+        "example": "\"That is very hard. While the church stands, witches will always be evildoers.\""
+      }
+    ],
+    "phonetic": "/wɪtʃ/"
+  },
+  {
+    "word": [
+      "urge"
+    ],
+    "english_synonyms": [
+      "press",
+      "push"
+    ],
+    "english_explanations": [
+      "to strongly advise or persuade someone to do something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "催促，力劝",
+        "english": "to strongly advise or persuade someone to do something",
+        "example": "Later she could make flame dance on her fingertips with ease; even Roland stopped urging her to practice, and the shed in the garden was torn down and turned into a place for taking afternoon tea and sun."
+      }
+    ],
+    "phonetic": "/ɜːdʒ/"
+  },
+  {
+    "word": [
+      "thoroughly"
+    ],
+    "english_synonyms": [
+      "completely",
+      "utterly"
+    ],
+    "english_explanations": [
+      "completely; in every detail"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "彻底地，非常",
+        "english": "completely; in every detail",
+        "example": "At first she had been thoroughly impatient, but the man was, after all, the master of this place, the Fourth Prince of Graycastle — eating his food and sleeping under his roof, she might as well oblige him and listen."
+      }
+    ],
+    "phonetic": "/ˈθʌrəli/",
+    "roots": [
+      {
+        "root": "thorough",
+        "meaning": "彻底的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "comparable"
+    ],
+    "english_synonyms": [
+      "similar",
+      "equivalent"
+    ],
+    "english_explanations": [
+      "able to be measured against something; of a similar size or level"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "可比较的；比得上的",
+        "english": "able to be measured against something; of a similar size or level",
+        "example": "None of them, in size or brightness, remotely comparable to Anna."
+      }
+    ],
+    "phonetic": "/ˈkɒmpərəbl/",
+    "roots": [
+      {
+        "root": "com-",
+        "meaning": "共同"
+      },
+      {
+        "root": "par",
+        "meaning": "相等"
+      },
+      {
+        "root": "-able",
+        "meaning": "可…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "pale"
+    ],
+    "english_synonyms": [
+      "dim",
+      "whiten"
+    ],
+    "english_explanations": [
+      "to become less bright or weaker by comparison"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "相形失色，变苍白",
+        "english": "to become less bright or weaker by comparison",
+        "example": "In all the Witch Cooperation Association, Nightingale could find no one with magic of this order; even the adult witches paled beside it."
+      }
+    ],
+    "phonetic": "/peɪl/"
+  },
+  {
+    "word": [
+      "flame"
+    ],
+    "english_synonyms": [
+      "fire",
+      "blaze"
+    ],
+    "english_explanations": [
+      "a burning tongue of fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火焰",
+        "english": "a burning tongue of fire",
+        "example": "She nodded, gave no answer, and went on practicing control of her flame."
+      }
+    ],
+    "phonetic": "/fleɪm/"
+  },
+  {
+    "word": [
+      "dip"
+    ],
+    "english_synonyms": [
+      "immerse",
+      "duck"
+    ],
+    "english_explanations": [
+      "to put something into a liquid for a short time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "浸，蘸",
+        "english": "to put something into a liquid for a short time",
+        "example": "Anna dipped her hands into the bucket of well water, scrubbed them, lit a small flame to dry them, picked up a fish cake, and settled back at the table, nibbling it in little bites."
+      }
+    ],
+    "phonetic": "/dɪp/"
+  },
+  {
+    "word": [
+      "pause"
+    ],
+    "english_synonyms": [
+      "stop",
+      "lull"
+    ],
+    "english_explanations": [
+      "a short time when something stops before continuing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "停顿，暂停",
+        "english": "a short time when something stops before continuing",
+        "example": "That tearing agony, from the inside out, never grants its victim unconsciousness; the girl would suffer it again and again, without pause, until the moment she gave up resisting and accepted death."
+      }
+    ],
+    "phonetic": "/pɔːz/"
+  },
+  {
+    "word": [
+      "delight"
+    ],
+    "english_synonyms": [
+      "joy",
+      "pleasure"
+    ],
+    "english_explanations": [
+      "great pleasure or joy"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "喜悦，高兴",
+        "english": "great pleasure or joy",
+        "example": "Somehow, jockeying with Anna, Nana, Roland, Carter, and the rest over the order at the washbasin, she had come to feel a trace of delight in it."
+      }
+    ],
+    "phonetic": "/dɪˈlaɪt/",
+    "roots": [
+      {
+        "root": "de-",
+        "meaning": "去除"
+      },
+      {
+        "root": "light",
+        "meaning": "沉重（古义），后引申为使愉悦"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sigh"
+    ],
+    "english_synonyms": [
+      "breathe out heavily"
+    ],
+    "english_explanations": [
+      "to breathe out slowly and audibly, showing tiredness or sadness"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "叹气，叹息",
+        "english": "to breathe out slowly and audibly, showing tiredness or sadness",
+        "example": "No, she would not get that chance, Nightingale sighed."
+      }
+    ],
+    "phonetic": "/saɪ/"
+  },
+  {
+    "word": [
+      "dull"
+    ],
+    "english_synonyms": [
+      "muted",
+      "dim"
+    ],
+    "english_explanations": [
+      "not bright, strong or sharp"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "暗淡的；单调的",
+        "english": "not bright, strong or sharp",
+        "example": "As a rule, a witch's color matched her gift closely; in the Association she had met plenty of witches who worked flame, and most of them glowed orange or dull red, like a leaping ball of fire."
+      }
+    ],
+    "phonetic": "/dʌl/"
+  },
+  {
+    "word": [
+      "leap"
+    ],
+    "english_synonyms": [
+      "jump",
+      "vault"
+    ],
+    "english_explanations": [
+      "to jump high or a long way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "跳跃，跃动",
+        "english": "to jump high or a long way",
+        "example": "As a rule, a witch's color matched her gift closely; in the Association she had met plenty of witches who worked flame, and most of them glowed orange or dull red, like a leaping ball of fire."
+      }
+    ],
+    "phonetic": "/liːp/"
+  },
+  {
+    "word": [
+      "bundle"
+    ],
+    "english_synonyms": [
+      "package",
+      "bunch"
+    ],
+    "english_explanations": [
+      "a group of things tied or wrapped together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "包袱，捆",
+        "english": "a group of things tied or wrapped together",
+        "example": "Nightingale drew a cloth bundle from inside her coat and spread it open before her."
+      }
+    ],
+    "phonetic": "/ˈbʌndl/"
+  },
+  {
+    "word": [
+      "fierce"
+    ],
+    "english_synonyms": [
+      "intense",
+      "violent"
+    ],
+    "english_explanations": [
+      "very powerful, intense or aggressive"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "猛烈的，激烈的",
+        "english": "very powerful, intense or aggressive",
+        "example": "Never had she seen a color so saturated and so fierce."
+      }
+    ],
+    "phonetic": "/fɪəs/"
+  },
+  {
+    "word": [
+      "glow"
+    ],
+    "english_synonyms": [
+      "shine",
+      "radiate"
+    ],
+    "english_explanations": [
+      "to give out a soft steady light"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "发光，灼热",
+        "english": "to give out a soft steady light",
+        "example": "As a rule, a witch's color matched her gift closely; in the Association she had met plenty of witches who worked flame, and most of them glowed orange or dull red, like a leaping ball of fire."
+      }
+    ],
+    "phonetic": "/ɡləʊ/"
+  },
+  {
+    "word": [
+      "fade"
+    ],
+    "english_synonyms": [
+      "dim",
+      "weaken"
+    ],
+    "english_explanations": [
+      "to become weaker or less bright little by little"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "逐渐减弱；褪色",
+        "english": "to become weaker or less bright little by little",
+        "example": "Nightingale could see that force flowing and fading, and it was the only color the Mist held."
+      }
+    ],
+    "phonetic": "/feɪd/"
+  },
+  {
+    "word": [
+      "mock"
+    ],
+    "english_synonyms": [
+      "ridicule",
+      "taunt"
+    ],
+    "english_explanations": [
+      "to make fun of someone unkindly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "嘲笑，嘲弄",
+        "english": "to make fun of someone unkindly",
+        "example": "No, those were days she would rather not recall: living under another's roof, despised and mocked."
+      }
+    ],
+    "phonetic": "/mɒk/"
+  },
+  {
+    "word": [
+      "glimpse"
+    ],
+    "english_synonyms": [
+      "spot",
+      "peek"
+    ],
+    "english_explanations": [
+      "to see something briefly and incompletely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "瞥见",
+        "english": "to see something briefly and incompletely",
+        "example": "Most of the time the Mist was black and white, but now and then she glimpsed other colors."
+      }
+    ],
+    "phonetic": "/ɡlɪmps/"
+  },
+  {
+    "word": [
+      "remotely"
+    ],
+    "english_synonyms": [
+      "even slightly"
+    ],
+    "english_explanations": [
+      "even to the smallest degree"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "丝毫（常用于否定）；遥远地",
+        "english": "even to the smallest degree",
+        "example": "None of them, in size or brightness, remotely comparable to Anna."
+      }
+    ],
+    "phonetic": "/rɪˈməʊtli/"
+  },
+  {
+    "word": [
+      "scrub"
+    ],
+    "english_synonyms": [
+      "scour",
+      "rub clean"
+    ],
+    "english_explanations": [
+      "to rub something hard to clean it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "擦洗，刷洗",
+        "english": "to rub something hard to clean it",
+        "example": "Anna dipped her hands into the bucket of well water, scrubbed them, lit a small flame to dry them, picked up a fish cake, and settled back at the table, nibbling it in little bites."
+      }
+    ],
+    "phonetic": "/skrʌb/"
+  },
+  {
+    "word": [
+      "mist"
+    ],
+    "english_synonyms": [
+      "fog",
+      "haze"
+    ],
+    "english_explanations": [
+      "a thin fog of tiny water drops"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "薄雾，迷雾",
+        "english": "a thin fog of tiny water drops",
+        "example": "A Place to Belong Nightingale walked within the Mist."
+      }
+    ],
+    "phonetic": "/mɪst/"
+  },
+  {
+    "word": [
+      "saturated"
+    ],
+    "english_synonyms": [
+      "intense",
+      "deep"
+    ],
+    "english_explanations": [
+      "(of a color) very strong, deep and pure"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "浓艳的，饱和的",
+        "english": "(of a color) very strong, deep and pure",
+        "example": "Never had she seen a color so saturated and so fierce."
+      }
+    ],
+    "phonetic": "/ˈsætʃəreɪtɪd/",
+    "roots": [
+      {
+        "root": "satur",
+        "meaning": "充满，浸透"
+      },
+      {
+        "root": "ated",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "backlash"
+    ],
+    "english_synonyms": [
+      "rebound",
+      "adverse reaction"
+    ],
+    "english_explanations": [
+      "a strong harmful reaction against a previous action"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "反噬，强烈反作用",
+        "english": "a strong harmful reaction against a previous action",
+        "example": "The stronger the magic, the stronger the backlash."
+      }
+    ],
+    "phonetic": "/ˈbæklæʃ/",
+    "roots": [
+      {
+        "root": "back",
+        "meaning": "反"
+      },
+      {
+        "root": "lash",
+        "meaning": "抽打"
+      }
+    ]
+  },
+  {
+    "word": [
+      "await"
+    ],
+    "english_synonyms": [
+      "expect",
+      "be in store for"
+    ],
+    "english_explanations": [
+      "to wait for something to come or happen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "等待，将降临于",
+        "english": "to wait for something to come or happen",
+        "example": "She hardly dared imagine what torment awaited Anna when the Devour came upon her."
+      }
+    ],
+    "phonetic": "/əˈweɪt/",
+    "roots": [
+      {
+        "root": "a-",
+        "meaning": "向"
+      },
+      {
+        "root": "wait",
+        "meaning": "等候"
+      }
+    ]
+  },
+  {
+    "word": [
+      "emerald"
+    ],
+    "english_synonyms": [
+      "bright green"
+    ],
+    "english_explanations": [
+      "a bright green color, like the gem of that name"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "翡翠绿的，鲜绿色的",
+        "english": "of a bright green color like the gem",
+        "example": "An emerald luster welled over the girl, near white-hot at its center, almost too bright to look at."
+      }
+    ],
+    "phonetic": "/ˈemərəld/"
+  },
+  {
+    "word": [
+      "adulthood"
+    ],
+    "english_synonyms": [
+      "grown-up years",
+      "maturity"
+    ],
+    "english_explanations": [
+      "the state of being a grown person"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "成年（期）",
+        "english": "the state of being a grown person",
+        "example": "And if Anna lived to adulthood..."
+      }
+    ],
+    "phonetic": "/əˈdʌlthʊd/",
+    "roots": [
+      {
+        "root": "adult",
+        "meaning": "成年人"
+      },
+      {
+        "root": "-hood",
+        "meaning": "时期后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "agony"
+    ],
+    "english_synonyms": [
+      "torment",
+      "anguish"
+    ],
+    "english_explanations": [
+      "extreme physical or mental suffering"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "极度痛苦，煎熬",
+        "english": "extreme physical or mental suffering",
+        "example": "That tearing agony, from the inside out, never grants its victim unconsciousness; the girl would suffer it again and again, without pause, until the moment she gave up resisting and accepted death."
+      }
+    ],
+    "phonetic": "/ˈæɡəni/"
+  },
+  {
+    "word": [
+      "brightness"
+    ],
+    "english_synonyms": [
+      "brilliance",
+      "luminosity"
+    ],
+    "english_explanations": [
+      "the quality of giving out much light"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "亮度，明亮",
+        "english": "the quality of giving out much light",
+        "example": "None of them, in size or brightness, remotely comparable to Anna."
+      }
+    ],
+    "phonetic": "/ˈbraɪtnəs/",
+    "roots": [
+      {
+        "root": "bright",
+        "meaning": "明亮的"
+      },
+      {
+        "root": "-ness",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "jockey"
+    ],
+    "english_synonyms": [
+      "vie",
+      "compete"
+    ],
+    "english_explanations": [
+      "to compete cunningly for an advantage or position"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "争抢，用巧计争夺",
+        "english": "to compete cunningly for an advantage or position",
+        "example": "Somehow, jockeying with Anna, Nana, Roland, Carter, and the rest over the order at the washbasin, she had come to feel a trace of delight in it."
+      }
+    ],
+    "phonetic": "/ˈdʒɒki/"
+  },
+  {
+    "word": [
+      "blur"
+    ],
+    "english_synonyms": [
+      "obscure",
+      "cloud"
+    ],
+    "english_explanations": [
+      "to become or make something hard to see clearly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "（使）模糊不清",
+        "english": "to become or make something hard to see clearly",
+        "example": "The lines that shaped things lost their definition; the borders between straight, bent, and curved blurred past telling, like a child's scribbles."
+      }
+    ],
+    "phonetic": "/blɜː/"
+  },
+  {
+    "word": [
+      "impatient"
+    ],
+    "english_synonyms": [
+      "restless",
+      "irritable"
+    ],
+    "english_explanations": [
+      "annoyed by delays or by having to wait"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不耐烦的，没有耐心的",
+        "english": "annoyed by delays or by having to wait",
+        "example": "At first she had been thoroughly impatient, but the man was, after all, the master of this place, the Fourth Prince of Graycastle — eating his food and sleeping under his roof, she might as well oblige him and listen."
+      }
+    ],
+    "phonetic": "/ɪmˈpeɪʃnt/",
+    "roots": [
+      {
+        "root": "im-",
+        "meaning": "不"
+      },
+      {
+        "root": "patient",
+        "meaning": "耐心的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "despise"
+    ],
+    "english_synonyms": [
+      "scorn",
+      "loathe"
+    ],
+    "english_explanations": [
+      "to hate and look down on someone or something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "鄙视，看不起",
+        "english": "to hate and look down on someone or something",
+        "example": "No, those were days she would rather not recall: living under another's roof, despised and mocked."
+      }
+    ],
+    "phonetic": "/dɪˈspaɪz/",
+    "roots": [
+      {
+        "root": "de-",
+        "meaning": "向下"
+      },
+      {
+        "root": "spise",
+        "meaning": "看"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sniff"
+    ],
+    "english_synonyms": [
+      "smell",
+      "inhale"
+    ],
+    "english_explanations": [
+      "to breathe in through the nose to smell something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "嗅，闻",
+        "english": "to breathe in through the nose to smell something",
+        "example": "Anna sniffed, and nodded."
+      }
+    ],
+    "phonetic": "/snɪf/"
+  },
+  {
+    "word": [
+      "gloomy"
+    ],
+    "english_synonyms": [
+      "dreary",
+      "somber"
+    ],
+    "english_explanations": [
+      "dark, sad and without hope"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "阴郁的，令人沮丧的",
+        "english": "dark, sad and without hope",
+        "example": "She stepped out of the Mist, put the gloomy thoughts aside for now, and pulled herself together."
+      }
+    ],
+    "phonetic": "/ˈɡluːmi/",
+    "roots": [
+      {
+        "root": "gloom",
+        "meaning": "阴暗"
+      },
+      {
+        "root": "-y",
+        "meaning": "形容词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "torment"
+    ],
+    "english_synonyms": [
+      "torture",
+      "suffering"
+    ],
+    "english_explanations": [
+      "great physical or mental suffering"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "折磨，痛苦",
+        "english": "great physical or mental suffering",
+        "example": "She hardly dared imagine what torment awaited Anna when the Devour came upon her."
+      }
+    ],
+    "phonetic": "/ˈtɔːment/",
+    "roots": [
+      {
+        "root": "tor",
+        "meaning": "拧，扭"
+      },
+      {
+        "root": "-ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "fumble"
+    ],
+    "english_synonyms": [
+      "fiddle",
+      "grope about"
+    ],
+    "english_explanations": [
+      "to do something clumsily with the hands"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "笨手笨脚地做，胡乱摸索",
+        "english": "to do something clumsily with the hands",
+        "example": "At the start Anna still fumbled and set her own clothes alight — in the shed in the back garden, a full bucket of spare clothes sat ready for her."
+      }
+    ],
+    "phonetic": "/ˈfʌmbl/",
+    "roots": [
+      {
+        "root": "fumb",
+        "meaning": "笨拙摸索"
+      },
+      {
+        "root": "-le",
+        "meaning": "反复动作后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bedside"
+    ],
+    "english_synonyms": [
+      "spot by the bed"
+    ],
+    "english_explanations": [
+      "the area beside a bed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "床边，床畔",
+        "english": "the area beside a bed",
+        "example": "Nightingale rubbed her nose, walked to the girl's bedside, and sat down."
+      }
+    ],
+    "phonetic": "/ˈbedsaɪd/",
+    "roots": [
+      {
+        "root": "bed",
+        "meaning": "床"
+      },
+      {
+        "root": "side",
+        "meaning": "边"
+      }
+    ]
+  },
+  {
+    "word": [
+      "perish"
+    ],
+    "english_synonyms": [
+      "die",
+      "be destroyed"
+    ],
+    "english_explanations": [
+      "to die, especially in a violent or untimely way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "死亡，毁灭",
+        "english": "to die, especially in a violent or untimely way",
+        "example": "All that was left to her was to watch her perish."
+      }
+    ],
+    "phonetic": "/ˈperɪʃ/",
+    "roots": [
+      {
+        "root": "per-",
+        "meaning": "彻底"
+      },
+      {
+        "root": "ish",
+        "meaning": "走，去"
+      }
+    ]
+  },
+  {
+    "word": [
+      "seamless"
+    ],
+    "english_synonyms": [
+      "unbroken",
+      "smooth"
+    ],
+    "english_explanations": [
+      "without any joins, gaps or weak points"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无缝的，浑然一体的",
+        "english": "without any joins, gaps or weak points",
+        "example": "A wall that seemed one seamless piece would open, at the slightest shift of angle, into a passage that could never exist in the real world."
+      }
+    ],
+    "phonetic": "/ˈsiːmləs/",
+    "roots": [
+      {
+        "root": "seam",
+        "meaning": "接缝"
+      },
+      {
+        "root": "-less",
+        "meaning": "无…的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "instruct"
+    ],
+    "english_synonyms": [
+      "direct",
+      "order"
+    ],
+    "english_explanations": [
+      "to tell someone formally what to do or how to do it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "指示，吩咐",
+        "english": "to tell someone formally what to do or how to do it",
+        "example": "Even so, Anna still practiced, as the prince had first instructed, one or two two-hour watches every day — here in her own room."
+      }
+    ],
+    "phonetic": "/ɪnˈstrʌkt/",
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "在…上"
+      },
+      {
+        "root": "struct",
+        "meaning": "建立，安排"
+      }
+    ]
+  },
+  {
+    "word": [
+      "constraint"
+    ],
+    "english_synonyms": [
+      "restriction",
+      "limitation"
+    ],
+    "english_explanations": [
+      "a limit that restricts what can be done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "约束，限制",
+        "english": "a limit that restricts what can be done",
+        "example": "Used rightly, it freed her from the constraints of ordinary matter and let her move through the Mist at will."
+      }
+    ],
+    "phonetic": "/kənˈstreɪnt/"
+  },
+  {
+    "word": [
+      "devour"
+    ],
+    "english_synonyms": [
+      "consume",
+      "swallow up"
+    ],
+    "english_explanations": [
+      "to eat something completely and greedily; to consume destructively"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "吞噬，吞没",
+        "english": "to consume greedily or destructively",
+        "example": "She hardly dared imagine what torment awaited Anna when the Devour came upon her."
+      }
+    ],
+    "phonetic": "/dɪˈvaʊə/",
+    "roots": [
+      {
+        "root": "de-",
+        "meaning": "向下"
+      },
+      {
+        "root": "vour",
+        "meaning": "吞"
+      }
+    ]
+  },
+  {
+    "word": [
+      "oblige"
+    ],
+    "english_synonyms": [
+      "accommodate",
+      "indulge"
+    ],
+    "english_explanations": [
+      "to accommodate someone, as politeness requires"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "施惠于；迁就",
+        "english": "to accommodate someone, as politeness requires",
+        "example": "At first she had been thoroughly impatient, but the man was, after all, the master of this place, the Fourth Prince of Graycastle — eating his food and sleeping under his roof, she might as well oblige him and listen."
+      }
+    ],
+    "phonetic": "/əˈblaɪdʒ/",
+    "roots": [
+      {
+        "root": "ob-",
+        "meaning": "向"
+      },
+      {
+        "root": "lige",
+        "meaning": "捆绑，约束"
+      }
+    ]
+  },
+  {
+    "word": [
+      "stifling"
+    ],
+    "english_synonyms": [
+      "suffocating",
+      "stuffy"
+    ],
+    "english_explanations": [
+      "making you feel hot, trapped and unable to breathe freely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "令人窒息的，闷的",
+        "english": "making you feel hot, trapped and unable to breathe freely",
+        "example": "\"Here you can move only within the castle grounds. Doesn't it feel stifling?\""
+      }
+    ],
+    "phonetic": "/ˈstaɪflɪŋ/"
+  },
+  {
+    "word": [
+      "luster"
+    ],
+    "english_synonyms": [
+      "sheen",
+      "gloss"
+    ],
+    "english_explanations": [
+      "a soft shine on a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "光泽，光彩",
+        "english": "a soft shine on a surface",
+        "example": "An emerald luster welled over the girl, near white-hot at its center, almost too bright to look at."
+      }
+    ],
+    "phonetic": "/ˈlʌstə/"
+  },
+  {
+    "word": [
+      "uninvited"
+    ],
+    "english_synonyms": [
+      "unbidden",
+      "unwelcome"
+    ],
+    "english_explanations": [
+      "arriving without being asked or welcomed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不请自来的",
+        "english": "arriving without being asked or welcomed",
+        "example": "Anna was used to these uninvited, out-of-nowhere appearances by now."
+      }
+    ],
+    "phonetic": "/ˌʌnɪnˈvaɪtɪd/"
+  },
+  {
+    "word": [
+      "nibble"
+    ],
+    "english_synonyms": [
+      "gnaw",
+      "peck at"
+    ],
+    "english_explanations": [
+      "to take small bites of food"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "小口咬，一点一点地吃",
+        "english": "to take small bites of food",
+        "example": "Anna dipped her hands into the bucket of well water, scrubbed them, lit a small flame to dry them, picked up a fish cake, and settled back at the table, nibbling it in little bites."
+      }
+    ],
+    "phonetic": "/ˈnɪbl/",
+    "roots": [
+      {
+        "root": "nib",
+        "meaning": "轻咬，啄"
+      },
+      {
+        "root": "-ble",
+        "meaning": "反复动作后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "scribble"
+    ],
+    "english_synonyms": [
+      "doodle",
+      "scrawl"
+    ],
+    "english_explanations": [
+      "a rough hasty mark or drawing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "涂鸦，潦草的线条",
+        "english": "a rough hasty mark or drawing",
+        "example": "The lines that shaped things lost their definition; the borders between straight, bent, and curved blurred past telling, like a child's scribbles."
+      }
+    ],
+    "phonetic": "/ˈskrɪbl/",
+    "roots": [
+      {
+        "root": "scrib",
+        "meaning": "写"
+      },
+      {
+        "root": "-ble",
+        "meaning": "反复动作后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unconsciousness"
+    ],
+    "english_synonyms": [
+      "blankness",
+      "blackout"
+    ],
+    "english_explanations": [
+      "the state of not being awake or aware"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "无意识（状态），昏迷",
+        "english": "the state of not being awake or aware",
+        "example": "That tearing agony, from the inside out, never grants its victim unconsciousness; the girl would suffer it again and again, without pause, until the moment she gave up resisting and accepted death."
+      }
+    ],
+    "phonetic": "/ʌnˈkɒnʃəsnəs/",
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不"
+      },
+      {
+        "root": "con-",
+        "meaning": "共同"
+      },
+      {
+        "root": "sci",
+        "meaning": "知道"
+      },
+      {
+        "root": "-ous",
+        "meaning": "形容词后缀"
+      },
+      {
+        "root": "-ness",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grope"
+    ],
+    "english_synonyms": [
+      "fumble",
+      "fish for"
+    ],
+    "english_explanations": [
+      "to search uncertainly for something to say or do"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摸索；搜寻（话题、办法）",
+        "english": "to search uncertainly for something to say or do",
+        "example": "Nightingale said, groping for talk."
+      }
+    ],
+    "phonetic": "/ɡrəʊp/"
+  },
+  {
+    "word": [
+      "fingertip"
+    ],
+    "english_synonyms": [
+      "finger end"
+    ],
+    "english_explanations": [
+      "the very end of a finger"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "指尖",
+        "english": "the very end of a finger",
+        "example": "Later she could make flame dance on her fingertips with ease; even Roland stopped urging her to practice, and the shed in the garden was torn down and turned into a place for taking afternoon tea and sun."
+      }
+    ],
+    "phonetic": "/ˈfɪŋɡətɪp/",
+    "roots": [
+      {
+        "root": "finger",
+        "meaning": "手指"
+      },
+      {
+        "root": "tip",
+        "meaning": "尖端"
+      }
+    ]
+  },
+  {
+    "word": [
+      "footstep"
+    ],
+    "english_synonyms": [
+      "step sound"
+    ],
+    "english_explanations": [
+      "the sound of a person stepping"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "脚步（声）",
+        "english": "the sound of a person stepping",
+        "example": "Nightingale listened carefully: it was Nana's footsteps, of all people."
+      }
+    ],
+    "phonetic": "/ˈfʊtstep/",
+    "roots": [
+      {
+        "root": "foot",
+        "meaning": "脚"
+      },
+      {
+        "root": "step",
+        "meaning": "步"
+      }
+    ]
+  },
+  {
+    "word": [
+      "washbasin"
+    ],
+    "english_synonyms": [
+      "sink",
+      "basin"
+    ],
+    "english_explanations": [
+      "a basin for washing the hands and face"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "洗脸盆；盥洗处",
+        "english": "a basin for washing the hands and face",
+        "example": "Somehow, jockeying with Anna, Nana, Roland, Carter, and the rest over the order at the washbasin, she had come to feel a trace of delight in it."
+      }
+    ],
+    "phonetic": "/ˈwɒʃbeɪsn/",
+    "roots": [
+      {
+        "root": "wash",
+        "meaning": "洗"
+      },
+      {
+        "root": "basin",
+        "meaning": "盆"
+      }
+    ]
+  },
+  {
+    "word": [
+      "evildoer"
+    ],
+    "english_synonyms": [
+      "wrongdoer",
+      "villain"
+    ],
+    "english_explanations": [
+      "a person who does evil things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "作恶者，坏人",
+        "english": "a person who does evil things",
+        "example": "\"That is very hard. While the church stands, witches will always be evildoers.\""
+      }
+    ],
+    "phonetic": "/ˈiːvlduːə/",
+    "roots": [
+      {
+        "root": "evil",
+        "meaning": "恶"
+      },
+      {
+        "root": "doer",
+        "meaning": "做…的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bidding"
+    ],
+    "english_synonyms": [
+      "command",
+      "orders"
+    ],
+    "english_explanations": [
+      "a command; what someone orders done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "吩咐，命令",
+        "english": "a command; what someone orders done",
+        "example": "And once they discovered she had become a witch, she was penned like a cat or dog, a chain locked around her neck, forced to do their bidding."
+      }
+    ],
+    "phonetic": "/ˈbɪdɪŋ/",
+    "roots": [
+      {
+        "root": "bidd",
+        "meaning": "bid（吩咐）的变体"
+      },
+      {
+        "root": "-ing",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grant"
+    ],
+    "english_synonyms": [
+      "award",
+      "confer"
+    ],
+    "english_explanations": [
+      "to give someone something they have asked for or deserve"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "授予，给予",
+        "english": "to give someone something they have asked for or deserve",
+        "example": "That tearing agony, from the inside out, never grants its victim unconsciousness; the girl would suffer it again and again, without pause, until the moment she gave up resisting and accepted death."
+      }
+    ],
+    "phonetic": "/ɡrɑːnt/"
+  },
+  {
+    "word": [
+      "watch"
+    ],
+    "english_synonyms": [
+      "shift",
+      "period of duty"
+    ],
+    "english_explanations": [
+      "a fixed period of duty or of time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "值更时段；更次",
+        "english": "a fixed period of duty or of time",
+        "example": "Even so, Anna still practiced, as the prince had first instructed, one or two two-hour watches every day — here in her own room."
+      }
+    ],
+    "phonetic": "/wɒtʃ/"
+  },
+  {
+    "word": [
+      "alight"
+    ],
+    "english_synonyms": [
+      "burning",
+      "aflame"
+    ],
+    "english_explanations": [
+      "burning; lit"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "燃着的，着火的",
+        "english": "burning; lit",
+        "example": "At the start Anna still fumbled and set her own clothes alight — in the shed in the back garden, a full bucket of spare clothes sat ready for her."
+      }
+    ],
+    "phonetic": "/əˈlaɪt/"
+  },
+  {
+    "word": [
+      "at ease"
+    ],
+    "english_synonyms": [
+      "relaxed",
+      "comfortable"
+    ],
+    "english_explanations": [
+      "relaxed and not worried"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "自在，安心",
+        "english": "relaxed and not worried",
+        "example": "Nightingale had rarely seen her smile; those eyes were like a lake holding the light of dawn, and for no reason she could name, they put a person at ease — even outside the Mist."
+      }
+    ]
+  },
+  {
+    "word": [
+      "with ease"
+    ],
+    "english_synonyms": [
+      "effortlessly",
+      "easily"
+    ],
+    "english_explanations": [
+      "without difficulty"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "轻而易举地，毫不费力地",
+        "english": "without difficulty",
+        "example": "Later she could make flame dance on her fingertips with ease; even Roland stopped urging her to practice, and the shed in the garden was torn down and turned into a place for taking afternoon tea and sun."
+      }
+    ]
+  },
+  {
+    "word": [
+      "thank goodness"
+    ],
+    "english_synonyms": [
+      "fortunately",
+      "luckily"
+    ],
+    "english_explanations": [
+      "used to show relief that something bad did not happen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "谢天谢地",
+        "english": "used to show relief that something bad did not happen",
+        "example": "Thank goodness, the girl did not dislike her; she simply was not one for talk."
+      }
+    ]
+  },
+  {
+    "word": [
+      "without pause"
+    ],
+    "english_synonyms": [
+      "nonstop",
+      "unceasingly"
+    ],
+    "english_explanations": [
+      "going on with no break"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不停地，无休止地",
+        "english": "continuing with no break",
+        "example": "That tearing agony, from the inside out, never grants its victim unconsciousness; the girl would suffer it again and again, without pause, until the moment she gave up resisting and accepted death."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beyond belief"
+    ],
+    "english_synonyms": [
+      "incredible",
+      "unthinkable"
+    ],
+    "english_explanations": [
+      "too extreme to be accepted as true"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "难以置信",
+        "english": "too extreme to be accepted as true",
+        "example": "If that much was merely hard to understand, the next part was beyond belief."
+      }
+    ]
+  },
+  {
+    "word": [
+      "at will"
+    ],
+    "english_synonyms": [
+      "freely",
+      "as one pleases"
+    ],
+    "english_explanations": [
+      "whenever and however you want"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "随意，任意",
+        "english": "whenever and however you want",
+        "example": "Used rightly, it freed her from the constraints of ordinary matter and let her move through the Mist at will."
+      }
+    ]
+  },
+  {
+    "word": [
+      "now and then"
+    ],
+    "english_synonyms": [
+      "occasionally",
+      "sometimes"
+    ],
+    "english_explanations": [
+      "occasionally, from time to time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "时而，偶尔",
+        "english": "occasionally, from time to time",
+        "example": "Most of the time the Mist was black and white, but now and then she glimpsed other colors."
+      }
+    ]
+  },
+  {
+    "word": [
+      "out of thin air"
+    ],
+    "english_synonyms": [
+      "from nowhere",
+      "unexpectedly"
+    ],
+    "english_explanations": [
+      "appearing from empty space, with no visible source"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "凭空，无中生有",
+        "english": "appearing from empty space, with no visible source",
+        "example": "What she was doing now was just that: stepping into the castle under the guards' noses, following those ever-shifting lines, climbing step by step out of thin air, through the ceiling, into Anna's room."
+      }
+    ]
+  },
+  {
+    "word": [
+      "off guard"
+    ],
+    "english_synonyms": [
+      "unprepared",
+      "off balance"
+    ],
+    "english_explanations": [
+      "unprepared and surprised by something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "措手不及，猝不及防",
+        "english": "unprepared and surprised by something",
+        "example": "The question caught Nightingale off guard."
+      }
+    ]
+  },
+  {
+    "word": [
+      "coming of age"
+    ],
+    "english_synonyms": [
+      "growing up",
+      "maturation"
+    ],
+    "english_explanations": [
+      "the time when a child becomes an adult"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "成年，成人之时",
+        "english": "the time when a child becomes an adult",
+        "example": "Even if the girl returned to the camp, with magic so vast there was almost no chance of surviving her coming of age."
+      }
+    ]
+  },
+  {
+    "word": [
+      "from the inside out"
+    ],
+    "english_synonyms": [
+      "through every layer"
+    ],
+    "english_explanations": [
+      "beginning at the center and spreading outward"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "由内而外",
+        "english": "beginning at the center and spreading outward",
+        "example": "That tearing agony, from the inside out, never grants its victim unconsciousness; the girl would suffer it again and again, without pause, until the moment she gave up resisting and accepted death."
+      }
+    ]
+  },
+  {
+    "word": [
+      "by contrast"
+    ],
+    "english_synonyms": [
+      "in comparison",
+      "conversely"
+    ],
+    "english_explanations": [
+      "used to show a difference between two things"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "相比之下",
+        "english": "used to show a difference between two things",
+        "example": "Roland, by contrast, talked far too much."
+      }
+    ]
+  },
+  {
+    "word": [
+      "might as well"
+    ],
+    "english_synonyms": [
+      "would be just as sensible",
+      "have no reason not to"
+    ],
+    "english_explanations": [
+      "used to suggest something is sensible because there is no reason not to"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不妨，倒不如",
+        "english": "used to suggest something is sensible because there is no reason not to",
+        "example": "At first she had been thoroughly impatient, but the man was, after all, the master of this place, the Fourth Prince of Graycastle — eating his food and sleeping under his roof, she might as well oblige him and listen."
+      }
+    ]
+  },
+  {
+    "word": [
+      "come to think of it"
+    ],
+    "english_synonyms": [
+      "on second thought",
+      "now that you mention it"
+    ],
+    "english_explanations": [
+      "used when something new occurs to you as you speak"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "想想倒也是；说来",
+        "english": "used when something new occurs to you as you speak",
+        "example": "Come to think of it, she clearly cared for Nana too, and spoke just as little there."
+      }
+    ]
+  },
+  {
+    "word": [
+      "let go of"
+    ],
+    "english_synonyms": [
+      "release",
+      "give up"
+    ],
+    "english_explanations": [
+      "to stop holding or caring about someone or something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "放手，舍弃",
+        "english": "to stop holding or caring about someone or something",
+        "example": "Truthfully she had little interest in the search for the Holy Mountain, but there were friends there she could not let go of."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in the way of"
+    ],
+    "english_synonyms": [
+      "in terms of"
+    ],
+    "english_explanations": [
+      "in terms of; of the type or quantity of"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "在…方面；…之类的东西",
+        "english": "in terms of; of the type or quantity of",
+        "example": "\"The Impassable Mountain Range has little in the way of supplies, but everyone there is family, gathered for the same purpose.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "of all people"
+    ],
+    "english_synonyms": [
+      "surprisingly among everyone"
+    ],
+    "english_explanations": [
+      "used to show surprise that this person especially was involved"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "偏偏是…（表示意外）",
+        "english": "used to show surprise that this person especially was involved",
+        "example": "Nightingale listened carefully: it was Nana's footsteps, of all people."
+      }
+    ]
+  },
+  {
+    "word": [
+      "after all"
+    ],
+    "english_synonyms": [
+      "in the end",
+      "nevertheless"
+    ],
+    "english_explanations": [
+      "despite what was expected; when everything is considered"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "毕竟；归根结底",
+        "english": "despite what was expected; when everything is considered",
+        "example": "At first she had been thoroughly impatient, but the man was, after all, the master of this place, the Fourth Prince of Graycastle — eating his food and sleeping under his roof, she might as well oblige him and listen."
+      }
+    ]
+  },
+  {
+    "word": [
+      "His Highness"
+    ],
+    "english_synonyms": [
+      "respectful reference to royalty"
+    ],
+    "english_explanations": [
+      "a respectful way to refer to a prince or king"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（第三人称尊称王室成员）",
+        "english": "a respectful way to refer to a prince or king",
+        "example": "It was His Highness who brought me out of the cage."
+      }
+    ]
+  },
+  {
+    "word": [
+      "out-of-nowhere"
+    ],
+    "english_synonyms": [
+      "sudden",
+      "unexpected"
+    ],
+    "english_explanations": [
+      "happening without any warning"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "突如其来的",
+        "english": "happening without any warning",
+        "example": "Anna was used to these uninvited, out-of-nowhere appearances by now."
+      }
+    ],
+    "phonetic": "/ˌaʊtəvˈnəʊweə/"
+  }
+]

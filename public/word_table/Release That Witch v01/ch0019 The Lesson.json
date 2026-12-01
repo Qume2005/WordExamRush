@@ -1,0 +1,2867 @@
+[
+  {
+    "word": [
+      "whip"
+    ],
+    "phonetic": "/wɪp/",
+    "english_synonyms": [
+      "lash",
+      "flail"
+    ],
+    "english_explanations": [
+      "to strike or move with fast, snapping sweeps"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抽打；猛烈抽动",
+        "english": "to strike or move with fast, snapping sweeps",
+        "example": "Wind whipped the rain up in gusts and slapped it against the glass, wave after wave, and through the rippling panes the town's outline warped."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gust"
+    ],
+    "phonetic": "/ɡʌst/",
+    "english_synonyms": [
+      "blast",
+      "squall"
+    ],
+    "english_explanations": [
+      "a sudden strong rush of wind"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一阵狂风；阵风",
+        "english": "a sudden strong rush of wind",
+        "example": "Wind whipped the rain up in gusts and slapped it against the glass, wave after wave, and through the rippling panes the town's outline warped."
+      }
+    ]
+  },
+  {
+    "word": [
+      "slap"
+    ],
+    "phonetic": "/slæp/",
+    "english_synonyms": [
+      "smack"
+    ],
+    "english_explanations": [
+      "to hit quickly with the flat part of the hand"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拍打；猛地拍在……上",
+        "english": "to hit quickly with the flat part of the hand",
+        "example": "Wind whipped the rain up in gusts and slapped it against the glass, wave after wave, and through the rippling panes the town's outline warped."
+      }
+    ]
+  },
+  {
+    "word": [
+      "ripple"
+    ],
+    "phonetic": "/ˈrɪpl/",
+    "english_synonyms": [
+      "undulate",
+      "wave"
+    ],
+    "english_explanations": [
+      "to form small waves on a surface"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "起涟漪；起伏波动",
+        "english": "to form small waves on a surface",
+        "example": "Wind whipped the rain up in gusts and slapped it against the glass, wave after wave, and through the rippling panes the town's outline warped."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pane"
+    ],
+    "phonetic": "/peɪn/",
+    "english_synonyms": [
+      "sheet of glass"
+    ],
+    "english_explanations": [
+      "a single sheet of glass fixed in a window"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "窗玻璃（一块）",
+        "english": "a single sheet of glass fixed in a window",
+        "example": "Wind whipped the rain up in gusts and slapped it against the glass, wave after wave, and through the rippling panes the town's outline warped."
+      }
+    ]
+  },
+  {
+    "word": [
+      "warp"
+    ],
+    "phonetic": "/wɔːp/",
+    "english_synonyms": [
+      "distort",
+      "buckle"
+    ],
+    "english_explanations": [
+      "to bend or twist out of shape"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "变形；扭曲",
+        "english": "to bend or twist out of shape",
+        "example": "Wind whipped the rain up in gusts and slapped it against the glass, wave after wave, and through the rippling panes the town's outline warped."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drainage"
+    ],
+    "phonetic": "/ˈdreɪnɪdʒ/",
+    "english_synonyms": [
+      "sewerage"
+    ],
+    "english_explanations": [
+      "the systems that carry waste water away"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "排水；排水系统",
+        "english": "the systems that carry waste water away",
+        "example": "With no proper drainage anywhere, rainwater ran every which way down the jagged flagstones, so that from afar the streets looked like a web of small rippling streams."
+      }
+    ],
+    "roots": [
+      {
+        "root": "drain",
+        "meaning": "排水"
+      },
+      {
+        "root": "-age",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "jagged"
+    ],
+    "phonetic": "/ˈdʒæɡɪd/",
+    "english_synonyms": [
+      "saw-toothed",
+      "ragged"
+    ],
+    "english_explanations": [
+      "having rough, sharp points along an edge"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "锯齿状的；凹凸不平的",
+        "english": "having rough, sharp points along an edge",
+        "example": "With no proper drainage anywhere, rainwater ran every which way down the jagged flagstones, so that from afar the streets looked like a web of small rippling streams."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flagstone"
+    ],
+    "phonetic": "/ˈflæɡstəʊn/",
+    "english_synonyms": [
+      "paving stone"
+    ],
+    "english_explanations": [
+      "a flat square stone used to make paths and floors"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "石板；铺路石",
+        "english": "a flat square stone used to make paths and floors",
+        "example": "With no proper drainage anywhere, rainwater ran every which way down the jagged flagstones, so that from afar the streets looked like a web of small rippling streams."
+      }
+    ],
+    "roots": [
+      {
+        "root": "flag",
+        "meaning": "石板"
+      },
+      {
+        "root": "stone",
+        "meaning": "石头"
+      }
+    ]
+  },
+  {
+    "word": [
+      "afar"
+    ],
+    "phonetic": "/əˈfɑː/",
+    "english_synonyms": [
+      "from a distance",
+      "far off"
+    ],
+    "english_explanations": [
+      "at a great distance"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "从远处；遥远地",
+        "english": "at a great distance",
+        "example": "With no proper drainage anywhere, rainwater ran every which way down the jagged flagstones, so that from afar the streets looked like a web of small rippling streams."
+      }
+    ],
+    "roots": [
+      {
+        "root": "a-",
+        "meaning": "到；向"
+      },
+      {
+        "root": "far",
+        "meaning": "远"
+      }
+    ]
+  },
+  {
+    "word": [
+      "every which way"
+    ],
+    "english_synonyms": [
+      "in all directions",
+      "helter-skelter"
+    ],
+    "english_explanations": [
+      "in all directions, in a disorderly manner"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "四处乱窜；乱七八糟地",
+        "english": "in all directions, in a disorderly manner",
+        "example": "With no proper drainage anywhere, rainwater ran every which way down the jagged flagstones, so that from afar the streets looked like a web of small rippling streams."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mist"
+    ],
+    "phonetic": "/mɪst/",
+    "english_synonyms": [
+      "haze",
+      "fog"
+    ],
+    "english_explanations": [
+      "a thin fog of tiny water drops in the air"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "薄雾；水汽",
+        "english": "a thin fog of tiny water drops in the air",
+        "example": "Far away, the mountains and forests were veiled in water mist, shimmering in and out of sight like an enchanted maze."
+      }
+    ]
+  },
+  {
+    "word": [
+      "veil"
+    ],
+    "phonetic": "/veɪl/",
+    "english_synonyms": [
+      "shroud",
+      "cloak"
+    ],
+    "english_explanations": [
+      "to cover or hide something as if behind thin cloth"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "如面纱般遮盖；笼罩",
+        "english": "to cover or hide something as if behind thin cloth",
+        "example": "Far away, the mountains and forests were veiled in water mist, shimmering in and out of sight like an enchanted maze."
+      }
+    ]
+  },
+  {
+    "word": [
+      "shimmer"
+    ],
+    "phonetic": "/ˈʃɪmə/",
+    "english_synonyms": [
+      "gleam",
+      "flicker"
+    ],
+    "english_explanations": [
+      "to shine with a soft, wavering light"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "闪烁；隐约发微光",
+        "english": "to shine with a soft, wavering light",
+        "example": "Far away, the mountains and forests were veiled in water mist, shimmering in and out of sight like an enchanted maze."
+      }
+    ]
+  },
+  {
+    "word": [
+      "enchanted"
+    ],
+    "phonetic": "/ɪnˈtʃɑːntɪd/",
+    "english_synonyms": [
+      "magical",
+      "spellbound"
+    ],
+    "english_explanations": [
+      "placed under a magic spell"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "被施魔咒的；魔力萦绕的",
+        "english": "placed under a magic spell",
+        "example": "Far away, the mountains and forests were veiled in water mist, shimmering in and out of sight like an enchanted maze."
+      }
+    ],
+    "roots": [
+      {
+        "root": "en-",
+        "meaning": "使进入"
+      },
+      {
+        "root": "chant",
+        "meaning": "唱（咒语）"
+      },
+      {
+        "root": "-ed",
+        "meaning": "已……的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "halt"
+    ],
+    "phonetic": "/hɔːlt/",
+    "english_synonyms": [
+      "stop",
+      "bring to a standstill"
+    ],
+    "english_explanations": [
+      "to bring to a stop; to stop"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使停止；中止",
+        "english": "to bring to a stop; to stop",
+        "example": "Rain had halted the wall's construction, and that dulled even his delight at having \"talked the fortress envoy around\" two days ago."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dull"
+    ],
+    "phonetic": "/dʌl/",
+    "english_synonyms": [
+      "dim",
+      "deaden"
+    ],
+    "english_explanations": [
+      "to make something weaker or less bright"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使减弱；使黯淡",
+        "english": "to make something weaker or less bright",
+        "example": "Rain had halted the wall's construction, and that dulled even his delight at having \"talked the fortress envoy around\" two days ago."
+      }
+    ]
+  },
+  {
+    "word": [
+      "delight"
+    ],
+    "phonetic": "/dɪˈlaɪt/",
+    "english_synonyms": [
+      "joy",
+      "pleasure"
+    ],
+    "english_explanations": [
+      "great pleasure and joy"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "高兴；乐趣",
+        "english": "great pleasure and joy",
+        "example": "Rain had halted the wall's construction, and that dulled even his delight at having \"talked the fortress envoy around\" two days ago."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fortress"
+    ],
+    "phonetic": "/ˈfɔːtrəs/",
+    "english_synonyms": [
+      "stronghold",
+      "citadel"
+    ],
+    "english_explanations": [
+      "a large fortified place protecting a town or border"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "堡垒；要塞",
+        "english": "a large fortified place protecting a town or border",
+        "example": "Rain had halted the wall's construction, and that dulled even his delight at having \"talked the fortress envoy around\" two days ago."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fort",
+        "meaning": "强壮；堡垒"
+      },
+      {
+        "root": "-ress",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "envoy"
+    ],
+    "phonetic": "/ˈenvɔɪ/",
+    "english_synonyms": [
+      "emissary",
+      "delegate"
+    ],
+    "english_explanations": [
+      "a representative sent on a special mission"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "使者；使节",
+        "english": "a representative sent on a special mission",
+        "example": "Rain had halted the wall's construction, and that dulled even his delight at having \"talked the fortress envoy around\" two days ago."
+      }
+    ],
+    "roots": [
+      {
+        "root": "en-",
+        "meaning": "使进入"
+      },
+      {
+        "root": "voy",
+        "meaning": "道路"
+      }
+    ]
+  },
+  {
+    "word": [
+      "idle"
+    ],
+    "phonetic": "/ˈaɪdl/",
+    "english_synonyms": [
+      "leave aimless"
+    ],
+    "english_explanations": [
+      "to leave someone with nothing to do"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使闲着；使无所事事",
+        "english": "to leave someone with nothing to do",
+        "example": "With rain idling everyone, he had called the two witches and Carter in to hear him lecture."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress",
+      "enchantress"
+    ],
+    "english_explanations": [
+      "a woman thought to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫",
+        "english": "a woman thought to have magic powers",
+        "example": "With rain idling everyone, he had called the two witches and Carter in to hear him lecture."
+      }
+    ]
+  },
+  {
+    "word": [
+      "stonemason"
+    ],
+    "phonetic": "/ˈstəʊnmeɪsn/",
+    "english_synonyms": [
+      "stone cutter"
+    ],
+    "english_explanations": [
+      "a worker who cuts and shapes stone for buildings"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "石匠",
+        "english": "a worker who cuts and shapes stone for buildings",
+        "example": "The stonemason Karl and his school had given him the idea."
+      }
+    ],
+    "roots": [
+      {
+        "root": "stone",
+        "meaning": "石头"
+      },
+      {
+        "root": "mason",
+        "meaning": "石匠；泥瓦匠"
+      }
+    ]
+  },
+  {
+    "word": [
+      "found"
+    ],
+    "phonetic": "/faʊnd/",
+    "english_synonyms": [
+      "establish",
+      "set up"
+    ],
+    "english_explanations": [
+      "to start or establish an institution, town, or school"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "创建；创办（不是“找到”的过去式）",
+        "english": "to start or establish an institution, town, or school",
+        "example": "If a stonemason could found a school, why not a full-fledged engineering gearhead like himself?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "gearhead"
+    ],
+    "phonetic": "/ˈɡɪəhed/",
+    "english_synonyms": [
+      "machine enthusiast"
+    ],
+    "english_explanations": [
+      "a person obsessed with machines and engines"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "机械迷；工程技术迷",
+        "english": "a person obsessed with machines and engines",
+        "example": "If a stonemason could found a school, why not a full-fledged engineering gearhead like himself?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "gear",
+        "meaning": "齿轮；机械"
+      },
+      {
+        "root": "head",
+        "meaning": "脑袋；……迷"
+      }
+    ]
+  },
+  {
+    "word": [
+      "full-fledged"
+    ],
+    "phonetic": "/ˌfʊlˈfledʒd/",
+    "english_synonyms": [
+      "out-and-out",
+      "certified"
+    ],
+    "english_explanations": [
+      "complete and fully developed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "纯正的；不折不扣的",
+        "english": "complete and fully developed",
+        "example": "If a stonemason could found a school, why not a full-fledged engineering gearhead like himself?"
+      }
+    ]
+  },
+  {
+    "word": [
+      "discrimination"
+    ],
+    "phonetic": "/dɪˌskrɪmɪˈneɪʃn/",
+    "english_synonyms": [
+      "bias",
+      "prejudice"
+    ],
+    "english_explanations": [
+      "unfair treatment of people because of who they are"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "歧视；差别对待",
+        "english": "unfair treatment of people because of who they are",
+        "example": "Where did discrimination come from, if not ignorance?"
+      }
+    ],
+    "roots": [
+      {
+        "root": "dis-",
+        "meaning": "分开；不"
+      },
+      {
+        "root": "crimin",
+        "meaning": "判定；罪行"
+      },
+      {
+        "root": "-ation",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "lever"
+    ],
+    "phonetic": "/ˈliːvə/",
+    "english_synonyms": [
+      "pry bar"
+    ],
+    "english_explanations": [
+      "a rigid bar used to lift or move something with less effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "杠杆；手段",
+        "english": "a rigid bar used to lift or move something with less effort",
+        "example": "In any age, spreading education was the most effective lever there was for advancing civilization."
+      }
+    ]
+  },
+  {
+    "word": [
+      "civilization"
+    ],
+    "phonetic": "/ˌsɪvəlaɪˈzeɪʃn/",
+    "english_synonyms": [
+      "culture",
+      "society"
+    ],
+    "english_explanations": [
+      "human society with its culture, science, and organized life"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "文明",
+        "english": "human society with its culture, science, and organized life",
+        "example": "To use it to create, to replace the critical crafts that chained civilization's advance, that was the correct way to use it."
+      }
+    ],
+    "roots": [
+      {
+        "root": "civil",
+        "meaning": "文明的；公民的"
+      },
+      {
+        "root": "ization",
+        "meaning": "……化"
+      }
+    ]
+  },
+  {
+    "word": [
+      "of late"
+    ],
+    "english_synonyms": [
+      "recently",
+      "in recent days"
+    ],
+    "english_explanations": [
+      "in the recent period"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "近来；最近",
+        "english": "in the recent period",
+        "example": "He would have invited the assistant minister too, but the man was buried in town business of late and had politely declined."
+      }
+    ]
+  },
+  {
+    "word": [
+      "set in"
+    ],
+    "english_synonyms": [
+      "taken hold",
+      "begun"
+    ],
+    "english_explanations": [
+      "(of weather or a season) to begin and likely continue"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "（季节、天气）来临；开始并持续",
+        "english": "(of weather or a season) to begin and likely continue",
+        "example": "Somehow Barov seemed extraordinarily driven since winter set in, carrying nearly the whole of Border Town's daily administration on his own back."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spare"
+    ],
+    "phonetic": "/speə/",
+    "english_synonyms": [
+      "excuse",
+      "relieve"
+    ],
+    "english_explanations": [
+      "to save someone from having to experience something unpleasant"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使免受；饶过",
+        "english": "to save someone from having to experience something unpleasant",
+        "example": "Nanawa was happy enough to be spared another round of nursing the experimental animals, and Carter ambled in to sit in with the look of a man with time to kill, content to humor this foolishness."
+      }
+    ]
+  },
+  {
+    "word": [
+      "experimental"
+    ],
+    "phonetic": "/ɪkˌsperɪˈmentl/",
+    "english_synonyms": [
+      "test",
+      "trial"
+    ],
+    "english_explanations": [
+      "used for or connected with scientific tests"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "实验用的；试验性的",
+        "english": "used for or connected with scientific tests",
+        "example": "Nanawa was happy enough to be spared another round of nursing the experimental animals, and Carter ambled in to sit in with the look of a man with time to kill, content to humor this foolishness."
+      }
+    ],
+    "roots": [
+      {
+        "root": "experiment",
+        "meaning": "实验"
+      },
+      {
+        "root": "-al",
+        "meaning": "……的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "humor"
+    ],
+    "phonetic": "/ˈhjuːmə/",
+    "english_synonyms": [
+      "indulge",
+      "placate"
+    ],
+    "english_explanations": [
+      "to give in to someone's wishes to keep them happy"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "迁就；迎合",
+        "english": "to give in to someone's wishes to keep them happy",
+        "example": "Nanawa was happy enough to be spared another round of nursing the experimental animals, and Carter ambled in to sit in with the look of a man with time to kill, content to humor this foolishness."
+      }
+    ]
+  },
+  {
+    "word": [
+      "amble"
+    ],
+    "phonetic": "/ˈæmbl/",
+    "english_synonyms": [
+      "stroll",
+      "saunter"
+    ],
+    "english_explanations": [
+      "to walk in a slow, relaxed way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "从容漫步；缓行",
+        "english": "to walk in a slow, relaxed way",
+        "example": "Nanawa was happy enough to be spared another round of nursing the experimental animals, and Carter ambled in to sit in with the look of a man with time to kill, content to humor this foolishness."
+      }
+    ]
+  },
+  {
+    "word": [
+      "time to kill"
+    ],
+    "english_synonyms": [
+      "idle hours",
+      "free moments"
+    ],
+    "english_explanations": [
+      "a stretch of empty hours with nothing that must be done"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "闲暇无事；闲得发慌的时间",
+        "english": "a stretch of empty hours with nothing that must be done",
+        "example": "Nanawa was happy enough to be spared another round of nursing the experimental animals, and Carter ambled in to sit in with the look of a man with time to kill, content to humor this foolishness."
+      }
+    ]
+  },
+  {
+    "word": [
+      "content"
+    ],
+    "phonetic": "/kənˈtent/",
+    "english_synonyms": [
+      "satisfied",
+      "gratified"
+    ],
+    "english_explanations": [
+      "satisfied and willing to accept things as they are"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "满足的；甘愿的（形容词，重音在后）",
+        "english": "satisfied and willing to accept things as they are",
+        "example": "Nanawa was happy enough to be spared another round of nursing the experimental animals, and Carter ambled in to sit in with the look of a man with time to kill, content to humor this foolishness."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con-",
+        "meaning": "共同"
+      },
+      {
+        "root": "tent",
+        "meaning": "保持；容纳"
+      }
+    ]
+  },
+  {
+    "word": [
+      "glaze"
+    ],
+    "phonetic": "/ɡleɪz/",
+    "english_synonyms": [
+      "become glassy"
+    ],
+    "english_explanations": [
+      "(of the eyes) to become dull and unfocused"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "（目光）变得呆滞",
+        "english": "(of the eyes) to become dull and unfocused",
+        "example": "But the lesson had barely begun when the knight's eyes glazed over."
+      }
+    ]
+  },
+  {
+    "word": [
+      "strive"
+    ],
+    "phonetic": "/straɪv/",
+    "english_synonyms": [
+      "endeavor",
+      "strain"
+    ],
+    "english_explanations": [
+      "to try very hard to achieve something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "努力；力求",
+        "english": "to try very hard to achieve something",
+        "example": "Anna, though she seemed to catch barely half, strove to commit everything she heard to memory."
+      }
+    ]
+  },
+  {
+    "word": [
+      "commit"
+    ],
+    "phonetic": "/kəˈmɪt/",
+    "english_synonyms": [
+      "memorize",
+      "learn by heart"
+    ],
+    "english_explanations": [
+      "to fix something firmly in the memory"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "把……记牢；使铭记",
+        "english": "to fix something firmly in the memory",
+        "example": "Anna, though she seemed to catch barely half, strove to commit everything she heard to memory."
+      }
+    ]
+  },
+  {
+    "word": [
+      "digest"
+    ],
+    "phonetic": "/daɪˈdʒest/",
+    "english_synonyms": [
+      "absorb",
+      "take in"
+    ],
+    "english_explanations": [
+      "to think over and absorb what one has heard or read"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "消化；领会",
+        "english": "to think over and absorb what one has heard or read",
+        "example": "Roland had to stop and give the three of them time to digest."
+      }
+    ],
+    "roots": [
+      {
+        "root": "di-",
+        "meaning": "分开"
+      },
+      {
+        "root": "gest",
+        "meaning": "运送"
+      }
+    ]
+  },
+  {
+    "word": [
+      "beforehand"
+    ],
+    "phonetic": "/bɪˈfɔːhænd/",
+    "english_synonyms": [
+      "in advance"
+    ],
+    "english_explanations": [
+      "earlier, before something else happens"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "事先；预先",
+        "english": "earlier, before something else happens",
+        "example": "Roland had already run it once beforehand."
+      }
+    ],
+    "roots": [
+      {
+        "root": "before",
+        "meaning": "在前面"
+      },
+      {
+        "root": "hand",
+        "meaning": "手；方面"
+      }
+    ]
+  },
+  {
+    "word": [
+      "limewater"
+    ],
+    "phonetic": "/ˈlaɪmwɔːtə/",
+    "english_synonyms": [
+      "calcium hydroxide solution"
+    ],
+    "english_explanations": [
+      "a clear liquid of lime dissolved in water, used in chemistry tests"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "石灰水",
+        "english": "a clear liquid of lime dissolved in water, used in chemistry tests",
+        "example": "A candle, a glass, a wooden basin, and a bowl of clear limewater: he had prepared all of it in advance."
+      }
+    ],
+    "roots": [
+      {
+        "root": "lime",
+        "meaning": "石灰"
+      },
+      {
+        "root": "water",
+        "meaning": "水"
+      }
+    ]
+  },
+  {
+    "word": [
+      "beaker"
+    ],
+    "phonetic": "/ˈbiːkə/",
+    "english_synonyms": [
+      "lab cup"
+    ],
+    "english_explanations": [
+      "a deep wide cup with a lip, used in chemistry"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "烧杯",
+        "english": "a deep wide cup with a lip, used in chemistry",
+        "example": "The glass of this age was a pale brown, far short of the beakers of later centuries, but it would serve."
+      }
+    ]
+  },
+  {
+    "word": [
+      "far short of"
+    ],
+    "english_synonyms": [
+      "well below",
+      "far inferior to"
+    ],
+    "english_explanations": [
+      "much less good or advanced compared with something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "远逊于；远远达不到",
+        "english": "much less good or advanced compared with something",
+        "example": "The glass of this age was a pale brown, far short of the beakers of later centuries, but it would serve."
+      }
+    ]
+  },
+  {
+    "word": [
+      "invert"
+    ],
+    "phonetic": "/ɪnˈvɜːt/",
+    "english_synonyms": [
+      "upend",
+      "flip over"
+    ],
+    "english_explanations": [
+      "to turn upside down"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "倒置；使颠倒",
+        "english": "to turn upside down",
+        "example": "Roland inverted the glass over the candle."
+      }
+    ],
+    "roots": [
+      {
+        "root": "in-",
+        "meaning": "向内"
+      },
+      {
+        "root": "vert",
+        "meaning": "转"
+      }
+    ]
+  },
+  {
+    "word": [
+      "flame"
+    ],
+    "phonetic": "/fleɪm/",
+    "english_synonyms": [
+      "fire",
+      "blaze"
+    ],
+    "english_explanations": [
+      "the burning gas seen as light from a fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火焰",
+        "english": "the burning gas seen as light from a fire",
+        "example": "The flame swayed twice and quickly died."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sway"
+    ],
+    "phonetic": "/sweɪ/",
+    "english_synonyms": [
+      "swing",
+      "rock"
+    ],
+    "english_explanations": [
+      "to move slowly from side to side"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "摇摆；晃动",
+        "english": "to move slowly from side to side",
+        "example": "The flame swayed twice and quickly died."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drown"
+    ],
+    "phonetic": "/draʊn/",
+    "english_synonyms": [
+      "suffocate in water"
+    ],
+    "english_explanations": [
+      "to die from being under water and unable to breathe"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "溺死；淹死",
+        "english": "to die from being under water and unable to breathe",
+        "example": "Drowning, for instance.\" Nanawa nodded along vigorously."
+      }
+    ]
+  },
+  {
+    "word": [
+      "unimpressed"
+    ],
+    "phonetic": "/ˌʌnɪmˈprest/",
+    "english_synonyms": [
+      "unmoved",
+      "underwhelmed"
+    ],
+    "english_explanations": [
+      "not feeling interest or admiration"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不以为然的；无动于衷的",
+        "english": "not feeling interest or admiration",
+        "example": "That is no mystery,\" the Chief Knight said, unimpressed."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不"
+      },
+      {
+        "root": "impress",
+        "meaning": "使印象深刻"
+      },
+      {
+        "root": "-ed",
+        "meaning": "已……的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "Chief Knight"
+    ],
+    "english_synonyms": [
+      "captain of the guard"
+    ],
+    "english_explanations": [
+      "the officer commanding a ruler's guard"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "首席骑士（禁卫统领）",
+        "english": "the officer commanding a ruler's guard",
+        "example": "That is no mystery,\" the Chief Knight said, unimpressed."
+      }
+    ]
+  },
+  {
+    "word": [
+      "submerge"
+    ],
+    "phonetic": "/səˈmɜːdʒ/",
+    "english_synonyms": [
+      "immerse",
+      "dunk"
+    ],
+    "english_explanations": [
+      "to cover or go completely under the surface of a liquid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "浸没；淹没",
+        "english": "to cover or go completely under the surface of a liquid",
+        "example": "As he asked, Roland poured the limewater into the basin, soon submerging the glass's mouth, and the water inside climbed until it stopped at the glass's halfway mark."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sub-",
+        "meaning": "下面"
+      },
+      {
+        "root": "merge",
+        "meaning": "浸没"
+      }
+    ]
+  },
+  {
+    "word": [
+      "rim"
+    ],
+    "phonetic": "/rɪm/",
+    "english_synonyms": [
+      "border",
+      "edge"
+    ],
+    "english_explanations": [
+      "the outer edge of something round"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "边缘；口沿",
+        "english": "the outer edge of something round",
+        "example": "He tipped the glass up by one edge, and several bubbles shot out from beneath the rim, breaking the surface."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beneath"
+    ],
+    "phonetic": "/bɪˈniːθ/",
+    "english_synonyms": [
+      "under",
+      "below"
+    ],
+    "english_explanations": [
+      "in or to a lower position than; under"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "prep.",
+        "meaning": "在……下方",
+        "english": "in or to a lower position than; under",
+        "example": "He tipped the glass up by one edge, and several bubbles shot out from beneath the rim, breaking the surface."
+      }
+    ]
+  },
+  {
+    "word": [
+      "countless"
+    ],
+    "phonetic": "/ˈkaʊntləs/",
+    "english_synonyms": [
+      "innumerable",
+      "numberless"
+    ],
+    "english_explanations": [
+      "too many to be counted"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无数的；数不尽的",
+        "english": "too many to be counted",
+        "example": "Boiling water: countless people had watched it, done it, and never suspected that these soft curls of rising steam carried astonishing energy."
+      }
+    ],
+    "roots": [
+      {
+        "root": "count",
+        "meaning": "数"
+      },
+      {
+        "root": "-less",
+        "meaning": "无……的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "suspect"
+    ],
+    "phonetic": "/səˈspekt/",
+    "english_synonyms": [
+      "surmise",
+      "have an inkling"
+    ],
+    "english_explanations": [
+      "to think something is likely without knowing for sure"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "料想；隐约意识到（动词，重音在后）",
+        "english": "to think something is likely without knowing for sure",
+        "example": "Boiling water: countless people had watched it, done it, and never suspected that these soft curls of rising steam carried astonishing energy."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sus-",
+        "meaning": "下面"
+      },
+      {
+        "root": "pect",
+        "meaning": "看"
+      }
+    ]
+  },
+  {
+    "word": [
+      "astonishing"
+    ],
+    "phonetic": "/əˈstɒnɪʃɪŋ/",
+    "english_synonyms": [
+      "amazing",
+      "astounding"
+    ],
+    "english_explanations": [
+      "very surprising; extraordinary"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "令人惊讶的；惊人的",
+        "english": "very surprising; extraordinary",
+        "example": "Boiling water: countless people had watched it, done it, and never suspected that these soft curls of rising steam carried astonishing energy."
+      }
+    ],
+    "roots": [
+      {
+        "root": "astonish",
+        "meaning": "使惊讶"
+      },
+      {
+        "root": "-ing",
+        "meaning": "……的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bound up with"
+    ],
+    "english_synonyms": [
+      "tied to",
+      "intertwined with"
+    ],
+    "english_explanations": [
+      "tied closely to; inseparable from"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "与……紧密相连",
+        "english": "tied closely to; inseparable from",
+        "example": "\"Burning consumes one particular gas, and that same gas is bound up with every living thing. If we stopped breathing, we would end like this candle. Watch.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "differ"
+    ],
+    "phonetic": "/ˈdɪfə/",
+    "english_synonyms": [
+      "be unlike",
+      "vary"
+    ],
+    "english_explanations": [
+      "to be not the same as something else"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "不同；相异",
+        "english": "to be not the same as something else",
+        "example": "There was a small error in it, but leaping straight from \"these gases differ\" to separating, purifying, and using them was thinking of another order entirely."
+      }
+    ],
+    "roots": [
+      {
+        "root": "dif-",
+        "meaning": "分开"
+      },
+      {
+        "root": "fer",
+        "meaning": "带来；拿"
+      }
+    ]
+  },
+  {
+    "word": [
+      "purify"
+    ],
+    "phonetic": "/ˈpjʊərɪfaɪ/",
+    "english_synonyms": [
+      "cleanse",
+      "refine"
+    ],
+    "english_explanations": [
+      "to remove dirty or harmful substances from something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "提纯；净化",
+        "english": "to remove dirty or harmful substances from something",
+        "example": "There was a small error in it, but leaping straight from \"these gases differ\" to separating, purifying, and using them was thinking of another order entirely."
+      }
+    ],
+    "roots": [
+      {
+        "root": "pur",
+        "meaning": "纯"
+      },
+      {
+        "root": "-ify",
+        "meaning": "使……化"
+      }
+    ]
+  },
+  {
+    "word": [
+      "marvel"
+    ],
+    "phonetic": "/ˈmɑːvl/",
+    "english_synonyms": [
+      "wonder",
+      "admire"
+    ],
+    "english_explanations": [
+      "to feel or show great surprise and admiration"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "惊叹；感到惊异",
+        "english": "to feel or show great surprise and admiration",
+        "example": "A genius, plain and simple, Roland marveled inwardly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "plain and simple"
+    ],
+    "english_synonyms": [
+      "nothing more than",
+      "utterly"
+    ],
+    "english_explanations": [
+      "used to stress that something is exactly as stated"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不折不扣；彻头彻尾",
+        "english": "used to stress that something is exactly as stated",
+        "example": "A genius, plain and simple, Roland marveled inwardly."
+      }
+    ]
+  },
+  {
+    "word": [
+      "inwardly"
+    ],
+    "phonetic": "/ˈɪnwədli/",
+    "english_synonyms": [
+      "internally",
+      "silently"
+    ],
+    "english_explanations": [
+      "inside one's own mind, not shown to others"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "在内心；暗自",
+        "english": "inside one's own mind, not shown to others",
+        "example": "A genius, plain and simple, Roland marveled inwardly."
+      }
+    ],
+    "roots": [
+      {
+        "root": "inward",
+        "meaning": "内心的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "……地"
+      }
+    ]
+  },
+  {
+    "word": [
+      "logic"
+    ],
+    "phonetic": "/ˈlɒdʒɪk/",
+    "english_synonyms": [
+      "reasoning",
+      "rationale"
+    ],
+    "english_explanations": [
+      "the way reasons connect in sound thinking"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "逻辑；推理",
+        "english": "the way reasons connect in sound thinking",
+        "example": "She had never had a single day of systematic modern schooling; to reach that idea this fast said her logic outran the common run of people, and left his Chief Knight well behind."
+      }
+    ]
+  },
+  {
+    "word": [
+      "systematic"
+    ],
+    "phonetic": "/ˌsɪstəˈmætɪk/",
+    "english_synonyms": [
+      "methodical",
+      "organized"
+    ],
+    "english_explanations": [
+      "done according to a fixed plan and order"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "系统的；有条理的",
+        "english": "done according to a fixed plan and order",
+        "example": "She had never had a single day of systematic modern schooling; to reach that idea this fast said her logic outran the common run of people, and left his Chief Knight well behind."
+      }
+    ],
+    "roots": [
+      {
+        "root": "system",
+        "meaning": "系统"
+      },
+      {
+        "root": "-atic",
+        "meaning": "……的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "outrun"
+    ],
+    "phonetic": "/ˌaʊtˈrʌn/",
+    "english_synonyms": [
+      "outpace",
+      "overtake"
+    ],
+    "english_explanations": [
+      "to run or develop faster than someone or something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "超过；胜过",
+        "english": "to run or develop faster than someone or something",
+        "example": "She had never had a single day of systematic modern schooling; to reach that idea this fast said her logic outran the common run of people, and left his Chief Knight well behind."
+      }
+    ],
+    "roots": [
+      {
+        "root": "out",
+        "meaning": "超过"
+      },
+      {
+        "root": "run",
+        "meaning": "跑"
+      }
+    ]
+  },
+  {
+    "word": [
+      "the common run"
+    ],
+    "english_synonyms": [
+      "ordinary people",
+      "the average sort"
+    ],
+    "english_explanations": [
+      "ordinary people in general"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "普通人；寻常之辈",
+        "english": "ordinary people in general",
+        "example": "She had never had a single day of systematic modern schooling; to reach that idea this fast said her logic outran the common run of people, and left his Chief Knight well behind."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beast"
+    ],
+    "phonetic": "/biːst/",
+    "english_synonyms": [
+      "brute",
+      "monster"
+    ],
+    "english_explanations": [
+      "an animal, especially a large or frightening one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野兽；巨兽",
+        "english": "an animal, especially a large or frightening one",
+        "example": "From the day man learned to use fire, he parted ways with the beasts, and it began as no more than an accident."
+      }
+    ]
+  },
+  {
+    "word": [
+      "parted ways with"
+    ],
+    "english_synonyms": [
+      "split from",
+      "diverged from"
+    ],
+    "english_explanations": [
+      "stopped sharing the same path or direction"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "分道扬镳；走上不同道路",
+        "english": "stopped sharing the same path or direction",
+        "example": "From the day man learned to use fire, he parted ways with the beasts, and it began as no more than an accident."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fell"
+    ],
+    "phonetic": "/fel/",
+    "english_synonyms": [
+      "cut down",
+      "chop down"
+    ],
+    "english_explanations": [
+      "to cut a tree down"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "砍倒；伐倒（不是“跌落”的过去式）",
+        "english": "to cut a tree down",
+        "example": "Lightning felling a tree, perhaps, or sparks struck from stone."
+      }
+    ]
+  },
+  {
+    "word": [
+      "spark"
+    ],
+    "phonetic": "/spɑːk/",
+    "english_synonyms": [
+      "fiery particle"
+    ],
+    "english_explanations": [
+      "a tiny burning particle thrown off by fire or struck from stone"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火花；火星",
+        "english": "a tiny burning particle thrown off by fire or struck from stone",
+        "example": "Lightning felling a tree, perhaps, or sparks struck from stone."
+      }
+    ]
+  },
+  {
+    "word": [
+      "curiosity"
+    ],
+    "phonetic": "/ˌkjʊəriˈɒsəti/",
+    "english_synonyms": [
+      "inquisitiveness",
+      "interest"
+    ],
+    "english_explanations": [
+      "a strong wish to know or learn"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "好奇心；求知欲",
+        "english": "a strong wish to know or learn",
+        "example": "\"I set this demonstration before you to tell you this: curiosity and thought are what drive mankind forward. Nature holds many more such sleeping powers, waiting only for us to find them and put them to use.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "mankind"
+    ],
+    "phonetic": "/mænˈkaɪnd/",
+    "english_synonyms": [
+      "humanity",
+      "the human race"
+    ],
+    "english_explanations": [
+      "all human beings considered as a whole"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "人类",
+        "english": "all human beings considered as a whole",
+        "example": "\"I set this demonstration before you to tell you this: curiosity and thought are what drive mankind forward. Nature holds many more such sleeping powers, waiting only for us to find them and put them to use.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "man",
+        "meaning": "人"
+      },
+      {
+        "root": "kind",
+        "meaning": "种类"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grasp"
+    ],
+    "phonetic": "/ɡrɑːsp/",
+    "english_synonyms": [
+      "comprehend",
+      "fathom"
+    ],
+    "english_explanations": [
+      "to fully understand something difficult"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "领会；理解",
+        "english": "to fully understand something difficult",
+        "example": "The height of their thinking meant they could never grasp the strength of such a power."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bafflement"
+    ],
+    "phonetic": "/ˈbæflmənt/",
+    "english_synonyms": [
+      "bewilderment",
+      "puzzlement"
+    ],
+    "english_explanations": [
+      "complete confusion; a state of being puzzled"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "困惑；茫然",
+        "english": "complete confusion; a state of being puzzled",
+        "example": "Fair enough: an idea too far ahead brought no shock, only bafflement."
+      }
+    ],
+    "roots": [
+      {
+        "root": "baffle",
+        "meaning": "使困惑"
+      },
+      {
+        "root": "-ment",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "crane"
+    ],
+    "phonetic": "/kreɪn/",
+    "english_synonyms": [
+      "hanging support"
+    ],
+    "english_explanations": [
+      "an arm over a fireplace from which a kettle hangs"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "吊架；吊杆（壁炉上悬壶的支架）",
+        "english": "an arm over a fireplace from which a kettle hangs",
+        "example": "Just then the kettle hanging on the fireplace crane began to rattle: steam battering against its lid."
+      }
+    ]
+  },
+  {
+    "word": [
+      "kettle"
+    ],
+    "phonetic": "/ˈketl/",
+    "english_synonyms": [
+      "covered water pot"
+    ],
+    "english_explanations": [
+      "a covered metal container for heating water"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "水壶；壶",
+        "english": "a covered metal container for heating water",
+        "example": "Just then the kettle hanging on the fireplace crane began to rattle: steam battering against its lid."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fireplace"
+    ],
+    "phonetic": "/ˈfaɪəpleɪs/",
+    "english_synonyms": [
+      "hearth"
+    ],
+    "english_explanations": [
+      "the part of a wall that holds a fire for heating a room"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "壁炉",
+        "english": "the part of a wall that holds a fire for heating a room",
+        "example": "Just then the kettle hanging on the fireplace crane began to rattle: steam battering against its lid."
+      }
+    ],
+    "roots": [
+      {
+        "root": "fire",
+        "meaning": "火"
+      },
+      {
+        "root": "place",
+        "meaning": "地方"
+      }
+    ]
+  },
+  {
+    "word": [
+      "rattle"
+    ],
+    "phonetic": "/ˈrætl/",
+    "english_synonyms": [
+      "clatter",
+      "shake"
+    ],
+    "english_explanations": [
+      "to shake while making short knocking sounds"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "咯咯作响；发出连续碰撞声",
+        "english": "to shake while making short knocking sounds",
+        "example": "Just then the kettle hanging on the fireplace crane began to rattle: steam battering against its lid."
+      }
+    ]
+  },
+  {
+    "word": [
+      "batter"
+    ],
+    "phonetic": "/ˈbætə/",
+    "english_synonyms": [
+      "pound",
+      "pummel"
+    ],
+    "english_explanations": [
+      "to strike something again and again, damaging it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "连续猛击；不断撞击",
+        "english": "to strike something again and again, damaging it",
+        "example": "Just then the kettle hanging on the fireplace crane began to rattle: steam battering against its lid."
+      }
+    ]
+  },
+  {
+    "word": [
+      "lid"
+    ],
+    "phonetic": "/lɪd/",
+    "english_synonyms": [
+      "cover",
+      "cap"
+    ],
+    "english_explanations": [
+      "a removable cover for a container"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "盖子；盖",
+        "english": "a removable cover for a container",
+        "example": "Just then the kettle hanging on the fireplace crane began to rattle: steam battering against its lid."
+      }
+    ]
+  },
+  {
+    "word": [
+      "clatter"
+    ],
+    "phonetic": "/ˈklætə/",
+    "english_synonyms": [
+      "rattling"
+    ],
+    "english_explanations": [
+      "a series of short, loud knocking sounds"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "咔嗒声；哐当声",
+        "english": "a series of short, loud knocking sounds",
+        "example": "The knight went over and lifted the kettle off with a fork, and the clatter soon died."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rag"
+    ],
+    "phonetic": "/ræɡ/",
+    "english_synonyms": [
+      "cloth scrap"
+    ],
+    "english_explanations": [
+      "a piece of old cloth used for cleaning"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "抹布；破布",
+        "english": "a piece of old cloth used for cleaning",
+        "example": "He wrapped the handle in a rag and topped up everyone's cup."
+      }
+    ]
+  },
+  {
+    "word": [
+      "topped up"
+    ],
+    "english_synonyms": [
+      "refilled",
+      "replenished"
+    ],
+    "english_explanations": [
+      "filled something up again to the brim"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "续满；添满",
+        "english": "filled something up again to the brim",
+        "example": "He wrapped the handle in a rag and topped up everyone's cup."
+      }
+    ]
+  },
+  {
+    "word": [
+      "slaughter"
+    ],
+    "phonetic": "/ˈslɔːtə/",
+    "english_synonyms": [
+      "butchery",
+      "carnage"
+    ],
+    "english_explanations": [
+      "the killing of many people or animals in a cruel way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "屠杀；杀戮",
+        "english": "the killing of many people or animals in a cruel way",
+        "example": "To use magic power for slaughter and battle was a barbarian's idea..."
+      }
+    ]
+  },
+  {
+    "word": [
+      "barbarian"
+    ],
+    "phonetic": "/bɑːˈbeəriən/",
+    "english_synonyms": [
+      "savage",
+      "brute"
+    ],
+    "english_explanations": [
+      "a person seen as rough, wild, and uncultured"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "野蛮人；未开化的人",
+        "english": "a person seen as rough, wild, and uncultured",
+        "example": "To use magic power for slaughter and battle was a barbarian's idea..."
+      }
+    ],
+    "roots": [
+      {
+        "root": "barbar",
+        "meaning": "胡言乱语（拟声）"
+      },
+      {
+        "root": "-ian",
+        "meaning": "……的人"
+      }
+    ]
+  },
+  {
+    "word": [
+      "craft"
+    ],
+    "phonetic": "/krɑːft/",
+    "english_synonyms": [
+      "trade",
+      "handiwork"
+    ],
+    "english_explanations": [
+      "skill in making things by hand; a skilled trade"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "手艺；工艺",
+        "english": "skill in making things by hand; a skilled trade",
+        "example": "The principle was simple, but the craft was hard, so it never topped the list for most people building a land from scratch."
+      }
+    ]
+  },
+  {
+    "word": [
+      "principle"
+    ],
+    "phonetic": "/ˈprɪnsəpl/",
+    "english_synonyms": [
+      "law",
+      "rule"
+    ],
+    "english_explanations": [
+      "a basic law or rule of how something works"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "原理；原则",
+        "english": "a basic law or rule of how something works",
+        "example": "The principle was simple, but the craft was hard, so it never topped the list for most people building a land from scratch."
+      }
+    ]
+  },
+  {
+    "word": [
+      "from scratch"
+    ],
+    "english_synonyms": [
+      "from nothing",
+      "from zero"
+    ],
+    "english_explanations": [
+      "starting with nothing and building up from zero"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "从零开始；白手起家",
+        "english": "starting with nothing and building up from zero",
+        "example": "The principle was simple, but the craft was hard, so it never topped the list for most people building a land from scratch."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nightlife"
+    ],
+    "phonetic": "/ˈnaɪtlaɪf/",
+    "english_synonyms": [
+      "night entertainment"
+    ],
+    "english_explanations": [
+      "entertainment and activity in a town after dark"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "夜生活",
+        "english": "entertainment and activity in a town after dark",
+        "example": "The era offered no nightlife worth the name; short of making babies, everyone slept early."
+      }
+    ],
+    "roots": [
+      {
+        "root": "night",
+        "meaning": "夜"
+      },
+      {
+        "root": "life",
+        "meaning": "生活"
+      }
+    ]
+  },
+  {
+    "word": [
+      "worth the name"
+    ],
+    "english_synonyms": [
+      "genuine",
+      "real"
+    ],
+    "english_explanations": [
+      "deserving to be called what it claims to be"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "名副其实的（常用于否定）",
+        "english": "deserving to be called what it claims to be",
+        "example": "The era offered no nightlife worth the name; short of making babies, everyone slept early."
+      }
+    ]
+  },
+  {
+    "word": [
+      "notion"
+    ],
+    "phonetic": "/ˈnəʊʃn/",
+    "english_synonyms": [
+      "idea",
+      "concept"
+    ],
+    "english_explanations": [
+      "an idea or belief, often a vague one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "想法；念头",
+        "english": "an idea or belief, often a vague one",
+        "example": "He had toyed with the notion of using a prince's privilege to hire a maid for a bit of exercise, but in the end his skin was too thin to say it aloud."
+      }
+    ],
+    "roots": [
+      {
+        "root": "not",
+        "meaning": "知道；标记"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "privilege"
+    ],
+    "phonetic": "/ˈprɪvəlɪdʒ/",
+    "english_synonyms": [
+      "entitlement",
+      "perk"
+    ],
+    "english_explanations": [
+      "a special right or advantage for a particular person"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "特权；优惠",
+        "english": "a special right or advantage for a particular person",
+        "example": "He had toyed with the notion of using a prince's privilege to hire a maid for a bit of exercise, but in the end his skin was too thin to say it aloud."
+      }
+    ],
+    "roots": [
+      {
+        "root": "privi",
+        "meaning": "私人的"
+      },
+      {
+        "root": "lege",
+        "meaning": "法律"
+      }
+    ]
+  },
+  {
+    "word": [
+      "maid"
+    ],
+    "phonetic": "/meɪd/",
+    "english_synonyms": [
+      "servant"
+    ],
+    "english_explanations": [
+      "a female servant"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女仆；侍女",
+        "english": "a female servant",
+        "example": "He had toyed with the notion of using a prince's privilege to hire a maid for a bit of exercise, but in the end his skin was too thin to say it aloud."
+      }
+    ]
+  },
+  {
+    "word": [
+      "one-of-a-kind"
+    ],
+    "phonetic": "/ˌwʌnəvəˈkaɪnd/",
+    "english_synonyms": [
+      "unique",
+      "singular"
+    ],
+    "english_explanations": [
+      "unlike anything else; unique"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "独一无二的",
+        "english": "unlike anything else; unique",
+        "example": "\"What a one-of-a-kind lesson. I never took the Fourth Prince for a learned man.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "learned"
+    ],
+    "phonetic": "/ˈlɜːnɪd/",
+    "english_synonyms": [
+      "scholarly",
+      "erudite"
+    ],
+    "english_explanations": [
+      "showing deep knowledge gained by study"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "博学的；有学问的（形容词，读两音节）",
+        "english": "showing deep knowledge gained by study",
+        "example": "\"What a one-of-a-kind lesson. I never took the Fourth Prince for a learned man.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "learn",
+        "meaning": "学习"
+      },
+      {
+        "root": "-ed",
+        "meaning": "……的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sweat"
+    ],
+    "phonetic": "/swet/",
+    "english_synonyms": [
+      "perspiration"
+    ],
+    "english_explanations": [
+      "the salty liquid that comes out through the skin"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "汗；冷汗",
+        "english": "the salty liquid that comes out through the skin",
+        "example": "Cold sweat broke out over Roland in an instant."
+      }
+    ]
+  },
+  {
+    "word": [
+      "broke out"
+    ],
+    "english_synonyms": [
+      "erupted",
+      "burst forth"
+    ],
+    "english_explanations": [
+      "to begin suddenly, as sweat, war, or fire appearing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "突然冒出；突然爆发",
+        "english": "to begin suddenly, as sweat, war, or fire appearing",
+        "example": "Cold sweat broke out over Roland in an instant."
+      }
+    ]
+  },
+  {
+    "word": [
+      "honorific"
+    ],
+    "phonetic": "/ˌɒnəˈrɪfɪk/",
+    "english_synonyms": [
+      "respectful title"
+    ],
+    "english_explanations": [
+      "a word or title showing respect for the person addressed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "敬语；尊称",
+        "english": "a word or title showing respect for the person addressed",
+        "example": "\"Ahem. Miss Anna, you should use honorifics when addressing His Highness.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "honor",
+        "meaning": "尊敬"
+      },
+      {
+        "root": "-ific",
+        "meaning": "产生……的"
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "english_synonyms": [
+      "a respectful way of addressing a prince"
+    ],
+    "english_explanations": [
+      "a respectful title for speaking to a prince or other royal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（对王子等王族的当面尊称）",
+        "english": "a respectful title for speaking to a prince or other royal",
+        "example": "\"Your Highness, I don't understand. If they look the same, how do you know they are different gases?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "His Highness"
+    ],
+    "english_synonyms": [
+      "third-person royal title"
+    ],
+    "english_explanations": [
+      "the title used when speaking about a royal to others"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（向他人提及王族时的尊称）",
+        "english": "the title used when speaking about a royal to others",
+        "example": "\"Ahem. Miss Anna, you should use honorifics when addressing His Highness.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "knight"
+    ],
+    "phonetic": "/naɪt/",
+    "english_synonyms": [
+      "armored warrior"
+    ],
+    "english_explanations": [
+      "a soldier of high rank in armor serving a ruler"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "骑士",
+        "english": "a soldier of high rank in armor serving a ruler",
+        "example": "The Chief Knight reminded her from the side."
+      }
+    ]
+  },
+  {
+    "word": [
+      "voice"
+    ],
+    "phonetic": "/vɔɪs/",
+    "english_synonyms": [
+      "express",
+      "air"
+    ],
+    "english_explanations": [
+      "to express an opinion or feeling in words"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "说出；表达（意见）",
+        "english": "to express an opinion or feeling in words",
+        "example": "Carter voiced his doubts."
+      }
+    ]
+  },
+  {
+    "word": [
+      "chamber"
+    ],
+    "phonetic": "/ˈtʃeɪmbə/",
+    "english_synonyms": [
+      "private quarters"
+    ],
+    "english_explanations": [
+      "a private room, especially a bedroom"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "卧室；房间",
+        "english": "a private room, especially a bedroom",
+        "example": "A stranger appearing unbidden inside his own chamber could be nothing but an assassin!"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unbidden"
+    ],
+    "phonetic": "/ˌʌnˈbɪdn/",
+    "english_synonyms": [
+      "uninvited",
+      "unprompted"
+    ],
+    "english_explanations": [
+      "without being asked or invited"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不请自来的；未经吩咐的",
+        "english": "without being asked or invited",
+        "example": "A stranger appearing unbidden inside his own chamber could be nothing but an assassin!"
+      }
+    ],
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "不"
+      },
+      {
+        "root": "bidden",
+        "meaning": "吩咐；命令"
+      }
+    ]
+  },
+  {
+    "word": [
+      "assassin"
+    ],
+    "phonetic": "/əˈsæsɪn/",
+    "english_synonyms": [
+      "cutthroat",
+      "hired killer"
+    ],
+    "english_explanations": [
+      "a person who kills an important person for money or a cause"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刺客",
+        "english": "a person who kills an important person for money or a cause",
+        "example": "A stranger appearing unbidden inside his own chamber could be nothing but an assassin!"
+      }
+    ]
+  },
+  {
+    "word": [
+      "bolt"
+    ],
+    "phonetic": "/bəʊlt/",
+    "english_synonyms": [
+      "dash",
+      "dart"
+    ],
+    "english_explanations": [
+      "to run away suddenly and very fast"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "飞奔；冲",
+        "english": "to run away suddenly and very fast",
+        "example": "He bolted for the door."
+      }
+    ]
+  },
+  {
+    "word": [
+      "latch"
+    ],
+    "phonetic": "/lætʃ/",
+    "english_synonyms": [
+      "door bolt",
+      "catch"
+    ],
+    "english_explanations": [
+      "a fastening for a door that lifts with a small handle"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "门闩；插销",
+        "english": "a fastening for a door that lifts with a small handle",
+        "example": "Before his hand reached the latch, a cold wind whipped past his ear, and by the time his senses caught up, a silver-hilted dagger stood planted in the door, its blade a single finger's width from his cheek."
+      }
+    ]
+  },
+  {
+    "word": [
+      "dagger"
+    ],
+    "phonetic": "/ˈdæɡə/",
+    "english_synonyms": [
+      "dirk",
+      "stiletto"
+    ],
+    "english_explanations": [
+      "a short pointed knife used as a weapon"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "匕首；短剑",
+        "english": "a short pointed knife used as a weapon",
+        "example": "Before his hand reached the latch, a cold wind whipped past his ear, and by the time his senses caught up, a silver-hilted dagger stood planted in the door, its blade a single finger's width from his cheek."
+      }
+    ]
+  },
+  {
+    "word": [
+      "blade"
+    ],
+    "phonetic": "/bleɪd/",
+    "english_synonyms": [
+      "cutting edge"
+    ],
+    "english_explanations": [
+      "the flat cutting part of a knife or sword"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "刀刃；刃",
+        "english": "the flat cutting part of a knife or sword",
+        "example": "Before his hand reached the latch, a cold wind whipped past his ear, and by the time his senses caught up, a silver-hilted dagger stood planted in the door, its blade a single finger's width from his cheek."
+      }
+    ]
+  },
+  {
+    "word": [
+      "prime mover"
+    ],
+    "english_synonyms": [
+      "driving force"
+    ],
+    "english_explanations": [
+      "a force or engine that drives change and progress"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "原动力；推动力",
+        "english": "a force or engine that drives change and progress",
+        "example": "A prime mover mankind would not master for centuries to come, yet one that rewrote human history in a sliver of time once it was mastered."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rewrite"
+    ],
+    "phonetic": "/ˌriːˈraɪt/",
+    "english_synonyms": [
+      "revise",
+      "redraft"
+    ],
+    "english_explanations": [
+      "to write something again, changing it"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "重写；改写",
+        "english": "to write something again, changing it",
+        "example": "A prime mover mankind would not master for centuries to come, yet one that rewrote human history in a sliver of time once it was mastered."
+      }
+    ],
+    "roots": [
+      {
+        "root": "re-",
+        "meaning": "再；重新"
+      },
+      {
+        "root": "write",
+        "meaning": "写"
+      }
+    ]
+  },
+  {
+    "word": [
+      "sliver"
+    ],
+    "phonetic": "/ˈslɪvə/",
+    "english_synonyms": [
+      "splinter",
+      "shard"
+    ],
+    "english_explanations": [
+      "a small, thin, narrow piece cut or broken off"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "一小片；一丁点",
+        "english": "a small, thin, narrow piece cut or broken off",
+        "example": "A prime mover mankind would not master for centuries to come, yet one that rewrote human history in a sliver of time once it was mastered."
+      }
+    ]
+  },
+  {
+    "word": [
+      "suspension"
+    ],
+    "phonetic": "/səˈspenʃn/",
+    "english_synonyms": [
+      "fine particles in liquid"
+    ],
+    "english_explanations": [
+      "fine solid particles spread through a liquid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "悬浮；悬浮液",
+        "english": "fine solid particles spread through a liquid",
+        "example": "Then the clear limewater clouded slightly, a faint white suspension spreading slowly outward from the glass's mouth."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sus-",
+        "meaning": "下面"
+      },
+      {
+        "root": "pens",
+        "meaning": "悬挂"
+      },
+      {
+        "root": "-ion",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "faint"
+    ],
+    "phonetic": "/feɪnt/",
+    "english_synonyms": [
+      "dim",
+      "barely visible"
+    ],
+    "english_explanations": [
+      "(of light, sound, or color) weak and hard to notice"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "微弱的；模糊的",
+        "english": "(of light, sound, or color) weak and hard to notice",
+        "example": "Then the clear limewater clouded slightly, a faint white suspension spreading slowly outward from the glass's mouth."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cheek"
+    ],
+    "phonetic": "/tʃiːk/",
+    "english_synonyms": [
+      "side of the face"
+    ],
+    "english_explanations": [
+      "the fleshy part of the face below the eye"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "脸颊；面颊",
+        "english": "the fleshy part of the face below the eye",
+        "example": "Before his hand reached the latch, a cold wind whipped past his ear, and by the time his senses caught up, a silver-hilted dagger stood planted in the door, its blade a single finger's width from his cheek."
+      }
+    ]
+  },
+  {
+    "word": [
+      "consume"
+    ],
+    "phonetic": "/kənˈsjuːm/",
+    "english_synonyms": [
+      "use up",
+      "burn up"
+    ],
+    "english_explanations": [
+      "to use up a supply of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "消耗；耗费",
+        "english": "to use up a supply of something",
+        "example": "In truth, burning the candle consumed only part of the air."
+      }
+    ],
+    "roots": [
+      {
+        "root": "con-",
+        "meaning": "完全"
+      },
+      {
+        "root": "sume",
+        "meaning": "拿；取"
+      }
+    ]
+  },
+  {
+    "word": [
+      "tangle"
+    ],
+    "phonetic": "/ˈtæŋɡl/",
+    "english_synonyms": [
+      "snarl",
+      "knot"
+    ],
+    "english_explanations": [
+      "to twist things together into a confused mass"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "缠住；使纠缠混乱",
+        "english": "to twist things together into a confused mass",
+        "example": "Roland knew that words alone would tangle most listeners' heads in theories that already sounded mystical enough."
+      }
+    ]
+  },
+  {
+    "word": [
+      "odorless"
+    ],
+    "phonetic": "/ˈəʊdələs/",
+    "english_synonyms": [
+      "scentless"
+    ],
+    "english_explanations": [
+      "having no smell at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "无气味的；没有味道的",
+        "english": "having no smell at all",
+        "example": "It is as colorless and odorless as the first, but its nature is the opposite in every way.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "odor",
+        "meaning": "气味"
+      },
+      {
+        "root": "-less",
+        "meaning": "无……的"
+      }
+    ]
+  }
+]
