@@ -16,7 +16,7 @@
         "pos": "v.",
         "meaning": "组装；装配",
         "english": "to put the parts of something together",
-        "example": "The Oath After today's business, Roland had no mind left for assembling the steam boring machine."
+        "example": "After today's business, Roland had no mind left for assembling the steam boring machine."
       }
     ]
   },
@@ -1442,27 +1442,6 @@
   },
   {
     "word": [
-      "spread"
-    ],
-    "phonetic": "/spred/",
-    "english_synonyms": [
-      "feast",
-      "banquet"
-    ],
-    "english_explanations": [
-      "a large meal with many different dishes laid out"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "丰盛的一桌饭菜",
-        "english": "a large meal with many dishes",
-        "example": "For supper he had the cook lay on an unusually rich spread, pepper steak and fried eggs with no limit on seconds, until Anna and Lightning's bellies were stretched round."
-      }
-    ]
-  },
-  {
-    "word": [
       "deed"
     ],
     "phonetic": "/diːd/",
@@ -1583,16 +1562,16 @@
     "phonetic": "/rɒt/",
     "english_synonyms": [
       "decay",
-      "spoil"
+      "decomposition"
     ],
     "english_explanations": [
-      "to decay gradually; to spoil"
+      "the state of decaying; decayed matter"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "腐烂；腐坏",
-        "english": "to decay gradually",
+        "pos": "n.",
+        "meaning": "腐烂；腐坏（状态）",
+        "english": "the state of decay; decayed matter",
         "example": "Without soil fit for growing, even a sown seed turns to rot."
       }
     ]
@@ -2011,8 +1990,8 @@
     ],
     "phonetic": "/ˈvaɪkaʊnt/",
     "english_synonyms": [
-      "nobleman",
-      "minor British peer"
+      "nobleman below an earl",
+      "British lord"
     ],
     "english_explanations": [
       "a British nobleman ranking below an earl and above a baron"
@@ -2496,12 +2475,6 @@
         "meaning": "低头；鞠躬",
         "english": "to bend the head or body forward to show respect",
         "example": "She drew a breath, dropped to one knee, raised a short sword in both hands, and bowed her head a little."
-      },
-      {
-        "pos": "n.",
-        "meaning": "弓；弓箭",
-        "english": "a weapon that shoots arrows",
-        "example": "So when they faced a Church host armed with bows, crossbows, and God's Stone of Retaliation, all they could do was scatter and run."
       }
     ]
   },
@@ -2769,28 +2742,7 @@
         "pos": "v.",
         "meaning": "发誓；立誓",
         "english": "to make a formal promise",
-        "example": "It was the standard knight's salute, the one a noble often performed when swearing fealty to a superior."
-      }
-    ]
-  },
-  {
-    "word": [
-      "range"
-    ],
-    "phonetic": "/reɪndʒ/",
-    "english_synonyms": [
-      "reach",
-      "distance"
-    ],
-    "english_explanations": [
-      "the distance within which something can act or be effective"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "距离；作用范围",
-        "english": "the distance within which something can act",
-        "example": "Nightingale's range and Lightning's were shorter still: to affect anything outside themselves, their power had to pass through touch."
+        "example": "\"Roland Wimbledon, Your Highness — I so swear as Nightingale, and as Veronica,\" she said, crisp and clean."
       }
     ]
   },
@@ -3150,7 +3102,7 @@
         "pos": "phrase",
         "meaning": "钻机；钻孔机",
         "english": "a device that drills holes in rock or metal",
-        "example": "The Oath After today's business, Roland had no mind left for assembling the steam boring machine."
+        "example": "After today's business, Roland had no mind left for assembling the steam boring machine."
       }
     ]
   },

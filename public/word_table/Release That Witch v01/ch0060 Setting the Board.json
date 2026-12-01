@@ -16,7 +16,7 @@
         "pos": "n.",
         "meaning": "招募；征兵",
         "english": "the act of finding and enrolling new members",
-        "example": "Setting the Board Border Town's second recruitment went far more smoothly than the first, thanks to the winter food rationing: the militia drew more and better food than before."
+        "example": "Border Town's second recruitment went far more smoothly than the first, thanks to the winter food rationing: the militia drew more and better food than before."
       }
     ]
   },
@@ -37,7 +37,7 @@
         "pos": "adv.",
         "meaning": "顺利地；平稳地",
         "english": "in an even way, with no difficulties",
-        "example": "Setting the Board Border Town's second recruitment went far more smoothly than the first, thanks to the winter food rationing: the militia drew more and better food than before."
+        "example": "Border Town's second recruitment went far more smoothly than the first, thanks to the winter food rationing: the militia drew more and better food than before."
       }
     ],
     "roots": [
@@ -971,7 +971,7 @@
         "pos": "n.",
         "meaning": "女巫；巫师",
         "english": "a woman claimed to have magic powers",
-        "example": "And with God's Stones of Retaliation about, witches could not be used to strike off the enemy's head; Roland had confirmed this with Nightingale again and again."
+        "example": "These stones, bought for anywhere from several to several dozen gold dragons, could seal away witch abilities within a range."
       }
     ]
   },
@@ -1220,6 +1220,27 @@
   },
   {
     "word": [
+      "yearly"
+    ],
+    "english_synonyms": [
+      "annual",
+      "once-a-year"
+    ],
+    "english_explanations": [
+      "happening or counted every year"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "每年的；一年一度的",
+        "english": "happening or counted every year",
+        "example": "The Church proclaimed them its mightiest weapon against the demons, and they were the largest line in its yearly income."
+      }
+    ],
+    "phonetic": "/ˈjɪəli/"
+  },
+  {
+    "word": [
       "owe"
     ],
     "phonetic": "/əʊ/",
@@ -1299,6 +1320,27 @@
         "example": "Wars between lords were mostly levied affairs; to keep the men he called up from running off halfway, a lord nearly always took the field in person, and that gave Roland his opening for a war of annihilation."
       }
     ]
+  },
+  {
+    "word": [
+      "halfway"
+    ],
+    "english_synonyms": [
+      "midway",
+      "partway"
+    ],
+    "english_explanations": [
+      "at the middle point of an action or journey"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "在中途；到一半",
+        "english": "at the middle point of an action or journey",
+        "example": "Wars between lords were mostly levied affairs; to keep the men he called up from running off halfway, a lord nearly always took the field in person, and that gave Roland his opening for a war of annihilation."
+      }
+    ],
+    "phonetic": "/ˌhɑːfˈweɪ/"
   },
   {
     "word": [
@@ -1438,6 +1480,27 @@
         "example": "Roland stretched, walked out of the office, and went alone to the wooden shed in the back yard."
       }
     ]
+  },
+  {
+    "word": [
+      "stretch"
+    ],
+    "english_synonyms": [
+      "extend",
+      "elongate"
+    ],
+    "english_explanations": [
+      "to make the body or limbs straighter and longer"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "伸展；舒展（身体）",
+        "english": "to make the body or limbs straighter and longer",
+        "example": "Roland stretched, walked out of the office, and went alone to the wooden shed in the back yard."
+      }
+    ],
+    "phonetic": "/stretʃ/"
   },
   {
     "word": [
@@ -1792,12 +1855,6 @@
         "meaning": "调速器；调节器",
         "english": "a device that keeps an engine's speed steady",
         "example": "True to the development creed that a later model beats the original and a modded model beats the later one, Steam Engine No. 2 now carried a centrifugal governor."
-      },
-      {
-        "pos": "n.",
-        "meaning": "州长；总督",
-        "english": "a person chosen to govern a region",
-        "example": "The governor's structure was very simple: two thin hinged rods with iron balls welded to their ends, hung from a spinning vertical spindle; at a glance it looked just like the bamboo dragonfly he had played with as a child."
       }
     ],
     "roots": [
@@ -1864,12 +1921,16 @@
     ],
     "roots": [
       {
-        "root": "auto-",
+        "root": "auto",
         "meaning": "自动；自己"
       },
       {
-        "root": "matic",
-        "meaning": "做的；运转的"
+        "root": "mat",
+        "meaning": "做；运转"
+      },
+      {
+        "root": "-ic",
+        "meaning": "形容词后缀"
       }
     ]
   },
@@ -1971,7 +2032,7 @@
         "pos": "n.",
         "meaning": "杆；棒",
         "english": "a long thin straight piece of metal or wood",
-        "example": "The governor's structure was very simple: two thin hinged rods with iron balls welded to their ends, hung from a spinning vertical spindle; at a glance it looked just like the bamboo dragonfly he had played with as a child."
+        "example": "With the boring machine, he only needed to cast iron rods one after another and bore them straight through with the boring bar; a dozen-odd barrels a day was within reach."
       }
     ]
   },
@@ -1992,7 +2053,7 @@
         "pos": "v.",
         "meaning": "旋转；转动",
         "english": "to turn round and round quickly",
-        "example": "The governor's structure was very simple: two thin hinged rods with iron balls welded to their ends, hung from a spinning vertical spindle; at a glance it looked just like the bamboo dragonfly he had played with as a child."
+        "example": "Spin the stick quickly between your palms and the two blades rise on their own, lifted by centrifugal force."
       }
     ]
   },
@@ -2044,7 +2105,7 @@
         "pos": "n.",
         "meaning": "轴杆；纺锤",
         "english": "a thin rod that spins and carries parts",
-        "example": "The governor's structure was very simple: two thin hinged rods with iron balls welded to their ends, hung from a spinning vertical spindle; at a glance it looked just like the bamboo dragonfly he had played with as a child."
+        "example": "When the engine ran, it drove the spindle around; if the output climbed too high, the balls spun faster, rose gradually under centrifugal force, and pulled the linkage to close the valve partway."
       }
     ],
     "roots": [
@@ -2128,6 +2189,26 @@
         "meaning": "飞虫"
       }
     ]
+  },
+  {
+    "word": [
+      "bamboo"
+    ],
+    "english_synonyms": [
+      "tall woody grass"
+    ],
+    "english_explanations": [
+      "a tall plant with hard, hollow, jointed stems"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "竹；竹子",
+        "english": "a tall plant with hard, hollow, jointed stems",
+        "example": "The governor's structure was very simple: two thin hinged rods with iron balls welded to their ends, hung from a spinning vertical spindle; at a glance it looked just like the bamboo dragonfly he had played with as a child."
+      }
+    ],
+    "phonetic": "/ˌbæmˈbuː/"
   },
   {
     "word": [
@@ -2336,6 +2417,27 @@
   },
   {
     "word": [
+      "bin"
+    ],
+    "english_synonyms": [
+      "container",
+      "receptacle"
+    ],
+    "english_explanations": [
+      "a container for storing or throwing things away"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "箱；垃圾箱",
+        "english": "a container for storing or throwing things away",
+        "example": "Judged by the standard of an industrial assembly line, not one gear in the lot would pass; all of them belonged in the defect bin, waiting for the remelt."
+      }
+    ],
+    "phonetic": "/bɪn/"
+  },
+  {
+    "word": [
       "remelt"
     ],
     "phonetic": "/ˌriːˈmelt/",
@@ -2538,6 +2640,27 @@
         "example": "The gear sets delivered earlier to the blacksmiths' shops were all finished now, stacked in a tidy corner of the shed."
       }
     ]
+  },
+  {
+    "word": [
+      "tidy"
+    ],
+    "english_synonyms": [
+      "neat",
+      "orderly"
+    ],
+    "english_explanations": [
+      "arranged neatly, with everything in its place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "整洁的；整齐的",
+        "english": "arranged neatly, with everything in its place",
+        "example": "The gear sets delivered earlier to the blacksmiths' shops were all finished now, stacked in a tidy corner of the shed."
+      }
+    ],
+    "phonetic": "/ˈtaɪdi/"
   },
   {
     "word": [
@@ -2829,16 +2952,6 @@
         "meaning": "城镇居民",
         "english": "the people who live in a town",
         "example": "But he still could not guarantee his townsfolk would stand calmly loading, aiming, and firing in the face of a knight's charge instead of dropping their weapons and running."
-      }
-    ],
-    "roots": [
-      {
-        "root": "towns",
-        "meaning": "城镇"
-      },
-      {
-        "root": "folk",
-        "meaning": "人们"
       }
     ]
   },
@@ -3232,6 +3345,25 @@
         "meaning": "加农炮；火炮",
         "english": "a big mounted gun firing heavy shot",
         "example": "He had the road mapped out step by step: with the hand milling machine he could produce serviceable gears; with the gears and Steam Engine No. 2 under speed control he could build the steam boring machine; and with the steam boring machine he could cut musket barrels and cannon barrels of every kind."
+      }
+    ]
+  },
+  {
+    "word": [
+      "boring machine"
+    ],
+    "english_synonyms": [
+      "metal-drilling rig"
+    ],
+    "english_explanations": [
+      "a rig that enlarges and smooths drilled holes in metal"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "镗床",
+        "english": "a rig that enlarges and smooths drilled holes in metal",
+        "example": "With the boring machine, he only needed to cast iron rods one after another and bore them straight through with the boring bar; a dozen-odd barrels a day was within reach."
       }
     ]
   },

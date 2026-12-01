@@ -1,32 +1,11 @@
 [
   {
     "word": [
-      "curiosity"
-    ],
-    "phonetic": "/ˌkjʊəriˈɒsəti/",
-    "english_synonyms": [
-      "interest",
-      "inquisitiveness"
-    ],
-    "english_explanations": [
-      "a strong desire to know about something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "好奇心；求知欲",
-        "english": "a strong desire to know about something",
-        "example": "Curiosity Three days later, in the castle garden."
-      }
-    ]
-  },
-  {
-    "word": [
       "sleeve"
     ],
     "phonetic": "/sliːv/",
     "english_synonyms": [
-      "arm covering of a garment"
+      "arm covering"
     ],
     "english_explanations": [
       "the part of a garment that covers the arm"
@@ -574,37 +553,6 @@
   },
   {
     "word": [
-      "contract"
-    ],
-    "phonetic": "/ˈkɒntrækt/",
-    "english_synonyms": [
-      "agreement",
-      "pact"
-    ],
-    "english_explanations": [
-      "a written formal agreement between people or groups"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "合同；契约",
-        "english": "a written formal agreement between people or groups",
-        "example": "\"Since you've all agreed to sign the contract, we'll begin your first training,\" said Roland, who with two witches already trained behind him was well in his stride now."
-      }
-    ],
-    "roots": [
-      {
-        "root": "con",
-        "meaning": "共同"
-      },
-      {
-        "root": "tract",
-        "meaning": "拉；牵引"
-      }
-    ]
-  },
-  {
-    "word": [
       "shed"
     ],
     "phonetic": "/ʃed/",
@@ -779,26 +727,6 @@
   },
   {
     "word": [
-      "runner's crouch"
-    ],
-    "english_synonyms": [
-      "sprint start position",
-      "starting stance"
-    ],
-    "english_explanations": [
-      "the low body position used at the start of a sprint"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "蹲踞式起跑姿势",
-        "english": "the low body position used at the start of a sprint",
-        "example": "She flashed a thumbs-up, took a runner's crouch, and began circling the castle at speed."
-      }
-    ]
-  },
-  {
-    "word": [
       "at speed"
     ],
     "english_synonyms": [
@@ -884,7 +812,7 @@
     ],
     "phonetic": "/ˈkɪləmiːtə/",
     "english_synonyms": [
-      "thousand of the metric base unit"
+      "thousand-metre unit"
     ],
     "english_explanations": [
       "a metric unit of distance equal to one thousand of the base unit"
@@ -1200,7 +1128,7 @@
     ],
     "phonetic": "/ˈmiːtə/",
     "english_synonyms": [
-      "basic metric unit of length"
+      "measure of length"
     ],
     "english_explanations": [
       "the basic metric unit of length"
@@ -1382,13 +1310,14 @@
       "logging"
     ],
     "english_explanations": [
-      "the act of officially recording something"
+      "the act of officially recording something",
+      "the adjusting of artillery aim by observing where shots land"
     ],
     "chinese_translations": [
       {
         "pos": "n.",
         "meaning": "登记；（炮击的）试射校准",
-        "english": "the act of officially recording something",
+        "english": "the act of officially recording something; the adjusting of artillery aim by observing where shots land",
         "example": "But a new use for the girl came to him quickly: whether for scouting or for spotting artillery registration fire, she was the ideal pick."
       }
     ]
@@ -1446,37 +1375,6 @@
         "meaning": "微光；一丝希望",
         "english": "a faint, unsteady light or a faint sign of hope",
         "example": "The encirclement plan that had troubled him all this while now seemed to catch a first glimmer of light."
-      }
-    ]
-  },
-  {
-    "word": [
-      "quietly"
-    ],
-    "phonetic": "/ˈkwaɪətli/",
-    "english_synonyms": [
-      "silently",
-      "calmly"
-    ],
-    "english_explanations": [
-      "in a way that makes little or no noise"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adv.",
-        "meaning": "安静地；悄悄地",
-        "english": "in a way that makes little or no noise",
-        "example": "While the prince tested Lightning's ability, Wendy studied him quietly from the side."
-      }
-    ],
-    "roots": [
-      {
-        "root": "quiet",
-        "meaning": "安静的"
-      },
-      {
-        "root": "-ly",
-        "meaning": "副词后缀"
       }
     ]
   },
@@ -1672,21 +1570,21 @@
   },
   {
     "word": [
-      "loathe"
+      "loathing"
     ],
-    "phonetic": "/ləʊð/",
+    "phonetic": "/ˈləʊðɪŋ/",
     "english_synonyms": [
-      "detest",
-      "abhor"
+      "disgust",
+      "detestation"
     ],
     "english_explanations": [
-      "to hate something deeply"
+      "a strong feeling of hating someone or something"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
+        "pos": "n.",
         "meaning": "憎恶；厌恶",
-        "english": "to hate something deeply",
+        "english": "a strong feeling of hating someone or something",
         "example": "While they did not know she was a witch, there was longing and admiration in their looks; once they learned what she was, the longing and admiration turned to fear and loathing in a breath, and with them came a vile desire that had nearly made her vomit."
       }
     ]
@@ -2189,27 +2087,6 @@
   },
   {
     "word": [
-      "draw"
-    ],
-    "phonetic": "/drɔː/",
-    "english_synonyms": [
-      "receive",
-      "collect"
-    ],
-    "english_explanations": [
-      "to obtain money regularly, such as salary or interest"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "领取；支取",
-        "english": "to obtain money regularly, such as salary or interest",
-        "example": "Take Clause 2.1 (Wendy had never seen writing arranged this way): she could have paid leave, which, by the word's meaning explained below it, meant she could draw wages while doing no work at all."
-      }
-    ]
-  },
-  {
-    "word": [
       "experiment"
     ],
     "phonetic": "/ɪkˈsperɪmənt/",
@@ -2452,37 +2329,6 @@
   },
   {
     "word": [
-      "authority"
-    ],
-    "phonetic": "/ɔːˈθɒrəti/",
-    "english_synonyms": [
-      "power",
-      "control"
-    ],
-    "english_explanations": [
-      "the official power to decide or act"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "职权；权力",
-        "english": "the official power to decide or act",
-        "example": "The next after that: the employer shall provide and guarantee the witch's safety, lodging, food, and wages, and where these conditions go unmet, the witch may end the contract on her own authority."
-      }
-    ],
-    "roots": [
-      {
-        "root": "author",
-        "meaning": "创造者；权威"
-      },
-      {
-        "root": "-ity",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "sincerity"
     ],
     "phonetic": "/sɪnˈserəti/",
@@ -2651,7 +2497,7 @@
       "His Highness"
     ],
     "english_synonyms": [
-      "formal address for a prince"
+      "prince's title"
     ],
     "english_explanations": [
       "the formal title used when speaking of or to a prince"
@@ -2806,7 +2652,7 @@
         "pos": "n.",
         "meaning": "命运；天意",
         "english": "the power believed to decide how events happen",
-        "example": "Since fate had carried her here, why not trust Nightingale's choice once more, as she had trusted her so many times before— \"Wendy?\""
+        "example": "Since fate had carried her here, why not trust Nightingale's choice once more, as she had trusted her so many times before—"
       }
     ]
   },

@@ -16,7 +16,7 @@
         "pos": "v.",
         "meaning": "把…圈禁起来；关入栏中",
         "english": "to shut a person or animal in a small enclosed space",
-        "example": "\"Leading the sisters to throw themselves at a prince? Either you have been penned too long and your servility has grown into your bones, so that you cannot live without finding yourself a master; or... you mean to sell every one of them to the nobles and buy back your old rank!\""
+        "example": "Either you have been penned too long and your servility has grown into your bones, so that you cannot live without finding yourself a master; or... you mean to sell every one of them to the nobles and buy back your old rank!"
       }
     ]
   },
@@ -68,7 +68,7 @@
         "pos": "v.",
         "meaning": "毁掉；断送",
         "english": "to spoil or destroy something completely",
-        "example": "\"You have disappointed me deeply. When Wendy pulled you out of the nobles' clutches, I thought you would stand firm on the Association's side. Look at what you have done now: just as we are about to find the Holy Mountain, you want to ruin this great prospect at a stroke!\""
+        "example": "Look at what you have done now: just as we are about to find the Holy Mountain, you want to ruin this great prospect at a stroke!"
       }
     ]
   },
@@ -186,13 +186,13 @@
         "pos": "adj.",
         "meaning": "贵族的；出身高贵的",
         "english": "belonging to the hereditary upper social class",
-        "example": "\"And you, Nightingale, are the one who needs punishing. Or... should I call you Veronica? A woman born to a noble house, fallen to witchhood, still dreaming of climbing high?\""
+        "example": "A woman born to a noble house, fallen to witchhood, still dreaming of climbing high?"
       },
       {
         "pos": "n.",
         "meaning": "贵族",
         "english": "a member of the hereditary upper social class",
-        "example": "\"Leading the sisters to throw themselves at a prince? Either you have been penned too long and your servility has grown into your bones, so that you cannot live without finding yourself a master; or... you mean to sell every one of them to the nobles and buy back your old rank!\""
+        "example": "Either you have been penned too long and your servility has grown into your bones, so that you cannot live without finding yourself a master; or... you mean to sell every one of them to the nobles and buy back your old rank!"
       }
     ]
   },
@@ -535,7 +535,7 @@
         "pos": "n.",
         "meaning": "前景；前途",
         "english": "the chance or idea that something good may happen in the future",
-        "example": "\"You have disappointed me deeply. When Wendy pulled you out of the nobles' clutches, I thought you would stand firm on the Association's side. Look at what you have done now: just as we are about to find the Holy Mountain, you want to ruin this great prospect at a stroke!\""
+        "example": "Look at what you have done now: just as we are about to find the Holy Mountain, you want to ruin this great prospect at a stroke!"
       }
     ],
     "roots": [
@@ -789,7 +789,7 @@
         "pos": "v.",
         "meaning": "恳求；乞求",
         "english": "to ask for something in a desperate, humble way",
-        "example": "\"The Church and sickness have taken too many of our sisters already, honored Mentor. Reconsider, I beg you.\""
+        "example": "Reconsider, I beg you."
       }
     ]
   },
@@ -810,7 +810,7 @@
         "pos": "n.",
         "meaning": "布；布料",
         "english": "woven material used for making things such as garments",
-        "example": "\"Mentor, look at the white cloth wound around your own arm. We have had so many partings already. Would you add one more?\""
+        "example": "Mentor, look at the white cloth wound around your own arm."
       }
     ]
   },
@@ -851,9 +851,9 @@
   },
   {
     "word": [
-      "whip"
+      "whipping"
     ],
-    "phonetic": "/wɪp/",
+    "phonetic": "/ˈwɪpɪŋ/",
     "english_synonyms": [
       "flogging",
       "lashing"
@@ -980,7 +980,7 @@
         "pos": "v.",
         "meaning": "惩罚；处罚",
         "english": "to make someone suffer for doing something wrong",
-        "example": "\"And you, Nightingale, are the one who needs punishing. Or... should I call you Veronica? A woman born to a noble house, fallen to witchhood, still dreaming of climbing high?\""
+        "example": "And you, Nightingale, are the one who needs punishing."
       }
     ],
     "roots": [
@@ -1011,7 +1011,7 @@
         "pos": "n.",
         "meaning": "导师；恩师",
         "english": "an experienced person who teaches and guides someone less experienced",
-        "example": "\"Mentor, look at the white cloth wound around your own arm. We have had so many partings already. Would you add one more?\""
+        "example": "The Church and sickness have taken too many of our sisters already, honored Mentor."
       }
     ],
     "roots": [
@@ -1272,7 +1272,7 @@
         "pos": "n.",
         "meaning": "疾病",
         "english": "the state of being ill; a disease",
-        "example": "\"The Church and sickness have taken too many of our sisters already, honored Mentor. Reconsider, I beg you.\""
+        "example": "The Church and sickness have taken too many of our sisters already, honored Mentor."
       }
     ]
   },
@@ -1299,9 +1299,9 @@
   },
   {
     "word": [
-      "whisper"
+      "whispering"
     ],
-    "phonetic": "/ˈwɪspə/",
+    "phonetic": "/ˈwɪspərɪŋ/",
     "english_synonyms": [
       "murmur",
       "hushed voice"
@@ -1315,6 +1315,16 @@
         "meaning": "低语；耳语",
         "english": "very quiet speech, using breath but no voice",
         "example": "After Wendy said this, whispering ran through the crowd, and a few more women stepped out."
+      }
+    ],
+    "roots": [
+      {
+        "root": "whisper",
+        "meaning": "低语；耳语"
+      },
+      {
+        "root": "ing",
+        "meaning": "名词后缀，行为；状态"
       }
     ]
   },
@@ -1418,7 +1428,7 @@
         "pos": "v.",
         "meaning": "重新考虑；再斟酌",
         "english": "to think about a decision again, perhaps changing it",
-        "example": "\"The Church and sickness have taken too many of our sisters already, honored Mentor. Reconsider, I beg you.\""
+        "example": "Reconsider, I beg you."
       }
     ],
     "roots": [
@@ -1501,7 +1511,7 @@
         "pos": "v.",
         "meaning": "召唤；唤出",
         "english": "to call something or someone to come, especially by magic or order",
-        "example": "She summoned all her magic power; magic snakes gleaming in every color swarmed from her chest and formed a wall of snakes, while she herself fell back fast— Yet Nightingale was faster."
+        "example": "She summoned all her magic power; magic snakes gleaming in every color swarmed from her chest and formed a wall of snakes, while she herself fell back fast—"
       }
     ],
     "roots": [
@@ -1625,7 +1635,7 @@
         "pos": "v.",
         "meaning": "蜂拥；涌出",
         "english": "to move together in a large, busy crowd",
-        "example": "She summoned all her magic power; magic snakes gleaming in every color swarmed from her chest and formed a wall of snakes, while she herself fell back fast— Yet Nightingale was faster."
+        "example": "She summoned all her magic power; magic snakes gleaming in every color swarmed from her chest and formed a wall of snakes, while she herself fell back fast—"
       }
     ]
   },
@@ -2010,7 +2020,7 @@
         "pos": "v.",
         "meaning": "闪烁；发微光",
         "english": "to shine with a soft or flashing light",
-        "example": "She summoned all her magic power; magic snakes gleaming in every color swarmed from her chest and formed a wall of snakes, while she herself fell back fast— Yet Nightingale was faster."
+        "example": "She summoned all her magic power; magic snakes gleaming in every color swarmed from her chest and formed a wall of snakes, while she herself fell back fast—"
       }
     ]
   },
@@ -2128,22 +2138,32 @@
   },
   {
     "word": [
-      "sear"
+      "searing"
     ],
-    "phonetic": "/sɪə/",
+    "phonetic": "/ˈsɪərɪŋ/",
     "english_synonyms": [
-      "scorch",
-      "burn"
+      "scorching",
+      "burning"
     ],
     "english_explanations": [
-      "to burn the surface of something with sudden fierce heat"
+      "burning or glowing with intense heat"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "灼烧；烧灼",
-        "english": "to burn the surface of something with sudden fierce heat",
+        "pos": "adj.",
+        "meaning": "灼热的；炙烤般的",
+        "english": "burning or glowing with intense heat",
         "example": "Nightingale watched the spike edge closer, close enough now that she could feel the searing heat off its tip."
+      }
+    ],
+    "roots": [
+      {
+        "root": "sear",
+        "meaning": "烧灼"
+      },
+      {
+        "root": "ing",
+        "meaning": "形容词后缀，…的"
       }
     ]
   },
@@ -2296,21 +2316,21 @@
   },
   {
     "word": [
-      "petrify"
+      "petrifying"
     ],
-    "phonetic": "/ˈpetrɪfaɪ/",
+    "phonetic": "/ˈpetrɪfaɪɪŋ/",
     "english_synonyms": [
-      "turn to stone",
-      "stiffen"
+      "calcifying",
+      "terrifying"
     ],
     "english_explanations": [
-      "to change into stone; to frighten someone so much they cannot move"
+      "turning things into stone; making someone stiff with fear"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "石化；使惊呆",
-        "english": "to change into stone; to frighten someone so much they cannot move",
+        "pos": "adj.",
+        "meaning": "使石化的；石化般的",
+        "english": "turning things into stone; making someone stiff with fear",
         "example": "\"How does the petrifying venom feel? Truly, I placed such hope in you, Nightingale. And you disappointed me.\""
       }
     ],
@@ -2322,6 +2342,10 @@
       {
         "root": "ify",
         "meaning": "动词后缀，使…化"
+      },
+      {
+        "root": "ing",
+        "meaning": "形容词后缀，…的"
       }
     ]
   },
@@ -2331,7 +2355,7 @@
     ],
     "phonetic": "/ˈwɪtʃhʊd/",
     "english_synonyms": [
-      "the state of being a witch"
+      "being a witch"
     ],
     "english_explanations": [
       "the state or condition of being a witch"
@@ -2341,7 +2365,7 @@
         "pos": "n.",
         "meaning": "女巫身份",
         "english": "the state or condition of being a witch",
-        "example": "\"And you, Nightingale, are the one who needs punishing. Or... should I call you Veronica? A woman born to a noble house, fallen to witchhood, still dreaming of climbing high?\""
+        "example": "A woman born to a noble house, fallen to witchhood, still dreaming of climbing high?"
       }
     ],
     "roots": [
@@ -2411,7 +2435,7 @@
         "pos": "phrase",
         "meaning": "一下子；一举",
         "english": "with one single, sudden action; all at once",
-        "example": "\"You have disappointed me deeply. When Wendy pulled you out of the nobles' clutches, I thought you would stand firm on the Association's side. Look at what you have done now: just as we are about to find the Holy Mountain, you want to ruin this great prospect at a stroke!\""
+        "example": "Look at what you have done now: just as we are about to find the Holy Mountain, you want to ruin this great prospect at a stroke!"
       }
     ]
   },
@@ -2530,7 +2554,7 @@
         "pos": "phrase",
         "meaning": "偶尔；有时",
         "english": "sometimes, but not often; from time to time",
-        "example": "\"It is only a tool. Now and then a bad child will not listen to teaching and needs to be punished.\""
+        "example": "Now and then a bad child will not listen to teaching and needs to be punished."
       }
     ]
   },
@@ -2590,7 +2614,7 @@
         "pos": "phrase",
         "meaning": "看清；辨认出",
         "english": "to see, read or understand something with difficulty",
-        "example": "\"I cannot make out what is drawn on them. But cold iron cobbled together into a dead thing that moves of its own accord like a living creature? Do you take us for three-year-olds!\""
+        "example": "I cannot make out what is drawn on them."
       }
     ]
   },

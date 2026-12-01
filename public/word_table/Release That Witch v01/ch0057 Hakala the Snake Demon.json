@@ -384,7 +384,7 @@
         "pos": "n.",
         "meaning": "兴奋；激动",
         "english": "a strong feeling of eagerness and joy",
-        "example": "Hakala the Snake Demon But Wendy did not share her excitement."
+        "example": "But Wendy did not share her excitement."
       }
     ],
     "roots": [
@@ -478,28 +478,6 @@
         "meaning": "纹身；刺青",
         "english": "a design made by putting ink under the skin",
         "example": "A witch with a head of green hair and a serpentine tattoo over half her face walked up to Nightingale."
-      }
-    ]
-  },
-  {
-    "word": [
-      "wind"
-    ],
-    "phonetic": "/waɪnd/",
-    "english_synonyms": [
-      "twist",
-      "wrap",
-      "coil"
-    ],
-    "english_explanations": [
-      "to turn or twist something around and around; to wrap"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "缠绕；盘绕",
-        "english": "to turn or twist something around and around; to wrap",
-        "example": "Seeing the white bands wound around their arms, she felt the weight settle in her chest."
       }
     ]
   },
@@ -1160,7 +1138,7 @@
         "pos": "n.",
         "meaning": "问候；致意",
         "english": "something said or done to welcome someone",
-        "example": "\"Honored Mentor, greetings.\" Nightingale bowed to her."
+        "example": "\"Honored Mentor, greetings.\""
       }
     ],
     "roots": [
@@ -1260,7 +1238,7 @@
         "pos": "n.",
         "meaning": "指控；指责",
         "english": "a claim that someone has done wrong",
-        "example": "Without waiting for Nightingale to explain, she went on with her accusation: \"Yes, mortals!"
+        "example": "Without waiting for Nightingale to explain, she went on with her accusation: \"Yes, mortals! That pack of incompetents borrows the god's awesome name and turns blade and whip on us."
       }
     ],
     "roots": [
@@ -1646,7 +1624,7 @@
         "pos": "v.",
         "meaning": "猛地张开；用力抛",
         "english": "to throw or spread out suddenly and with force",
-        "example": "She turned away with a cold laugh, flung her arms wide, and called out: \"Sisters!"
+        "example": "She turned away with a cold laugh, flung her arms wide, and called out: \"Sisters! Have you all forgotten how the mortals dealt with you!\""
       }
     ]
   },
@@ -2356,36 +2334,6 @@
   },
   {
     "word": [
-      "mirabilite"
-    ],
-    "phonetic": "/ˌmɪrəˈbɪlaɪt/",
-    "english_synonyms": [
-      "mineral salt"
-    ],
-    "english_explanations": [
-      "a natural mineral salt; in the story, the key material for making explosives"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "芒硝（一种矿物盐）",
-        "english": "a natural mineral salt; in the story, the key material for making explosives",
-        "example": "In nearly two months together, only on the use of the ice mirabilite had he failed to be honest; everything else left Nightingale well satisfied."
-      }
-    ],
-    "roots": [
-      {
-        "root": "mirabil",
-        "meaning": "奇妙"
-      },
-      {
-        "root": "ite",
-        "meaning": "矿物名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "lot"
     ],
     "phonetic": "/lɒt/",
@@ -2518,7 +2466,7 @@
         "pos": "phrase",
         "meaning": "突然停住；收住话头",
         "english": "to stop suddenly, especially while speaking",
-        "example": "He said it is a power of our own—\" Nightingale stopped short."
+        "example": "Nightingale stopped short."
       }
     ]
   },
@@ -2527,8 +2475,8 @@
       "made up her mind"
     ],
     "english_synonyms": [
-      "decide once and for all",
-      "resolve"
+      "resolved",
+      "decided firmly"
     ],
     "english_explanations": [
       "to reach a firm decision"
@@ -2587,7 +2535,7 @@
     ],
     "english_synonyms": [
       "in small groups",
-      "two or three at a time"
+      "in dribs and drabs"
     ],
     "english_explanations": [
       "a few at a time, in pairs or small groups"
@@ -2617,7 +2565,7 @@
         "pos": "phrase",
         "meaning": "迟早；总有一天",
         "english": "at some unavoidable time in the future",
-        "example": "\"a pack of mortals daring to act in the god's name. Sooner or later they will all go to hell.\""
+        "example": "Sooner or later they will all go to hell.\""
       }
     ]
   },
@@ -2856,7 +2804,7 @@
         "pos": "phrase",
         "meaning": "尊敬的导师（尊称）",
         "english": "a respectful form of address to a revered teacher",
-        "example": "\"Honored Mentor, greetings.\" Nightingale bowed to her."
+        "example": "\"Honored Mentor, greetings.\""
       }
     ]
   },
@@ -2877,7 +2825,27 @@
         "pos": "n.",
         "meaning": "成年（礼）；成年期",
         "english": "the change from child to adult; the ceremony marking it",
-        "example": "The anguish of the coming-of-age day is the god's trial of our spirit and flesh; only the resolute and unyielding deserve true power."
+        "example": "When Nightingale said that Anna had felt no pain at all and come through her coming-of-age day safe and sound, the crowd erupted."
+      }
+    ]
+  },
+  {
+    "word": [
+      "wound around"
+    ],
+    "english_synonyms": [
+      "wrapped about",
+      "twisted round"
+    ],
+    "english_explanations": [
+      "wrapped or coiled about something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "缠绕；盘绕在……上面",
+        "english": "wrapped or coiled about something",
+        "example": "Seeing the white bands wound around their arms, she felt the weight settle in her chest."
       }
     ]
   }

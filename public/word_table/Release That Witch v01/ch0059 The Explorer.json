@@ -592,7 +592,7 @@
         "pos": "adv.",
         "meaning": "自由地；不受限制地",
         "english": "in a way not limited or controlled by anyone else",
-        "example": "\"You're the one who said it. We should have the right to choose our own way of life freely.\""
+        "example": "We should have the right to choose our own way of life freely."
       }
     ]
   },
@@ -765,21 +765,21 @@
   },
   {
     "word": [
-      "idiots"
+      "idiot"
     ],
-    "phonetic": "/ˈɪdiəts/",
+    "phonetic": "/ˈɪdiət/",
     "english_synonyms": [
-      "fools",
-      "morons"
+      "fool",
+      "moron"
     ],
     "english_explanations": [
-      "stupid or foolish people, called as an insult"
+      "a stupid person, said as an insult"
     ],
     "chinese_translations": [
       {
         "pos": "n.",
-        "meaning": "白痴；蠢货（复数）",
-        "english": "stupid or foolish people, called as an insult",
+        "meaning": "白痴；蠢货",
+        "english": "a stupid person, said as an insult",
         "example": "\"Idiots! Cough... cough...\" She pressed a hand to her wound; her lower body had gone wholly numb."
       }
     ]
@@ -979,7 +979,7 @@
         "pos": "v.",
         "meaning": "咳嗽",
         "english": "to push air out of the throat suddenly with a loud noise",
-        "example": "Cough... cough...\" She pressed a hand to her wound; her lower body had gone wholly numb."
+        "example": "\"Idiots! Cough... cough...\" She pressed a hand to her wound; her lower body had gone wholly numb."
       }
     ]
   },
@@ -1232,7 +1232,7 @@
         "pos": "n.",
         "meaning": "探险家；探索者",
         "english": "a person who travels to unknown places to find out what is there",
-        "example": "\"I'm set on becoming an explorer. Of course I have to go where the interesting things are.\""
+        "example": "An explorer acts for interest alone!"
       }
     ]
   },
@@ -1640,7 +1640,7 @@
         "pos": "v.",
         "meaning": "咬紧（牙关）",
         "english": "to press your teeth tightly together in anger or determination",
-        "example": "Nightingale gritted her teeth, pushed up the sleeve, cinched a cloth band tight around the upper arm, drew a hiltless knife from her shoe sole, and drove it down hard."
+        "example": "Lightning rose slowly through gritted teeth."
       }
     ]
   },
@@ -2218,7 +2218,7 @@
         "pos": "phrase",
         "meaning": "尊师；敬爱的导师（尊称）",
         "english": "a respectful form of address for the teacher who trained you",
-        "example": "The Explorer \"Honored Mentor!\""
+        "example": "\"Honored Mentor!\" At the sight of Hakala falling, the witches crowded in around her in a panic."
       }
     ]
   },
@@ -2436,7 +2436,7 @@
         "pos": "phrase",
         "meaning": "轮流地；交替地",
         "english": "one after another in rotation; alternately",
-        "example": "\"I think, probably, maybe, we won't be going like the wind after all.\" * * * So they traveled by turns."
+        "example": "So they traveled by turns."
       }
     ]
   },
@@ -2456,7 +2456,7 @@
         "pos": "phrase",
         "meaning": "决心要做；一心要",
         "english": "determined or resolved to do something",
-        "example": "\"I'm set on becoming an explorer. Of course I have to go where the interesting things are.\""
+        "example": "I'm set on becoming an explorer."
       }
     ]
   },
@@ -2517,6 +2517,25 @@
         "meaning": "受恩于你；欠你的情",
         "english": "owing someone thanks or repayment for help given",
         "example": "\"Then I'm in your debt.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "doubted her own ears"
+    ],
+    "english_synonyms": [
+      "could hardly believe what one heard"
+    ],
+    "english_explanations": [
+      "to be so surprised that you cannot believe what you are hearing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "不敢相信自己的耳朵；怀疑所闻",
+        "english": "to be so surprised that you cannot believe what you are hearing",
+        "example": "For a moment Nightingale doubted her own ears."
       }
     ]
   }

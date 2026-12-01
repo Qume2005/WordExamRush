@@ -45,28 +45,6 @@
   },
   {
     "word": [
-      "freezing"
-    ],
-    "english_synonyms": [
-      "icy",
-      "extremely cold",
-      "frosty"
-    ],
-    "english_explanations": [
-      "extremely and unpleasantly cold"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "冰冻的；严寒的",
-        "english": "extremely and unpleasantly cold",
-        "example": "Sweat and freezing rain had soaked into her together on the battlefield, and it was as though her whole body had frozen solid inside a block of ice."
-      }
-    ],
-    "phonetic": "/ˈfriːzɪŋ/"
-  },
-  {
-    "word": [
       "monstrous"
     ],
     "english_synonyms": [
@@ -1315,24 +1293,24 @@
   },
   {
     "word": [
-      "screams"
+      "scream"
     ],
     "english_synonyms": [
-      "shrieks",
-      "yells"
+      "shriek",
+      "yell"
     ],
     "english_explanations": [
-      "loud, sharp cries, as of fear or pain"
+      "a loud, sharp cry, as of fear or pain"
     ],
     "chinese_translations": [
       {
         "pos": "n.",
         "meaning": "尖叫声",
-        "english": "loud, sharp cries, as of fear or pain",
+        "english": "a loud, sharp cry, as of fear or pain",
         "example": "Screams and curses were everywhere, every man swinging his weapon and hacking like one possessed, and no one could say whether they fought the demonic beasts or their own comrades."
       }
     ],
-    "phonetic": "/skriːmz/"
+    "phonetic": "/skriːm/"
   },
   {
     "word": [
@@ -1361,7 +1339,7 @@
     ],
     "english_synonyms": [
       "bewitched",
-      "tormented"
+      "gripped by an evil spirit"
     ],
     "english_explanations": [
       "to be controlled by an evil spirit or a mad, uncontrolled force"
@@ -1498,37 +1476,6 @@
       {
         "root": "-less",
         "meaning": "无；不能"
-      }
-    ]
-  },
-  {
-    "word": [
-      "believer"
-    ],
-    "english_synonyms": [
-      "follower",
-      "devotee"
-    ],
-    "english_explanations": [
-      "a person who believes in a god or a religion"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "信徒",
-        "english": "a person who believes in a god or a religion",
-        "example": "Countless of her countrymen had died to build this New Holy City; it could be said that every brick of it held the blood of believers and of the Judgement Army."
-      }
-    ],
-    "phonetic": "/bɪˈliːvə/",
-    "roots": [
-      {
-        "root": "believ",
-        "meaning": "相信（believe 的词干）"
-      },
-      {
-        "root": "-er",
-        "meaning": "做…的人"
       }
     ]
   },
@@ -1859,14 +1806,15 @@
   },
   {
     "word": [
-      "sicken"
+      "sickening"
     ],
     "english_synonyms": [
-      "disgust",
-      "nauseate"
+      "disgusting",
+      "revolting",
+      "nauseating"
     ],
     "english_explanations": [
-      "to make you feel disgusted, as if you might vomit"
+      "making you feel disgusted, as if you might vomit"
     ],
     "chinese_translations": [
       {
@@ -1876,7 +1824,7 @@
         "example": "Not even a battlefield carpeted with corpses gave off so sickening a stench."
       }
     ],
-    "phonetic": "/ˈsɪkən/",
+    "phonetic": "/ˈsɪkənɪŋ/",
     "roots": [
       {
         "root": "sick",
@@ -1885,6 +1833,10 @@
       {
         "root": "-en",
         "meaning": "动词后缀（使…）"
+      },
+      {
+        "root": "-ing",
+        "meaning": "形容词后缀（现在分词作定语）"
       }
     ]
   },
@@ -2031,37 +1983,6 @@
       }
     ],
     "phonetic": "/pɑːm/"
-  },
-  {
-    "word": [
-      "sticky"
-    ],
-    "english_synonyms": [
-      "gooey",
-      "gluey"
-    ],
-    "english_explanations": [
-      "made of or covered by a substance that holds to the fingers"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "黏的；黏糊糊的",
-        "english": "made of or covered by a substance that holds to the fingers",
-        "example": "She pulled the leather pouch from the pocket next to her skin and shook it into her palm, but only some sticky fluid dripped out."
-      }
-    ],
-    "phonetic": "/ˈstɪki/",
-    "roots": [
-      {
-        "root": "stick",
-        "meaning": "粘；粘住"
-      },
-      {
-        "root": "-y",
-        "meaning": "形容词后缀"
-      }
-    ]
   },
   {
     "word": [
@@ -2607,37 +2528,6 @@
   },
   {
     "word": [
-      "handsome"
-    ],
-    "english_synonyms": [
-      "good-looking",
-      "attractive"
-    ],
-    "english_explanations": [
-      "physically attractive, especially of a man"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "英俊的；漂亮的",
-        "english": "physically attractive, especially of a man",
-        "example": "Eleashia frowned, walked up to a handsome warrior in the regulation red robes of a Chief Judge, and saluted with clenched fist."
-      }
-    ],
-    "phonetic": "/ˈhænsəm/",
-    "roots": [
-      {
-        "root": "hand",
-        "meaning": "手"
-      },
-      {
-        "root": "-some",
-        "meaning": "像…的；形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "warrior"
     ],
     "english_synonyms": [
@@ -2947,34 +2837,24 @@
   },
   {
     "word": [
-      "tingle"
+      "tingling"
     ],
     "english_synonyms": [
-      "prickle",
-      "sting"
+      "prickling",
+      "stinging"
     ],
     "english_explanations": [
-      "feeling a slight stinging or prickling feeling in the body"
+      "causing a slight stinging or prickling feeling in the body"
     ],
     "chinese_translations": [
       {
         "pos": "adj.",
         "meaning": "发麻的；刺痛的",
-        "english": "feeling a slight stinging or prickling feeling in the body",
+        "english": "causing a slight stinging or prickling feeling in the body",
         "example": "An unbearable tingling numbness spread from her abdomen through her whole body; the cold fell away all at once, and then a scalding warm current came flowing along her veins."
       }
     ],
-    "phonetic": "/ˈtɪŋɡl/",
-    "roots": [
-      {
-        "root": "ting",
-        "meaning": "刺痛；叮当作响（拟声）"
-      },
-      {
-        "root": "-le",
-        "meaning": "表示反复动作的后缀"
-      }
-    ]
+    "phonetic": "/ˈtɪŋɡlɪŋ/"
   },
   {
     "word": [
@@ -3009,7 +2889,7 @@
   },
   {
     "word": [
-      "scald"
+      "scalding"
     ],
     "english_synonyms": [
       "burning hot",
@@ -3026,7 +2906,7 @@
         "example": "An unbearable tingling numbness spread from her abdomen through her whole body; the cold fell away all at once, and then a scalding warm current came flowing along her veins."
       }
     ],
-    "phonetic": "/skɔːld/"
+    "phonetic": "/ˈskɔːldɪŋ/"
   },
   {
     "word": [

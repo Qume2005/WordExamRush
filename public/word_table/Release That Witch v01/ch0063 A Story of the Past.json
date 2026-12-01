@@ -9,12 +9,13 @@
       "homeless"
     ],
     "english_explanations": [
-      "forced to leave one's home, with nowhere to settle"
+      "forced to leave one's home, with nowhere to settle",
+      "used with 'the' to mean people forced from their homes"
     ],
     "chinese_translations": [
       {
         "pos": "adj.",
-        "meaning": "流离失所的（人）",
+        "meaning": "流离失所的（加定冠词指流离失所的人们）",
         "english": "forced from home with nowhere to settle",
         "example": "In the winter of her fourteenth year, the displaced of Silver Light City rose in a riot, and her parents, who had gone out to hand them food, never came back."
       }
@@ -171,7 +172,7 @@
         "pos": "n.",
         "meaning": "行会；公会",
         "english": "an organization of people in the same trade",
-        "example": "Members of a thieves' guild, brought in by Old Gran,"
+        "example": "Members of a thieves' guild, brought in by Old Gran, put her through special training"
       }
     ]
   },
@@ -191,7 +192,7 @@
         "pos": "n.",
         "meaning": "小偷；贼",
         "english": "a person who steals",
-        "example": "Members of a thieves' guild, brought in by Old Gran, put her through special training, and then she began doing his work that could not see daylight: slipping into the homes of trade rivals to steal contracts and"
+        "example": "Members of a thieves' guild, brought in by Old Gran, put her through special training"
       }
     ]
   },
@@ -233,7 +234,7 @@
         "pos": "n.",
         "meaning": "对手；竞争者",
         "english": "a competitor for the same thing",
-        "example": "slipping into the homes of trade rivals to steal contracts and papers"
+        "example": "slipping into the homes of trade rivals to steal contracts and papers, listening in on meetings at City Hall"
       }
     ]
   },
@@ -254,7 +255,7 @@
         "pos": "n.",
         "meaning": "竞争者；对手",
         "english": "one that competes with another",
-        "example": "daylight: slipping into the homes of trade rivals to steal contracts and papers, listening in on meetings at City Hall, and later still, dropping poison into the water jars or wine cups of likely competitors."
+        "example": "listening in on meetings at City Hall, and later still, dropping poison into the water jars or wine cups of likely competitors"
       }
     ],
     "roots": [
@@ -320,7 +321,7 @@
         "pos": "n.",
         "meaning": "毒；毒药",
         "english": "a substance that harms or kills",
-        "example": "then she began doing his work that could not see daylight: slipping into the homes of trade rivals to steal contracts and papers, listening in on meetings at City Hall, and later still, dropping poison into the water jars or wine cups of likely competitors."
+        "example": "and later still, dropping poison into the water jars or wine cups of likely competitors"
       }
     ]
   },
@@ -341,7 +342,7 @@
         "pos": "n.",
         "meaning": "罐子；坛子",
         "english": "a wide-mouthed container",
-        "example": "his work that could not see daylight: slipping into the homes of trade rivals to steal contracts and papers, listening in on meetings at City Hall, and later still, dropping poison into the water jars or wine cups of likely competitors."
+        "example": "dropping poison into the water jars or wine cups of likely competitors"
       }
     ]
   },
@@ -361,7 +362,7 @@
         "pos": "phrase",
         "meaning": "窃听；偷听",
         "english": "to listen secretly to others' talk",
-        "example": "brought in by Old Gran, put her through special training, and then she began doing his work that could not see daylight: slipping into the homes of trade rivals to steal contracts and papers, listening in on meetings at City Hall, and later still, dropping poison into the water jars or wine cups of likely competitors."
+        "example": "she began doing his work that could not see daylight: slipping into the homes of trade rivals to steal contracts and papers, listening in on meetings at City Hall"
       }
     ]
   },
@@ -1593,7 +1594,7 @@
         "pos": "adj.",
         "meaning": "严酷的；苛刻的",
         "english": "severe and cruel",
-        "example": "\"And Anna, back in the castle, trained her ability every day. Before her coming-of-age day she even drained her magic to the dregs and passed out. When she woke, she had already crossed the harshest gate in a witch's life, without a scratch on her.\""
+        "example": "When she woke, she had already crossed the harshest gate in a witch's life, without a scratch on her."
       }
     ]
   },
@@ -1614,7 +1615,7 @@
         "pos": "n.",
         "meaning": "划伤；轻伤",
         "english": "a slight cut or mark",
-        "example": "\"And Anna, back in the castle, trained her ability every day. Before her coming-of-age day she even drained her magic to the dregs and passed out. When she woke, she had already crossed the harshest gate in a witch's life, without a scratch on her.\""
+        "example": "When she woke, she had already crossed the harshest gate in a witch's life, without a scratch on her."
       }
     ]
   },
@@ -1696,7 +1697,7 @@
         "pos": "phrase",
         "meaning": "处于顶峰；最强之时",
         "english": "at the point of greatest strength",
-        "example": "\"So I suspect this is the key to solving the Devour. A witch is a vessel for magic. As she grows, the magic keeps piling up, and when it passes what the body can bear, it turns on her. And the Months of Demons are the very time when a witch's power is at its height.\""
+        "example": "And the Months of Demons are the very time when a witch's power is at its height."
       }
     ]
   },
@@ -1706,18 +1707,18 @@
     ],
     "phonetic": "/dɪˈvaʊə/",
     "english_synonyms": [
-      "consume",
-      "gulp down"
+      "magic backlash",
+      "scourge"
     ],
     "english_explanations": [
-      "to eat up completely; to destroy as if by swallowing"
+      "the deadly buildup of a witch's magic that turns on and destroys her"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "吞食；吞噬",
-        "english": "to eat up or destroy completely",
-        "example": "\"So I suspect this is the key to solving the Devour. A witch is a vessel for magic. As she grows, the magic keeps piling up, and when it passes what the body can bear, it turns on her. And the Months of Demons are the very time when a witch's power is at its height.\""
+        "pos": "n.",
+        "meaning": "吞噬之劫；魔力反噬",
+        "english": "the deadly buildup of a witch's magic that turns on and destroys her",
+        "example": "\"So I suspect this is the key to solving the Devour."
       }
     ],
     "roots": [
@@ -1810,7 +1811,7 @@
         "pos": "n.",
         "meaning": "克制；约束",
         "english": "control that holds something back",
-        "example": "\"As lord of Border Town, I can offer witches a place to let their power loose without restraint. No one will arrest you for it, put you on trial, or put you to death outright. And if my guess proves right, then without a doubt, Border Town is the Holy Mountain you have sought.\""
+        "example": "\"As lord of Border Town, I can offer witches a place to let their power loose without restraint."
       }
     ]
   },
@@ -1851,7 +1852,7 @@
         "pos": "phrase",
         "meaning": "毫无疑问；必然",
         "english": "certainly; beyond question",
-        "example": "\"As lord of Border Town, I can offer witches a place to let their power loose without restraint. No one will arrest you for it, put you on trial, or put you to death outright. And if my guess proves right, then without a doubt, Border Town is the Holy Mountain you have sought.\""
+        "example": "And if my guess proves right, then without a doubt, Border Town is the Holy Mountain you have sought."
       }
     ]
   },
@@ -2318,7 +2319,7 @@
         "pos": "n.",
         "meaning": "流亡；放逐（生活）",
         "english": "being forced to live away from home",
-        "example": "\"Witches suffer less harm at the camp than in exile. The one difference is this: in exile you hid your identities, dreading discovery, while at the camp you were constantly using your abilities to keep the place running day to day.\""
+        "example": "The one difference is this: in exile you hid your identities, dreading discovery, while at the camp you were constantly using your abilities to keep the place running day to day."
       }
     ]
   },
@@ -2339,7 +2340,7 @@
         "pos": "v.",
         "meaning": "恐惧；提心吊胆",
         "english": "to await with great fear",
-        "example": "\"Witches suffer less harm at the camp than in exile. The one difference is this: in exile you hid your identities, dreading discovery, while at the camp you were constantly using your abilities to keep the place running day to day.\""
+        "example": "The one difference is this: in exile you hid your identities, dreading discovery, while at the camp you were constantly using your abilities to keep the place running day to day."
       }
     ]
   },

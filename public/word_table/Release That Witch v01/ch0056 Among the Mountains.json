@@ -15,7 +15,7 @@
         "pos": "phrase",
         "meaning": "前进；赶路",
         "english": "to move forward or travel toward a place, especially with effort",
-        "example": "Among the Mountains Nightingale made her way slowly along the mountain path."
+        "example": "Nightingale made her way slowly along the mountain path."
       }
     ]
   },
@@ -115,26 +115,6 @@
   },
   {
     "word": [
-      "zhang"
-    ],
-    "phonetic": "/tʃæŋ/",
-    "english_synonyms": [
-      "Chinese unit of length"
-    ],
-    "english_explanations": [
-      "a traditional Chinese unit of length, about 3.33 metres"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "丈（中国旧长度单位，约3.33米）",
-        "english": "a traditional Chinese unit of length, about 3.33 metres",
-        "example": "A great rock wall pressed close on one side and sheer cliffs rose across from it, the two faces roughly a zhang apart, with a ravine between them that dropped beyond sight."
-      }
-    ]
-  },
-  {
-    "word": [
       "ravine"
     ],
     "phonetic": "/rəˈviːn/",
@@ -171,7 +151,7 @@
         "pos": "adv.",
         "meaning": "在头顶上方；在上空",
         "english": "above one's head; in the sky above",
-        "example": "Overhead, the sky had shrunk to a single faintly glowing thread, like a strand of silver hung against the night."
+        "example": "As she climbed, the air around her cooled and the silver thread overhead widened."
       }
     ],
     "roots": [
@@ -646,27 +626,6 @@
   },
   {
     "word": [
-      "march"
-    ],
-    "phonetic": "/mɑːtʃ/",
-    "english_synonyms": [
-      "stride",
-      "tramp"
-    ],
-    "english_explanations": [
-      "to walk with regular, forceful steps like a soldier"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "行军；行进",
-        "english": "to walk with regular, forceful steps like a soldier",
-        "example": "March into that wind on foot, and she would likely freeze to death in the snow within two hours."
-      }
-    ]
-  },
-  {
-    "word": [
       "freeze to death"
     ],
     "english_synonyms": [
@@ -762,7 +721,8 @@
       "skin crawl"
     ],
     "english_synonyms": [
-      "give the body a shiver of fear"
+      "make one shudder",
+      "cause a dread shiver"
     ],
     "english_explanations": [
       "a creeping feeling of fear or disgust"
@@ -1540,27 +1500,6 @@
   },
   {
     "word": [
-      "mist"
-    ],
-    "phonetic": "/mɪst/",
-    "english_synonyms": [
-      "fog",
-      "haze"
-    ],
-    "english_explanations": [
-      "a thin fog made of tiny drops of water in the air"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "薄雾；迷雾",
-        "english": "a thin fog made of tiny drops of water in the air",
-        "example": "She stepped out of the Mist and was spotted at once by the witch standing watch."
-      }
-    ]
-  },
-  {
-    "word": [
       "dissolve"
     ],
     "phonetic": "/dɪˈzɒlv/",
@@ -1700,28 +1639,6 @@
   },
   {
     "word": [
-      "wind"
-    ],
-    "phonetic": "/waɪnd/",
-    "english_synonyms": [
-      "twist",
-      "wrap",
-      "coil"
-    ],
-    "english_explanations": [
-      "to turn or twist something around and around; to wrap"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "缠绕；盘绕",
-        "english": "to turn or twist something around and around; to wrap",
-        "example": "Then she saw the two strips of white cloth wound around the other witch's arm, and the joy that had leapt up in her sank again."
-      }
-    ]
-  },
-  {
-    "word": [
       "leap"
     ],
     "phonetic": "/liːp/",
@@ -1789,7 +1706,8 @@
       "forced a smile"
     ],
     "english_synonyms": [
-      "produced an insincere expression of happiness"
+      "feigned cheerfulness",
+      "pretended happiness"
     ],
     "english_explanations": [
       "an artificial happy expression made to hide true feelings"
@@ -1809,7 +1727,8 @@
     ],
     "phonetic": "/twɪn/",
     "english_synonyms": [
-      "one of a same-born pair"
+      "one of a pair",
+      "same-birth sibling"
     ],
     "english_explanations": [
       "one of two children or young born at the same time"
@@ -2194,7 +2113,7 @@
       "elder sister"
     ],
     "english_synonyms": [
-      "female sibling who is older"
+      "older sibling"
     ],
     "english_explanations": [
       "an older female sibling"
@@ -2327,37 +2246,6 @@
       {
         "root": "id",
         "meaning": "形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "escape"
-    ],
-    "phonetic": "/ɪˈskeɪp/",
-    "english_synonyms": [
-      "flee",
-      "get away"
-    ],
-    "english_explanations": [
-      "to get away from a place or dangerous situation"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "逃脱；逃离",
-        "english": "to get away from a place or dangerous situation",
-        "example": "Escaping an old nightmare doesn't mean cutting away your past,\" Wendy said gently."
-      }
-    ],
-    "roots": [
-      {
-        "root": "es",
-        "meaning": "向外（=ex-）"
-      },
-      {
-        "root": "cape",
-        "meaning": "斗篷"
       }
     ]
   },
@@ -2503,6 +2391,26 @@
       {
         "root": "men",
         "meaning": "人们"
+      }
+    ]
+  },
+  {
+    "word": [
+      "wound around"
+    ],
+    "english_synonyms": [
+      "wrapped about",
+      "twisted round"
+    ],
+    "english_explanations": [
+      "wrapped or coiled about something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "缠绕；盘绕在……上面",
+        "english": "wrapped or coiled about something",
+        "example": "Then she saw the two strips of white cloth wound around the other witch's arm, and the joy that had leapt up in her sank again."
       }
     ]
   }

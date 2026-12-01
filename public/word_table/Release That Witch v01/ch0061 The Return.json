@@ -1,37 +1,6 @@
 [
   {
     "word": [
-      "surface"
-    ],
-    "phonetic": "/ˈsɜːfɪs/",
-    "english_synonyms": [
-      "emerge",
-      "appear"
-    ],
-    "english_explanations": [
-      "to appear suddenly after being hidden"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "浮现；突然出现",
-        "english": "to appear suddenly after being hidden",
-        "example": "The Return Just as Roland crouched on the floor fitting a mounting base into place, three figures surfaced out of thin air, stumbled as they landed, and went down in a heap together."
-      }
-    ],
-    "roots": [
-      {
-        "root": "sur-",
-        "meaning": "在…之上；向外"
-      },
-      {
-        "root": "face",
-        "meaning": "面；表面"
-      }
-    ]
-  },
-  {
-    "word": [
       "crouch"
     ],
     "phonetic": "/kraʊtʃ/",
@@ -47,7 +16,7 @@
         "pos": "v.",
         "meaning": "蹲伏；俯身",
         "english": "to lower the body close to the ground with bent legs",
-        "example": "The Return Just as Roland crouched on the floor fitting a mounting base into place, three figures surfaced out of thin air, stumbled as they landed, and went down in a heap together."
+        "example": "Just as Roland crouched on the floor fitting a mounting base into place, three figures surfaced out of thin air, stumbled as they landed, and went down in a heap together."
       }
     ]
   },
@@ -68,7 +37,7 @@
         "pos": "v.",
         "meaning": "绊倒；踉跄",
         "english": "to nearly fall; to step unsteadily",
-        "example": "The Return Just as Roland crouched on the floor fitting a mounting base into place, three figures surfaced out of thin air, stumbled as they landed, and went down in a heap together."
+        "example": "Just as Roland crouched on the floor fitting a mounting base into place, three figures surfaced out of thin air, stumbled as they landed, and went down in a heap together."
       }
     ]
   },
@@ -89,7 +58,7 @@
         "pos": "n.",
         "meaning": "一堆；跌作一团",
         "english": "a rough pile of things lying together",
-        "example": "The Return Just as Roland crouched on the floor fitting a mounting base into place, three figures surfaced out of thin air, stumbled as they landed, and went down in a heap together."
+        "example": "Just as Roland crouched on the floor fitting a mounting base into place, three figures surfaced out of thin air, stumbled as they landed, and went down in a heap together."
       }
     ]
   },
@@ -109,7 +78,7 @@
         "pos": "phrase",
         "meaning": "凭空；凭空而来",
         "english": "appearing from nowhere, with no warning",
-        "example": "The Return Just as Roland crouched on the floor fitting a mounting base into place, three figures surfaced out of thin air, stumbled as they landed, and went down in a heap together."
+        "example": "Just as Roland crouched on the floor fitting a mounting base into place, three figures surfaced out of thin air, stumbled as they landed, and went down in a heap together."
       }
     ]
   },
@@ -143,7 +112,8 @@
       "thin strip"
     ],
     "english_explanations": [
-      "a long moving strip shaped like the mouth organ"
+      "the part inside the mouth used for tasting and speech",
+      "a long strip shaped like this, as of flame"
     ],
     "chinese_translations": [
       {
@@ -394,7 +364,7 @@
         "pos": "n.",
         "meaning": "额头；前额",
         "english": "the part of the face above the eyes",
-        "example": "She looked a wretched sight: her cheeks were flushed an unhealthy red, and though a cold wind was blowing outside, sweat stood bead on bead across her forehead."
+        "example": "She tapped her own forehead with a finger, and her face cleared all at once."
       }
     ]
   },
@@ -466,7 +436,7 @@
         "pos": "n.",
         "meaning": "残肢；残余部分",
         "english": "the remaining part of a cut-off limb",
-        "example": "By then the stump would already be withering, past any ordinary surgeon's skill to knit the nerves back together."
+        "example": "One arm ended in nothing, and the cloth wound round the stump had soaked dark red with blood."
       }
     ]
   },
@@ -1031,13 +1001,13 @@
       "walk up and down"
     ],
     "english_explanations": [
-      "to walk with slow, regular steps"
+      "to walk back and forth across a small space"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
         "meaning": "踱步；来回走",
-        "english": "to walk with slow, regular steps",
+        "english": "to walk back and forth across a small space",
         "example": "He paced outside the door, uneasy."
       }
     ]
@@ -1153,7 +1123,7 @@
         "pos": "adj.",
         "meaning": "离奇的；古怪的",
         "english": "strange and hard to believe",
-        "example": "\"It's a pity the news was too outlandish. Most of the Association never believed her. I didn't quite believe it either, but like my dad says, the world is a big place, and there's every kind of person in it. My name is Lightning. Your Highness, it's a pleasure to meet you.\""
+        "example": "\"It's a pity the news was too outlandish."
       }
     ],
     "roots": [
@@ -1188,7 +1158,7 @@
         "pos": "n.",
         "meaning": "遗憾；可惜",
         "english": "a shame; something regrettable",
-        "example": "\"It's a pity the news was too outlandish. Most of the Association never believed her. I didn't quite believe it either, but like my dad says, the world is a big place, and there's every kind of person in it. My name is Lightning. Your Highness, it's a pleasure to meet you.\""
+        "example": "\"It's a pity the news was too outlandish."
       }
     ]
   },
@@ -1503,27 +1473,6 @@
   },
   {
     "word": [
-      "wipe"
-    ],
-    "phonetic": "/waɪp/",
-    "english_synonyms": [
-      "rub clean",
-      "sweep"
-    ],
-    "english_explanations": [
-      "to rub a surface with a cloth"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "擦；抹",
-        "english": "to rub a surface with a cloth",
-        "example": "Going by Lightning's account, once this leader of the Association had power enough, the first thing she would want was to wipe out people like himself."
-      }
-    ]
-  },
-  {
-    "word": [
       "wipe out"
     ],
     "english_synonyms": [
@@ -1593,8 +1542,12 @@
     ],
     "roots": [
       {
-        "root": "surviv",
-        "meaning": "存活；幸存"
+        "root": "sur",
+        "meaning": "在上；超过"
+      },
+      {
+        "root": "viv",
+        "meaning": "活；生命"
       },
       {
         "root": "-al",
@@ -1668,7 +1621,7 @@
         "pos": "phrase",
         "meaning": "殿下（当面称呼王子）",
         "english": "a respectful way to address a prince",
-        "example": "\"Yes, Your Highness!\" Besides the two of them there was a young girl tucked under Nightingale's arm."
+        "example": "\"Yes, Your Highness!\""
       }
     ]
   },
@@ -2042,7 +1995,7 @@
         "pos": "phrase",
         "meaning": "蒸汽机",
         "english": "a motor driven by the pressure of boiling water",
-        "example": "\"A prince who treats witches kindly may not exist, but she wouldn't lie to me about these. Nobody could invent things so vivid as that. That's an explorer's instinct. Oh, and that big fellow I saw in the yard just now, is that the black machine that puffs white vapor? Nightingale said it was called... a steam engine, was it?\""
+        "example": "Nightingale said it was called... a steam engine, was it?\""
       }
     ]
   },
@@ -2174,7 +2127,7 @@
     "word": [
       "irony"
     ],
-    "phonetic": "/ˈaɪrəni/",
+    "phonetic": "/ˈaɪərəni/",
     "english_synonyms": [
       "paradox",
       "twist of fate"
@@ -2197,7 +2150,7 @@
     ],
     "phonetic": "/tʃɪn/",
     "english_synonyms": [
-      "front of the lower jaw"
+      "front of the jaw"
     ],
     "english_explanations": [
       "the part of the face below the mouth"
@@ -2247,7 +2200,7 @@
         "pos": "v.",
         "meaning": "皱眉；蹙额",
         "english": "to draw the brows together in displeasure",
-        "example": "Roland asked, frowning. \"Probably."
+        "example": "Roland asked, frowning."
       }
     ]
   },
@@ -2288,7 +2241,7 @@
         "pos": "adj.",
         "meaning": "被切断的；被割下的",
         "english": "cut off completely",
-        "example": "As a rule, a severed limb had to be rejoined within six to eight hours; past that window the surgery's odds fell away sharply."
+        "example": "Nightingale had made a point of bringing the severed arm back as well, though the arm had gone too long without blood, and he could not say whether it could still be joined on."
       }
     ]
   },
@@ -2463,7 +2416,7 @@
     ],
     "phonetic": "/nɜːv/",
     "english_synonyms": [
-      "signal fiber of the body"
+      "body signal fiber"
     ],
     "english_explanations": [
       "a thin fiber carrying feeling through the body"
@@ -2582,6 +2535,47 @@
         "meaning": "晚餐；晚饭",
         "english": "the main evening meal",
         "example": "\"You've worked hard. After supper tonight, you'll be sleeping in Anna's room.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "boyish"
+    ],
+    "phonetic": "/ˈbɔɪɪʃ/",
+    "english_synonyms": [
+      "youthful"
+    ],
+    "english_explanations": [
+      "having the looks or manner of a young boy"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "男孩般的；孩子气的",
+        "english": "having the looks or manner of a young boy",
+        "example": "Look at the boyish getup, that head of bright golden hair."
+      }
+    ]
+  },
+  {
+    "word": [
+      "getup"
+    ],
+    "phonetic": "/ˈɡetʌp/",
+    "english_synonyms": [
+      "outfit",
+      "clothes"
+    ],
+    "english_explanations": [
+      "a set of clothes a person wears, especially an unusual one"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "打扮；穿着",
+        "english": "a set of clothes a person wears, especially an unusual one",
+        "example": "Look at the boyish getup, that head of bright golden hair."
       }
     ]
   }

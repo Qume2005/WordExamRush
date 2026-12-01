@@ -1,27 +1,6 @@
 [
   {
     "word": [
-      "ominous"
-    ],
-    "phonetic": "/ˈɒmɪnəs/",
-    "english_synonyms": [
-      "sinister",
-      "threatening"
-    ],
-    "english_explanations": [
-      "signaling that something bad is likely to happen"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "不祥的；不吉的",
-        "english": "signaling that something bad is likely to happen",
-        "example": "An Ominous Sign The horn had sounded a number of times before, mostly for a few dozen demonic beasts trickling in to raid the border, and the militia could already handle that without fuss."
-      }
-    ]
-  },
-  {
-    "word": [
       "trickle"
     ],
     "phonetic": "/ˈtrɪkl/",
@@ -377,7 +356,7 @@
     ],
     "phonetic": "/ˈmiːtə/",
     "english_synonyms": [
-      "basic metric unit of length"
+      "measure of length"
     ],
     "english_explanations": [
       "the basic metric unit of length"
@@ -1650,7 +1629,7 @@
         "pos": "v.",
         "meaning": "咒骂",
         "english": "to use rude or angry words against someone",
-        "example": "Roland cursed aloud. \"Militia of wall section two, with me!"
+        "example": "Roland cursed aloud. \"Militia of wall section two, with me! Reserves, move up and hold the wall for now!\""
       }
     ]
   },
@@ -1708,36 +1687,6 @@
   },
   {
     "word": [
-      "reserve"
-    ],
-    "phonetic": "/ˈrezɜːv/",
-    "english_synonyms": [
-      "backup troops"
-    ],
-    "english_explanations": [
-      "a body of troops held back for emergency use"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "预备队；储备",
-        "english": "a body of troops held back for emergency use",
-        "example": "\"Militia of wall section two, with me! Reserves, move up and hold the wall for now!\""
-      }
-    ],
-    "roots": [
-      {
-        "root": "re",
-        "meaning": "在后；再"
-      },
-      {
-        "root": "serve",
-        "meaning": "保持；保留"
-      }
-    ]
-  },
-  {
-    "word": [
       "drill"
     ],
     "phonetic": "/drɪl/",
@@ -1771,9 +1720,9 @@
     ],
     "chinese_translations": [
       {
-        "pos": "n.",
-        "meaning": "猛刺；戳刺",
-        "english": "a sudden push with a pointed weapon",
+        "pos": "v.",
+        "meaning": "猛刺；戳入",
+        "english": "to push a pointed weapon suddenly into or toward something",
         "example": "He could no longer afford to weigh that the militia had drilled only to thrust from a standing position, and that a moving line might break and let the beast pick them off in ones and twos."
       }
     ]
@@ -1783,8 +1732,7 @@
       "pick them off"
     ],
     "english_synonyms": [
-      "shoot down one by one",
-      "destroy singly"
+      "shoot one by one"
     ],
     "english_explanations": [
       "to shoot targets one by one"
@@ -1803,8 +1751,7 @@
       "in ones and twos"
     ],
     "english_synonyms": [
-      "in small groups",
-      "a few at a time"
+      "in small groups"
     ],
     "english_explanations": [
       "a few at a time, in small scattered groups"
@@ -2034,36 +1981,6 @@
   },
   {
     "word": [
-      "headless"
-    ],
-    "phonetic": "/ˈhedləs/",
-    "english_synonyms": [
-      "decapitated"
-    ],
-    "english_explanations": [
-      "without a head"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "无头的",
-        "english": "without a head",
-        "example": "With a witch scouting from above, they would not be scurrying about like headless chickens."
-      }
-    ],
-    "roots": [
-      {
-        "root": "head",
-        "meaning": "头"
-      },
-      {
-        "root": "-less",
-        "meaning": "没有"
-      }
-    ]
-  },
-  {
-    "word": [
       "like headless chickens"
     ],
     "english_synonyms": [
@@ -2163,37 +2080,6 @@
         "meaning": "内脏",
         "english": "the organs inside the body",
         "example": "When they reached the spot, Roland saw a man bitten clean in two, innards strewn over the ground."
-      }
-    ]
-  },
-  {
-    "word": [
-      "plainly"
-    ],
-    "phonetic": "/ˈpleɪnli/",
-    "english_synonyms": [
-      "clearly",
-      "obviously"
-    ],
-    "english_explanations": [
-      "clearly and obviously"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adv.",
-        "meaning": "显然地",
-        "english": "clearly and obviously",
-        "example": "He was plainly dead."
-      }
-    ],
-    "roots": [
-      {
-        "root": "plain",
-        "meaning": "清楚明白的"
-      },
-      {
-        "root": "-ly",
-        "meaning": "副词后缀"
       }
     ]
   },
