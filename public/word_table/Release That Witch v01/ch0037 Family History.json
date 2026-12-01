@@ -64,11 +64,32 @@
   },
   {
     "word": [
+      "bait"
+    ],
+    "phonetic": "/beɪt/",
+    "english_synonyms": [
+      "lure",
+      "tempt"
+    ],
+    "english_explanations": [
+      "to make an animal or person come toward you by offering something or by annoying them"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "下饵诱使；撩惹",
+        "english": "to make an animal or person come toward you by offering something or by annoying them",
+        "example": "He stood beside a shallow trench and baited the maddened beast over."
+      }
+    ]
+  },
+  {
+    "word": [
       "baron"
     ],
     "phonetic": "/ˈbærən/",
     "english_synonyms": [
-      "nobleman of low rank"
+      "low-ranking nobleman"
     ],
     "english_explanations": [
       "a man of low rank in the nobility, owning land"
@@ -89,7 +110,7 @@
     "phonetic": "/ˈbærəni/",
     "english_synonyms": [
       "lordship",
-      "domain of a baron"
+      "baron's domain"
     ],
     "english_explanations": [
       "the rank of a baron, or the land belonging to one"
@@ -281,27 +302,6 @@
   },
   {
     "word": [
-      "bait"
-    ],
-    "phonetic": "/beɪt/",
-    "english_synonyms": [
-      "lure",
-      "tempt"
-    ],
-    "english_explanations": [
-      "to make an animal or person come toward you by offering something or by annoying them"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "下饵诱使；撩惹",
-        "english": "to make an animal or person come toward you by offering something or by annoying them",
-        "example": "He stood beside a shallow trench and baited the maddened beast over."
-      }
-    ]
-  },
-  {
-    "word": [
       "callus"
     ],
     "phonetic": "/ˈkæləs/",
@@ -406,6 +406,26 @@
   },
   {
     "word": [
+      "deer"
+    ],
+    "phonetic": "/dɪə/",
+    "english_synonyms": [
+      "antlered woodland animal"
+    ],
+    "english_explanations": [
+      "a wild animal with long thin legs that eats grass and leaves; the male usually has antlers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "鹿",
+        "english": "a wild animal with long thin legs that eats grass and leaves; the male usually has antlers",
+        "example": "One of them was enormous, like a deer crossed with an ox, or rather some kneaded-together monster of the two."
+      }
+    ]
+  },
+  {
+    "word": [
       "demon"
     ],
     "phonetic": "/ˈdiːmən/",
@@ -422,6 +442,37 @@
         "meaning": "恶魔；魔物",
         "english": "an evil spirit in stories and religion",
         "example": "Our enemy is nothing but a pack of mutated beasts, not demons invulnerable to blade and spear."
+      }
+    ]
+  },
+  {
+    "word": [
+      "demonic"
+    ],
+    "phonetic": "/dɪˈmɒnɪk/",
+    "english_synonyms": [
+      "fiendish",
+      "diabolical"
+    ],
+    "english_explanations": [
+      "of or like a demon; evil and frightening"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "恶魔的；魔性的",
+        "english": "of or like a demon; evil and frightening",
+        "example": "No one has ever held the demonic beasts off here."
+      }
+    ],
+    "roots": [
+      {
+        "root": "demon",
+        "meaning": "恶魔"
+      },
+      {
+        "root": "-ic",
+        "meaning": "形容词后缀"
       }
     ]
   },
@@ -493,7 +544,8 @@
     ],
     "phonetic": "/ɜːl/",
     "english_synonyms": [
-      "noble above a viscount"
+      "count",
+      "British nobleman"
     ],
     "english_explanations": [
       "a British nobleman of high rank, just below a duke or marquess"
@@ -548,7 +600,7 @@
     ],
     "phonetic": "/ɪnˈfiːfmənt/",
     "english_synonyms": [
-      "grant of land under feudal law"
+      "feudal land grant"
     ],
     "english_explanations": [
       "the act of giving someone land or a title under the feudal system"
@@ -579,7 +631,7 @@
         "pos": "adj.",
         "meaning": "巨大的",
         "english": "extremely large in size",
-        "example": "\"One of them was enormous, like a deer crossed with an ox, or rather some kneaded-together monster of the two. Its legs were thicker than my father's torso, and when it ran, the ground shook. If it had been me, I don't know how I would ever have beaten such a thing.\""
+        "example": "One of them was enormous, like a deer crossed with an ox, or rather some kneaded-together monster of the two."
       }
     ]
   },
@@ -736,7 +788,7 @@
         "pos": "v.",
         "meaning": "收集；聚集",
         "english": "to bring things together into one place",
-        "example": "Pine, and danger also means opportunity,\" the Fourth Prince thought, leafing through the material the assistant minister had gathered."
+        "example": "\"Danger is relative, Mr. Pine, and danger also means opportunity,\" the Fourth Prince thought, leafing through the material the assistant minister had gathered."
       },
       {
         "pos": "v.",
@@ -785,6 +837,27 @@
         "meaning": "内脏；肠子",
         "english": "the long tube in the body that food passes through; the bowels",
         "example": "Its whole belly split open, and the guts and black blood that spilled out all but drowned my father."
+      }
+    ]
+  },
+  {
+    "word": [
+      "head-on"
+    ],
+    "phonetic": "/ˌhedˈɒn/",
+    "english_synonyms": [
+      "frontally",
+      "straight into"
+    ],
+    "english_explanations": [
+      "in a direct, front-facing way, without avoiding"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "迎面地；正面地",
+        "english": "in a direct, front-facing way, without avoiding",
+        "example": "Your father raised the town militia, took his own retinue, and met the demonic beasts head-on."
       }
     ]
   },
@@ -840,6 +913,27 @@
   },
   {
     "word": [
+      "honorable"
+    ],
+    "phonetic": "/ˈɒnərəbl/",
+    "english_synonyms": [
+      "noble",
+      "upright"
+    ],
+    "english_explanations": [
+      "deserving respect and honor; morally good"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "光荣的；高尚的",
+        "english": "deserving respect and honor; morally good",
+        "example": "\"That battle was an honorable one, a stand taken for the innocent, and it happened during the Months of Demons as well."
+      }
+    ]
+  },
+  {
+    "word": [
       "hopeless"
     ],
     "phonetic": "/ˈhəʊpləs/",
@@ -882,22 +976,22 @@
   },
   {
     "word": [
-      "honorable"
+      "informer"
     ],
-    "phonetic": "/ˈɒnərəbl/",
+    "phonetic": "/ɪnˈfɔːmə/",
     "english_synonyms": [
-      "noble",
-      "upright"
+      "informant",
+      "snitch"
     ],
     "english_explanations": [
-      "deserving respect and honor; morally good"
+      "a person who secretly gives information about others, especially to the authorities"
     ],
     "chinese_translations": [
       {
-        "pos": "adj.",
-        "meaning": "光荣的；高尚的",
-        "english": "deserving respect and honor; morally good",
-        "example": "\"That battle was an honorable one, a stand taken for the innocent, and it happened during the Months of Demons as well."
+        "pos": "n.",
+        "meaning": "告密者；眼线",
+        "english": "a person who secretly gives information about others, especially to the authorities",
+        "example": "The Church has been rooted in the city for years; its believers and informers are everywhere."
       }
     ]
   },
@@ -950,27 +1044,6 @@
         "meaning": "瞬间；刹那（一…就）",
         "english": "a very short moment; used as 'the + noun' to mean as soon as",
         "example": "The instant it gathered speed to charge, he dropped into the trench and braced his broadsword, hilt propped against a stone at the bottom."
-      }
-    ]
-  },
-  {
-    "word": [
-      "informer"
-    ],
-    "phonetic": "/ɪnˈfɔːmə/",
-    "english_synonyms": [
-      "informant",
-      "snitch"
-    ],
-    "english_explanations": [
-      "a person who secretly gives information about others, especially to the authorities"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "告密者；眼线",
-        "english": "a person who secretly gives information about others, especially to the authorities",
-        "example": "The Church has been rooted in the city for years; its believers and informers are everywhere."
       }
     ]
   },
@@ -1116,28 +1189,7 @@
         "pos": "v.",
         "meaning": "（权利、技艺等）失效；荒废",
         "english": "to come to an end because it is no longer used or kept up",
-        "example": "You have not let your father's legacy lapse, have you, Mr."
-      }
-    ]
-  },
-  {
-    "word": [
-      "legacy"
-    ],
-    "phonetic": "/ˈleɡəsi/",
-    "english_synonyms": [
-      "inheritance",
-      "bequest"
-    ],
-    "english_explanations": [
-      "money, property or a role passed on by someone who came before"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "遗产；遗留之物",
-        "english": "money, property or a role passed on by someone who came before",
-        "example": "You have not let your father's legacy lapse, have you, Mr."
+        "example": "You have not let your father's legacy lapse, have you, Mr. Pine?"
       }
     ]
   },
@@ -1158,7 +1210,28 @@
         "pos": "v.",
         "meaning": "翻阅；浏览",
         "english": "to turn pages quickly, looking through a book or papers",
-        "example": "Pine, and danger also means opportunity,\" the Fourth Prince thought, leafing through the material the assistant minister had gathered."
+        "example": "\"Danger is relative, Mr. Pine, and danger also means opportunity,\" the Fourth Prince thought, leafing through the material the assistant minister had gathered."
+      }
+    ]
+  },
+  {
+    "word": [
+      "legacy"
+    ],
+    "phonetic": "/ˈleɡəsi/",
+    "english_synonyms": [
+      "inheritance",
+      "bequest"
+    ],
+    "english_explanations": [
+      "money, property or a role passed on by someone who came before"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "遗产；遗留之物",
+        "english": "money, property or a role passed on by someone who came before",
+        "example": "You have not let your father's legacy lapse, have you, Mr. Pine?"
       }
     ]
   },
@@ -1268,6 +1341,49 @@
   },
   {
     "word": [
+      "nail"
+    ],
+    "phonetic": "/neɪl/",
+    "english_synonyms": [
+      "tack",
+      "metal fastener"
+    ],
+    "english_explanations": [
+      "a thin pointed piece of metal hit into wood with a hammer"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "钉子",
+        "english": "a thin pointed piece of metal hit into wood with a hammer",
+        "example": "And once Joey became Duke of the South, new nails would naturally be driven into his lands."
+      }
+    ]
+  },
+  {
+    "word": [
+      "nobility"
+    ],
+    "phonetic": "/nəʊˈbɪləti/",
+    "english_synonyms": [
+      "aristocracy",
+      "peers",
+      "lords"
+    ],
+    "english_explanations": [
+      "the group of people of the highest social class in a country"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "贵族（阶层）",
+        "english": "the group of people of the highest social class in a country",
+        "example": "The enfeoffment and jurisdiction of the nobility were a hopeless muddle."
+      }
+    ]
+  },
+  {
+    "word": [
       "noble"
     ],
     "phonetic": "/ˈnəʊbl/",
@@ -1291,28 +1407,6 @@
         "meaning": "贵族",
         "english": "a member of the highest social class",
         "example": "\"Come to think of it, you are not what one would call a noble in the usual sense,\" Roland said with a smile."
-      }
-    ]
-  },
-  {
-    "word": [
-      "nobility"
-    ],
-    "phonetic": "/nəʊˈbɪləti/",
-    "english_synonyms": [
-      "aristocracy",
-      "peers",
-      "lords"
-    ],
-    "english_explanations": [
-      "the group of people of the highest social class in a country"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "贵族（阶层）",
-        "english": "the group of people of the highest social class in a country",
-        "example": "The enfeoffment and jurisdiction of the nobility were a hopeless muddle."
       }
     ]
   },
@@ -1401,22 +1495,22 @@
   },
   {
     "word": [
-      "plainly"
+      "pity"
     ],
-    "phonetic": "/ˈpleɪnli/",
+    "phonetic": "/ˈpɪti/",
     "english_synonyms": [
-      "clearly",
-      "obviously"
+      "shame",
+      "regret"
     ],
     "english_explanations": [
-      "in a way that is easy to see or understand"
+      "something that is regretted; used to say a situation is unfortunate"
     ],
     "chinese_translations": [
       {
-        "pos": "adv.",
-        "meaning": "明显地；显然",
-        "english": "in a way that is easy to see or understand",
-        "example": "Tigu Pine was plainly one of them."
+        "pos": "n.",
+        "meaning": "遗憾的事；可惜",
+        "english": "something that is regretted; used to say a situation is unfortunate",
+        "example": "The pity is that once his patron went independent, old Pine, staying east of the Stronghold, became a thorn in the Stronghold duke's side."
       }
     ]
   },
@@ -1601,7 +1695,7 @@
         "pos": "adj.",
         "meaning": "相对的",
         "english": "true only in comparison with something else, not in every case",
-        "example": "Pine: danger is relative."
+        "example": "I told you at the start, Mr. Pine: danger is relative."
       }
     ]
   },
@@ -2014,27 +2108,6 @@
   },
   {
     "word": [
-      "trophy"
-    ],
-    "phonetic": "/ˈtrəʊfi/",
-    "english_synonyms": [
-      "prize",
-      "memento"
-    ],
-    "english_explanations": [
-      "an object kept as a reminder of success, such as a hunting prize"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "战利品；奖杯",
-        "english": "an object kept as a reminder of success, such as a hunting prize",
-        "example": "The trophy from that fight still hangs over our fireplace: one huge demonic beast horn.\""
-      }
-    ]
-  },
-  {
-    "word": [
       "trench"
     ],
     "phonetic": "/trentʃ/",
@@ -2051,6 +2124,27 @@
         "meaning": "壕沟；深沟",
         "english": "a long narrow hole dug in the ground",
         "example": "He stood beside a shallow trench and baited the maddened beast over."
+      }
+    ]
+  },
+  {
+    "word": [
+      "trophy"
+    ],
+    "phonetic": "/ˈtrəʊfi/",
+    "english_synonyms": [
+      "prize",
+      "memento"
+    ],
+    "english_explanations": [
+      "an object kept as a reminder of success, such as a hunting prize"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "战利品；奖杯",
+        "english": "an object kept as a reminder of success, such as a hunting prize",
+        "example": "The trophy from that fight still hangs over our fireplace: one huge demonic beast horn.\""
       }
     ]
   },
@@ -2133,7 +2227,7 @@
     ],
     "phonetic": "/ˈvaɪkaʊnt/",
     "english_synonyms": [
-      "noble below an earl"
+      "lesser nobleman"
     ],
     "english_explanations": [
       "a British nobleman ranked below an earl and above a baron"
@@ -2257,7 +2351,7 @@
     ],
     "phonetic": "/jɔː ˈhaɪnəs/",
     "english_synonyms": [
-      "formal address to royalty"
+      "royal address term"
     ],
     "english_explanations": [
       "a formal way of speaking to a prince or princess"
@@ -2287,7 +2381,7 @@
         "pos": "phrase",
         "meaning": "次大臣（政府副职大臣）",
         "english": "a high official serving directly under the chief of a government department",
-        "example": "Pine, and danger also means opportunity,\" the Fourth Prince thought, leafing through the material the assistant minister had gathered."
+        "example": "\"Danger is relative, Mr. Pine, and danger also means opportunity,\" the Fourth Prince thought, leafing through the material the assistant minister had gathered."
       }
     ]
   },
@@ -2296,7 +2390,7 @@
       "Duke of the South"
     ],
     "english_synonyms": [
-      "highest regional noble rank"
+      "regional ducal title"
     ],
     "english_explanations": [
       "the title of the nobleman who rules one region of a kingdom"
@@ -2327,27 +2421,6 @@
         "meaning": "魔兽（魔性的野兽）",
         "english": "a wild, evil animal-like creature with magic powers",
         "example": "The trophy from that fight still hangs over our fireplace: one huge demonic beast horn.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "head-on"
-    ],
-    "phonetic": "/ˌhedˈɒn/",
-    "english_synonyms": [
-      "frontally",
-      "straight into"
-    ],
-    "english_explanations": [
-      "in a direct, front-facing way, without avoiding"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "迎面地；正面地",
-        "english": "in a direct, front-facing way, without avoiding",
-        "example": "Your father raised the town militia, took his own retinue, and met the demonic beasts head-on."
       }
     ]
   },
@@ -2516,8 +2589,8 @@
       "no less than"
     ],
     "english_synonyms": [
-      "as great as",
-      "every bit as much as"
+      "as much as",
+      "equal to"
     ],
     "english_explanations": [
       "not lower in amount or degree; equal to"

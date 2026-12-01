@@ -133,12 +133,6 @@
         "meaning": "弓",
         "english": "a weapon for shooting arrows, made of a curved piece of wood and a string",
         "example": "It's no great threat,\" Iron Axe said, drawing his bow and taking aim."
-      },
-      {
-        "pos": "v.",
-        "meaning": "鞠躬；低头",
-        "english": "to bend the head or body forward to show respect",
-        "example": "At the sight of the prince, the men bowed in salute one after another."
       }
     ],
     "phonetic": "/bəʊ/"
@@ -180,7 +174,7 @@
         "pos": "adj.",
         "meaning": "实验性的",
         "english": "used for or based on testing new ideas, not yet established",
-        "example": "\"Whether it's those odd training rules you drew up, or the strange experimental devices brought over from the alchemy workshop, the results have all been surprisingly effective. Perhaps this is what my grandfather meant when he said the Transcendent are Transcendent because they always see what ordinary people overlook. I have a feeling you may truly become the next king.\""
+        "example": "Whether it's those odd training rules you drew up, or the strange experimental devices brought over from the alchemy workshop, the results have all been surprisingly effective."
       }
     ],
     "phonetic": "/ɪkˌsperɪˈmentl/"
@@ -471,7 +465,7 @@
         "pos": "n.",
         "meaning": "工场；作坊",
         "english": "a room or building where craft work is done",
-        "example": "\"Whether it's those odd training rules you drew up, or the strange experimental devices brought over from the alchemy workshop, the results have all been surprisingly effective. Perhaps this is what my grandfather meant when he said the Transcendent are Transcendent because they always see what ordinary people overlook. I have a feeling you may truly become the next king.\""
+        "example": "Whether it's those odd training rules you drew up, or the strange experimental devices brought over from the alchemy workshop, the results have all been surprisingly effective."
       }
     ],
     "phonetic": "/ˈwɜːkʃɒp/",
@@ -953,6 +947,28 @@
   },
   {
     "word": [
+      "forbidden"
+    ],
+    "english_synonyms": [
+      "prohibited",
+      "banned",
+      "out of bounds"
+    ],
+    "english_explanations": [
+      "not allowed; that people are not permitted to enter or use"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "被禁止的；禁入的",
+        "english": "not allowed; that people are not permitted to enter or use",
+        "example": "In the prince's memory, that land was forbidden to mankind, the place where the Gates of Hell stood open."
+      }
+    ],
+    "phonetic": "/fəˈbɪdn/"
+  },
+  {
+    "word": [
       "verify"
     ],
     "english_synonyms": [
@@ -1262,7 +1278,7 @@
         "pos": "n.",
         "meaning": "敬礼；致意",
         "english": "a formal sign of respect, as a hand gesture to the brow",
-        "example": "Someone ought to teach them the First Army salute, Roland thought."
+        "example": "At the sight of the prince, the men bowed in salute one after another."
       }
     ],
     "phonetic": "/səˈluːt/"
@@ -1779,7 +1795,7 @@
         "pos": "v.",
         "meaning": "侵蚀；腐蚀",
         "english": "to wear away or be gradually destroyed",
-        "example": "\"Looks like this one was Eroded only recently. It's no great threat,\""
+        "example": "Looks like this one was Eroded only recently."
       }
     ],
     "phonetic": "/ɪˈrəʊd/",
@@ -1915,7 +1931,7 @@
         "pos": "n.",
         "meaning": "炼金术；炼丹术",
         "english": "the old study of trying to turn metals into gold and find magic cures",
-        "example": "\"Whether it's those odd training rules you drew up, or the strange experimental devices brought over from the alchemy workshop, the results have all been surprisingly effective. Perhaps this is what my grandfather meant when he said the Transcendent are Transcendent because they always see what ordinary people overlook. I have a feeling you may truly become the next king.\""
+        "example": "Whether it's those odd training rules you drew up, or the strange experimental devices brought over from the alchemy workshop, the results have all been surprisingly effective."
       }
     ],
     "phonetic": "/ˈælkəmi/",
@@ -2347,79 +2363,6 @@
   },
   {
     "word": [
-      "sector"
-    ],
-    "english_synonyms": [
-      "zone",
-      "district"
-    ],
-    "english_explanations": [
-      "a distinct area or part of a larger whole"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "防区；区域",
-        "english": "a distinct area or part of a larger whole",
-        "example": "And once a beast was actually sighted, things were worse: no defense sectors, no one assigned responsibility."
-      }
-    ],
-    "phonetic": "/ˈsektə/",
-    "roots": [
-      {
-        "root": "sect",
-        "meaning": "切；分（拉丁 secare）"
-      },
-      {
-        "root": "or",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "squad"
-    ],
-    "english_synonyms": [
-      "unit",
-      "team"
-    ],
-    "english_explanations": [
-      "a small group of soldiers acting together"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "（军队的）班；小队",
-        "english": "a small group of soldiers acting together",
-        "example": "The watch ran on rotation: given how cold the winter was, each squad stood only two watches of patrol duty before another took its place."
-      }
-    ],
-    "phonetic": "/skwɒd/"
-  },
-  {
-    "word": [
-      "charge"
-    ],
-    "english_synonyms": [
-      "assault",
-      "rush"
-    ],
-    "english_explanations": [
-      "a sudden rushing attack"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "冲锋",
-        "english": "a sudden rushing attack",
-        "example": "In an age that exalted individual valor, honor and plunder, where even a knight could let hot blood carry him into a lone charge, expecting too much was pointless."
-      }
-    ],
-    "phonetic": "/tʃɑːdʒ/"
-  },
-  {
-    "word": [
       "green"
     ],
     "english_synonyms": [
@@ -2479,27 +2422,6 @@
       }
     ],
     "phonetic": "/luːs/"
-  },
-  {
-    "word": [
-      "pool"
-    ],
-    "english_synonyms": [
-      "gather",
-      "collect"
-    ],
-    "english_explanations": [
-      "to form a small mass or puddle in one place"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "淤积；汇成（血泊）",
-        "english": "to form a small mass or puddle in one place",
-        "example": "Roland noticed the blood pooling beneath it was black."
-      }
-    ],
-    "phonetic": "/puːl/"
   },
   {
     "word": [
@@ -2865,7 +2787,8 @@
       "clean through"
     ],
     "english_synonyms": [
-      "right past the far side"
+      "straight in and out",
+      "right in and out"
     ],
     "english_explanations": [
       "completely penetrating from one side to the other"

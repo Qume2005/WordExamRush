@@ -552,7 +552,7 @@
       "barrel"
     ],
     "english_synonyms": [
-      "gun tube"
+      "bore"
     ],
     "english_explanations": [
       "the metal tube of a gun through which the shot passes"
@@ -1355,7 +1355,7 @@
       "thickness"
     ],
     "english_synonyms": [
-      "measure of how thick something is"
+      "how thick something is"
     ],
     "english_explanations": [
       "how thick something is"
@@ -1509,7 +1509,7 @@
         "pos": "n.",
         "meaning": "火器，枪械",
         "english": "a gun that fires bullets using gunpowder",
-        "example": "As a trump card, this weapon had to be used in concert with firearms, bows, and crossbows."
+        "example": "What he cared about was that this would be a great moment: from today, firearms would formally step onto the stage, and he would be written into history's milestones as the man who led the way."
       }
     ],
     "phonetic": "/ˈfaɪərɑːm/",
@@ -1692,7 +1692,7 @@
       "charcoal"
     ],
     "english_synonyms": [
-      "black fuel made from wood"
+      "wood fuel"
     ],
     "english_explanations": [
       "a black fuel made by burning wood slowly with little air"
@@ -2791,7 +2791,7 @@
       "workroom"
     ],
     "english_synonyms": [
-      "room set aside for work"
+      "workshop"
     ],
     "english_explanations": [
       "a room where practical work is done"
@@ -2821,7 +2821,7 @@
       "clod"
     ],
     "english_synonyms": [
-      "lump"
+      "lump of earth"
     ],
     "english_explanations": [
       "a lump of earth or clay"
@@ -2943,7 +2943,7 @@
         "pos": "v.",
         "meaning": "煅烧，焙烧",
         "english": "to heat a substance strongly without melting it",
-        "example": "The Test Blast Back when the cement calcining room was first put up, Roland had already laid out the plan for the test buildings of the projects to come."
+        "example": "Back when the cement calcining room was first put up, Roland had already laid out the plan for the test buildings of the projects to come."
       }
     ],
     "phonetic": "/ˈkælsaɪn/",
@@ -2955,36 +2955,6 @@
       {
         "root": "-ine",
         "meaning": "动词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "granted"
-    ],
-    "english_synonyms": [
-      "admittedly"
-    ],
-    "english_explanations": [
-      "admitted as true, often before a different point is made"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adv.",
-        "meaning": "诚然；固然",
-        "english": "admitted as true, often before a different point is made",
-        "example": "An improved snow powder, granted, but who could a mere noise intimidate?"
-      }
-    ],
-    "phonetic": "/ˈɡrɑːntɪd/",
-    "roots": [
-      {
-        "root": "grant",
-        "meaning": "承认，准予"
-      },
-      {
-        "root": "-ed",
-        "meaning": "形容词后缀"
       }
     ]
   },
@@ -3031,7 +3001,7 @@
       "Chief Knight"
     ],
     "english_synonyms": [
-      "head of a lord's armed warriors"
+      "the lord's top warrior"
     ],
     "english_explanations": [
       "the top-ranking warrior who leads a lord's forces"
@@ -3041,7 +3011,7 @@
         "pos": "phrase",
         "meaning": "骑士长",
         "english": "the top-ranking warrior who leads a lord's forces",
-        "example": "He led the Chief Knight to the center of the circle, set down the powder bundle, and slit a small opening with his dagger, letting some of the powder spill."
+        "example": "And yet... the Chief Knight turned it over carefully: His Highness's recent undertakings had looked utterly without reason, yet most had delivered astonishing results."
       }
     ]
   },
@@ -3317,6 +3287,252 @@
         "meaning": "惊得说不出话",
         "english": "so shocked that no words come",
         "example": "As for Iron Axe and the other hunters, they stood struck dumb."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cement"
+    ],
+    "phonetic": "/sɪˈment/",
+    "english_synonyms": [
+      "binder"
+    ],
+    "english_explanations": [
+      "a grey powder that sets hard and is used to stick building materials together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "水泥",
+        "english": "a grey powder that sets hard and is used to stick building materials together",
+        "example": "Back when the cement calcining room was first put up, Roland had already laid out the plan for the test buildings of the projects to come."
+      }
+    ]
+  },
+  {
+    "word": [
+      "mixture"
+    ],
+    "phonetic": "/ˈmɪkstʃə/",
+    "english_synonyms": [
+      "blend",
+      "combination"
+    ],
+    "english_explanations": [
+      "a substance made by mixing things together"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "混合物",
+        "english": "a substance made by mixing things together",
+        "example": "This era's means of producing it were primitive: pouring a lime mixture into human and livestock waste pits and collecting the potassium nitrate crystals that separated out."
+      }
+    ],
+    "roots": [
+      {
+        "root": "mix",
+        "meaning": "混合"
+      },
+      {
+        "root": "-ture",
+        "meaning": "名词后缀：…物"
+      }
+    ]
+  },
+  {
+    "word": [
+      "workshop"
+    ],
+    "phonetic": "/ˈwɜːkʃɒp/",
+    "english_synonyms": [
+      "workroom",
+      "studio"
+    ],
+    "english_explanations": [
+      "a room where things are made or repaired"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "工场，作坊",
+        "english": "a room where things are made or repaired",
+        "example": "Apart from the alchemy workshop and the high nobility, almost no one had a use for it, so such refining yards were few."
+      }
+    ],
+    "roots": [
+      {
+        "root": "work",
+        "meaning": "工作"
+      },
+      {
+        "root": "shop",
+        "meaning": "作坊，场所"
+      }
+    ]
+  },
+  {
+    "word": [
+      "grind"
+    ],
+    "phonetic": "/ɡraɪnd/",
+    "english_synonyms": [
+      "mill",
+      "crush"
+    ],
+    "english_explanations": [
+      "to break something into small pieces or powder by rubbing it hard"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "磨碎，碾碎",
+        "english": "to break something into small pieces or powder by rubbing it hard",
+        "example": "Roland stuffed the wrapped powder into Carter's arms and picked up a pouch of finely ground powder for priming."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cage"
+    ],
+    "phonetic": "/keɪdʒ/",
+    "english_synonyms": [
+      "coop",
+      "pen"
+    ],
+    "english_explanations": [
+      "a box with bars for keeping animals or birds in"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "笼子",
+        "english": "a box with bars for keeping animals or birds in",
+        "example": "Iron Axe came forward dragging a cage."
+      }
+    ]
+  },
+  {
+    "word": [
+      "pit"
+    ],
+    "phonetic": "/pɪt/",
+    "english_synonyms": [
+      "hole",
+      "hollow"
+    ],
+    "english_explanations": [
+      "a large hole dug in the ground"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "坑，深坑",
+        "english": "a large hole dug in the ground",
+        "example": "In the ground lay a pit half a meter deep."
+      }
+    ]
+  },
+  {
+    "word": [
+      "quantity"
+    ],
+    "phonetic": "/ˈkwɒntəti/",
+    "english_synonyms": [
+      "amount",
+      "volume"
+    ],
+    "english_explanations": [
+      "an amount or number of something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "数量",
+        "english": "an amount or number of something",
+        "example": "\"Your Highness, if the militia could have such a weapon, Border Town would never again fear the menace of the demonic beasts. Might it be manufactured in quantity?\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "quant",
+        "meaning": "多少，数量"
+      },
+      {
+        "root": "-ity",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "frighten"
+    ],
+    "phonetic": "/ˈfraɪtn/",
+    "english_synonyms": [
+      "scare",
+      "alarm"
+    ],
+    "english_explanations": [
+      "to make someone feel afraid"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使惊恐，吓唬",
+        "english": "to make someone feel afraid",
+        "example": "Even if you frighten them, you will not necessarily frighten a demonic beast.\""
+      }
+    ],
+    "roots": [
+      {
+        "root": "fright",
+        "meaning": "惊吓"
+      },
+      {
+        "root": "-en",
+        "meaning": "动词后缀：使…"
+      }
+    ]
+  },
+  {
+    "word": [
+      "unimpressed"
+    ],
+    "phonetic": "/ˌʌnɪmˈprest/",
+    "english_synonyms": [
+      "unmoved",
+      "underwhelmed"
+    ],
+    "english_explanations": [
+      "not feeling admiration or interest"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "不以为然的，无动于衷的",
+        "english": "not feeling admiration or interest",
+        "example": "Carter lay on the ground, watching the spark race away, decidedly unimpressed."
+      }
+    ],
+    "roots": [
+      {
+        "root": "un-",
+        "meaning": "否定"
+      },
+      {
+        "root": "im-",
+        "meaning": "向上，施加"
+      },
+      {
+        "root": "press",
+        "meaning": "压"
+      },
+      {
+        "root": "-ed",
+        "meaning": "形容词后缀"
       }
     ]
   }

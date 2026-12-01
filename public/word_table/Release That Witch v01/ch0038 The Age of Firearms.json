@@ -329,7 +329,7 @@
         "pos": "n.",
         "meaning": "安排；布置",
         "english": "a plan or the way things are organized",
-        "example": "\"The current arrangement is for your safety. When the Months of Demons end, you can move back. Also, the first month's wages have already been paid into your families' hands, and at week's end you may see them once, under escort of the guards, of course.\""
+        "example": "The current arrangement is for your safety."
       }
     ],
     "roots": [
@@ -436,22 +436,32 @@
   },
   {
     "word": [
-      "discipline"
+      "disciplined"
     ],
-    "phonetic": "/ˈdɪsəplɪn/",
+    "phonetic": "/ˈdɪsəplɪnd/",
     "english_synonyms": [
-      "train",
-      "drill"
+      "well-trained",
+      "obedient"
     ],
     "english_explanations": [
-      "to train someone to obey rules and behave well"
+      "showing trained control and obedience"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "训练；使守纪律",
-        "english": "to train someone to obey rules and behave well",
+        "pos": "adj.",
+        "meaning": "训练有素的；守纪律的",
+        "english": "showing trained control and obedience",
         "example": "He had trained with the militia too, and knew His Highness liked his troops disciplined and squared away."
+      }
+    ],
+    "roots": [
+      {
+        "root": "disciplin",
+        "meaning": "训练；纪律"
+      },
+      {
+        "root": "ed",
+        "meaning": "…的"
       }
     ]
   },
@@ -591,7 +601,7 @@
         "pos": "n.",
         "meaning": "锤子；铁锤",
         "english": "a tool with a heavy metal head, used for striking blows",
-        "example": "For all that he believed he had a natural gift for killing, at home with sword, saber, hammer, axe, and spear alike, those were skills won through years of training and real combat."
+        "example": "Against men sheathed in such iron, the wise choices were a heavy crossbow, a war hammer, or a halberd."
       }
     ]
   },
@@ -965,7 +975,7 @@
         "pos": "n.",
         "meaning": "护卫；护送",
         "english": "a person or group going with someone to protect them",
-        "example": "\"The current arrangement is for your safety. When the Months of Demons end, you can move back. Also, the first month's wages have already been paid into your families' hands, and at week's end you may see them once, under escort of the guards, of course.\""
+        "example": "Also, the first month's wages have already been paid into your families' hands, and at week's end you may see them once, under escort of the guards, of course."
       }
     ]
   },
@@ -1075,22 +1085,33 @@
   },
   {
     "word": [
-      "delight"
+      "delighted"
     ],
-    "phonetic": "/dɪˈlaɪt/",
+    "phonetic": "/dɪˈlaɪtɪd/",
     "english_synonyms": [
-      "please",
-      "gladden"
+      "pleased",
+      "thrilled",
+      "overjoyed"
     ],
     "english_explanations": [
-      "to give someone great pleasure"
+      "very pleased; showing great pleasure"
     ],
     "chinese_translations": [
       {
-        "pos": "v.",
-        "meaning": "使高兴；使欣喜",
-        "english": "to give someone great pleasure",
+        "pos": "adj.",
+        "meaning": "高兴的；欣喜的",
+        "english": "very pleased; showing great pleasure",
         "example": "\"Thank you for your kindness, Your Highness!\" the hunters said, delighted."
+      }
+    ],
+    "roots": [
+      {
+        "root": "delight",
+        "meaning": "使高兴"
+      },
+      {
+        "root": "ed",
+        "meaning": "…的"
       }
     ]
   },
@@ -1164,37 +1185,6 @@
         "meaning": "捏；握紧；挤压",
         "english": "to press something firmly from opposite sides",
         "example": "Following the method as the prince dictated it, Iron Axe and Carter leveled their pieces, took aim, and squeezed the triggers."
-      }
-    ]
-  },
-  {
-    "word": [
-      "firearms"
-    ],
-    "phonetic": "/ˈfaɪərɑːmz/",
-    "english_synonyms": [
-      "guns",
-      "small arms"
-    ],
-    "english_explanations": [
-      "portable guns carried and fired by hand"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "火器；枪械",
-        "english": "portable guns carried and fired by hand",
-        "example": "The Age of Firearms Iron Axe knew he had been placed under watch."
-      }
-    ],
-    "roots": [
-      {
-        "root": "fire",
-        "meaning": "火"
-      },
-      {
-        "root": "arms",
-        "meaning": "武器"
       }
     ]
   },
@@ -1741,7 +1731,7 @@
         "pos": "v.",
         "meaning": "集合；聚集",
         "english": "to come together in one place as a group",
-        "example": "\"Everyone, assemble downstairs!\" Iron Axe heard the voice and looked out to find the Fourth Prince's Chief Knight, Carter Lannis."
+        "example": "\"Everyone, assemble downstairs!\""
       }
     ],
     "roots": [
@@ -2599,37 +2589,6 @@
   },
   {
     "word": [
-      "novel"
-    ],
-    "phonetic": "/ˈnɒvl/",
-    "english_synonyms": [
-      "new",
-      "original"
-    ],
-    "english_explanations": [
-      "new and different from anything done before"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "新颖的；新奇的",
-        "english": "new and different from anything done before",
-        "example": "The Chief Knight was no less taken with the novel weapon; once he had picked it up, he was loath to put it down."
-      }
-    ],
-    "roots": [
-      {
-        "root": "nov",
-        "meaning": "新"
-      },
-      {
-        "root": "el",
-        "meaning": "形容词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "output"
     ],
     "phonetic": "/ˈaʊtpʊt/",
@@ -2661,27 +2620,6 @@
   },
   {
     "word": [
-      "prime"
-    ],
-    "phonetic": "/praɪm/",
-    "english_synonyms": [
-      "prepare",
-      "ready"
-    ],
-    "english_explanations": [
-      "to make a device ready to work or fire"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "装填引药；使备好",
-        "english": "to make a device ready to work or fire",
-        "example": "Pour the gunpowder, the black powder that calls down heaven's punishing fire, into the barrel; seat a lead ball and ram it home; prime the flash pan at the back; aim at the target; pull the trigger."
-      }
-    ]
-  },
-  {
-    "word": [
       "wage"
     ],
     "phonetic": "/weɪdʒ/",
@@ -2697,49 +2635,7 @@
         "pos": "n.",
         "meaning": "工资；工钱",
         "english": "money paid for regular work, usually by the week",
-        "example": "\"The current arrangement is for your safety. When the Months of Demons end, you can move back. Also, the first month's wages have already been paid into your families' hands, and at week's end you may see them once, under escort of the guards, of course.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "present"
-    ],
-    "phonetic": "/ˈprez(ə)nt/",
-    "english_synonyms": [
-      "attending",
-      "on the spot"
-    ],
-    "english_explanations": [
-      "physically in the place being talked about"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "在场的；出席的",
-        "english": "physically in the place being talked about",
-        "example": "The crash of the first shot made everyone present jump, Iron Axe included, but soon nothing was left on their faces but astonishment."
-      }
-    ]
-  },
-  {
-    "word": [
-      "live"
-    ],
-    "phonetic": "/laɪv/",
-    "english_synonyms": [
-      "real",
-      "actual"
-    ],
-    "english_explanations": [
-      "fired with real ammunition, not for practice"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "实弹的；真枪实弹的",
-        "english": "fired with real ammunition, not for practice",
-        "example": "After several dry runs, Roland had the two fire live shots to see the effect."
+        "example": "Also, the first month's wages have already been paid into your families' hands, and at week's end you may see them once, under escort of the guards, of course."
       }
     ]
   },
@@ -2761,34 +2657,6 @@
         "meaning": "住处；营房",
         "english": "rooms provided for people to stay or work in",
         "example": "In truth the new quarters were far better than their old houses, Iron Axe thought."
-      }
-    ]
-  },
-  {
-    "word": [
-      "watch"
-    ],
-    "phonetic": "/wɒtʃ/",
-    "english_synonyms": [
-      "surveillance",
-      "guard duty"
-    ],
-    "english_explanations": [
-      "the act of guarding and observing a person or place",
-      "a fixed period of duty, especially a guard's turn at night"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "监视；看守",
-        "english": "the act of guarding and observing a person or place",
-        "example": "The Age of Firearms Iron Axe knew he had been placed under watch."
-      },
-      {
-        "pos": "n.",
-        "meaning": "值更时段；一班岗",
-        "english": "a fixed period of duty, especially a guard's turn at night",
-        "example": "A weapon mastered within half a watch: only the hand crossbow compared."
       }
     ]
   },
@@ -2948,7 +2816,7 @@
         "pos": "phrase",
         "meaning": "里里外外；彻底地",
         "english": "completely; knowing every part of something",
-        "example": "\"Now I will show you how to use it.\" * * * Iron Axe needed only half a watch to learn the new weapon inside and out."
+        "example": "Iron Axe needed only half a watch to learn the new weapon inside and out."
       }
     ]
   },
@@ -3088,6 +2956,177 @@
         "meaning": "引药盘；火药池",
         "english": "the small priming dish of an early gun, holding powder that carries the spark to the charge",
         "example": "Pour the gunpowder, the black powder that calls down heaven's punishing fire, into the barrel; seat a lead ball and ram it home; prime the flash pan at the back; aim at the target; pull the trigger."
+      }
+    ]
+  },
+  {
+    "word": [
+      "settling in"
+    ],
+    "english_synonyms": [
+      "getting settled",
+      "finding one's feet"
+    ],
+    "english_explanations": [
+      "becoming comfortable and established in a new home or place"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "安顿下来；适应新环境",
+        "english": "becoming comfortable and established in a new home or place",
+        "example": "\"Well? Are you settling in at the new quarters all right?\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "blotted out"
+    ],
+    "english_synonyms": [
+      "obscured",
+      "covered over"
+    ],
+    "english_explanations": [
+      "hid or covered something completely so it could not be seen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "遮蔽；遮没",
+        "english": "hid or covered something completely so it could not be seen",
+        "example": "In the far south he had seen orange fire erupt from the ground and burn on for decades; at Endless Cape he had seen winds and giant waves that blotted out the sky."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cast those worries aside"
+    ],
+    "english_synonyms": [
+      "dismissed their doubts",
+      "dropped their concerns"
+    ],
+    "english_explanations": [
+      "stopped worrying and let the concerns go"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "把那些顾虑抛在一边；打消顾虑",
+        "english": "stopped worrying and let the concerns go",
+        "example": "But when the Fourth Prince announced that the next test would be a new weapon developed from gunpowder, Iron Axe cast those worries aside at once."
+      }
+    ]
+  },
+  {
+    "word": [
+      "fell short of"
+    ],
+    "english_synonyms": [
+      "did not reach",
+      "was not equal to"
+    ],
+    "english_explanations": [
+      "failed to reach the level or amount expected"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "达不到；不及",
+        "english": "failed to reach the level or amount expected",
+        "example": "Though it fell short of the shock the punishing fire had given him, it remained a fine weapon, Iron Axe thought."
+      }
+    ]
+  },
+  {
+    "word": [
+      "single him out"
+    ],
+    "english_synonyms": [
+      "picked him specially",
+      "chose him alone"
+    ],
+    "english_explanations": [
+      "chose one person from a group for special notice or treatment"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "单独看中他；把他挑出来",
+        "english": "chose one person from a group for special notice or treatment",
+        "example": "Never had he imagined the prince would single him out here."
+      }
+    ]
+  },
+  {
+    "word": [
+      "paid it no mind"
+    ],
+    "english_synonyms": [
+      "ignored it",
+      "took no notice of it"
+    ],
+    "english_explanations": [
+      "gave it no attention at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "毫不在意；不放在心上",
+        "english": "gave it no attention at all",
+        "example": "He paid it no mind; if anything, he thought His Highness careless for posting only two personal guards as wardens."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cleanly"
+    ],
+    "phonetic": "/ˈkliːnli/",
+    "english_synonyms": [
+      "neatly",
+      "smoothly"
+    ],
+    "english_explanations": [
+      "smoothly and exactly, without touching anything on the way"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "干净利落地；完全地",
+        "english": "smoothly and exactly, without touching anything on the way",
+        "example": "The lead ball had gone cleanly through the thickest part of the breast."
+      }
+    ],
+    "roots": [
+      {
+        "root": "clean",
+        "meaning": "干净"
+      },
+      {
+        "root": "ly",
+        "meaning": "副词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "took aim"
+    ],
+    "english_synonyms": [
+      "lined up a shot",
+      "pointed at the target"
+    ],
+    "english_explanations": [
+      "pointed a weapon at a target, ready to fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "瞄准；举枪瞄准",
+        "english": "pointed a weapon at a target, ready to fire",
+        "example": "Following the method as the prince dictated it, Iron Axe and Carter leveled their pieces, took aim, and squeezed the triggers."
       }
     ]
   }

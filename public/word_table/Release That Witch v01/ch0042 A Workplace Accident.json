@@ -288,27 +288,6 @@
   },
   {
     "word": [
-      "nod"
-    ],
-    "phonetic": "/nɒd/",
-    "english_synonyms": [
-      "signal agreement",
-      "gesture assent"
-    ],
-    "english_explanations": [
-      "to bend your head down and up again, usually to show agreement"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "点头（示意）",
-        "english": "to bend your head down and up again, usually to show agreement",
-        "example": "Roland looked at Iron Axe, who nodded."
-      }
-    ]
-  },
-  {
-    "word": [
       "knight"
     ],
     "phonetic": "/naɪt/",
@@ -393,7 +372,7 @@
         "pos": "n.",
         "meaning": "野兽；猛兽",
         "english": "a wild animal, especially a large or frightening one",
-        "example": "A Workplace Accident \"What happens if a demonic beast bites you?\""
+        "example": "\"What happens if a demonic beast bites you?\""
       }
     ]
   },
@@ -415,7 +394,7 @@
         "pos": "adj.",
         "meaning": "恶魔般的；凶恶的",
         "english": "like a devil or evil spirit; frightening and cruel",
-        "example": "A Workplace Accident \"What happens if a demonic beast bites you?\""
+        "example": "\"What happens if a demonic beast bites you?\""
       }
     ],
     "roots": [
@@ -671,7 +650,7 @@
         "pos": "n.",
         "meaning": "宅邸；公馆",
         "english": "a very large and impressive house",
-        "example": "The owner had carried off everything portable when he returned to Longsong Stronghold, and Border Town had always been a place one could afford to abandon, so the mansion, large as it was, held not a single mural, carpet, or porcelain piece."
+        "example": "By now, the noble mansion nearest the wall had been requisitioned as a field hospital, though the name given out was the Medical Center."
       }
     ],
     "roots": [
@@ -1186,7 +1165,7 @@
         "pos": "n.",
         "meaning": "伤亡者；伤员",
         "english": "a person who is hurt or killed in an accident, war or disaster",
-        "example": "What Roland had not expected was that the first casualty the field hospital received would come not from the militia defending the wall, but from a worker at the North Slope Mine. * * * Nail felt his own hands shaking."
+        "example": "What Roland had not expected was that the first casualty the field hospital received would come not from the militia defending the wall, but from a worker at the North Slope Mine."
       }
     ],
     "roots": [
@@ -1217,7 +1196,7 @@
         "pos": "n.",
         "meaning": "民兵；民兵部队",
         "english": "a group of ordinary citizens trained as soldiers, not a regular army",
-        "example": "What Roland had not expected was that the first casualty the field hospital received would come not from the militia defending the wall, but from a worker at the North Slope Mine. * * * Nail felt his own hands shaking."
+        "example": "What Roland had not expected was that the first casualty the field hospital received would come not from the militia defending the wall, but from a worker at the North Slope Mine."
       }
     ],
     "roots": [
@@ -1908,6 +1887,26 @@
   },
   {
     "word": [
+      "beyond belief"
+    ],
+    "english_synonyms": [
+      "unbelievable",
+      "incredible"
+    ],
+    "english_explanations": [
+      "too extraordinary to accept as true or real"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "难以置信；不可思议",
+        "english": "too extraordinary to accept as true or real",
+        "example": "It was beyond belief!"
+      }
+    ]
+  },
+  {
+    "word": [
       "demonstrate"
     ],
     "phonetic": "/ˈdemənstreɪt/",
@@ -2300,28 +2299,6 @@
   },
   {
     "word": [
-      "stress"
-    ],
-    "phonetic": "/stres/",
-    "english_synonyms": [
-      "emphasize",
-      "underline",
-      "highlight"
-    ],
-    "english_explanations": [
-      "to give special importance or attention to something when speaking"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "强调；着重指出",
-        "english": "to give special importance or attention to something when speaking",
-        "example": "But the knight had stressed two points above all."
-      }
-    ]
-  },
-  {
-    "word": [
       "above all"
     ],
     "english_synonyms": [
@@ -2461,27 +2438,6 @@
       {
         "root": "man",
         "meaning": "人"
-      }
-    ]
-  },
-  {
-    "word": [
-      "short"
-    ],
-    "phonetic": "/ʃɔːt/",
-    "english_synonyms": [
-      "underpay",
-      "cheat"
-    ],
-    "english_explanations": [
-      "to give someone less than they are owed or expect"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "克扣；少给",
-        "english": "to give someone less than they are owed or expect",
-        "example": "Seeing that he was young, the foreman gave him lighter work than the rest and never once shorted his pay."
       }
     ]
   },

@@ -288,7 +288,7 @@
         "pos": "v.",
         "meaning": "原谅；宽恕",
         "english": "to stop being angry at someone for something wrong they did",
-        "example": "Forgive my rudeness.\" Iron Head bowed his head low at once."
+        "example": "Forgive my rudeness."
       }
     ]
   },
@@ -511,6 +511,26 @@
   },
   {
     "word": [
+      "laid eyes on"
+    ],
+    "english_synonyms": [
+      "witnessed",
+      "set sight on"
+    ],
+    "english_explanations": [
+      "to see or look at something, often for the first time"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "亲眼看见；见到",
+        "english": "to see or look at something, often for the first time",
+        "example": "It's the first time I've laid eyes on it,\" Tigu Pine marveled."
+      }
+    ]
+  },
+  {
+    "word": [
       "burst"
     ],
     "phonetic": "/bɜːst/",
@@ -561,13 +581,13 @@
       "make well"
     ],
     "english_explanations": [
-      "to make a wound or a sick person healthy again"
+      "to make a wound or a sick person well again"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
         "meaning": "治愈；使康复",
-        "english": "to make a wound or a sick person healthy again",
+        "english": "to make a wound or a sick person well again",
         "example": "\"Nearly healed,\" Brian said, excited."
       }
     ]
@@ -630,7 +650,7 @@
         "pos": "v.",
         "meaning": "安慰；抚慰",
         "english": "to make someone feel less sad after something bad has happened",
-        "example": "Pine,\" the prince consoled him."
+        "example": "\"Look at the bright side, Mr. Pine,\" the prince consoled him."
       }
     ],
     "roots": [
@@ -946,7 +966,7 @@
         "pos": "adj.",
         "meaning": "困惑的；不解的",
         "english": "confused because you cannot understand something",
-        "example": "Tigu asked, puzzled. \"Why was I never told?\""
+        "example": "\"When did that happen?\" Tigu asked, puzzled."
       }
     ]
   },
@@ -1253,13 +1273,13 @@
       "shell"
     ],
     "english_explanations": [
-      "a hard outer layer that forms over something soft"
+      "to form a hard outer layer on the surface of something"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
         "meaning": "结硬壳；结痂",
-        "english": "to cover with a hard outer layer",
+        "english": "to form a hard outer layer on the surface of something",
         "example": "The man had looked soaked in blood from head to toe, rust-colored clots crusted on his chest, his mouth opening and shutting like a dried-out fish, spitting up froth of red and white."
       }
     ]
@@ -1467,7 +1487,7 @@
         "pos": "v.",
         "meaning": "绷紧；收紧",
         "english": "to become or make something tight or tighter",
-        "example": "Nana's chest tightened. Was it right to announce she was a witch so bluntly?"
+        "example": "Nana's chest tightened."
       }
     ],
     "roots": [
@@ -1883,7 +1903,7 @@
         "pos": "n.",
         "meaning": "无礼；失礼",
         "english": "behavior that is not polite or respectful",
-        "example": "Forgive my rudeness.\" Iron Head bowed his head low at once."
+        "example": "Forgive my rudeness."
       }
     ],
     "roots": [
@@ -2074,7 +2094,7 @@
     "phonetic": "/ˈstɑːtl/",
     "english_synonyms": [
       "surprise",
-      "jump-scare"
+      "frighten"
     ],
     "english_explanations": [
       "to make someone suddenly surprised or frightened"
@@ -2289,7 +2309,7 @@
     "phonetic": "/əˈɡriːvd/",
     "english_synonyms": [
       "resentful",
-      "injured"
+      "wronged"
     ],
     "english_explanations": [
       "feeling that you have been treated unfairly; hurt and upset"
@@ -2400,7 +2420,7 @@
         "pos": "phrase",
         "meaning": "殿下；陛下",
         "english": "a respectful way of speaking about a king or prince",
-        "example": "At the thudding of footsteps on the stairs, Nana hurried to the door and peeked out, only to find, to her disappointment, that the one coming was His Highness the Prince."
+        "example": "But if what His Highness said could come true, then Sister Anna, too, could walk out of the castle the way she did and return to Teacher Karl's academy, couldn't she?"
       }
     ]
   },
@@ -2619,7 +2639,7 @@
         "pos": "phrase",
         "meaning": "光明的一面；好的一面",
         "english": "the good or hopeful aspect of a bad situation",
-        "example": "\"Look at the bright side, Mr. Pine,\""
+        "example": "\"Look at the bright side, Mr. Pine,\" the prince consoled him."
       }
     ]
   },

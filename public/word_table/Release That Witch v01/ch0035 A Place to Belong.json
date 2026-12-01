@@ -81,13 +81,13 @@
       "split"
     ],
     "english_explanations": [
-      "to pull something apart, or pull a piece off"
+      "to pull something apart or into pieces; to pull a structure down"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
-        "meaning": "撕裂；扯破",
-        "english": "to pull something apart, or pull a piece off",
+        "meaning": "撕裂；扯破；拆掉",
+        "english": "to pull something apart or into pieces; to pull a structure down",
         "example": "Later she could make flame dance on her fingertips with ease; even Roland stopped urging her to practice, and the shed in the garden was torn down and turned into a place for taking afternoon tea and sun."
       }
     ],
@@ -130,7 +130,7 @@
         "pos": "n.",
         "meaning": "自在，安逸",
         "english": "the state of being relaxed and free from worry",
-        "example": "Later she could make flame dance on her fingertips with ease; even Roland stopped urging her to practice, and the shed in the garden was torn down and turned into a place for taking afternoon tea and sun."
+        "example": "Nightingale had rarely seen her smile; those eyes were like a lake holding the light of dawn, and for no reason she could name, they put a person at ease — even outside the Mist."
       }
     ],
     "phonetic": "/iːz/"
@@ -1043,7 +1043,7 @@
         "pos": "n.",
         "meaning": "薄雾，迷雾",
         "english": "a thin fog of tiny water drops",
-        "example": "A Place to Belong Nightingale walked within the Mist."
+        "example": "Nightingale walked within the Mist."
       }
     ],
     "phonetic": "/mɪst/"
@@ -1852,7 +1852,7 @@
         "pos": "v.",
         "meaning": "摸索；搜寻（话题、办法）",
         "english": "to search uncertainly for something to say or do",
-        "example": "Nightingale said, groping for talk."
+        "example": "\"You truly won't come back with me?\" Nightingale said, groping for talk."
       }
     ],
     "phonetic": "/ɡrəʊp/"
@@ -1998,59 +1998,7 @@
         "example": "And once they discovered she had become a witch, she was penned like a cat or dog, a chain locked around her neck, forced to do their bidding."
       }
     ],
-    "phonetic": "/ˈbɪdɪŋ/",
-    "roots": [
-      {
-        "root": "bidd",
-        "meaning": "bid（吩咐）的变体"
-      },
-      {
-        "root": "-ing",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "grant"
-    ],
-    "english_synonyms": [
-      "award",
-      "confer"
-    ],
-    "english_explanations": [
-      "to give someone something they have asked for or deserve"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "授予，给予",
-        "english": "to give someone something they have asked for or deserve",
-        "example": "That tearing agony, from the inside out, never grants its victim unconsciousness; the girl would suffer it again and again, without pause, until the moment she gave up resisting and accepted death."
-      }
-    ],
-    "phonetic": "/ɡrɑːnt/"
-  },
-  {
-    "word": [
-      "watch"
-    ],
-    "english_synonyms": [
-      "shift",
-      "period of duty"
-    ],
-    "english_explanations": [
-      "a fixed period of duty or of time"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "值更时段；更次",
-        "english": "a fixed period of duty or of time",
-        "example": "Even so, Anna still practiced, as the prince had first instructed, one or two two-hour watches every day — here in her own room."
-      }
-    ],
-    "phonetic": "/wɒtʃ/"
+    "phonetic": "/ˈbɪdɪŋ/"
   },
   {
     "word": [
@@ -2317,8 +2265,8 @@
       "might as well"
     ],
     "english_synonyms": [
-      "would be just as sensible",
-      "have no reason not to"
+      "no reason not to",
+      "just as sensible"
     ],
     "english_explanations": [
       "used to suggest something is sensible because there is no reason not to"
@@ -2338,7 +2286,7 @@
     ],
     "english_synonyms": [
       "on second thought",
-      "now that you mention it"
+      "incidentally"
     ],
     "english_explanations": [
       "used when something new occurs to you as you speak"
@@ -2469,5 +2417,66 @@
       }
     ],
     "phonetic": "/ˌaʊtəvˈnəʊweə/"
+  },
+  {
+    "word": [
+      "bucket"
+    ],
+    "phonetic": "/ˈbʌkɪt/",
+    "english_synonyms": [
+      "pail"
+    ],
+    "english_explanations": [
+      "an open container with a handle, used for carrying water"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "桶，水桶",
+        "english": "an open container with a handle, used for carrying water",
+        "example": "Anna dipped her hands into the bucket of well water, scrubbed them, lit a small flame to dry them, picked up a fish cake, and settled back at the table, nibbling it in little bites."
+      }
+    ]
+  },
+  {
+    "word": [
+      "cloth"
+    ],
+    "phonetic": "/klɒθ/",
+    "english_synonyms": [
+      "fabric"
+    ],
+    "english_explanations": [
+      "woven material used to make garments and covers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "布，布料",
+        "english": "woven material used to make garments and covers",
+        "example": "Nightingale drew a cloth bundle from inside her coat and spread it open before her."
+      }
+    ]
+  },
+  {
+    "word": [
+      "baffle"
+    ],
+    "phonetic": "/ˈbæfl/",
+    "english_synonyms": [
+      "perplex",
+      "puzzle"
+    ],
+    "english_explanations": [
+      "to confuse someone completely"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "使困惑，难住",
+        "english": "to confuse someone completely",
+        "example": "It baffled Nightingale."
+      }
+    ]
   }
 ]

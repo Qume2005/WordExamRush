@@ -75,6 +75,28 @@
   },
   {
     "word": [
+      "anxious"
+    ],
+    "phonetic": "/ˈæŋkʃəs/",
+    "english_synonyms": [
+      "worried",
+      "nervous",
+      "uneasy"
+    ],
+    "english_explanations": [
+      "feeling worried or nervous about what may happen"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "焦虑的；不安的",
+        "english": "feeling worried or nervous about what may happen",
+        "example": "Now Tigu grew anxious at last."
+      }
+    ]
+  },
+  {
+    "word": [
       "apology"
     ],
     "phonetic": "/əˈpɒlədʒi/",
@@ -104,28 +126,6 @@
       {
         "root": "-y",
         "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
-      "anxious"
-    ],
-    "phonetic": "/ˈæŋkʃəs/",
-    "english_synonyms": [
-      "worried",
-      "nervous",
-      "uneasy"
-    ],
-    "english_explanations": [
-      "feeling worried or nervous about what may happen"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "焦虑的；不安的",
-        "english": "feeling worried or nervous about what may happen",
-        "example": "Now Tigu grew anxious at last."
       }
     ]
   },
@@ -212,7 +212,8 @@
     ],
     "phonetic": "/blɪŋk/",
     "english_synonyms": [
-      "close and open the eyes quickly"
+      "wink",
+      "flutter"
     ],
     "english_explanations": [
       "to shut and open the eyes quickly"
@@ -223,6 +224,37 @@
         "meaning": "眨眼",
         "english": "to shut and open the eyes quickly",
         "example": "Roland blinked. He had pictured the scene going differently: the man knew his daughter had unhappily fallen into witchhood, and would either grovel and beg him to keep the secret or simply leave the whole problem on his doorstep."
+      }
+    ]
+  },
+  {
+    "word": [
+      "bluntly"
+    ],
+    "phonetic": "/ˈblʌntli/",
+    "english_synonyms": [
+      "frankly",
+      "directly"
+    ],
+    "english_explanations": [
+      "in a very direct way, without trying to be polite"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "直截了当地；直言不讳地",
+        "english": "in a very direct way, without trying to be polite",
+        "example": "\"I don't think so either, Mr. Pine,\" the prince said bluntly."
+      }
+    ],
+    "roots": [
+      {
+        "root": "blunt",
+        "meaning": "直率的；钝的"
+      },
+      {
+        "root": "-ly",
+        "meaning": "副词后缀"
       }
     ]
   },
@@ -244,7 +276,7 @@
         "pos": "v.",
         "meaning": "飞奔；窜逃",
         "english": "to run away suddenly and very fast, from fear",
-        "example": "\"Ahem, it was nothing, really. I was coming home and saw this child sitting at our door with a cat a cart had run over in her arms. I meant to sneak up behind her and give her a scare, but the moment she saw me she bolted, and the cat did too, broken leg and all.\""
+        "example": "I meant to sneak up behind her and give her a scare, but the moment she saw me she bolted, and the cat did too, broken leg and all."
       }
     ]
   },
@@ -346,6 +378,27 @@
   },
   {
     "word": [
+      "cart"
+    ],
+    "phonetic": "/kɑːt/",
+    "english_synonyms": [
+      "wagon",
+      "horse-drawn vehicle"
+    ],
+    "english_explanations": [
+      "a simple open vehicle on two or four wheels, pulled by a horse and used for carrying loads"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "运货马车；手推车",
+        "english": "a simple open vehicle on two or four wheels, pulled by a horse and used for carrying loads",
+        "example": "I was coming home and saw this child sitting at our door with a cat a cart had run over in her arms."
+      }
+    ]
+  },
+  {
+    "word": [
       "certainty"
     ],
     "phonetic": "/ˈsɜːtnti/",
@@ -371,7 +424,7 @@
       },
       {
         "root": "-ain",
-        "meaning": "动词后缀"
+        "meaning": "后缀；构成形容词"
       },
       {
         "root": "-ty",
@@ -528,27 +581,6 @@
   },
   {
     "word": [
-      "drain"
-    ],
-    "phonetic": "/dreɪn/",
-    "english_synonyms": [
-      "empty",
-      "exhaust"
-    ],
-    "english_explanations": [
-      "to remove all the liquid in something; to take away strength or a feeling bit by bit"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "排空；喝干；渐渐耗尽",
-        "english": "to remove all the liquid in something; to take away strength or a feeling bit by bit",
-        "example": "Tigu hesitated a long while, then finally plopped down onto the seat, drained his teacup at one gulp, wiped his mouth, and looked somewhat embarrassed."
-      }
-    ]
-  },
-  {
-    "word": [
       "doting"
     ],
     "phonetic": "/ˈdəʊtɪŋ/",
@@ -565,6 +597,27 @@
         "meaning": "溺爱的；疼爱的",
         "english": "showing a lot of love for someone, especially a child",
         "example": "But the look in Tigu's eyes held nothing but concern and doting affection."
+      }
+    ]
+  },
+  {
+    "word": [
+      "drain"
+    ],
+    "phonetic": "/dreɪn/",
+    "english_synonyms": [
+      "empty",
+      "exhaust"
+    ],
+    "english_explanations": [
+      "to remove all the liquid in something; to take away strength or a feeling bit by bit"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "排空；喝干；渐渐耗尽",
+        "english": "to remove all the liquid in something; to take away strength or a feeling bit by bit",
+        "example": "Tigu hesitated a long while, then finally plopped down onto the seat, drained his teacup at one gulp, wiped his mouth, and looked somewhat embarrassed."
       }
     ]
   },
@@ -606,7 +659,7 @@
         "pos": "v.",
         "meaning": "托付；委托",
         "english": "to give someone or something valuable to another person to keep safe or care for",
-        "example": "Because she and Anna are friends, he entrusted Nana to me, hoping I could give her protection,\" Roland explained in detail."
+        "example": "\"Before winter set in. I was not the first to notice her awakening; her teacher, Karl Van Burton, was. Because she and Anna are friends, he entrusted Nana to me, hoping I could give her protection,\" Roland explained in detail."
       }
     ],
     "roots": [
@@ -617,6 +670,28 @@
       {
         "root": "trust",
         "meaning": "信任"
+      }
+    ]
+  },
+  {
+    "word": [
+      "etiquette"
+    ],
+    "phonetic": "/ˈetɪket/",
+    "english_synonyms": [
+      "manners",
+      "protocol",
+      "decorum"
+    ],
+    "english_explanations": [
+      "the polite rules of behaviour accepted in a society"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "礼节；礼仪",
+        "english": "the polite rules of behaviour accepted in a society",
+        "example": "He had truly not expected such aggressiveness from Pine, a man who ignored noble etiquette entirely."
       }
     ]
   },
@@ -658,28 +733,6 @@
   },
   {
     "word": [
-      "etiquette"
-    ],
-    "phonetic": "/ˈetɪket/",
-    "english_synonyms": [
-      "manners",
-      "protocol",
-      "decorum"
-    ],
-    "english_explanations": [
-      "the polite rules of behaviour accepted in a society"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "礼节；礼仪",
-        "english": "the polite rules of behaviour accepted in a society",
-        "example": "He had truly not expected such aggressiveness from Pine, a man who ignored noble etiquette entirely."
-      }
-    ]
-  },
-  {
-    "word": [
       "fief"
     ],
     "phonetic": "/fiːf/",
@@ -695,6 +748,27 @@
         "meaning": "封地；采邑",
         "english": "land given by a lord to someone who serves him, in the Middle Ages",
         "example": "Tigu Pine's granted fief did not fall under Border Town's jurisdiction, so even as the prince, Roland could not simply command him."
+      }
+    ]
+  },
+  {
+    "word": [
+      "flame"
+    ],
+    "phonetic": "/fleɪm/",
+    "english_synonyms": [
+      "blaze",
+      "fire"
+    ],
+    "english_explanations": [
+      "burning gas that looks like a tongue of fire"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "火焰",
+        "english": "burning gas that looks like a tongue of fire",
+        "example": "Flame burst from her palm and swept past over his head."
       }
     ]
   },
@@ -717,27 +791,6 @@
         "meaning": "逃跑；逃离",
         "english": "to leave a place very quickly because of danger",
         "example": "According to Nightingale, Tigu had seen Nana in the middle of casting magic, and she had fled to the castle in a panic to find Anna, her father chasing after her all the way, murderous the whole road."
-      }
-    ]
-  },
-  {
-    "word": [
-      "flame"
-    ],
-    "phonetic": "/fleɪm/",
-    "english_synonyms": [
-      "blaze",
-      "fire"
-    ],
-    "english_explanations": [
-      "burning gas that looks like a tongue of fire"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "火焰",
-        "english": "burning gas that looks like a tongue of fire",
-        "example": "Flame burst from her palm and swept past over his head."
       }
     ]
   },
@@ -795,6 +848,28 @@
   },
   {
     "word": [
+      "frantic"
+    ],
+    "phonetic": "/ˈfræntɪk/",
+    "english_synonyms": [
+      "wild",
+      "desperate",
+      "panicked"
+    ],
+    "english_explanations": [
+      "done very fast because of fear or worry; wildly anxious"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "紧张慌乱的；发疯似的",
+        "english": "done very fast because of fear or worry; wildly anxious",
+        "example": "So all the man's frantic covering up was because he had misunderstood him?"
+      }
+    ]
+  },
+  {
+    "word": [
       "frightened"
     ],
     "phonetic": "/ˈfraɪtnd/",
@@ -831,28 +906,6 @@
   },
   {
     "word": [
-      "frantic"
-    ],
-    "phonetic": "/ˈfræntɪk/",
-    "english_synonyms": [
-      "wild",
-      "desperate",
-      "panicked"
-    ],
-    "english_explanations": [
-      "done very fast because of fear or worry; wildly anxious"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "紧张慌乱的；发疯似的",
-        "english": "done very fast because of fear or worry; wildly anxious",
-        "example": "So all the man's frantic covering up was because he had misunderstood him?"
-      }
-    ]
-  },
-  {
-    "word": [
       "fume"
     ],
     "phonetic": "/fjuːm/",
@@ -870,6 +923,27 @@
         "meaning": "冒火；发怒",
         "english": "to feel and show great anger",
         "example": "Tigu Pine, shown in by the prince's guard and left waiting a long while, was already fuming."
+      }
+    ]
+  },
+  {
+    "word": [
+      "gentry"
+    ],
+    "phonetic": "/ˈdʒentri/",
+    "english_synonyms": [
+      "landowners",
+      "upper classes"
+    ],
+    "english_explanations": [
+      "people of high social position just below the nobility, owning land"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "乡绅；士绅阶层",
+        "english": "people of high social position just below the nobility, owning land",
+        "example": "The Fourth Prince's name and repute had sunk to rock bottom among the nobility, and with relations with the Stronghold strained, the gentry whose estates lay in the Stronghold's eastern district were hardly likely to remain in this small town."
       }
     ]
   },
@@ -949,27 +1023,6 @@
   },
   {
     "word": [
-      "gentry"
-    ],
-    "phonetic": "/ˈdʒentri/",
-    "english_synonyms": [
-      "landowners",
-      "upper classes"
-    ],
-    "english_explanations": [
-      "people of high social position just below the nobility, owning land"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "乡绅；士绅阶层",
-        "english": "people of high social position just below the nobility, owning land",
-        "example": "The Fourth Prince's name and repute had sunk to rock bottom among the nobility, and with relations with the Stronghold strained, the gentry whose estates lay in the Stronghold's eastern district were hardly likely to remain in this small town."
-      }
-    ]
-  },
-  {
-    "word": [
       "gulp"
     ],
     "phonetic": "/ɡʌlp/",
@@ -1008,6 +1061,28 @@
         "meaning": "匆忙的；仓促的",
         "english": "done very quickly, without taking enough time",
         "example": "He dressed quickly, gave himself a hasty wash, and went to the reception room."
+      }
+    ]
+  },
+  {
+    "word": [
+      "haul"
+    ],
+    "phonetic": "/hɔːl/",
+    "english_synonyms": [
+      "drag",
+      "pull",
+      "tug"
+    ],
+    "english_explanations": [
+      "to pull something heavy with effort"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "拖；拽",
+        "english": "to pull something heavy with effort",
+        "example": "Roland was hauled out of bed by Nightingale."
       }
     ]
   },
@@ -1061,28 +1136,6 @@
         "meaning": "犹豫；迟疑",
         "english": "to wait before doing something because you are not sure",
         "example": "Roland hesitated a moment, then decided to lay everything out in the open."
-      }
-    ]
-  },
-  {
-    "word": [
-      "haul"
-    ],
-    "phonetic": "/hɔːl/",
-    "english_synonyms": [
-      "drag",
-      "pull",
-      "tug"
-    ],
-    "english_explanations": [
-      "to pull something heavy with effort"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "拖；拽",
-        "english": "to pull something heavy with effort",
-        "example": "Negotiation Roland was hauled out of bed by Nightingale."
       }
     ]
   },
@@ -1150,6 +1203,27 @@
       {
         "root": "-ion",
         "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
+      "jacket"
+    ],
+    "phonetic": "/ˈdʒækɪt/",
+    "english_synonyms": [
+      "coat",
+      "outer garment"
+    ],
+    "english_explanations": [
+      "a short coat with sleeves, worn on the upper part of the body"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "夹克；短上衣",
+        "english": "a short coat with sleeves, worn on the upper part of the body",
+        "example": "Thickset and short, his face framed by a ring of whiskers that made him look utterly rugged, he wore a belted padded jacket and snug leather breeches with big pockets, more the outfit of a hunter than a noble."
       }
     ]
   },
@@ -1320,42 +1394,6 @@
   },
   {
     "word": [
-      "negotiation"
-    ],
-    "phonetic": "/nɪˌɡəʊʃiˈeɪʃn/",
-    "english_synonyms": [
-      "discussion",
-      "bargaining",
-      "talks"
-    ],
-    "english_explanations": [
-      "a formal discussion aimed at reaching an agreement"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "谈判；协商",
-        "english": "a formal discussion aimed at reaching an agreement",
-        "example": "Negotiation Roland was hauled out of bed by Nightingale."
-      }
-    ],
-    "roots": [
-      {
-        "root": "neg",
-        "meaning": "否定；不"
-      },
-      {
-        "root": "oti",
-        "meaning": "闲暇"
-      },
-      {
-        "root": "-ation",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "nobility"
     ],
     "phonetic": "/nəʊˈbɪləti/",
@@ -1495,7 +1533,7 @@
     ],
     "phonetic": "/pɑːm/",
     "english_synonyms": [
-      "inner surface of the hand"
+      "inside of the hand"
     ],
     "english_explanations": [
       "the flat inside surface of the hand between the fingers and the wrist"
@@ -1792,6 +1830,58 @@
   },
   {
     "word": [
+      "rude"
+    ],
+    "phonetic": "/ruːd/",
+    "english_synonyms": [
+      "impolite",
+      "discourteous"
+    ],
+    "english_explanations": [
+      "not polite; saying or doing things that may offend people"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adj.",
+        "meaning": "粗鲁的；无礼的",
+        "english": "not polite; saying or doing things that may offend people",
+        "example": "Rude as the man was, he was still Nana's father."
+      }
+    ]
+  },
+  {
+    "word": [
+      "rudeness"
+    ],
+    "phonetic": "/ˈruːdnəs/",
+    "english_synonyms": [
+      "impoliteness",
+      "discourtesy"
+    ],
+    "english_explanations": [
+      "the quality of being rude; impolite behaviour"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "粗鲁；无礼",
+        "english": "the quality of being rude; impolite behaviour",
+        "example": "The man's rudeness at the start now made complete sense."
+      }
+    ],
+    "roots": [
+      {
+        "root": "rude",
+        "meaning": "粗鲁的"
+      },
+      {
+        "root": "-ness",
+        "meaning": "名词后缀"
+      }
+    ]
+  },
+  {
+    "word": [
       "rugged"
     ],
     "phonetic": "/ˈrʌɡɪd/",
@@ -1814,27 +1904,6 @@
   },
   {
     "word": [
-      "rude"
-    ],
-    "phonetic": "/ruːd/",
-    "english_synonyms": [
-      "impolite",
-      "discourteous"
-    ],
-    "english_explanations": [
-      "not polite; saying or doing things that may offend people"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "粗鲁的；无礼的",
-        "english": "not polite; saying or doing things that may offend people",
-        "example": "Rude as the man was, he was still Nana's father."
-      }
-    ]
-  },
-  {
-    "word": [
       "scare"
     ],
     "phonetic": "/skeə/",
@@ -1850,7 +1919,7 @@
         "pos": "n.",
         "meaning": "惊吓",
         "english": "a sudden feeling of fear, or something that causes it",
-        "example": "\"Ahem, it was nothing, really. I was coming home and saw this child sitting at our door with a cat a cart had run over in her arms. I meant to sneak up behind her and give her a scare, but the moment she saw me she bolted, and the cat did too, broken leg and all.\""
+        "example": "I meant to sneak up behind her and give her a scare, but the moment she saw me she bolted, and the cat did too, broken leg and all."
       }
     ]
   },
@@ -1898,28 +1967,6 @@
   },
   {
     "word": [
-      "seize"
-    ],
-    "phonetic": "/siːz/",
-    "english_synonyms": [
-      "grab",
-      "snatch",
-      "grasp"
-    ],
-    "english_explanations": [
-      "to take hold of someone or something suddenly and firmly"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "抓住；攫住",
-        "english": "to take hold of someone or something suddenly and firmly",
-        "example": "Tigu stamped his foot and stepped forward to seize Nana's hand, but Anna sidestepped into his path and blocked him."
-      }
-    ]
-  },
-  {
-    "word": [
       "seduce"
     ],
     "phonetic": "/sɪˈdjuːs/",
@@ -1947,6 +1994,28 @@
       {
         "root": "-duce",
         "meaning": "引导；带领"
+      }
+    ]
+  },
+  {
+    "word": [
+      "seize"
+    ],
+    "phonetic": "/siːz/",
+    "english_synonyms": [
+      "grab",
+      "snatch",
+      "grasp"
+    ],
+    "english_explanations": [
+      "to take hold of someone or something suddenly and firmly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "v.",
+        "meaning": "抓住；攫住",
+        "english": "to take hold of someone or something suddenly and firmly",
+        "example": "Tigu stamped his foot and stepped forward to seize Nana's hand, but Anna sidestepped into his path and blocked him."
       }
     ]
   },
@@ -2020,7 +2089,7 @@
         "pos": "v.",
         "meaning": "溜；悄悄移动",
         "english": "to go somewhere quietly and secretly so that no one sees you",
-        "example": "\"Ahem, it was nothing, really. I was coming home and saw this child sitting at our door with a cat a cart had run over in her arms. I meant to sneak up behind her and give her a scare, but the moment she saw me she bolted, and the cat did too, broken leg and all.\""
+        "example": "I meant to sneak up behind her and give her a scare, but the moment she saw me she bolted, and the cat did too, broken leg and all."
       }
     ]
   },
@@ -2323,6 +2392,49 @@
   },
   {
     "word": [
+      "unhappily"
+    ],
+    "phonetic": "/ʌnˈhæpɪli/",
+    "english_synonyms": [
+      "sadly",
+      "regrettably"
+    ],
+    "english_explanations": [
+      "in an unlucky or sad way; unfortunately"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "不幸地；令人遗憾地",
+        "english": "in an unlucky or sad way; unfortunately",
+        "example": "He had pictured the scene going differently: the man knew his daughter had unhappily fallen into witchhood, and would either grovel and beg him to keep the secret or simply leave the whole problem on his doorstep."
+      }
+    ]
+  },
+  {
+    "word": [
+      "utterly"
+    ],
+    "phonetic": "/ˈʌtəli/",
+    "english_synonyms": [
+      "completely",
+      "totally",
+      "entirely"
+    ],
+    "english_explanations": [
+      "completely and without any doubt"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "adv.",
+        "meaning": "完全地；彻底地",
+        "english": "completely and without any doubt",
+        "example": "Thickset and short, his face framed by a ring of whiskers that made him look utterly rugged, he wore a belted padded jacket and snug leather breeches with big pockets, more the outfit of a hunter than a noble."
+      }
+    ]
+  },
+  {
+    "word": [
       "whisker"
     ],
     "phonetic": "/ˈwɪskə/",
@@ -2338,57 +2450,6 @@
         "meaning": "络腮胡子；胡须",
         "english": "long stiff hairs growing on a face, such as a cat's or an old man's",
         "example": "Thickset and short, his face framed by a ring of whiskers that made him look utterly rugged, he wore a belted padded jacket and snug leather breeches with big pockets, more the outfit of a hunter than a noble."
-      }
-    ]
-  },
-  {
-    "word": [
-      "witch"
-    ],
-    "phonetic": "/wɪtʃ/",
-    "english_synonyms": [
-      "sorceress",
-      "enchantress"
-    ],
-    "english_explanations": [
-      "a woman believed to have magic powers"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "女巫",
-        "english": "a woman believed to have magic powers",
-        "example": "Pine, your daughter is a witch."
-      }
-    ]
-  },
-  {
-    "word": [
-      "witchhood"
-    ],
-    "phonetic": "/ˈwɪtʃhʊd/",
-    "english_synonyms": [
-      "state of being a witch"
-    ],
-    "english_explanations": [
-      "the state or condition of being a witch"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "女巫身份",
-        "english": "the state or condition of being a witch",
-        "example": "He had pictured the scene going differently: the man knew his daughter had unhappily fallen into witchhood, and would either grovel and beg him to keep the secret or simply leave the whole problem on his doorstep."
-      }
-    ],
-    "roots": [
-      {
-        "root": "witch",
-        "meaning": "女巫"
-      },
-      {
-        "root": "-hood",
-        "meaning": "身份；状态"
       }
     ]
   },
@@ -2435,6 +2496,57 @@
   },
   {
     "word": [
+      "witch"
+    ],
+    "phonetic": "/wɪtʃ/",
+    "english_synonyms": [
+      "sorceress",
+      "enchantress"
+    ],
+    "english_explanations": [
+      "a woman believed to have magic powers"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫",
+        "english": "a woman believed to have magic powers",
+        "example": "Mr. Pine, your daughter is a witch. I take it you know."
+      }
+    ]
+  },
+  {
+    "word": [
+      "witchhood"
+    ],
+    "phonetic": "/ˈwɪtʃhʊd/",
+    "english_synonyms": [
+      "being a witch"
+    ],
+    "english_explanations": [
+      "the state or condition of being a witch"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "n.",
+        "meaning": "女巫身份",
+        "english": "the state or condition of being a witch",
+        "example": "He had pictured the scene going differently: the man knew his daughter had unhappily fallen into witchhood, and would either grovel and beg him to keep the secret or simply leave the whole problem on his doorstep."
+      }
+    ],
+    "roots": [
+      {
+        "root": "witch",
+        "meaning": "女巫"
+      },
+      {
+        "root": "-hood",
+        "meaning": "身份；状态"
+      }
+    ]
+  },
+  {
+    "word": [
       "wounded"
     ],
     "phonetic": "/ˈwuːndɪd/",
@@ -2466,21 +2578,60 @@
   },
   {
     "word": [
-      "Your Highness"
+      "at a loss"
     ],
-    "phonetic": "/jɔː ˈhaɪnəs/",
     "english_synonyms": [
-      "formal address to royalty"
+      "bewildered",
+      "unsure what to do"
     ],
     "english_explanations": [
-      "a formal way of speaking to a prince or princess"
+      "not knowing what to say or do"
     ],
     "chinese_translations": [
       {
         "pos": "phrase",
-        "meaning": "殿下（当面称呼王子等王室成员）",
-        "english": "a formal way of speaking to a prince or princess",
-        "example": "\"Your Highness, where is my daughter?\""
+        "meaning": "不知所措；茫然",
+        "english": "not knowing what to say or do",
+        "example": "The reaction left Roland at a loss."
+      }
+    ]
+  },
+  {
+    "word": [
+      "at the sight of"
+    ],
+    "english_synonyms": [
+      "on seeing"
+    ],
+    "english_explanations": [
+      "as soon as someone sees a person or thing"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一看到…就",
+        "english": "as soon as someone sees a person or thing",
+        "example": "At the sight of Roland he shot to his feet."
+      }
+    ]
+  },
+  {
+    "word": [
+      "beyond question"
+    ],
+    "english_synonyms": [
+      "certain",
+      "indisputable"
+    ],
+    "english_explanations": [
+      "definitely true; not open to doubt"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "毋庸置疑",
+        "english": "definitely true; not open to doubt",
+        "example": "\"Whatever she has become, that much is beyond question!\""
       }
     ]
   },
@@ -2506,41 +2657,21 @@
   },
   {
     "word": [
-      "in a panic"
+      "counted on"
     ],
     "english_synonyms": [
-      "in a frenzy",
-      "alarmed"
+      "relied on",
+      "depended on"
     ],
     "english_explanations": [
-      "behaving in a frightened, uncontrolled way"
+      "trusted or expected something to happen"
     ],
     "chinese_translations": [
       {
         "pos": "phrase",
-        "meaning": "惊慌地；慌乱中",
-        "english": "behaving in a frightened, uncontrolled way",
-        "example": "According to Nightingale, Tigu had seen Nana in the middle of casting magic, and she had fled to the castle in a panic to find Anna, her father chasing after her all the way, murderous the whole road."
-      }
-    ]
-  },
-  {
-    "word": [
-      "rock bottom"
-    ],
-    "english_synonyms": [
-      "the lowest point",
-      "all-time low"
-    ],
-    "english_explanations": [
-      "the lowest possible level or state"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "谷底；最低点",
-        "english": "the lowest possible level or state",
-        "example": "The Fourth Prince's name and repute had sunk to rock bottom among the nobility, and with relations with the Stronghold strained, the gentry whose estates lay in the Stronghold's eastern district were hardly likely to remain in this small town."
+        "meaning": "指望；依赖",
+        "english": "trusted or expected something to happen",
+        "example": "Roland had never counted on working with nobles in the first place; they might be experts at scrambling for power and profit, but they were poor men to stand beside in a fight."
       }
     ]
   },
@@ -2566,21 +2697,101 @@
   },
   {
     "word": [
-      "shot to his feet"
+      "in a panic"
     ],
     "english_synonyms": [
-      "sprang up",
-      "jumped up"
+      "in a frenzy",
+      "alarmed"
     ],
     "english_explanations": [
-      "stood up very suddenly and quickly"
+      "behaving in a frightened, uncontrolled way"
     ],
     "chinese_translations": [
       {
         "pos": "phrase",
-        "meaning": "猛地站起身",
-        "english": "stood up very suddenly and quickly",
-        "example": "At the sight of Roland he shot to his feet."
+        "meaning": "惊慌地；慌乱中",
+        "english": "behaving in a frightened, uncontrolled way",
+        "example": "According to Nightingale, Tigu had seen Nana in the middle of casting magic, and she had fled to the castle in a panic to find Anna, her father chasing after her all the way, murderous the whole road."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in detail"
+    ],
+    "english_synonyms": [
+      "thoroughly",
+      "at length"
+    ],
+    "english_explanations": [
+      "giving all the facts and particulars about something"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "详细地",
+        "english": "giving all the facts and particulars about something",
+        "example": "\"Before winter set in. I was not the first to notice her awakening; her teacher, Karl Van Burton, was. Because she and Anna are friends, he entrusted Nana to me, hoping I could give her protection,\" Roland explained in detail."
+      }
+    ]
+  },
+  {
+    "word": [
+      "in the first place"
+    ],
+    "english_synonyms": [
+      "from the beginning",
+      "originally"
+    ],
+    "english_explanations": [
+      "used to say what was true at the start, before things changed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "一开始；本来",
+        "english": "used to say what was true at the start, before things changed",
+        "example": "Roland had never counted on working with nobles in the first place; they might be experts at scrambling for power and profit, but they were poor men to stand beside in a fight."
+      }
+    ]
+  },
+  {
+    "word": [
+      "more than words can say"
+    ],
+    "english_synonyms": [
+      "impossible to describe",
+      "beyond description"
+    ],
+    "english_explanations": [
+      "so great that it cannot be described in language"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "难以言表",
+        "english": "so great that it cannot be described in language",
+        "example": "\"To the wounded, your daughter's ability means more than words can say. I want her to stay in Border Town and help me stand against the Months of Demons.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "no wonder"
+    ],
+    "english_synonyms": [
+      "it is not surprising",
+      "naturally"
+    ],
+    "english_explanations": [
+      "used to say that something is not surprising"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "难怪；不足为奇",
+        "english": "used to say that something is not surprising",
+        "example": "\"No wonder that cat could suddenly run and jump again.\""
       }
     ]
   },
@@ -2607,101 +2818,21 @@
   },
   {
     "word": [
-      "more than words can say"
+      "rock bottom"
     ],
     "english_synonyms": [
-      "impossible to describe",
-      "beyond description"
+      "the lowest point",
+      "all-time low"
     ],
     "english_explanations": [
-      "so great that it cannot be described in language"
+      "the lowest possible level or state"
     ],
     "chinese_translations": [
       {
         "pos": "phrase",
-        "meaning": "难以言表",
-        "english": "so great that it cannot be described in language",
-        "example": "\"To the wounded, your daughter's ability means more than words can say. I want her to stay in Border Town and help me stand against the Months of Demons.\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "beyond question"
-    ],
-    "english_synonyms": [
-      "certain",
-      "indisputable"
-    ],
-    "english_explanations": [
-      "definitely true; not open to doubt"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "毋庸置疑",
-        "english": "definitely true; not open to doubt",
-        "example": "\"Whatever she has become, that much is beyond question!\""
-      }
-    ]
-  },
-  {
-    "word": [
-      "in the first place"
-    ],
-    "english_synonyms": [
-      "from the beginning",
-      "originally"
-    ],
-    "english_explanations": [
-      "used to say what was true at the start, before things changed"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "一开始；本来",
-        "english": "used to say what was true at the start, before things changed",
-        "example": "Roland had never counted on working with nobles in the first place; they might be experts at scrambling for power and profit, but they were poor men to stand beside in a fight."
-      }
-    ]
-  },
-  {
-    "word": [
-      "counted on"
-    ],
-    "english_synonyms": [
-      "relied on",
-      "depended on"
-    ],
-    "english_explanations": [
-      "trusted or expected something to happen"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "指望；依赖",
-        "english": "trusted or expected something to happen",
-        "example": "Roland had never counted on working with nobles in the first place; they might be experts at scrambling for power and profit, but they were poor men to stand beside in a fight."
-      }
-    ]
-  },
-  {
-    "word": [
-      "sneak up"
-    ],
-    "english_synonyms": [
-      "creep up",
-      "approach quietly"
-    ],
-    "english_explanations": [
-      "to move very quietly close to someone without being noticed"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "悄悄靠近",
-        "english": "to move very quietly close to someone without being noticed",
-        "example": "\"Ahem, it was nothing, really. I was coming home and saw this child sitting at our door with a cat a cart had run over in her arms. I meant to sneak up behind her and give her a scare, but the moment she saw me she bolted, and the cat did too, broken leg and all.\""
+        "meaning": "谷底；最低点",
+        "english": "the lowest possible level or state",
+        "example": "The Fourth Prince's name and repute had sunk to rock bottom among the nobility, and with relations with the Stronghold strained, the gentry whose estates lay in the Stronghold's eastern district were hardly likely to remain in this small town."
       }
     ]
   },
@@ -2727,26 +2858,6 @@
   },
   {
     "word": [
-      "at a loss"
-    ],
-    "english_synonyms": [
-      "bewildered",
-      "unsure what to do"
-    ],
-    "english_explanations": [
-      "not knowing what to say or do"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "phrase",
-        "meaning": "不知所措；茫然",
-        "english": "not knowing what to say or do",
-        "example": "The reaction left Roland at a loss."
-      }
-    ]
-  },
-  {
-    "word": [
       "set in"
     ],
     "english_synonyms": [
@@ -2761,27 +2872,67 @@
         "pos": "phrase",
         "meaning": "（季节、坏天气等）来临",
         "english": "to begin and keep on, used of weather or seasons",
-        "example": "\"Before winter set in. I was not the first to notice her awakening; her teacher, Karl Van Burton, was. Because she and Anna are friends, he entrusted Nana to me, hoping I could give her protection,\""
+        "example": "\"Before winter set in. I was not the first to notice her awakening; her teacher, Karl Van Burton, was. Because she and Anna are friends, he entrusted Nana to me, hoping I could give her protection,\" Roland explained in detail."
       }
     ]
   },
   {
     "word": [
-      "no wonder"
+      "shot to his feet"
     ],
     "english_synonyms": [
-      "it is not surprising",
-      "naturally"
+      "sprang up",
+      "jumped up"
     ],
     "english_explanations": [
-      "used to say that something is not surprising"
+      "stood up very suddenly and quickly"
     ],
     "chinese_translations": [
       {
         "pos": "phrase",
-        "meaning": "难怪；不足为奇",
-        "english": "used to say that something is not surprising",
-        "example": "\"No wonder that cat could suddenly run and jump again.\""
+        "meaning": "猛地站起身",
+        "english": "stood up very suddenly and quickly",
+        "example": "At the sight of Roland he shot to his feet."
+      }
+    ]
+  },
+  {
+    "word": [
+      "sneak up"
+    ],
+    "english_synonyms": [
+      "creep up",
+      "approach quietly"
+    ],
+    "english_explanations": [
+      "to move very quietly close to someone without being noticed"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "悄悄靠近",
+        "english": "to move very quietly close to someone without being noticed",
+        "example": "I meant to sneak up behind her and give her a scare, but the moment she saw me she bolted, and the cat did too, broken leg and all."
+      }
+    ]
+  },
+  {
+    "word": [
+      "Your Highness"
+    ],
+    "phonetic": "/jɔː ˈhaɪnəs/",
+    "english_synonyms": [
+      "formal address to royalty"
+    ],
+    "english_explanations": [
+      "a formal way of speaking to a prince or princess"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "殿下（当面称呼王子等王室成员）",
+        "english": "a formal way of speaking to a prince or princess",
+        "example": "\"Your Highness, where is my daughter?\""
       }
     ]
   }

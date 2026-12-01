@@ -224,7 +224,7 @@
         "pos": "n.",
         "meaning": "领地；领域",
         "english": "lands and subjects under one ruler; an area of control",
-        "example": "\"Even if you never wear the crown, so long as you live past the five years of the Throne-Contest Decree, you will still rule a domain of your own. Worrying over that is worth less than spending more time with Anna. I only fear... she does not have much time left.\""
+        "example": "Even if you never wear the crown, so long as you live past the five years of the Throne-Contest Decree, you will still rule a domain of your own."
       }
     ],
     "roots": [
@@ -571,13 +571,13 @@
       "cure"
     ],
     "english_explanations": [
-      "to make a wound healthy again"
+      "of a wound, to close and become sound again"
     ],
     "chinese_translations": [
       {
         "pos": "v.",
         "meaning": "愈合；治愈",
-        "english": "to make a wound healthy again",
+        "english": "of a wound, to close and become sound again",
         "example": "\"My wounds have healed. The wall is where I belong.\""
       }
     ]
@@ -798,7 +798,7 @@
         "pos": "adj.",
         "meaning": "数不清的；无数的",
         "english": "too many to be counted; very numerous",
-        "example": "In the gray sky there seemed to be countless white sprites now, dancing on the north wind and scattering everywhere to the cadence of the militia's training calls. ..."
+        "example": "In the gray sky there seemed to be countless white sprites now, dancing on the north wind and scattering everywhere to the cadence of the militia's training calls."
       }
     ],
     "roots": [
@@ -965,7 +965,7 @@
         "pos": "n.",
         "meaning": "告别；永别",
         "english": "a goodbye; the act of parting",
-        "example": "\"Then farewell, my friend.\" * * * \"Anna, aren't you scared?\""
+        "example": "\"Then farewell, my friend.\""
       }
     ],
     "roots": [
@@ -1090,7 +1090,7 @@
         "pos": "n.",
         "meaning": "法令；敕令",
         "english": "an official order given by a ruler",
-        "example": "\"Even if you never wear the crown, so long as you live past the five years of the Throne-Contest Decree, you will still rule a domain of your own. Worrying over that is worth less than spending more time with Anna. I only fear... she does not have much time left.\""
+        "example": "Even if you never wear the crown, so long as you live past the five years of the Throne-Contest Decree, you will still rule a domain of your own."
       }
     ],
     "roots": [
@@ -1224,7 +1224,7 @@
         "pos": "v.",
         "meaning": "凝视；注视",
         "english": "to look long and steadily at something",
-        "example": "Saving Winter Roland stood on the wall, gazing north."
+        "example": "Roland stood on the wall, gazing north."
       }
     ]
   },
@@ -1408,27 +1408,6 @@
   },
   {
     "word": [
-      "stock"
-    ],
-    "phonetic": "/stɒk/",
-    "english_synonyms": [
-      "store up",
-      "accumulate"
-    ],
-    "english_explanations": [
-      "to build up a supply of something for future use"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "储备；囤积",
-        "english": "to build up a supply of something for future use",
-        "example": "Stocking more grain and dried meat is never wrong.\""
-      }
-    ]
-  },
-  {
-    "word": [
       "gravy"
     ],
     "phonetic": "/ˈɡreɪvi/",
@@ -1538,7 +1517,7 @@
         "pos": "v.",
         "meaning": "雕刻；刻",
         "english": "to cut letters or shapes into a hard surface",
-        "example": "On its pure white face a line was carved: \"Unnamed, yet forever in the hearts of men."
+        "example": "On its pure white face a line was carved: \"Unnamed, yet forever in the hearts of men. A hero who gave his life for Border Town.\""
       }
     ]
   },
@@ -1580,7 +1559,7 @@
         "pos": "v.",
         "meaning": "四散；撒开",
         "english": "to spread or throw about in different directions",
-        "example": "In the gray sky there seemed to be countless white sprites now, dancing on the north wind and scattering everywhere to the cadence of the militia's training calls. ..."
+        "example": "In the gray sky there seemed to be countless white sprites now, dancing on the north wind and scattering everywhere to the cadence of the militia's training calls."
       }
     ]
   },
@@ -1705,7 +1684,7 @@
         "pos": "n.",
         "meaning": "精灵；小仙子",
         "english": "a small fairy-like spirit in stories",
-        "example": "In the gray sky there seemed to be countless white sprites now, dancing on the north wind and scattering everywhere to the cadence of the militia's training calls. ..."
+        "example": "In the gray sky there seemed to be countless white sprites now, dancing on the north wind and scattering everywhere to the cadence of the militia's training calls."
       }
     ]
   },
@@ -1778,7 +1757,7 @@
         "pos": "n.",
         "meaning": "节奏；节拍",
         "english": "the rising and falling rhythm of sounds or steps",
-        "example": "In the gray sky there seemed to be countless white sprites now, dancing on the north wind and scattering everywhere to the cadence of the militia's training calls. ..."
+        "example": "In the gray sky there seemed to be countless white sprites now, dancing on the north wind and scattering everywhere to the cadence of the militia's training calls."
       }
     ],
     "roots": [
@@ -1809,7 +1788,7 @@
         "pos": "v.",
         "meaning": "呼气；吐出一口气",
         "english": "to breathe out air from the lungs",
-        "example": "Barov exhaled. Roland smiled at him."
+        "example": "\"Then I can rest easy.\" Barov exhaled."
       }
     ],
     "roots": [
@@ -1965,7 +1944,7 @@
         "pos": "n.",
         "meaning": "占星家；星象家",
         "english": "a person who claims to read fates from the stars",
-        "example": "\"most of the income from the ore trade is already spent. If the Months of Demons truly run as long as the astrologers say, I fear we will not last until winter's end.\""
+        "example": "If the Months of Demons truly run as long as the astrologers say, I fear we will not last until winter's end."
       }
     ],
     "roots": [
@@ -2597,27 +2576,6 @@
   },
   {
     "word": [
-      "assembly"
-    ],
-    "phonetic": "/əˈsembli/",
-    "english_synonyms": [
-      "fitting together",
-      "construction"
-    ],
-    "english_explanations": [
-      "the fitting together of parts into a whole"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "组装；装配",
-        "english": "the fitting together of parts into a whole",
-        "example": "Four muzzle-loading flintlocks, their parts forged at the smithy and their assembly welded by Anna, had already been delivered, and the finishing team would kill only when some tough monster or mixed-breed demonic beast appeared whose hide bows and crossbows could not pierce."
-      }
-    ]
-  },
-  {
-    "word": [
       "elite"
     ],
     "phonetic": "/ɪˈliːt/",
@@ -2641,7 +2599,7 @@
     "word": [
       "reserve"
     ],
-    "phonetic": "/rɪˈzɜːv/",
+    "phonetic": "/ˈrezɜːv/",
     "english_synonyms": [
       "stockpile",
       "backup"
@@ -2716,7 +2674,7 @@
         "pos": "n.",
         "meaning": "王冠；王位",
         "english": "the royal head covering; kingship itself",
-        "example": "\"Even if you never wear the crown, so long as you live past the five years of the Throne-Contest Decree, you will still rule a domain of your own. Worrying over that is worth less than spending more time with Anna. I only fear... she does not have much time left.\""
+        "example": "Even if you never wear the crown, so long as you live past the five years of the Throne-Contest Decree, you will still rule a domain of your own."
       }
     ]
   },
@@ -2764,58 +2722,6 @@
   },
   {
     "word": [
-      "surface"
-    ],
-    "phonetic": "/ˈsɜːfɪs/",
-    "english_synonyms": [
-      "emerge",
-      "come to mind"
-    ],
-    "english_explanations": [
-      "to rise up and appear from below, as thoughts do in the mind"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "浮现；显露",
-        "english": "to rise up and appear from below, as thoughts do in the mind",
-        "example": "The scene of her first meeting with Roland surfaced in her mind: in that dim, cold dungeon, he had draped his clothes over her shoulders and said quietly that he meant to hire her."
-      }
-    ],
-    "roots": [
-      {
-        "root": "sur",
-        "meaning": "上面（super- 变体）"
-      },
-      {
-        "root": "face",
-        "meaning": "面"
-      }
-    ]
-  },
-  {
-    "word": [
-      "struggle"
-    ],
-    "phonetic": "/ˈstrʌɡl/",
-    "english_synonyms": [
-      "strive",
-      "wrestle"
-    ],
-    "english_explanations": [
-      "to fight or strive against difficulty"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "挣扎；拼搏",
-        "english": "to fight or strive against difficulty",
-        "example": "\"You too will find things that make you want to live, even if living means struggling.\""
-      }
-    ]
-  },
-  {
-    "word": [
       "frame"
     ],
     "phonetic": "/freɪm/",
@@ -2853,27 +2759,6 @@
         "meaning": "兽皮；（动物的）皮",
         "english": "the tough skin of an animal",
         "example": "Four muzzle-loading flintlocks, their parts forged at the smithy and their assembly welded by Anna, had already been delivered, and the finishing team would kill only when some tough monster or mixed-breed demonic beast appeared whose hide bows and crossbows could not pierce."
-      }
-    ]
-  },
-  {
-    "word": [
-      "live"
-    ],
-    "phonetic": "/laɪv/",
-    "english_synonyms": [
-      "real",
-      "actual"
-    ],
-    "english_explanations": [
-      "carried out with real weapons or force, not in pretend practice"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "adj.",
-        "meaning": "实弹的；实战的",
-        "english": "carried out with real weapons or force, not in pretend practice",
-        "example": "So far Roland had run two live drills, including the use of the explosive packs."
       }
     ]
   },
@@ -3014,7 +2899,7 @@
         "pos": "phrase",
         "meaning": "只要；在…条件下",
         "english": "on the condition that; only if",
-        "example": "\"Even if you never wear the crown, so long as you live past the five years of the Throne-Contest Decree, you will still rule a domain of your own. Worrying over that is worth less than spending more time with Anna. I only fear... she does not have much time left.\""
+        "example": "Even if you never wear the crown, so long as you live past the five years of the Throne-Contest Decree, you will still rule a domain of your own."
       }
     ]
   },
@@ -3074,7 +2959,7 @@
         "pos": "phrase",
         "meaning": "便衣；便服",
         "english": "ordinary civilian dress worn instead of a uniform",
-        "example": "\"...\" * * * Brian stood in plain clothes before Grey Dog's tombstone."
+        "example": "Brian stood in plain clothes before Grey Dog's tombstone."
       }
     ]
   },
@@ -3134,6 +3019,66 @@
         "meaning": "殿下（当面尊称亲王、王子）",
         "english": "a respectful way of speaking directly to a prince",
         "example": "\"Your Highness,\" Barov said, pulling his collar tight, \"most of the income from the ore trade is already spent. If the Months of Demons truly run as long as the astrologers say, I fear we will not last until winter's end.\""
+      }
+    ]
+  },
+  {
+    "word": [
+      "went off"
+    ],
+    "english_synonyms": [
+      "exploded",
+      "detonated"
+    ],
+    "english_explanations": [
+      "(of an explosive or gun) fired or burst suddenly"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "爆炸；走火",
+        "english": "(of an explosive or gun) fired or burst suddenly",
+        "example": "If one of these things went off by accident, the damage to their own side might well exceed anything the demonic beasts could do."
+      }
+    ]
+  },
+  {
+    "word": [
+      "paid it no mind"
+    ],
+    "english_synonyms": [
+      "ignored it",
+      "took no notice of it"
+    ],
+    "english_explanations": [
+      "gave it no attention at all"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "毫不在意；不放在心上",
+        "english": "gave it no attention at all",
+        "example": "The cold wind howled into his face, but he paid it no mind."
+      }
+    ]
+  },
+  {
+    "word": [
+      "explosive packs"
+    ],
+    "english_synonyms": [
+      "blasting charges",
+      "satchel charges"
+    ],
+    "english_explanations": [
+      "packaged charges of blasting material for blowing things up"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "炸药包；爆破包",
+        "english": "packaged charges of blasting material for blowing things up",
+        "example": "As for the explosive packs, they were kept in a closely guarded storehouse below the wall and hauled up separately when needed."
       }
     ]
   }

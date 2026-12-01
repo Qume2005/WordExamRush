@@ -67,7 +67,7 @@
         "pos": "v.",
         "meaning": "应该；应当",
         "english": "used to say that something is right or expected",
-        "example": "\"If it were summer, you really ought to come and see it with me. Their New Holy City is grander than anything in Graycastle. Remember the playhouse in the King's City? You and I went there to watch The Prince's Revenge, and you marveled at how cleverly the playhouse was shaped, and how spacious it was inside.\""
+        "example": "If it were summer, you really ought to come and see it with me."
       }
     ],
     "phonetic": "/ɔːt/"
@@ -304,37 +304,6 @@
       }
     ],
     "phonetic": "/səʊl/"
-  },
-  {
-    "word": [
-      "revenge"
-    ],
-    "english_synonyms": [
-      "reprisal",
-      "vengeance"
-    ],
-    "english_explanations": [
-      "the act of hurting someone back for harm they did to you"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "复仇；报复",
-        "english": "the act of hurting someone back for harm they did to you",
-        "example": "\"If it were summer, you really ought to come and see it with me. Their New Holy City is grander than anything in Graycastle. Remember the playhouse in the King's City? You and I went there to watch The Prince's Revenge, and you marveled at how cleverly the playhouse was shaped, and how spacious it was inside.\""
-      }
-    ],
-    "phonetic": "/rɪˈvendʒ/",
-    "roots": [
-      {
-        "root": "re-",
-        "meaning": "回；反"
-      },
-      {
-        "root": "venge",
-        "meaning": "报仇（vengeance 的词根）"
-      }
-    ]
   },
   {
     "word": [
@@ -710,7 +679,7 @@
         "pos": "v.",
         "meaning": "惊叹；感到惊奇",
         "english": "to feel great surprise or admiration at something",
-        "example": "\"If it were summer, you really ought to come and see it with me. Their New Holy City is grander than anything in Graycastle. Remember the playhouse in the King's City? You and I went there to watch The Prince's Revenge, and you marveled at how cleverly the playhouse was shaped, and how spacious it was inside.\""
+        "example": "You and I went there to watch The Prince's Revenge, and you marveled at how cleverly the playhouse was shaped, and how spacious it was inside."
       }
     ],
     "phonetic": "/ˈmɑːvl/"
@@ -1211,6 +1180,26 @@
   },
   {
     "word": [
+      "falling away"
+    ],
+    "english_synonyms": [
+      "drifting off course",
+      "leaving its path"
+    ],
+    "english_explanations": [
+      "moving slowly out of an older position, as a star leaving its place in the sky"
+    ],
+    "chinese_translations": [
+      {
+        "pos": "phrase",
+        "meaning": "逐渐偏离（原位）；远离",
+        "english": "moving slowly out of an older position, as a star leaving its place in the sky",
+        "example": "'The Herald star is falling away from the Blazing Sun; in four months at most it will have fully fallen out of the sun's orbit.'"
+      }
+    ]
+  },
+  {
+    "word": [
       "sentiment"
     ],
     "english_synonyms": [
@@ -1298,7 +1287,7 @@
         "pos": "v.",
         "meaning": "安排；筹备",
         "english": "to plan or prepare the details of something",
-        "example": "\"Scholar Ang has arranged everything for me. Livia, my love, wait for me a while longer. The day I become king is the day I take you as my queen. And if I fail... then do not return to the King's City. Live on in Coldwind Ridge, and live well.\""
+        "example": "Scholar Ang has arranged everything for me."
       }
     ],
     "phonetic": "/əˈreɪndʒ/",
@@ -1854,7 +1843,7 @@
         "pos": "n.",
         "meaning": "盟约；契约",
         "english": "a formal and solemn agreement between two sides",
-        "example": "\"Thanks to the Covenant, the armies sent to watch the Church's every move have become their supporting allies."
+        "example": "Thanks to the Covenant, the armies sent to watch the Church's every move have become their supporting allies."
       }
     ],
     "phonetic": "/ˈkʌvənənt/"
@@ -2360,7 +2349,7 @@
         "pos": "adj.",
         "meaning": "宽敞的",
         "english": "large inside, with a lot of empty space",
-        "example": "\"If it were summer, you really ought to come and see it with me. Their New Holy City is grander than anything in Graycastle. Remember the playhouse in the King's City? You and I went there to watch The Prince's Revenge, and you marveled at how cleverly the playhouse was shaped, and how spacious it was inside.\""
+        "example": "You and I went there to watch The Prince's Revenge, and you marveled at how cleverly the playhouse was shaped, and how spacious it was inside."
       }
     ],
     "phonetic": "/ˈspeɪʃəs/",
@@ -2924,48 +2913,6 @@
   },
   {
     "word": [
-      "bank"
-    ],
-    "english_synonyms": [
-      "pile up",
-      "mound"
-    ],
-    "english_explanations": [
-      "to pile earth or snow against the sides or bottom of something"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "v.",
-        "meaning": "堆土封堵",
-        "english": "to pile earth or snow against the sides or bottom of something",
-        "example": "The great tent was stitched from oxhide and its bottom edge banked tight with earth; by rights there should have been no draft anywhere."
-      }
-    ],
-    "phonetic": "/bæŋk/"
-  },
-  {
-    "word": [
-      "draft"
-    ],
-    "english_synonyms": [
-      "draught",
-      "current of air"
-    ],
-    "english_explanations": [
-      "a flow of cold air that comes through a crack or opening"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "穿堂风；气流",
-        "english": "a flow of cold air that comes through a crack or opening",
-        "example": "The great tent was stitched from oxhide and its bottom edge banked tight with earth; by rights there should have been no draft anywhere."
-      }
-    ],
-    "phonetic": "/drɑːft/"
-  },
-  {
-    "word": [
       "broad"
     ],
     "english_synonyms": [
@@ -3122,41 +3069,6 @@
   },
   {
     "word": [
-      "company"
-    ],
-    "english_synonyms": [
-      "companionship",
-      "presence"
-    ],
-    "english_explanations": [
-      "the state of being with someone and not alone"
-    ],
-    "chinese_translations": [
-      {
-        "pos": "n.",
-        "meaning": "陪伴；同伴",
-        "english": "the state of being with someone and not alone",
-        "example": "He closed his eyes and drifted back to his childhood: leading his second brother and third sister through hide-and-seek in the royal garden, and when his third sister fell, the two of them refusing to let it go until each had taken a tumble of his own to keep her company."
-      }
-    ],
-    "phonetic": "/ˈkʌmpəni/",
-    "roots": [
-      {
-        "root": "com-",
-        "meaning": "共同"
-      },
-      {
-        "root": "pan",
-        "meaning": "面包（拉丁 panis）"
-      },
-      {
-        "root": "y",
-        "meaning": "名词后缀"
-      }
-    ]
-  },
-  {
-    "word": [
       "hide-and-seek"
     ],
     "english_synonyms": [
@@ -3229,7 +3141,7 @@
         "pos": "phrase",
         "meaning": "要不是；如果没有",
         "english": "if something had not existed or happened",
-        "example": "\"It has been over a month since I arrived at Hermes, though the Church crowd prefers to call the place the New Holy City. If not for the Months of Demons Covenant, I would not want to stay a single moment here; I would go straight back to your little house and share a warm bed with you.\""
+        "example": "If not for the Months of Demons Covenant, I would not want to stay a single moment here; I would go straight back to your little house and share a warm bed with you."
       }
     ]
   },
